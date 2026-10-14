@@ -1,0 +1,150 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #101722;
+  color: #e7edf7;
+  font:
+    15px system-ui,
+    sans-serif;
+}
+main {
+  max-width: 1400px;
+  margin: auto;
+  padding: 32px;
+}
+header span {
+  color: #8bb8ff;
+  font-size: 13px;
+}
+h1 {
+  font-size: 34px;
+  margin: 12px 0;
+}
+header p,
+.help,
+footer {
+  color: #9daec5;
+}
+section {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+.settings {
+  padding: 20px;
+  background: #1b2637;
+  border-radius: 12px;
+}
+label {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+}
+input,
+select,
+button,
+.file {
+  color: #e7edf7;
+  background: #26354b;
+  border: 1px solid #425773;
+  border-radius: 7px;
+  padding: 9px;
+  font: inherit;
+}
+input[type="number"] {
+  width: 80px;
+}
+button,
+.file {
+  cursor: pointer;
+}
+button:hover,
+.file:hover {
+  background: #344b69;
+}
+button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.primary {
+  background: #2464d8;
+}
+.file input {
+  display: none;
+}
+.legend {
+  margin-right: auto;
+  color: #bac7db;
+}
+.legend i {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  background: #509aff;
+  margin: 0 7px;
+  border-radius: 3px;
+}
+.legend .suggestion {
+  background: #dfab53;
+}
+#roll {
+  overflow: auto;
+  max-height: 520px;
+  border: 1px solid #425773;
+  border-radius: 8px;
+  background: #151f2c;
+}
+#roll:focus {
+  outline: 3px solid #639dff;
+}
+canvas {
+  display: block;
+  touch-action: none;
+}
+.help {
+  font-size: 13px;
+  line-height: 1.8;
+}
+#status {
+  padding: 14px;
+  background: #1b2637;
+  border-radius: 8px;
+}
+footer {
+  font-size: 12px;
+  margin-top: 24px;
+}
+@media (max-width: 650px) {
+  main {
+    padding: 16px;
+  }
+  h1 {
+    font-size: 27px;
+  }
+}
+
+.music-request {
+  display: block;
+}
+.music-request label {
+  display: block;
+  margin-bottom: 8px;
+}
+.music-request textarea {
+  width: 100%;
+  resize: vertical;
+  border: 1px solid #425773;
+  border-radius: 8px;
+  background: #1b2637;
+  color: #e7edf7;
+  padding: 12px;
+  font: inherit;
+}
+.music-request p {
+  font-size: 13px;
+  color: #a6b9d3;
+}
