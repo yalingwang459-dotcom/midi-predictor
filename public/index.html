@@ -1,130 +1,227 @@
 <!doctype html>
 <html lang="zh-CN">
-  <meta charset="utf-8" /><meta
-    name="viewport"
-    content="width=device-width,initial-scale=1"
-  /><title>旋律续写工作台</title
-  ><link rel="stylesheet" href="style.css" />
-  <main>
-    <header>
-      <span>音乐创作 · LLM 续写原型</span>
-      <h1>旋律续写工作台</h1>
-      <p>
-        输入旋律，探索下一句。选择规则演示或真实 AI
-        模式；建议接受后才加入正式旋律。
-      </p>
-    </header>
-    <section class="toolbar">
-      <button id="example">载入示例</button
-      ><label class="file"
-        >导入 MIDI<input id="file" type="file" accept=".mid,.midi" /></label
-      ><label
-        >旋律轨道<select id="track">
-          <option>尚未导入</option>
-        </select></label
-      ><button id="export">导出 MIDI</button>
-    </section>
-    <section class="settings">
-      <label
-        >速度 BPM<input
-          id="tempo"
-          type="number"
-          min="20"
-          max="300"
-          value="120" /></label
-      ><label
-        >拍号<span
-          ><input id="numerator" type="number" min="1" max="16" value="4" /> /
-          <select id="denominator">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>作曲 Agent · 多轨工作台</title>
+    <link rel="stylesheet" href="daw.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <span class="eyebrow">MIDI STUDIO · 作曲 AGENT</span>
+          <h1>把想法写成音乐</h1>
+          <p>从空白开始，或保留你的旋律，让 Agent 帮你编曲。</p>
+        </div>
+        <div class="project-actions">
+          <button id="newProject">新建空白</button
+          ><button id="example">载入练习工程</button
+          ><button id="saveProject">保存工程</button
+          ><label class="file"
+            >打开工程<input
+              type="file"
+              id="openProject"
+              accept=".json" /></label
+          ><label class="file"
+            >导入多轨 MIDI<input
+              type="file"
+              id="file"
+              accept=".mid,.midi" /></label
+          ><button id="export">导出多轨 MIDI</button>
+        </div>
+      </header>
+      <section class="transport">
+        <button class="primary" id="play">▶ 播放全部</button
+        ><button id="stop">■ 停止</button
+        ><label><input type="checkbox" id="loop" />循环</label
+        ><strong id="clock">1:1 · 0.00 拍</strong
+        ><label
+          >速度<input id="tempo" type="number" min="20" max="300" value="80" />
+          BPM</label
+        ><label
+          >拍号<input
+            id="numerator"
+            type="number"
+            value="4"
+            min="1"
+            max="16"
+          />/<select id="denominator">
             <option>2</option>
             <option selected>4</option>
             <option>8</option>
             <option>16</option>
-          </select></span
-        ></label
-      ><label>调性<select id="tonic"></select></label
-      ><label
-        >调式<select id="mode">
-          <option value="major">大调</option>
-          <option value="minor">小调</option>
-        </select></label
-      ><label
-        >续写小节数<input
-          id="bars"
-          type="number"
-          min="1"
-          max="8"
-          value="2" /></label
-      ><label
-        >续写模式<select id="predictionMode">
-          <option value="rule">规则演示（不是 AI）</option>
-          <option value="ai">真实 AI（OpenAI LLM）</option>
-        </select></label
-      ><button class="primary" id="predict">规则演示续写</button>
-    </section>
-    <section class="music-request">
-      <label for="requirements">音乐要求</label
-      ><textarea
-        id="requirements"
-        maxlength="2000"
-        rows="2"
-        placeholder="例如：延续原旋律动机，温柔抒情，多用级进，最后落到主音。"
-      ></textarea>
-      <p id="aiInfo">
-        规则演示不调用模型；真实 AI 模式会将旋律和音乐要求发送给 OpenAI。
+          </select></label
+        ><label
+          >调性<select id="tonic"></select
+          ><select id="mode">
+            <option value="major">大调</option>
+            <option value="minor">小调</option>
+          </select></label
+        ><button id="undo">撤销</button><button id="redo">重做</button
+        ><button id="acceptTop" disabled>接受 Agent 建议</button
+        ><button id="cancelTop" disabled>取消建议</button>
+      </section>
+      <div class="workspace">
+        <aside class="agent">
+          <h2>作曲 Agent</h2>
+          <p class="muted">
+            描述你要的音乐。Agent 会规划声部并生成可预览的轨道操作。
+          </p>
+          <label
+            >工作模式<select id="predictionMode">
+              <option value="ai">真实 AI Agent</option>
+              <option value="rule">规则流程演示（不是 AI）</option>
+            </select></label
+          >
+          <p id="aiInfo" class="muted">正在读取后端配置…</p>
+          <label
+            >本次任务<select id="task">
+              <option value="compose">从零作曲</option>
+              <option value="accompany">保留旋律，配伴奏</option>
+              <option value="continue">续写选中轨道</option>
+              <option value="edit">重写选中轨道</option>
+            </select></label
+          ><label
+            >处理小节数<input
+              id="bars"
+              type="number"
+              min="1"
+              max="8"
+              value="4" /></label
+          ><label
+            >和弦进行<input
+              id="chords"
+              value="C | G | Am | F"
+              placeholder="C | G | Am | F" /></label
+          ><label
+            >你的创作要求<textarea
+              id="requirements"
+              rows="5"
+              maxlength="2000"
+              placeholder="写四小节温柔抒情的音乐，主旋律用钢琴，加轻柔的分解和弦与贝斯。"
+            ></textarea>
+          </label>
+          <div class="quick-prompts">
+            <button
+              data-task="compose"
+              data-prompt="从零写四小节温柔抒情的音乐，生成主旋律、轻柔钢琴伴奏与贝斯。"
+            >
+              从零开始</button
+            ><button
+              data-task="accompany"
+              data-prompt="保留我已有的旋律，不修改它。为旋律配轻柔的和弦伴奏与贝斯，伴奏不要抢主旋律。"
+            >
+              给我配伴奏</button
+            ><button
+              data-task="continue"
+              data-prompt="延续选中轨道的旋律动机和节奏，写出自然的下一句，结尾回到主音。"
+            >
+              续写一句
+            </button>
+          </div>
+          <button class="primary wide" id="predict">让 Agent 创作</button>
+          <div id="agentMessages" aria-live="polite">
+            <p>
+              先选择任务并输入要求。真实 AI 需要后端 API
+              密钥；规则演示可验证操作流程。
+            </p>
+          </div>
+          <div id="proposal" hidden>
+            <h3>待接受的操作</h3>
+            <p id="planSummary"></p>
+            <ul id="planOperations"></ul>
+            <label
+              ><input
+                id="preview"
+                type="checkbox"
+                checked
+              />播放时预览建议</label
+            ><button id="accept">接受并写入工程（Tab）</button
+            ><button id="cancel">取消建议（Esc）</button>
+          </div>
+        </aside>
+        <section class="studio">
+          <div class="section-title">
+            <h2>轨道与时间线</h2>
+            <button id="addTrack">＋ 添加声部</button>
+          </div>
+          <div class="arrangement">
+            <div id="trackList"></div>
+            <div class="timeline-scroll">
+              <canvas id="timeline" aria-label="多轨时间线"></canvas>
+            </div>
+          </div>
+          <div class="section-title">
+            <h2 id="editorTitle">钢琴卷帘窗</h2>
+            <label
+              >量化网格<select id="grid">
+                <option value="0.25">¼ 拍</option>
+                <option value="0.5" selected>½ 拍</option>
+                <option value="1">1 拍</option>
+              </select></label
+            ><button id="quantize">量化此轨</button
+            ><button id="duplicate">复制此轨</button
+            ><button id="deleteTrack">删除此轨</button>
+          </div>
+          <p class="muted help">
+            点击空格添加音符；拖动音符移动音高和位置，拖动右侧边缘调整时值；Delete
+            删除。标尺点击可设置播放起点。Tab / Esc 在卷帘窗获得焦点时接受 /
+            取消建议。
+          </p>
+          <div
+            id="roll"
+            tabindex="0"
+            role="application"
+            aria-label="钢琴卷帘窗"
+          >
+            <canvas id="canvas"></canvas>
+          </div>
+          <section class="note-tools">
+            <span id="selection">未选中音符</span
+            ><label
+              >音高<input
+                id="pitch"
+                type="number"
+                min="0"
+                max="127"
+                value="60" /></label
+            ><label
+              >起始拍<input
+                id="startBeat"
+                type="number"
+                min="0"
+                step="0.25"
+                value="0" /></label
+            ><label
+              >时值<input
+                id="duration"
+                type="number"
+                min="0.25"
+                step="0.25"
+                value="0.5" /></label
+            ><label
+              >力度<input
+                id="velocity"
+                type="number"
+                min="1"
+                max="127"
+                value="90" /></label
+            ><button id="update">更新音符</button
+            ><button id="delete">删除音符</button>
+          </section>
+        </section>
+      </div>
+      <p id="status" role="status" aria-live="polite">
+        空白工程已就绪：手动写旋律，或让 Agent 从零作曲。
       </p>
-    </section>
-    <section class="toolbar">
-      <button id="play">▶ 播放</button><button id="stop">■ 停止</button
-      ><span class="legend"
-        ><i></i>正式旋律 <i class="suggestion"></i>未接受建议</span
-      ><button id="accept" disabled>接受建议（Tab）</button
-      ><button id="cancel" disabled>取消（Esc）</button>
-    </section>
-    <p class="help">
-      点击空格添加音符；点击音符选择；拖动音符右侧边缘调整时值。时间以四分音符“拍”为单位，网格为
-      ¼ 拍。Tab / Esc 仅在卷帘窗获得焦点时生效。
-    </p>
-    <div
-      id="roll"
-      tabindex="0"
-      role="application"
-      aria-label="钢琴卷帘窗，Tab 接受续写，Esc 取消续写"
-    >
-      <canvas id="canvas"></canvas>
-    </div>
-    <section class="toolbar">
-      <strong id="selection">未选择音符</strong
-      ><label
-        >时值（拍）<input
-          id="duration"
-          type="number"
-          min="0.25"
-          step="0.25"
-          value="0.75" /></label
-      ><label
-        >力度<input
-          id="velocity"
-          type="number"
-          min="1"
-          max="127"
-          value="90" /></label
-      ><button id="update">更新选中音符</button
-      ><button id="delete">删除选中音符</button
-      ><label
-        >预览播放<select id="preview">
-          <option value="yes">含未接受建议</option>
-          <option value="no">仅正式旋律</option>
-        </select></label
-      >
-    </section>
-    <p id="status" role="status" aria-live="polite">
-      已载入内置示例。可直接点击“规则演示续写”。
-    </p>
-    <footer>
-      后端研究日志记录两种模式的输入、结果、耗时与验证 · 导出仅包含正式旋律 ·
-      播放为浏览器合成音色
-    </footer>
-  </main>
-  <script type="module" src="app.js"></script>
+      <footer>
+        蓝色为正式音符，金色为待接受建议。音色为内置合成音源；当前是 MIDI
+        多轨工作台，尚不支持录音或 VST/AU 插件。<a href="legacy.html"
+          >打开旧版单轨界面</a
+        >
+      </footer>
+    </main>
+    <script type="module" src="daw.js"></script>
+  </body>
 </html>

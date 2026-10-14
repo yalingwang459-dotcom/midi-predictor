@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>旋律续写工作台</title
+  ><link rel="stylesheet" href="style.css" />
+  <main>
+    <header>
+      <span>音乐创作 · LLM 续写原型</span>
+      <h1>旋律续写工作台</h1>
+      <p>
+        输入旋律，探索下一句。选择规则演示或真实 AI
+        模式；建议接受后才加入正式旋律。
+      </p>
+    </header>
+    <section class="toolbar">
+      <button id="example">载入示例</button
+      ><label class="file"
+        >导入 MIDI<input id="file" type="file" accept=".mid,.midi" /></label
+      ><label
+        >旋律轨道<select id="track">
+          <option>尚未导入</option>
+        </select></label
+      ><button id="export">导出 MIDI</button>
+    </section>
+    <section class="settings">
+      <label
+        >速度 BPM<input
+          id="tempo"
+          type="number"
+          min="20"
+          max="300"
+          value="120" /></label
+      ><label
+        >拍号<span
+          ><input id="numerator" type="number" min="1" max="16" value="4" /> /
+          <select id="denominator">
+            <option>2</option>
+            <option selected>4</option>
+            <option>8</option>
+            <option>16</option>
+          </select></span
+        ></label
+      ><label>调性<select id="tonic"></select></label
+      ><label
+        >调式<select id="mode">
+          <option value="major">大调</option>
+          <option value="minor">小调</option>
+        </select></label
+      ><label
+        >续写小节数<input
+          id="bars"
+          type="number"
+          min="1"
+          max="8"
+          value="2" /></label
+      ><label
+        >续写模式<select id="predictionMode">
+          <option value="rule">规则演示（不是 AI）</option>
+          <option value="ai">真实 AI（OpenAI LLM）</option>
+        </select></label
+      ><button class="primary" id="predict">规则演示续写</button>
+    </section>
+    <section class="music-request">
+      <label for="requirements">音乐要求</label
+      ><textarea
+        id="requirements"
+        maxlength="2000"
+        rows="2"
+        placeholder="例如：延续原旋律动机，温柔抒情，多用级进，最后落到主音。"
+      ></textarea>
+      <p id="aiInfo">
+        规则演示不调用模型；真实 AI 模式会将旋律和音乐要求发送给 OpenAI。
+      </p>
+    </section>
+    <section class="toolbar">
+      <button id="play">▶ 播放</button><button id="stop">■ 停止</button
+      ><span class="legend"
+        ><i></i>正式旋律 <i class="suggestion"></i>未接受建议</span
+      ><button id="accept" disabled>接受建议（Tab）</button
+      ><button id="cancel" disabled>取消（Esc）</button>
+    </section>
+    <p class="help">
+      点击空格添加音符；点击音符选择；拖动音符右侧边缘调整时值。时间以四分音符“拍”为单位，网格为
+      ¼ 拍。Tab / Esc 仅在卷帘窗获得焦点时生效。
+    </p>
+    <div
+      id="roll"
+      tabindex="0"
+      role="application"
+      aria-label="钢琴卷帘窗，Tab 接受续写，Esc 取消续写"
+    >
+      <canvas id="canvas"></canvas>
+    </div>
+    <section class="toolbar">
+      <strong id="selection">未选择音符</strong
+      ><label
+        >时值（拍）<input
+          id="duration"
+          type="number"
+          min="0.25"
+          step="0.25"
+          value="0.75" /></label
+      ><label
+        >力度<input
+          id="velocity"
+          type="number"
+          min="1"
+          max="127"
+          value="90" /></label
+      ><button id="update">更新选中音符</button
+      ><button id="delete">删除选中音符</button
+      ><label
+        >预览播放<select id="preview">
+          <option value="yes">含未接受建议</option>
+          <option value="no">仅正式旋律</option>
+        </select></label
+      >
+    </section>
+    <p id="status" role="status" aria-live="polite">
+      已载入内置示例。可直接点击“规则演示续写”。
+    </p>
+    <footer>
+      后端研究日志记录两种模式的输入、结果、耗时与验证 · 导出仅包含正式旋律 ·
+      播放为浏览器合成音色
+    </footer>
+  </main>
+  <script type="module" src="app.js"></script>
+</html>

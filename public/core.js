@@ -205,6 +205,8 @@ export function importMidi(input) {
       name = "轨道 " + (t + 1);
     const active = new Map(),
       notes = [];
+    const programs = new Map(),
+      mixes = new Map();
     while (pos < end) {
       tick += variable();
       let status = byte();
@@ -244,10 +246,22 @@ export function importMidi(input) {
         const a = byte(),
           b = kind === 12 || kind === 13 ? 0 : byte();
         if (a > 127 || b > 127) throw Error("无效 MIDI 数据字节");
+        if (kind === 12) programs.set(channel, a);
+        if (kind === 11) {
+          const mix = mixes.get(channel) || {};
+          if (a === 7) mix.volume = b / 127;
+          if (a === 10) mix.pan = b / 63.5 - 1;
+          mixes.set(channel, mix);
+        }
         const k = channel + ":" + a;
         if (kind === 9 && b) {
           if (active.has(k)) throw Error("导入轨道含同通道同音高重叠");
-          active.set(k, { pitch: a, start_beat: tick / ppq, velocity: b });
+          active.set(k, {
+            pitch: a,
+            start_beat: tick / ppq,
+            velocity: b,
+            channel,
+          });
         } else if (kind === 8 || (kind === 9 && !b)) {
           const n = active.get(k);
           if (n) {
@@ -261,11 +275,31 @@ export function importMidi(input) {
     }
     if (active.size) throw Error("MIDI 含未结束的音符");
     pos = end;
-    if (notes.length)
-      tracks.push({
-        name,
-        notes: notes.sort((a, b) => a.start_beat - b.start_beat),
-      });
+    if (notes.length) {
+      const channels = [...new Set(notes.map((n) => n.channel))];
+      for (const ch of channels) {
+        const program = programs.get(ch) || 0;
+        const instrument =
+          ch === 9
+            ? "drums"
+            : program >= 4 && program <= 7
+              ? "epiano"
+              : program >= 32 && program <= 39
+                ? "bass"
+                : program >= 48 && program <= 55
+                  ? "strings"
+                  : "piano";
+        tracks.push({
+          name: channels.length > 1 ? name + " · 通道 " + (ch + 1) : name,
+          instrument,
+          ...mixes.get(ch),
+          notes: notes
+            .filter((n) => n.channel === ch)
+            .map(({ channel, ...n }) => n)
+            .sort((a, b) => a.start_beat - b.start_beat),
+        });
+      }
+    }
   }
   if (!tracks.length) throw Error("文件中没有可用的音符轨道");
   return { tracks, tempo, numerator, denominator, tonic, minor };

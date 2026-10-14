@@ -1,83 +1,105 @@
-# 旋律续写工作台
+# 作曲 Agent · MIDI 多轨工作台
 
-中文钢琴卷帘窗，支持 **规则演示（不是 AI）** 和 **真实 AI（OpenAI LLM）** 两种模式。已有旋律始终在本地编辑，真实 AI 仅生成待接受的建议，不会自动修改正式旋律。
+这是一个可以实际编辑和播放的浏览器 MIDI DAW 原型：不再只返回一个写好的文件，而是在你的工程中规划、预览并执行多声部操作。支持从零作曲，或保留自己的旋律，让 Agent 配伴奏、续写和重写选中声部。
 
-## 本机启动
+## Mac 启动与更新
 
-安装 **Node.js 24.5 或以上**（推荐 Node.js 24 最新版）。在项目文件夹打开终端：
+需要 Node.js 24.5 或以上，推荐最新 24.x。下载 GitHub 最新 ZIP，解压后在项目文件夹打开终端，运行：
 
 ```sh
 npm start
 ```
 
-在本机浏览器打开 `http://localhost:3000`。停止服务：终端按 Ctrl+C。运行应用不需要安装额外依赖。
+保持终端运行，在浏览器地址栏打开 `http://localhost:3000`。停止服务按 Ctrl+C。更新版本时先停止旧程序，再在新下载的文件夹启动；如旧文件夹已配置 `.env`，将它复制到新文件夹，密钥不要上传。旧单轨界面仍可通过底部链接或 `/legacy.html` 使用。
 
-要使用真实 AI，先把 `.env.example` 复制为 `.env`，用文本编辑器填写：
+## 没有旋律：从零作曲
+
+1. 点击“新建空白”。
+2. 左侧选择“从零作曲”，处理小节数先设为 4。
+3. 填写自然语言要求，例如“温柔抒情，主旋律用钢琴，加分解和弦伴奏与贝斯，不要鼓”。
+4. 点击“让 Agent 创作”。Agent 返回新建/填充声部的操作，金色音符都是待接受内容。
+5. 选择不同轨道查看音符，点击“播放全部”听多声部预览；喜欢就点击“接受并写入工程”，否则取消或重新描述要求。
+
+## 已有旋律：保留它，配伴奏
+
+1. 导入 MIDI（全部声部一起导入），或在卷帘窗手动输入自己的旋律。
+2. 选择该旋律轨道，任务选“保留旋律，配伴奏”。
+3. 填写“保留我的旋律，为它配轻柔的钢琴伴奏和贝斯”。可以填写和弦进行，例如 `C | G | Am | F`。
+4. Agent 新建伴奏声部，不允许覆盖已有旋律；试听后接受。
+5. 可继续选择声部，让 Agent 续写或重写。重写只作用于选中轨道，接受后仍可撤销。
+
+## DAW 编辑与播放
+
+- 轨道列表：添加、选择、复制、删除声部，切换钢琴、电钢琴、弦乐、贝斯、鼓组；音色是内置合成音源，不是采样钢琴。
+- 混音：轨道音量、声像、M 静音、S 独奏。播放期间音量、声像、静音、独奏可实时调整。
+- 时间线：查看所有声部的音符；点击轨道切换编辑；点击标尺设置播放起点。
+- 卷帘窗：点击添加音符；拖动移动音高/起始位置；拖动右侧边缘调整时值；下方精确编辑音高、起始拍、时值与力度；Delete 删除；可量化整轨。
+- 全轨同步播放、播放光标、循环、空格播放/停止。
+- 撤销/重做支持手动编辑和 Agent 操作，⌘Z / ⌘ShiftZ；输入框内保留原生文字快捷键。
+- 卷帘窗获得焦点后，Tab 接受建议、Esc 取消；没有建议时 Tab 正常切换焦点。生成期间 Esc 可丢弃将来的结果，已发送 API 请求仍可能计费。
+- 修改工程或指令会使旧请求过期，迟到结果不写入工程。待接受期间先接受或取消，再编辑正式音符。
+
+拍是四分音符拍，6/8 每小节为 3 拍。正式音符蓝色，建议金色。一次 Agent 请求处理 1–8 小节，最多 512 个生成音符。最多 15 个非鼓声部及一个鼓轨道；完整工程最多 10000 个音符，Agent 上下文最多 2000 个音符。
+
+## 保存和导出
+
+- 浏览器自动保存当前正式工程；同一浏览器、同一访问地址重新打开可恢复。自动保存不含未接受建议，不能代替备份。
+- “保存工程”下载 JSON，包含所有声部、音符、音色、音量、声像和静音/独奏；“打开工程”可还原它。
+- “导出多轨 MIDI”保存所有正式声部、轨道名、General MIDI 音色、音量、声像、起始速度、拍号及调性；不导出未接受建议。静音和独奏属于试听状态，不会删除 MIDI 轨道。
+- 导入标准 MIDI 格式 0/1、PPQ 时间，会拆分声部/通道并识别支持的音色；未知音色映射为钢琴。不保留中途速度变化、踏板、其他控制器或音频。
+
+## 配置真实 AI Agent
+
+把 `.env.example` 复制为 `.env`，用文本编辑器填写：
 
 ```dotenv
-OPENAI_API_KEY=你的真实OpenAI密钥
+OPENAI_API_KEY=你的OpenAI API密钥
 OPENAI_MODEL=gpt-4.1-mini
 ```
 
-`npm start` 会读取 `.env`，并通过 Node 的环境代理支持连接 API。已有进程环境变量优先于 `.env`。每次更改密钥或模型后，先 Ctrl+C 停止，再重新 `npm start`。`.env` 已被 Git 忽略；不要提交或分享它，也不要把密钥填入音乐要求或聊天。没有密钥时，规则演示仍可使用，AI 模式会明确说明未配置。
+`npm start` 自动读取 `.env`，已有进程环境变量优先。修改配置后重启。没有密钥时选“规则流程演示（不是 AI）”验证 DAW 操作；规则模式不完整理解自然语言，真实 AI 不会偷偷回退到规则模式。
 
-| 后端环境变量 | 是否必需 | 用途与默认值 |
-| --- | --- | --- |
-| `OPENAI_API_KEY` | 真实 AI 必需 | OpenAI API 密钥，仅后端读取 |
-| `OPENAI_MODEL` | 可选 | 模型名称，默认 `gpt-4.1-mini`；须支持 Responses API 和严格 Structured Outputs，且你的 API 账号有权限 |
-| `LLM_TIMEOUT_MS` | 可选 | 每次模型调用超时，默认 `60000` 毫秒；范围 1000–180000 |
-| `MIDI_LOG_DIR` | 可选 | 研究日志目录，默认项目下 `logs`；须可写，不能放入 `public` |
-| `PORT` | 可选 | 服务端口，默认 `3000` |
-| `HOST` | 可选 | `.env.example` 为 `127.0.0.1`；云环境需要外部连接时使用 `0.0.0.0` |
-| `LLM_API_KEY` | 云环境可用 | `OPENAI_API_KEY` 未设置时的后端密钥别名。云平台的代理秘密禁止 `OPENAI_` 前缀，所以云环境使用此变量，目标域名为 `api.openai.com` |
+| 环境变量 | 用途与默认值 |
+| --- | --- |
+| `OPENAI_API_KEY` | 真实 AI 必需，密钥仅在后端读取 |
+| `OPENAI_MODEL` | 默认 `gpt-4.1-mini`；须支持 Responses API 和严格 Structured Outputs，并且账号有权限 |
+| `LLM_TIMEOUT_MS` | 每次调用超时，默认 60000 毫秒，范围 1000–180000 |
+| `MIDI_LOG_DIR` | 默认 `logs`，须可写，不能在 `public` 静态目录中 |
+| `PORT` | 默认 3000 |
+| `HOST` | 默认 0.0.0.0；`.env.example` 为仅本机的 127.0.0.1 |
+| `LLM_API_KEY` | 云代理密钥别名：OPENAI_API_KEY 未设置时使用，目标域名 api.openai.com；云平台秘密不允许 OPENAI_ 前缀 |
 
-有网络代理时，可在进程环境中配置标准 `HTTPS_PROXY` / `HTTP_PROXY` / `NO_PROXY`。本机地址应加入 `NO_PROXY`。不关闭 TLS 校验。OpenAI API 使用 HTTPS 固定地址 `https://api.openai.com/v1/responses`，不会向前端发送密钥。
+如使用网络代理，配置标准 HTTPS_PROXY / HTTP_PROXY / NO_PROXY，本机地址加入 NO_PROXY。保持 TLS 校验。密钥不放在前端、日志、Git 或聊天中。
 
-## 使用
+## Agent 的工作方式
 
-1. 用内置示例，或点击“导入 MIDI”，再选择一个音符轨道。
-2. 点击空格添加音符；点击已有音符选择，用下方按钮删除或更新时值、力度。拖动右侧边缘可调整时值。
-3. 设置速度、拍号、调性和续写小节数。选择“规则演示”或“真实 AI”，填写音乐要求（如“延续原动机，温柔抒情，最后回到主音”），点击续写。
-4. 蓝色是正式旋律，金色是未接受建议。卷帘窗获得焦点后，Tab 接受、Esc 取消；也可使用按钮。没有建议时 Tab 保持正常焦点导航。
-5. 播放可以包含建议预览。导出始终只含正式旋律。请求失败会显示原因并保留原旋律，不会偷偷改用规则模式。
+浏览器把完整多轨工程、选中轨道 ID、调性、速度、拍号、和弦、任务及要求发给后端 `/api/agent`。后端调用 OpenAI Responses API，严格 JSON Schema 返回 summary 和 operations：
 
-真实 AI 会把已有音符、调性、拍号、速度、音乐要求和续写时间范围发送给 OpenAI。使用严格 JSON Schema 要求 `{ "notes": [...] }`，后端再次验证结构、音高、力度、正时值、时间范围、单声部重叠、MIDI 精度和可导出性。验证失败时，将具体错误和上次输出反馈给模型；**首次生成 + 最多两次纠错（总计最多 3 次请求）**。网络、超时、鉴权、额度、模型拒绝和未完成输出会直接报错，不重试这些问题。每次调用均可能产生 API 费用。
+- `create`：新建一个声部。
+- `append`：向指定声部追加音符。
+- `replace`：重写选中声部，或填充空白声部；其他任务禁止覆盖已有音符。
 
-生成期间修改旋律、参数、音乐要求或模式，会使旧结果失效。Esc 可丢弃正在生成的建议；已发送的模型请求仍会结束并被记录，可能产生费用。建议未接受时不写入正式旋律。
+每个音符包含 `pitch、start_beat、duration_beats、velocity`。前后端共同验证轨道引用、范围、力度、时值、重叠、MIDI 精度和可导出性。验证失败将错误和上次结果反馈给模型，首次调用后最多纠错两次（共最多三次）。网络、鉴权、额度、拒绝及不完整输出直接报错。所有操作先作为建议预览，只有接受才执行，且可以撤销。
 
-所有时间使用四分音符拍；6/8 每小节为 3 拍。编辑网格为 0.25 拍，导出精度为 1/960 拍。同音高重叠会被拒绝，不同音高重叠可用于编辑和弦；续写结果要求单声部。导入保留原拍位置，导出量化到 MIDI 精度。
+研究日志在 `logs/predictions.jsonl`，记录 UTC 时间、request_id、任务、完整工程上下文、指令、模型、提示版本、每次尝试、生成操作、耗时、token 使用量及验证结果。每次开始与完成记录共享 request_id。日志不会通过网页提供下载；未保存 API 密钥。密钥和日志都被 Git 忽略。
 
-支持标准 MIDI 格式 0/1、PPQ 时间、轨道选择和力度；导出单轨格式 0。仅采用文件起始处速度、拍号、调性，不保留中途变化、乐器、踏板或其他轨道。播放使用浏览器合成音色。文件上限 10 MB；不支持 SMPTE 或格式 2。
+官方接口依据 OpenAI 官方 SDK README 和 Responses 类型文档核对；官方文档站点在本环境返回 403。没有有效 API 密钥时，测试只能验证模拟模型响应和真实本地后端，不代表线上模型已验证。
 
-## 研究日志
-
-默认路径为 `logs/predictions.jsonl`，每行是 JSON，可用文本编辑器查看，或导入 Python/pandas。每次生成写入 `started` 和完成记录，共享 `request_id`；中断进程可能只留下 started。规则演示和 AI 均记录，便于用相同旋律、参数与要求比较：
-
-- UTC 时间、请求 ID、模式、配置模型、提示版本 `melody-v1`、完整输入与续写范围。
-- 每次模型尝试的原始输出、解析结果、具体验证错误、反馈内容、耗时；成功后记录最终音符。
-- 总耗时、尝试次数、生成成功或失败、验证 passed/failed/not_run。API 调用失败时验证为 not_run。
-- API 返回的实际模型、响应 ID、供应商请求 ID和 token 使用量（如果有）。
-
-日志包含旋律和音乐要求，且会持续累积；可自行归档或删除。日志不保存 API 密钥，不通过网页提供下载，不放入 Git。目录须在前端静态目录之外；日志无法写入时会报错，而不是悄悄丢失记录。
+- [官方 SDK 文档](https://github.com/openai/openai-node/blob/master/README.md)
+- [Responses 类型说明](https://github.com/openai/openai-node/blob/master/src/resources/responses/responses.ts)
+- [Structured Outputs 指南](https://developers.openai.com/api/docs/guides/structured-outputs)
 
 ## 验证
 
 ```sh
 npm ci
 npm test
-npx playwright install chromium # 已有 /usr/bin/chromium 时可跳过
+npx playwright install chromium # 若已有 /usr/bin/chromium 可跳过
 npm run test:e2e
 ```
 
-核心测试包含真实 HTTP 后端集成、模拟 Responses API 成功/纠错/拒绝/超时/额度/缺少密钥、日志、音符校验及 MIDI 往返；浏览器测试覆盖编辑、多轨选择、模式、音乐要求、失败保留、过期响应和 Tab/Esc。模拟测试不等于线上模型已验证；线上调用需你配置有效密钥、模型权限与 API 网络访问。
+浏览器测试使用独立端口 3100，不停止你的开发服务。核心测试覆盖 MIDI 往返、音色和混音、多轨 Agent 操作和纠错；浏览器测试覆盖空白作曲、已有旋律配伴奏、预览隔离、撤销、保存、导入导出及旧界面回归。
 
-## 实现与官方文档核对
+## 当前边界
 
-本次核对使用 OpenAI 官方 SDK 最新 README 和 Responses API 类型说明（2026-10-13）。官方文档站点在本环境返回 403，采用同属 OpenAI 官方仓库的文档和类型契约核实 `model`、`instructions`、`input`、`store`、`text.format`、`json_schema`、`strict` 及 `output` 中的 `output_text` / `refusal` 和未完成状态处理。这里用 Node 原生 fetch 调用已核对的 REST 契约，无 SDK 隐式网络重试。
-
-- [官方 SDK 使用文档](https://github.com/openai/openai-node/blob/master/README.md)
-- [官方 Responses API 类型说明](https://github.com/openai/openai-node/blob/master/src/resources/responses/responses.ts)
-- [官方 Structured Outputs 指南](https://developers.openai.com/api/docs/guides/structured-outputs)
-- [官方 Responses API 参考](https://developers.openai.com/api/reference/resources/responses/methods/create)
-
-`public/llm.js` 的 `BackendPredictor` 是前端异步接口；`backend/predict.js` 执行真实调用和日志；`public/continuation.js` 为前后端共同验证契约。音乐结构是 `pitch、start_beat、duration_beats、velocity`。后续更换供应商时保留该接口和校验即可。
+这是 MIDI 作曲与编曲工作台，不是完整的商业 DAW。尚不支持音频录制/剪辑、采样钢琴、VST/AU、自动化包络、复杂 MIDI 控制器和音频导出。生成音乐的艺术质量仍需试听挑选和人工编辑，数据校验通过不代表音乐一定好听。

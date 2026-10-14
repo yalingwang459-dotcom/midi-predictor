@@ -43,7 +43,7 @@ export function createServer({
       json(res, 200, { ai_configured: !!config.apiKey, model: config.model });
       return;
     }
-    if (pathname === "/api/predict") {
+    if (["/api/predict", "/api/agent"].includes(pathname)) {
       if (req.method !== "POST") {
         json(res, 405, { error: "请使用 POST 请求" });
         return;
@@ -63,6 +63,7 @@ export function createServer({
       active++;
       try {
         const input = await readJson(req);
+        if (pathname === "/api/agent") input.kind = "daw";
         json(res, 200, await predict(input, { config }));
       } catch (e) {
         json(res, e.status || 500, {
@@ -94,6 +95,8 @@ export function createServer({
           ".html": "text/html; charset=utf-8",
           ".js": "text/javascript; charset=utf-8",
           ".css": "text/css; charset=utf-8",
+          ".wav": "audio/wav",
+          ".mid": "audio/midi",
         }[path.extname(file)] || "application/octet-stream",
       );
       res.end(req.method === "HEAD" ? undefined : data);

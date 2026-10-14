@@ -4,7 +4,7 @@ import fs from "node:fs/promises";
 test("中文原型完整操作流程", async ({ page }) => {
   const errors = [];
   page.on("pageerror", (e) => errors.push(e.message));
-  await page.goto("/");
+  await page.goto("/legacy.html");
   await expect(page.getByRole("heading")).toHaveText("旋律续写工作台");
   const download = async () => {
     const pending = page.waitForEvent("download");
@@ -33,13 +33,11 @@ test("中文原型完整操作流程", async ({ page }) => {
   expect((await download()).tracks[0].notes).toHaveLength(7);
   await page.locator("#canvas").click({ position: { x: 648, y: 436 } });
   expect((await download()).tracks[0].notes).toHaveLength(8);
-  await page
-    .locator("#file")
-    .setInputFiles({
-      name: "example.mid",
-      mimeType: "audio/midi",
-      buffer: Buffer.from(exportMidi(example())),
-    });
+  await page.locator("#file").setInputFiles({
+    name: "example.mid",
+    mimeType: "audio/midi",
+    buffer: Buffer.from(exportMidi(example())),
+  });
   await expect(page.locator("#track option")).toHaveCount(1);
   expect((await download()).tracks[0].notes).toHaveLength(8);
   await page.locator("#play").click();
@@ -49,7 +47,7 @@ test("中文原型完整操作流程", async ({ page }) => {
   expect(errors).toEqual([]);
 });
 test("拖动时值、拒绝重叠、按钮接受取消和多轨选择", async ({ page }) => {
-  await page.goto("/");
+  await page.goto("/legacy.html");
   const canvas = page.locator("#canvas");
   await canvas.click({ position: { x: 109, y: 516 } });
   const box = await canvas.boundingBox();
@@ -74,13 +72,11 @@ test("拖动时值、拒绝重叠、按钮接受取消和多轨选择", async ({
   const head = Array.from(a.slice(0, 14));
   head[9] = 1;
   head[11] = 2;
-  await page
-    .locator("#file")
-    .setInputFiles({
-      name: "tracks.mid",
-      mimeType: "audio/midi",
-      buffer: Buffer.from([...head, ...a.slice(14), ...b.slice(14)]),
-    });
+  await page.locator("#file").setInputFiles({
+    name: "tracks.mid",
+    mimeType: "audio/midi",
+    buffer: Buffer.from([...head, ...a.slice(14), ...b.slice(14)]),
+  });
   await expect(page.locator("#track option")).toHaveCount(2);
   await page.locator("#track").selectOption("1");
   const pending = page.waitForEvent("download");
@@ -123,7 +119,7 @@ test("真实 AI 模式发送音乐要求，错误保留原旋律，成功后才�
         },
       });
   });
-  await page.goto("/");
+  await page.goto("/legacy.html");
   await page.locator("#predictionMode").selectOption("ai");
   await page.locator("#requirements").fill("温柔抒情");
   await expect(page.locator("#predict")).toHaveText("真实 AI 续写");
@@ -158,7 +154,7 @@ test("生成途中切换模式或按 Esc，迟到响应不会加入建议", asyn
       },
     });
   });
-  await page.goto("/");
+  await page.goto("/legacy.html");
   await page.locator("#predictionMode").selectOption("ai");
   await page.locator("#predict").click();
   await expect(page.locator("#predict")).toBeDisabled();

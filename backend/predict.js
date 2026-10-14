@@ -1,3 +1,10 @@
+import {
+  agentInput,
+  agentWindow,
+  validatePlan,
+  demoPlan,
+} from "../public/project.js";
+import { AGENT_INSTRUCTIONS, AGENT_SCHEMA } from "./agent-schema.js";
 import { appendFile, mkdir } from "node:fs/promises";
 import path from "node:path";
 import { randomUUID } from "node:crypto";
@@ -112,9 +119,11 @@ export async function generatePrediction(
     log = jsonlLogger(config.logFile),
   } = {},
 ) {
+  const isDaw = request?.kind === "daw";
+  const instructions = isDaw ? AGENT_INSTRUCTIONS : INSTRUCTIONS;
   let input;
   try {
-    input = validateInput(request);
+    input = isDaw ? agentInput(request) : validateInput(request);
   } catch (e) {
     throw new PredictionError(e.message, 400, "invalid_input");
   }
@@ -144,14 +153,15 @@ export async function generatePrediction(
     timestamp: new Date().toISOString(),
     mode,
     model: mode === "ai" ? config.model : "rule-demo-v1",
-    prompt_version: "melody-v1",
-    instructions: mode === "ai" ? INSTRUCTIONS : null,
+    prompt_version: isDaw ? "daw-agent-v1" : "melody-v1",
+    workflow: isDaw ? "daw" : "melody",
+    instructions: mode === "ai" ? instructions : null,
     input,
     key_name:
       ["C", "C#", "D", "Eb", "E", "F", "F#", "G", "Ab", "A", "Bb", "B"][
-        input.tonic
-      ] + (input.minor ? " minor" : " major"),
-    continuation_window: continuationWindow(input),
+        isDaw ? input.project.tonic : input.tonic
+      ] + ((isDaw ? input.project.minor : input.minor) ? " minor" : " major"),
+    continuation_window: isDaw ? agentWindow(input) : continuationWindow(input),
     validation: { passed: null, status: "not_run" },
     attempts: [],
   };
@@ -168,14 +178,16 @@ export async function generatePrediction(
   let output;
   try {
     if (mode === "rule") {
-      output = validateContinuation(
-        { notes: await new RulePredictor().predict(input) },
-        input,
-      );
+      output = isDaw
+        ? demoPlan(input)
+        : validateContinuation(
+            { notes: await new RulePredictor().predict(input) },
+            input,
+          );
       record.attempts.push({
         attempt: 1,
         duration_ms: performance.now() - started,
-        result: { notes: output },
+        result: isDaw ? output : { notes: output },
         validation: { passed: true },
       });
     } else {
@@ -194,20 +206,21 @@ export async function generatePrediction(
         const body = {
           model: config.model,
           store: false,
-          instructions: INSTRUCTIONS,
+          instructions,
           input: JSON.stringify({
             ...input,
             key_name: record.key_name,
             continuation_window: record.continuation_window,
+            ...(isDaw ? { operation_window: record.continuation_window } : {}),
             ...(feedback ? { validation_feedback: feedback } : {}),
           }),
           max_output_tokens: 12000,
           text: {
             format: {
               type: "json_schema",
-              name: "melody_continuation",
+              name: isDaw ? "daw_operations" : "melody_continuation",
               strict: true,
-              schema: NOTE_SCHEMA,
+              schema: isDaw ? AGENT_SCHEMA : NOTE_SCHEMA,
             },
           },
         };
@@ -274,7 +287,9 @@ export async function generatePrediction(
         try {
           const result = JSON.parse(text);
           item.result = result;
-          output = validateContinuation(result, input);
+          output = isDaw
+            ? validatePlan(result, input)
+            : validateContinuation(result, input);
           item.validation = { passed: true };
           break;
         } catch (e) {
@@ -289,7 +304,7 @@ export async function generatePrediction(
         }
       }
     }
-    record.result = { notes: output };
+    record.result = isDaw ? output : { notes: output };
     record.validation = { passed: true, status: "passed" };
     record.outcome = "succeeded";
   } catch (e) {
@@ -326,7 +341,7 @@ export async function generatePrediction(
     );
   }
   return {
-    notes: output,
+    ...(isDaw ? { plan: output } : { notes: output }),
     mode,
     model: record.model,
     request_id: id,

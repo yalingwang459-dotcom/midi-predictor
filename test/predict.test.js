@@ -313,7 +313,7 @@ test("HTTP 集成：响应不泄漏密钥，输入错误和跨站请求不调用
     assert.equal(hidden.status, 404);
     const home = await fetch(url + "/");
     assert.equal(home.status, 200);
-    assert.match(await home.text(), /旋律续写工作台/);
+    assert.match(await home.text(), /作曲 Agent/);
     const envFile = await fetch(url + "/.env");
     assert.equal(envFile.status, 404);
     const logs = await fetch(url + "/logs/predictions.jsonl");
