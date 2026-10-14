@@ -7,7 +7,9 @@
     "start": "node --use-env-proxy --env-file-if-exists=.env server.js",
     "test": "node --test test/*.test.js",
     "test:e2e": "playwright test",
-    "doctor": "node --use-env-proxy --env-file-if-exists=.env scripts/doctor.js"
+    "doctor": "node --use-env-proxy --env-file-if-exists=.env scripts/doctor.js",
+    "bench:local": "node --env-file-if-exists=.env scripts/benchmark-local.js",
+    "eval:local": "node --env-file-if-exists=.env scripts/evaluate-local.js"
   },
   "devDependencies": {
     "@playwright/test": "^1.64.0"

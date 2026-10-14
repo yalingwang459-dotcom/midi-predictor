@@ -324,3 +324,24 @@ a {
 .track .mix input.pan {
   flex: 0.65;
 }
+
+.local-predict {
+  padding-bottom: 12px;
+}
+.local-predict label {
+  display: flex;
+  margin: 10px 0;
+}
+.local-predict button {
+  margin: 5px 0;
+}
+.local-predict #nextCandidates button {
+  display: block;
+  width: 100%;
+  font-size: 12px;
+}
+hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 12px 0;
+}

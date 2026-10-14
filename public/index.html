@@ -64,6 +64,31 @@
       </section>
       <div class="workspace">
         <aside class="agent">
+          <section class="local-predict">
+            <h2>本地下一音符预测 · 实验</h2>
+            <p class="muted">
+              不用文字提示词，和弦可留空。通用小模型尚未经音乐训练，延迟与质量需实测。
+            </p>
+            <label><input id="autoNext" type="checkbox" />编辑后自动预测</label
+            ><label
+              ><input
+                id="conditionKey"
+                type="checkbox"
+                checked
+              />使用调性条件</label
+            ><label
+              ><input
+                id="conditionChords"
+                type="checkbox"
+              />使用项目和弦（可选）</label
+            ><button id="nextNote" class="primary wide">预测下一个音符</button>
+            <p id="localInfo" class="muted">
+              点击检查，确认 Ollama 和模型已就绪。
+            </p>
+            <button id="checkLocal">检查本地模型</button>
+            <div id="nextCandidates"></div>
+          </section>
+          <hr />
           <h2>作曲 Agent</h2>
           <p class="muted">
             描述你要的音乐。Agent 会规划声部并生成可预览的轨道操作。

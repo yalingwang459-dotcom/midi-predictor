@@ -1,3 +1,4 @@
+import { LocalNextEngine } from "./backend/local-next.js";
 import http from "node:http";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
@@ -35,15 +36,20 @@ async function readJson(req) {
 export function createServer({
   config = backendConfig(),
   predict = generatePrediction,
+  localEngine = new LocalNextEngine(),
 } = {}) {
   let active = 0;
   return http.createServer(async (req, res) => {
     const pathname = new URL(req.url, "http://localhost").pathname;
+    if (pathname === "/api/local/status" && req.method === "GET") {
+      json(res, 200, await localEngine.status());
+      return;
+    }
     if (pathname === "/api/config" && req.method === "GET") {
       json(res, 200, { ai_configured: !!config.apiKey, model: config.model });
       return;
     }
-    if (["/api/predict", "/api/agent"].includes(pathname)) {
+    if (["/api/predict", "/api/agent", "/api/local/next"].includes(pathname)) {
       if (req.method !== "POST") {
         json(res, 405, { error: "请使用 POST 请求" });
         return;
@@ -64,7 +70,15 @@ export function createServer({
       try {
         const input = await readJson(req);
         if (pathname === "/api/agent") input.kind = "daw";
-        json(res, 200, await predict(input, { config }));
+        json(
+          res,
+          200,
+          pathname === "/api/local/next"
+            ? await localEngine.predict(input, {
+                prefetch: input.prefetch !== false,
+              })
+            : await predict(input, { config }),
+        );
       } catch (e) {
         json(res, e.status || 500, {
           error: e instanceof PredictionError ? e.message : "后端发生错误",

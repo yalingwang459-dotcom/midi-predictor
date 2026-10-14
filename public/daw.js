@@ -1,3 +1,4 @@
+import { nextInput, decodeCandidates } from "./next-note.js";
 import { example, validateNotes } from "./core.js";
 import {
   emptyProject,
@@ -41,6 +42,8 @@ let project = emptyProject(),
   playing = false,
   drag = null,
   config = null;
+let nextTimer = null,
+  nextController = null;
 const history = [],
   future = [],
   storageKey = "midi-studio-project-v1";
@@ -94,6 +97,7 @@ function view() {
   return pending && $("preview").checked ? previewProject : project;
 }
 function editable() {
+  if (pending?.local) clearPending();
   if (pending) throw Error("请先接受或取消 Agent 建议，再编辑工程");
   const t = current();
   if (!t) throw Error("请先选择正式轨道");
@@ -103,10 +107,13 @@ function clearPending() {
   pending = null;
   previewProject = null;
   $("proposal").hidden = true;
+  $("nextCandidates").replaceChildren();
   if (!current()) selectedId = project.tracks[0].id;
   selectedNote = -1;
 }
 function invalidate() {
+  clearTimeout(nextTimer);
+  nextController?.abort();
   revision++;
   engine.stop();
   clearPending();
@@ -128,6 +135,7 @@ function change(next) {
   if (!current()) selectedId = project.tracks[0].id;
   persist();
   render();
+  scheduleNext();
 }
 function edit(fn) {
   editable();
@@ -167,11 +175,15 @@ function render() {
   draw();
 }
 function selectTrack(id) {
+  if (pending?.local) clearPending();
   selectedId = id;
   selectedNote = -1;
   renderTracks();
   draw();
+  revision++;
+  scheduleNext();
 }
+
 function renderTracks() {
   $("trackList").replaceChildren();
   for (const t of view().tracks) {
@@ -483,6 +495,9 @@ roll.addEventListener("pointermove", (e) => {
   try {
     const t = current();
     validateNotes(t.notes.map((v, i) => (i === drag.index ? n : v)));
+    clearTimeout(nextTimer);
+    nextController?.abort();
+    revision++;
     t.notes[drag.index] = n;
     drag.changed = JSON.stringify(n) !== JSON.stringify(drag.original);
     noteInputs(n);
@@ -501,6 +516,7 @@ function endDrag() {
     render();
   }
   drag = null;
+  scheduleNext();
 }
 roll.addEventListener("pointerup", endDrag);
 roll.addEventListener("pointercancel", () => {
@@ -697,6 +713,8 @@ $("preview").onchange = () => {
   draw();
 };
 function cancel() {
+  clearTimeout(nextTimer);
+  nextController?.abort();
   revision++;
   engine.stop();
   clearPending();
@@ -705,11 +723,19 @@ function cancel() {
 }
 function accept() {
   if (!pending) return;
-  validatePlan(pending.plan, pending.input);
+  const isLocal = !!pending.local;
+  if (!pending.local) validatePlan(pending.plan, pending.input);
   const next = structuredClone(previewProject);
   change(next);
   message("已执行这些轨道操作。你可以试听、继续修改，或点击撤销。");
   status("Agent 建议已写入工程；可以撤销或导出多轨 MIDI。");
+  if (isLocal) {
+    status("已接受一个预测音符，可撤销。");
+    if ($("autoNext").checked) {
+      clearTimeout(nextTimer);
+      predictNext().catch((e) => status("本地预测失败：" + e.message));
+    }
+  }
 }
 $("accept").onclick = safe(accept);
 $("acceptTop").onclick = safe(accept);
@@ -838,3 +864,150 @@ fetch("/api/config")
   .catch(modeInfo);
 render();
 modeInfo();
+
+function scheduleNext() {
+  clearTimeout(nextTimer);
+  nextController?.abort();
+  if (
+    !$("autoNext").checked ||
+    !current()?.notes.length ||
+    (pending && !pending.local)
+  )
+    return;
+  nextTimer = setTimeout(
+    () => predictNext().catch((e) => status("本地预测失败：" + e.message)),
+    180,
+  );
+}
+function captureNext() {
+  const t = current();
+  if (!t?.notes.length) throw Error("请先在选中轨道输入或导入旋律");
+  return nextInput({
+    notes: t.notes,
+    tempo: project.tempo,
+    numerator: project.numerator,
+    denominator: project.denominator,
+    tonic: $("conditionKey").checked ? project.tonic : null,
+    minor: project.minor,
+    chords: $("conditionChords").checked ? project.chords : "",
+    context: [],
+  });
+}
+async function predictNext() {
+  if (pending && !pending.local) throw Error("请先接受或取消 Agent 的多轨建议");
+  const input = captureNext(),
+    trackId = selectedId,
+    rev = revision;
+  nextController?.abort();
+  const controller = new AbortController();
+  nextController = controller;
+  $("nextNote").disabled = true;
+  $("localInfo").textContent = "正在预测一个音符；首次加载模型可能较慢…";
+  try {
+    const at = performance.now();
+    const res = await fetch("/api/local/next", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(input),
+      signal: controller.signal,
+    });
+    const data = await res.json();
+    if (!res.ok) throw Error(data.error || "本地请求失败");
+    if (controller.signal.aborted || revision !== rev || selectedId !== trackId)
+      return;
+    if (
+      !Array.isArray(data.candidates) ||
+      !data.candidates.length ||
+      data.candidates.length > 3
+    )
+      throw Error("本地候选结构无效");
+    for (const n of data.candidates) {
+      validateNotes([...input.notes, n]);
+      if (
+        n.start_beat <
+        Math.max(...input.notes.map((v) => v.start_beat + v.duration_beats)) -
+          1e-8
+      )
+        throw Error("候选不在原旋律之后");
+    }
+    $("localInfo").textContent =
+      `${data.model} · 端到端 ${(performance.now() - at).toFixed(1)} ms · ${data.cache_hit ? "候选缓存命中" : "本次模型推理"} · 未验证音乐质量，候选不是概率排序`;
+    const buttons = data.candidates.map((n, i) => {
+      const button = document.createElement("button");
+      button.textContent = `候选 ${i + 1}：${keyNames[n.pitch % 12]}${Math.floor(n.pitch / 12) - 1} · ${n.duration_beats.toFixed(2)} 拍`;
+      button.onclick = () => chooseNext(n, input, trackId, buttons, i);
+      return button;
+    });
+    chooseNext(data.candidates[0], input, trackId, buttons, 0);
+    requestAnimationFrame(() =>
+      requestAnimationFrame(() => {
+        if (revision === rev && pending?.local)
+          $("localInfo").textContent =
+            `${data.model} · 建议显示 ${(performance.now() - at).toFixed(1)} ms · ${data.cache_hit ? "缓存命中" : "模型推理"} · 未验证音乐质量；候选不是校准概率`;
+      }),
+    );
+    status(
+      "下一音符建议已显示；Tab 接受、Esc 取消，也可以继续输入自己的音符。",
+    );
+  } catch (e) {
+    if (e.name !== "AbortError" && revision === rev) {
+      $("localInfo").textContent = e.message;
+      throw e;
+    }
+  } finally {
+    if (nextController === controller) {
+      $("nextNote").disabled = false;
+      nextController = null;
+    }
+  }
+}
+function chooseNext(note, input, trackId, buttons, index) {
+  if (
+    selectedId !== trackId ||
+    JSON.stringify(captureNext().notes) !== JSON.stringify(input.notes)
+  )
+    return;
+  const t = current();
+  const plan = {
+    summary: "本地 LLM 下一音符候选（实验，尚未验证音乐质量）",
+    operations: [
+      {
+        action: "append",
+        target_track_id: t.id,
+        name: t.name,
+        role: t.role,
+        instrument: t.instrument,
+        notes: [note],
+      },
+    ],
+  };
+  pending = { local: true, plan };
+  previewProject = applyPlan(project, plan);
+  $("proposal").hidden = false;
+  $("planSummary").textContent = plan.summary;
+  $("planOperations").replaceChildren();
+  buttons.forEach((b, i) => b.classList.toggle("primary", i === index));
+  $("nextCandidates").replaceChildren(...buttons);
+  render();
+}
+$("nextNote").onclick = safe(predictNext);
+$("autoNext").onchange = scheduleNext;
+$("conditionChords").onchange = () => {
+  revision++;
+  clearPending();
+  scheduleNext();
+};
+$("conditionKey").onchange = () => {
+  revision++;
+  clearPending();
+  scheduleNext();
+};
+$("checkLocal").onclick = safe(async () => {
+  const res = await fetch("/api/local/status"),
+    s = await res.json();
+  $("localInfo").textContent = s.available
+    ? (s.model_ready ? "本地模型已安装：" : "模型尚未下载：") +
+      s.model +
+      "。这只确认安装状态，不代表预测质量或速度达标。"
+    : s.error;
+});
