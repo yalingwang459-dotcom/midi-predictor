@@ -6,7 +6,8 @@
   "scripts": {
     "start": "node --use-env-proxy --env-file-if-exists=.env server.js",
     "test": "node --test test/*.test.js",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "doctor": "node --use-env-proxy --env-file-if-exists=.env scripts/doctor.js"
   },
   "devDependencies": {
     "@playwright/test": "^1.64.0"

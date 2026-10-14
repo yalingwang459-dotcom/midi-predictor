@@ -1,3 +1,4 @@
+import { keyProblem, connectionFailure } from "./connection.js";
 import {
   agentInput,
   agentWindow,
@@ -71,7 +72,7 @@ export function backendConfig(env = process.env) {
       "configuration_error",
     );
   return {
-    apiKey: env.OPENAI_API_KEY || env.LLM_API_KEY || "",
+    apiKey: (env.OPENAI_API_KEY || env.LLM_API_KEY || "").trim(),
     model: env.OPENAI_MODEL || "gpt-4.1-mini",
     timeout,
     logFile,
@@ -191,11 +192,12 @@ export async function generatePrediction(
         validation: { passed: true },
       });
     } else {
-      if (!config.apiKey)
+      const problem = keyProblem(config.apiKey);
+      if (problem)
         throw new PredictionError(
-          "后端未配置 OPENAI_API_KEY（云环境也可使用 LLM_API_KEY），原旋律已保留",
-          503,
-          "missing_api_key",
+          problem,
+          config.apiKey ? 400 : 503,
+          config.apiKey ? "invalid_api_key_format" : "missing_api_key",
         );
       let feedback;
       // One initial generation plus at most TWO validation correction retries.
@@ -229,7 +231,7 @@ export async function generatePrediction(
           response = await fetchImpl("https://api.openai.com/v1/responses", {
             method: "POST",
             headers: {
-              Authorization: `Bearer ${config.apiKey}`,
+              Authorization: `Bearer ${config.apiKey.trim()}`,
               "Content-Type": "application/json",
             },
             body: JSON.stringify(body),
@@ -238,11 +240,9 @@ export async function generatePrediction(
           item.http_status = response.status;
         } catch (e) {
           item.duration_ms = performance.now() - at;
-          throw new PredictionError(
-            e.name === "TimeoutError" || e.name === "AbortError"
-              ? "模型请求超时，请稍后重试"
-              : "无法连接 OpenAI，请检查后端网络、代理或 DNS",
-          );
+          const failure = connectionFailure(e);
+          item.connection_error = failure;
+          throw new PredictionError(failure.message, 502, failure.code);
         }
         let data;
         try {
