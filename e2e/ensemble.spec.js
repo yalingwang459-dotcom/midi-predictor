@@ -253,3 +253,29 @@ test("上次关闭建议预览后，再生成完整编配应显示并播放新�
   await expect(page.locator("#status")).toContainText("建议预览");
   await page.locator("#stop").click();
 });
+
+test("生成依据显示推断与不确定性，可导出真实输入和结果用于比较，不声称识别风格", async ({
+  page,
+}) => {
+  const requests = [];
+  await mockGeneration(page, requests);
+  await page.goto("/");
+  await page.locator("#example").click();
+  await page.locator("#creativeBars").fill("2");
+  await page.locator("#makeMusic").click();
+  await expect(page.locator("#acceptTop")).toBeEnabled();
+  await expect(page.locator("#musicBasis")).toContainText("未识别风格");
+  await expect(page.locator("#musicBasis")).toContainText("8 个旋律音符");
+  const wait = page.waitForEvent("download");
+  await page.locator("#exportMusicReport").click();
+  const d = await wait;
+  const report = JSON.parse(await fs.readFile(await d.path(), "utf8"));
+  expect(report.style_recognized).toBe(false);
+  expect(report.seed).toBe(requests[0].seed);
+  expect(report.analysis.note_count).toBe(8);
+  expect(report.plan.operations.length).toBeGreaterThanOrEqual(3);
+  expect(report.review.method).toContain("不是审美评分");
+  expect(report.voice_plan).toHaveLength(report.plan.operations.length);
+  expect(report.input.project.tracks[0].notes).toHaveLength(8);
+  expect(report.review.target.recognized_style).toBeNull();
+});

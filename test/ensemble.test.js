@@ -20,7 +20,7 @@ import {
 import { example } from "../public/core.js";
 import { SCENES } from "../public/composition-presets.js";
 import { LocalNextEngine, localConfig } from "../backend/local-next.js";
-import { ensembleFixture } from "./fixtures/ensemble.js";
+import { ensembleFixture, compactFixture } from "./fixtures/ensemble.js";
 const request = (task = "compose", project = emptyProject(), extra = {}) => ({
   task,
   project,
@@ -152,7 +152,9 @@ test("编曲使用独立模型，验证失败反馈并最多纠正两次；失�
       if (calls > 1) assert.match(body.prompt, /Validation feedback/);
       return {
         response: JSON.stringify(
-          calls < 3 ? { summary: "不完整", operations: [] } : good,
+          calls < 3
+            ? { summary: "不完整", parts: [] }
+            : compactFixture(input, good),
         ),
       };
     },

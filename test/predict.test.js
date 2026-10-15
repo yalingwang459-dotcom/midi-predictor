@@ -288,7 +288,7 @@ test("HTTP 集成：响应不泄漏密钥，输入错误和跨站请求不调用
     assert.deepEqual(cfg, {
       ai_configured: true,
       model: config.model,
-      app_version: "0.3-ensemble",
+      app_version: "0.4-music-evidence",
     });
     const res = await fetch(url + "/api/predict", {
       method: "POST",

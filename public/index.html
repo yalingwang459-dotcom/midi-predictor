@@ -10,7 +10,7 @@
     <main>
       <header>
         <div>
-          <span class="eyebrow">MIDI STUDIO · 多声部编曲版 0.3</span>
+          <span class="eyebrow">MIDI STUDIO · 多声部编曲版 0.4</span>
           <h1>把想法写成音乐</h1>
           <p>从空白开始，或保留你的旋律，让 Agent 帮你编曲。</p>
         </div>
@@ -147,6 +147,18 @@
               按所选情形生成建议
             </button>
             <p id="workflowStatus" role="status" aria-live="polite"></p>
+            <details id="musicDetails" hidden open>
+              <summary>生成依据与检查（非审美评分）</summary>
+              <p id="musicBasis"></p>
+              <ul id="musicReview"></ul>
+              <button id="exportMusicReport" disabled>
+                导出本次生成对比报告
+              </button>
+              <p class="muted">
+                报告包含旋律、生成音符、条件、种子与检查结果，不含 API
+                密钥。目标风格不代表已识别或已达标。
+              </p>
+            </details>
             <p class="muted">
               逐音符优先低延迟；短句与配声部是非实时任务，等待可能更长。原音符不会被覆盖。
             </p>
@@ -175,8 +187,8 @@
             <button id="checkLocal">检查本地模型</button>
             <button id="installArranger">下载编曲模型（约 2.5 GB）</button>
             <p id="arrangerInfo" role="status">
-              完整编曲使用独立编曲模型；逐音符实验仍使用小模型。下载需要 Ollama
-              开启与联网，不会自动收费。
+              完整编曲使用独立的通用 LLM；逐音符实验仍使用小模型。下载需要
+              Ollama 开启与联网，不会自动收费。
             </p>
             <button id="moreCandidates">换一组模型候选</button>
             <div id="nextCandidates"></div>

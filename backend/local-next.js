@@ -1,3 +1,5 @@
+import { decodeCompactPlan } from "../public/compact-arrangement.js";
+import { reviewMusic } from "../public/music-review.js";
 import { ensembleSchema } from "../public/ensemble-workflows.js";
 import { assessCandidates } from "../public/music-context.js";
 import {
@@ -403,6 +405,7 @@ export class LocalNextEngine {
           const attempts = [];
           let feedback = "";
           for (let attempt = 0; attempt < 3; attempt++) {
+            const attemptStart = performance.now();
             let data;
             try {
               data = await this.request(this.config.url + "/api/generate", {
@@ -421,7 +424,7 @@ export class LocalNextEngine {
                     num_predict: input.requirements ? 16384 : 6144,
                     num_ctx: input.requirements ? 16384 : 8192,
                     temperature: 0.65,
-                    seed: 42 + attempt,
+                    seed: (input.seed ?? 42) + attempt,
                   },
                 },
               });
@@ -438,11 +441,16 @@ export class LocalNextEngine {
             }
             let plan;
             try {
-              plan = validateWorkflowPlan(JSON.parse(data.response), input);
+              const raw = JSON.parse(data.response);
+              plan = validateWorkflowPlan(
+                input.requirements ? decodeCompactPlan(raw, input) : raw,
+                input,
+              );
             } catch (e) {
               attempts.push({
                 attempt: attempt + 1,
                 passed: false,
+                elapsed_ms: performance.now() - attemptStart,
                 error: e.message,
                 result: data.response,
               });
@@ -466,11 +474,32 @@ export class LocalNextEngine {
                 String(data.response).slice(0, 24000);
               continue;
             }
-            attempts.push({ attempt: attempt + 1, passed: true });
+            attempts.push({
+              attempt: attempt + 1,
+              passed: true,
+              elapsed_ms: performance.now() - attemptStart,
+              runtime: {
+                eval_count: data.eval_count ?? null,
+                prompt_eval_count: data.prompt_eval_count ?? null,
+                eval_duration_ns: data.eval_duration ?? null,
+                prompt_eval_duration_ns: data.prompt_eval_duration ?? null,
+              },
+              raw_result: data.response,
+            });
             return {
               plan,
               model,
               attempts,
+              seed: input.seed ?? 42,
+              analysis: input.analysis ?? null,
+              voice_plan: input.voice_plan ?? null,
+              review: input.requirements ? reviewMusic(plan, input) : null,
+              pipeline_version: input.requirements
+                ? "music-evidence-v1"
+                : "legacy-voice",
+              output_format: input.requirements
+                ? "compact-relative-beats-v1"
+                : "canonical-operations",
               latency_ms: performance.now() - start,
               quality: "本地通用模型；结构完整不代表音乐质量已验证",
             };

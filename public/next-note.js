@@ -1,3 +1,4 @@
+import { estimateKey, extractMotifs } from "./music-analysis.js";
 import { normalizeVoices, STYLES, DENSITIES, ROLES } from "./music-context.js";
 import { validateNotes } from "./core.js";
 export const NEXT_SCHEMA = {
@@ -173,13 +174,31 @@ export function promptForNext(input) {
       };
     })
     .filter((v) => v.events.length);
+  const keyEvidence = estimateKey(
+    input.notes,
+    {
+      numerator: input.numerator,
+      denominator: input.denominator,
+      tonic: input.tonic ?? 0,
+      minor: input.minor ?? false,
+    },
+    input.tonic === null ? null : [input.tonic, input.minor],
+  );
+  const motifEvidence = extractMotifs(input.notes);
   // A stable instruction prefix helps runtimes that support automatic prefix caching.
   const instructions =
-    "Predict the NEXT melody note from MIDI history. Return up to 3 alternative events, NOT a sequence. Follow rhythm and motif. Chords/key are optional, do not require them. Units: quarter beat = 960 ticks. gap_ticks is rest AFTER latest note end. Output only JSON matching the schema. Respect voice roles and simultaneous voices: bass below melody, accompaniment does not double or mask lead, countervoices leave rhythmic room. Avoid persistent close semitone collisions unless jazz style. Do not require chords. No explanations or thinking.";
+    "Predict the NEXT melody note from MIDI history. Return up to 3 alternative events, NOT a sequence. Follow rhythm and motif. Chords/key are optional, do not require them. Units: quarter beat = 960 ticks. gap_ticks is rest AFTER latest note end. Output only JSON matching the schema. Respect voice roles and simultaneous voices: bass below melody, accompaniment does not double or mask lead, countervoices leave rhythmic room. Avoid persistent close semitone collisions unless jazz style. Do not require chords. Explicit key/chords override inferred key hypotheses. No explanations or thinking.";
   return (
     instructions +
     "\n" +
     JSON.stringify({
+      music_evidence: {
+        key_candidates: keyEvidence.candidates.slice(0, 2).map((k) => k.name),
+        key_uncertain: keyEvidence.ambiguous,
+        motif: motifEvidence.repeated[0] || motifEvidence.seed,
+        method:
+          "rule estimates, not model probabilities; preserve rhythmic motif",
+      },
       melodic_features: {
         intervals: input.notes
           .slice(-12)

@@ -49,7 +49,7 @@ export function createServer({
       json(res, 200, {
         ai_configured: !!config.apiKey,
         model: config.model,
-        app_version: "0.3-ensemble",
+        app_version: "0.4-music-evidence",
       });
       return;
     }

@@ -50,3 +50,18 @@ export function ensembleFixture(input) {
     }),
   };
 }
+
+export function compactFixture(input, plan = ensembleFixture(input)) {
+  return {
+    summary: plan.summary,
+    parts: plan.operations.map((op, i) => ({
+      part_id: `part_${i}`,
+      notes: op.notes.map((n) => ({
+        p: n.pitch,
+        t: n.start_beat - input.requirements[i].start_beat,
+        d: n.duration_beats,
+        v: n.velocity,
+      })),
+    })),
+  };
+}

@@ -1,3 +1,5 @@
+import { analyzeMusic, planVoices } from "./music-analysis.js";
+import { reviewMusic } from "./music-review.js";
 import {
   validateProject,
   applyPlan,
@@ -123,7 +125,7 @@ export function ensembleInput(request) {
     16
   )
     throw Error("轨道数量将超过16条，请先删除不用的空轨道");
-  return {
+  const input = {
     project: p,
     selected_track_id: selected.id,
     source_track_id: selected.id,
@@ -138,12 +140,22 @@ export function ensembleInput(request) {
     window: { start_beat: start, end_beat: end },
     key_condition: request.use_key === true ? [p.tonic, p.minor] : null,
     chords: request.use_chords === true ? p.chords : "",
+    seed: request.seed ?? 42,
   };
+  if (
+    !Number.isInteger(input.seed) ||
+    input.seed < 0 ||
+    input.seed > 2147483644
+  )
+    throw Error("生成种子无效");
+  input.analysis = analyzeMusic(input);
+  input.voice_plan = planVoices(input, input.analysis);
+  return input;
 }
 export function ensemblePrompt(input) {
   const bar = (input.project.numerator * 4) / input.project.denominator;
   return (
-    `Compose a coordinated multi-track MIDI arrangement, not single-note suggestions. Output JSON matching schema. Preserve ALL original notes. Follow EXACT operation_specs: one output operation per spec with same action,target_track_id,role,instrument. Each part must cover EVERY bar of its spec, with at least two distinct onsets per bar for melody/counter/bass/drums and at least three notes per bar for harmony. No one-note placeholders. Harmony can be voiced chords or arpeggios. Melody/counter/bass monophonic; same-pitch notes never overlap. Drums use ONLY pitches36,38,42,46,49,51 with short durations. Bass stays below melody. Countervoice must be independent, not a copied lead. Use 1/4 beat grid. All notes pitch0..127,velocity1..127,duration>0,absolute quarter-note beats within each spec window. Phrase plan: first half introduces motif, second half varies it, final bar resolves or loops as requested. Chords inferred from original melody unless specified; no compulsory fixed progression. At most768 generated notes and16 operations. Return a short Chinese summary of musical development, roles and scene. Never substitute a rule-based canned song.\n` +
+    `Generate musical notes for the provided evidence-based voice plan. Return {summary,parts:[{part_id,notes:[{p,t,d,v}]}]}. p=MIDI pitch, t=start in quarter-note beats RELATIVE TO THAT PART'S start_beat, d=duration in beats,v=velocity. Do not output operations or metadata; the application supplies those. Preserve ALL original notes. Return exactly one part per operation_specs ID, no missing or duplicated parts. Use quarter-beat grid, no same-pitch overlap, melody/counter/bass monophonic. Long notes may span bars; rests, quiet drums and empty countervoice bars are intentional. NEVER add notes just to meet a per-bar count. Harmony may be chords or arpeggios, normally at least two pitch classes. Use the extracted motif/rhythm as material: recognizable repetition, an answer, purposeful variation and a breathing/cadential ending. Estimated keys and harmonic hints are uncertain hypotheses, not an obligatory chord progression; user-provided key/chords are explicit conditions. If no melody evidence exists, invent a coherent seed motif, then develop it. Coordinate all voices through the same harmonic plan. Bass below lead; accompaniment quieter, independent countervoice answers gaps. Avoid long unintended close semitone clashes and constant large melodic leaps. Drums use pitches36,38,42,46,49,51, duration<=1. At most768 notes total. Chinese summary should explain actual musical choices without claiming verified genre or aesthetic quality.\n` +
     JSON.stringify({
       task: input.task,
       scene_and_style: input.brief,
@@ -153,7 +165,40 @@ export function ensemblePrompt(input) {
       beats_per_bar: bar,
       key: input.key_condition,
       chords: input.chords || null,
-      operation_specs: input.requirements,
+      operation_specs: input.requirements.map((r, i) => ({
+        ...r,
+        part_id: `part_${i}`,
+      })),
+      musical_evidence: {
+        note_count: input.analysis.note_count,
+        support_note_count: input.analysis.support_note_count,
+        key: {
+          chosen: input.analysis.key.chosen,
+          source: input.analysis.key.source,
+          uncertain: input.analysis.key.ambiguous,
+          candidates: input.analysis.key.candidates.slice(0, 2),
+        },
+        motifs: input.analysis.motifs.repeated.slice(0, 2),
+        seed_motif: input.analysis.motifs.seed,
+        rhythm_cells: input.analysis.rhythm_cells.slice(0, 2),
+        phrase_ends: input.analysis.phrase_boundary_candidates.slice(-4),
+        harmony: input.analysis.harmony.map((h) => ({
+          start: h.start_beat,
+          end: h.end_beat,
+          chord: h.chord,
+          alternatives: h.alternatives,
+          source: h.source,
+          uncertain: h.ambiguous,
+        })),
+        note: "Estimates are rule hypotheses, not probabilities. A null chord means invent harmony; do not fill every bar with the same tonic chord just because evidence is absent.",
+      },
+      voice_plan: input.voice_plan.map((v) => ({
+        part_id: v.part_id,
+        texture: v.texture,
+        interaction: v.interaction,
+        onset_range_per_bar: v.onset_range_per_bar,
+        bars: v.bars.map((b) => [b.start_beat, b.phrase_role, b.allow_rest]),
+      })),
       structure: ["主题", "回应", "变化", "收束/循环"],
       note_columns: ["pitch", "start_beat", "duration_beats", "velocity"],
       tracks: input.project.tracks
@@ -208,8 +253,8 @@ export function validateEnsemblePlan(plan, input) {
     const spec = unmatched.splice(index, 1)[0];
     validateNotes(op.notes);
     count += op.notes.length;
-    if (op.notes.length < 2)
-      throw Error("声部过于简陋：不能把一个音当作完整编曲");
+    if (op.notes.length < (op.role === "accompaniment" ? 2 : 1))
+      throw Error("声部为空或和声声部只有一个音，不能作为完整编曲");
     let lastEnd = -1;
     for (const n of [...op.notes].sort((a, b) => a.start_beat - b.start_beat)) {
       if (
@@ -246,15 +291,22 @@ export function validateEnsemblePlan(plan, input) {
     ) {
       const notes = op.notes.filter(
         (n) =>
-          n.start_beat >= start - 1e-8 &&
-          n.start_beat < Math.min(start + bar, spec.end_beat) - 1e-8,
+          n.start_beat < Math.min(start + bar, spec.end_beat) - 1e-8 &&
+          n.start_beat + n.duration_beats > start + 1e-8,
       );
+      // Countervoices and quiet percussion may breathe; sustained harmony and bass count as coverage.
       if (
-        op.role === "accompaniment"
-          ? notes.length < 3
-          : new Set(notes.map((n) => n.start_beat)).size < 2
+        ["melody", "bass", "accompaniment"].includes(op.role) &&
+        !notes.length
       )
-        throw Error(`声部「${op.name}」没有覆盖每个小节，不能作为完整编曲`);
+        throw Error(
+          `声部「${op.name}」没有覆盖每个小节：可使用跨小节长音或明确的乐句，但不能只写开头`,
+        );
+      if (
+        op.role === "accompaniment" &&
+        new Set(notes.map((n) => ((n.pitch % 12) + 12) % 12)).size < 2
+      )
+        throw Error(`声部「${op.name}」在某小节只有单一音级，缺少和声支持`);
     }
   }
   if (count > 768) throw Error("完整编曲最多768个新增音符");
@@ -309,77 +361,12 @@ export function validateEnsemblePlan(plan, input) {
     )
       throw Error("低音声部与主旋律发生音域交叉");
   }
+  const review = reviewMusic(plan, input);
+  if (review.blocking_errors.length)
+    throw Error(review.blocking_errors.join("；"));
   validateProject(result);
   exportProjectMidi(result);
   return plan;
 }
 
-export function ensembleSchema(input) {
-  const operation = (spec) => ({
-    type: "object",
-    additionalProperties: false,
-    required: [
-      "action",
-      "target_track_id",
-      "name",
-      "instrument",
-      "role",
-      "notes",
-    ],
-    properties: {
-      action: { type: "string", enum: [spec.action] },
-      target_track_id: { type: "string", enum: [spec.target_track_id] },
-      name: { type: "string" },
-      instrument: { type: "string", enum: [spec.instrument] },
-      role: { type: "string", enum: [spec.role] },
-      notes: {
-        type: "array",
-        minItems: 2,
-        maxItems: 256,
-        items: {
-          type: "object",
-          additionalProperties: false,
-          required: ["pitch", "start_beat", "duration_beats", "velocity"],
-          properties: {
-            pitch:
-              spec.role === "drums"
-                ? { type: "integer", enum: [36, 38, 42, 46, 49, 51] }
-                : {
-                    type: "integer",
-                    minimum: spec.role === "bass" ? 24 : 0,
-                    maximum: spec.role === "bass" ? 55 : 127,
-                  },
-            start_beat: {
-              type: "number",
-              minimum: spec.start_beat,
-              maximum: spec.end_beat - 0.25,
-              multipleOf: 0.25,
-            },
-            duration_beats: {
-              type: "number",
-              minimum: 0.25,
-              maximum:
-                spec.role === "drums" ? 1 : spec.end_beat - spec.start_beat,
-              multipleOf: 0.25,
-            },
-            velocity: { type: "integer", minimum: 1, maximum: 127 },
-          },
-        },
-      },
-    },
-  });
-  return {
-    type: "object",
-    additionalProperties: false,
-    required: ["summary", "operations"],
-    properties: {
-      summary: { type: "string" },
-      operations: {
-        type: "array",
-        minItems: input.requirements.length,
-        maxItems: input.requirements.length,
-        items: { anyOf: input.requirements.map(operation) },
-      },
-    },
-  };
-}
+export { compactSchema as ensembleSchema } from "./compact-arrangement.js";

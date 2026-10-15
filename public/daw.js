@@ -1,3 +1,5 @@
+import { reviewMusic } from "./music-review.js";
+import { SCENES } from "./composition-presets.js";
 import { ensembleExample } from "./ensemble-example.js";
 import { voicesNear, balancedMix, ROLES } from "./music-context.js";
 import {
@@ -53,6 +55,7 @@ let nextTimer = null,
   nextController = null,
   workflowController = null;
 let nextVariation = 0;
+let lastMusicReport = null;
 const history = [],
   future = [],
   storageKey = "midi-studio-project-v1";
@@ -1107,6 +1110,7 @@ async function generateWorkflow() {
     scene: $("musicScene").value,
     palette: $("musicPalette").value,
     want_counter: $("wantCounter").checked,
+    seed: crypto.getRandomValues(new Uint32Array(1))[0] % 2147483645,
     density: $("musicDensity").value,
     use_key: $("conditionKey").checked,
     use_chords: $("conditionChords").checked,
@@ -1114,6 +1118,16 @@ async function generateWorkflow() {
   };
   const input = workflowInput(request),
     rev = revision;
+  if (input.analysis) {
+    const a = input.analysis;
+    $("musicDetails").hidden = false;
+    $("musicBasis").textContent =
+      `目标：${SCENES[input.scene].name} / ${$("musicStyle").selectedOptions[0].textContent}（创作条件，未识别风格）。依据 ${a.note_count} 个旋律音符、${a.support_note_count || 0} 个已知和声/低音音符；${a.key.source === "user" ? "指定调性" : a.key.source === "project_starting_point" ? "空白工程的调性起点" : "调性估计"}：${a.key.chosen.name}${a.key.ambiguous ? "（不确定）" : ""}。${a.motifs.repeated.length ? `发现 ${a.motifs.repeated.length} 个重复动机` : a.motifs.seed ? "未发现精确重复，使用末尾片段作为动机种子" : "没有已有主题，由模型建立新动机"}；和声参考：${a.harmony.map((h) => (h.chord?.label || "模型创作") + (h.source === "user" ? "[指定]" : h.ambiguous ? "?" : "")).join(" | ")}。? 表示不确定；推断可供模型调整，不是固定和弦歌曲库。`;
+    $("musicReview").replaceChildren();
+    lastMusicReport = null;
+    $("exportMusicReport").disabled = true;
+  } else $("musicDetails").hidden = true;
+
   workflowController?.abort();
   const controller = new AbortController();
   workflowController = controller;
@@ -1143,6 +1157,40 @@ async function generateWorkflow() {
     if (revision !== rev || controller.signal.aborted) return;
     validateWorkflowPlan(data.plan, input);
     pending = { local: true, workflow: true, plan: data.plan, input };
+    if (input.analysis) {
+      const review = reviewMusic(data.plan, input);
+      lastMusicReport = {
+        version: "music-evidence-v1",
+        generated_at: new Date().toISOString(),
+        source: "local_llm",
+        model: data.model,
+        seed: data.seed ?? input.seed,
+        input,
+        analysis: input.analysis,
+        voice_plan: input.voice_plan,
+        plan: data.plan,
+        review,
+        latency_ms: data.latency_ms,
+        attempts: data.attempts ?? null,
+        style_recognized: false,
+      };
+      $("exportMusicReport").disabled = false;
+      const messages = [
+        ...input.analysis.warnings,
+        ...review.issues.map((i) => i.message),
+      ];
+      if (!messages.length)
+        messages.push(
+          "未触发当前音乐关系警告；这不代表音乐好听或目标风格已达标。",
+        );
+      $("musicReview").replaceChildren(
+        ...messages.map((text) => {
+          const li = document.createElement("li");
+          li.textContent = text;
+          return li;
+        }),
+      );
+    }
     previewProject = applyPlan(project, data.plan);
     $("preview").checked = true;
     const originals = new Set(project.tracks.map((t) => t.id));
@@ -1341,3 +1389,12 @@ $("installArranger").onclick = safe(async () => {
     $("installArranger").disabled = false;
   }
 });
+
+$("exportMusicReport").onclick = () => {
+  if (!lastMusicReport) return;
+  download(
+    JSON.stringify(lastMusicReport, null, 2),
+    "音乐生成对比报告.json",
+    "application/json",
+  );
+};
