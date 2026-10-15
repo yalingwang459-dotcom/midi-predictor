@@ -1,0 +1,32 @@
+{
+  "id": "slakh2100-redux",
+  "title": "Slakh2100, using the author's duplicate-free redux split",
+  "dataset_license": "CC-BY-4.0",
+  "license_evidence": "https://github.com/ethman/slakh-generation#license-and-attribution",
+  "official_download_page": "https://www.slakh.com/",
+  "record": "https://zenodo.org/records/4599666",
+  "license_scope_note": "Dataset author's declaration. This does not guarantee separate rights to every underlying Lakh composition for a commercial product.",
+  "author_split_reference": "https://github.com/ethman/slakh-utils/blob/3f62d6a4b0e5952237dd5178ac3513e42161ec0a/splits/redux.json",
+  "expected_song_counts_before_quality_filtering": {
+    "train": 1289,
+    "validation": 270,
+    "test": 151
+  },
+  "style_labels_available": false,
+  "recommended_first_task": "multitrack MIDI accompaniment and continuation, not genre classification",
+  "required_local_files": [
+    "metadata.yaml",
+    "MIDI/*.mid"
+  ],
+  "audio_required": false,
+  "download_status_in_this_environment": "Official website and Zenodo returned HTTP 403; no public corpus or trained weights are bundled. No unverified MIDI-only download URL is fabricated.",
+  "attribution": "Manilow, Wichern, Seetharaman and Le Roux. Cutting Music Source Separation Some Slakh: A Dataset to Study the Impact of Training Data Quality and Quantity. WASPAA 2019.",
+  "user_verified_archive": {
+    "file": "slakh2100_flac_redux.tar.gz",
+    "displayed_size": "104.3 GB",
+    "md5": "f4b71b6c45ac9b506f59788456b3f0c4",
+    "source": "user copied official Zenodo file listing",
+    "recommended_download": false,
+    "reason": "Audio+MIDI archive; MIDI-only link not verified"
+  }
+}

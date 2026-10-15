@@ -1,0 +1,69 @@
+{
+  "description": "Engineering validation, not music-quality acceptance",
+  "dataset_commit": "9be3df2ace482130fe031b9e8a647cdf112ed243",
+  "download_bytes": 2060984,
+  "converted_works": 11,
+  "conversion_failures": {
+    "7313978": "声部之间的拍号/速度标注冲突"
+  },
+  "song_counts": {
+    "validation": 1,
+    "test": 1,
+    "train": 9
+  },
+  "sample_counts": {
+    "train": 5457,
+    "validation": 364,
+    "test": 448
+  },
+  "training_run": {
+    "version": 1,
+    "dataset": "openscore-string-quartets",
+    "dataset_license": "CC0-1.0",
+    "smoke_only": false,
+    "model_type": "causal-midi-event-transformer",
+    "parameters": 2593152,
+    "device": "cpu",
+    "baseline_validation_loss": 7.873185927339543,
+    "step": 100,
+    "phase": "completed",
+    "trained": true,
+    "ready_for_evaluation": true,
+    "pid": 153662,
+    "style_labels": [
+      "Western classical string quartet"
+    ],
+    "song_counts": {
+      "validation": 1,
+      "test": 1,
+      "train": 9
+    },
+    "data_hash": "c674f6f41d8476c9e23fe428f56689faf8335aa5e014e5cbecf549d78d4bf4f5",
+    "music_quality_verified": false,
+    "elapsed_seconds": 16.175401629006956,
+    "updated_at": "2026-10-15T10:01:31Z",
+    "train_loss": 2.8066039085388184,
+    "validation": {
+      "loss": 3.0678566717096674,
+      "token_accuracy": 0.32140650105055,
+      "tokens": 32364,
+      "perplexity": 21.495780750440808,
+      "music_quality_verified": false
+    },
+    "best_validation_loss": 3.0678566717096674,
+    "test": {
+      "loss": 3.198471345811078,
+      "token_accuracy": 0.2841923231325078,
+      "tokens": 32383,
+      "perplexity": 24.49505709106616,
+      "music_quality_verified": false
+    }
+  },
+  "tests": {
+    "python_training": 11,
+    "node_core": 68,
+    "m4_mps_tested": false,
+    "browser_rerun_this_change": false
+  },
+  "audition_observation": "100-step held-out diagnostic generated four target notes, omitted bass. Does not meet complete multitrack or music-quality acceptance. No webpage replacement."
+}

@@ -1,0 +1,283 @@
+{
+  "description": "Real CC0 baseline training and held-out diagnostics; not musical-quality acceptance",
+  "training_run": {
+    "version": 1,
+    "dataset": "openscore-string-quartets",
+    "dataset_license": "CC0-1.0",
+    "smoke_only": false,
+    "model_type": "causal-midi-event-transformer",
+    "parameters": 2593152,
+    "device": "cpu",
+    "baseline_validation_loss": 7.873185927339543,
+    "step": 16371,
+    "phase": "completed",
+    "trained": true,
+    "ready_for_evaluation": true,
+    "pid": 154182,
+    "style_labels": [
+      "Western classical string quartet"
+    ],
+    "song_counts": {
+      "validation": 1,
+      "test": 1,
+      "train": 9
+    },
+    "data_hash": "c674f6f41d8476c9e23fe428f56689faf8335aa5e014e5cbecf549d78d4bf4f5",
+    "music_quality_verified": false,
+    "elapsed_seconds": 790.1413074489974,
+    "updated_at": "2026-10-15T10:17:59Z",
+    "train_loss": 1.7284300327301025,
+    "validation": {
+      "loss": 1.1537633931116715,
+      "token_accuracy": 0.624799159560005,
+      "tokens": 32364,
+      "perplexity": 3.1701008241586277,
+      "music_quality_verified": false
+    },
+    "best_validation_loss": 1.1537633931116715,
+    "test": {
+      "loss": 1.1292770396815328,
+      "token_accuracy": 0.6299601642837291,
+      "tokens": 32383,
+      "perplexity": 3.093419272126494,
+      "music_quality_verified": false
+    }
+  },
+  "post_run_event_metrics": {
+    "validation": {
+      "loss": 1.1537633937599485,
+      "token_accuracy": 0.624799159560005,
+      "tokens": 32364,
+      "perplexity": 3.1701008262137313,
+      "by_event_field": {
+        "position": {
+          "loss": 0.8991931915283203,
+          "token_accuracy": 0.68234375,
+          "tokens": 6400
+        },
+        "track": {
+          "loss": 0.7396391296386718,
+          "token_accuracy": 0.7034375,
+          "tokens": 6400
+        },
+        "pitch": {
+          "loss": 2.777071228027344,
+          "token_accuracy": 0.17296875,
+          "tokens": 6400
+        },
+        "duration": {
+          "loss": 0.9408919525146484,
+          "token_accuracy": 0.7015625,
+          "tokens": 6400
+        },
+        "velocity": {
+          "loss": 0.36804885864257814,
+          "token_accuracy": 0.88625,
+          "tokens": 6400
+        },
+        "end": {
+          "loss": 1.9269043639466004,
+          "token_accuracy": 0.22802197802197802,
+          "tokens": 364
+        }
+      },
+      "music_quality_verified": false
+    },
+    "test": {
+      "loss": 1.129277038503539,
+      "token_accuracy": 0.6299601642837291,
+      "tokens": 32383,
+      "perplexity": 3.0934192684824655,
+      "by_event_field": {
+        "position": {
+          "loss": 0.890875218339009,
+          "token_accuracy": 0.7042429935807109,
+          "tokens": 6387
+        },
+        "track": {
+          "loss": 0.6342659910389268,
+          "token_accuracy": 0.7660873649600751,
+          "tokens": 6387
+        },
+        "pitch": {
+          "loss": 2.5961667131478,
+          "token_accuracy": 0.20776577422890247,
+          "tokens": 6387
+        },
+        "duration": {
+          "loss": 0.978090720164005,
+          "token_accuracy": 0.679505245028965,
+          "tokens": 6387
+        },
+        "velocity": {
+          "loss": 0.43585018733120007,
+          "token_accuracy": 0.8211993111006732,
+          "tokens": 6387
+        },
+        "end": {
+          "loss": 2.7137069702148438,
+          "token_accuracy": 0.21651785714285715,
+          "tokens": 448
+        }
+      },
+      "music_quality_verified": false
+    }
+  },
+  "audition_report": {
+    "dataset": "openscore-string-quartets",
+    "data_hash": "c674f6f41d8476c9e23fe428f56689faf8335aa5e014e5cbecf549d78d4bf4f5",
+    "trained_steps": 16371,
+    "independent_test_works": 1,
+    "cases": [
+      {
+        "index": 0,
+        "task": "ARRANGE",
+        "song_id": "Haydn,_Joseph/String_Quartet_in_B-flat_major,_Hob.III12,_Op.2_No.6",
+        "seed": 42,
+        "ended": true,
+        "complete_multitrack": true,
+        "timing": {
+          "prefill_ms": 7.4216740031261,
+          "first_note_ms": 15.639994002413005,
+          "total_ms": 138.47465501748957,
+          "scope": "loaded model only; excludes Python startup, disk loading, HTTP and UI",
+          "realtime_product_verified": false
+        },
+        "missing_target_tracks": [],
+        "generated_note_counts": {
+          "melody": 0,
+          "accompaniment": 3,
+          "bass": 3,
+          "counter": 11
+        }
+      },
+      {
+        "index": 1,
+        "task": "CONTINUE",
+        "song_id": "Haydn,_Joseph/String_Quartet_in_B-flat_major,_Hob.III12,_Op.2_No.6",
+        "seed": 43,
+        "ended": true,
+        "complete_multitrack": true,
+        "timing": {
+          "prefill_ms": 6.9521989789791405,
+          "first_note_ms": 15.433473978191614,
+          "total_ms": 78.39084599982016,
+          "scope": "loaded model only; excludes Python startup, disk loading, HTTP and UI",
+          "realtime_product_verified": false
+        },
+        "missing_target_tracks": [],
+        "generated_note_counts": {
+          "melody": 3,
+          "accompaniment": 2,
+          "bass": 2,
+          "counter": 1
+        }
+      },
+      {
+        "index": 2,
+        "task": "CONTINUE",
+        "song_id": "Haydn,_Joseph/String_Quartet_in_B-flat_major,_Hob.III12,_Op.2_No.6",
+        "seed": 44,
+        "ended": true,
+        "complete_multitrack": true,
+        "timing": {
+          "prefill_ms": 5.063132004579529,
+          "first_note_ms": 11.44850000855513,
+          "total_ms": 166.4706410083454,
+          "scope": "loaded model only; excludes Python startup, disk loading, HTTP and UI",
+          "realtime_product_verified": false
+        },
+        "missing_target_tracks": [],
+        "generated_note_counts": {
+          "melody": 10,
+          "accompaniment": 4,
+          "bass": 2,
+          "counter": 6
+        }
+      },
+      {
+        "index": 3,
+        "task": "ARRANGE",
+        "song_id": "Haydn,_Joseph/String_Quartet_in_B-flat_major,_Hob.III12,_Op.2_No.6",
+        "seed": 45,
+        "ended": true,
+        "complete_multitrack": true,
+        "timing": {
+          "prefill_ms": 4.3748890166170895,
+          "first_note_ms": 10.776331007946283,
+          "total_ms": 86.70026302570477,
+          "scope": "loaded model only; excludes Python startup, disk loading, HTTP and UI",
+          "realtime_product_verified": false
+        },
+        "missing_target_tracks": [],
+        "generated_note_counts": {
+          "melody": 0,
+          "accompaniment": 2,
+          "bass": 4,
+          "counter": 5
+        }
+      },
+      {
+        "index": 4,
+        "task": "CONTINUE",
+        "song_id": "Haydn,_Joseph/String_Quartet_in_B-flat_major,_Hob.III12,_Op.2_No.6",
+        "seed": 46,
+        "ended": true,
+        "complete_multitrack": true,
+        "timing": {
+          "prefill_ms": 7.1586089907214046,
+          "first_note_ms": 14.490658009890467,
+          "total_ms": 205.4367150121834,
+          "scope": "loaded model only; excludes Python startup, disk loading, HTTP and UI",
+          "realtime_product_verified": false
+        },
+        "missing_target_tracks": [],
+        "generated_note_counts": {
+          "melody": 6,
+          "accompaniment": 3,
+          "bass": 3,
+          "counter": 3
+        }
+      },
+      {
+        "index": 5,
+        "task": "CONTINUE",
+        "song_id": "Haydn,_Joseph/String_Quartet_in_B-flat_major,_Hob.III12,_Op.2_No.6",
+        "seed": 47,
+        "ended": true,
+        "complete_multitrack": true,
+        "timing": {
+          "prefill_ms": 4.4761110038962215,
+          "first_note_ms": 12.610075005795807,
+          "total_ms": 67.91285399231128,
+          "scope": "loaded model only; excludes Python startup, disk loading, HTTP and UI",
+          "realtime_product_verified": false
+        },
+        "missing_target_tracks": [],
+        "generated_note_counts": {
+          "melody": 1,
+          "accompaniment": 2,
+          "bass": 2,
+          "counter": 2
+        }
+      }
+    ],
+    "completed_multitrack_cases": 6,
+    "music_quality_verified": false,
+    "note": "仅检查模型结束和声部覆盖；不能把完整声部、低损失当成音乐性达标。参考目标不输入模型，失败不回退参考音乐。"
+  },
+  "timing_note": "Audition and per-field metric calculation ran concurrently on CPU; timings are diagnostics, not an isolated benchmark or Mac/UI latency result.",
+  "checks": {
+    "node_core_passed": 68,
+    "python_training_passed": 11,
+    "m4_mps_tested": false,
+    "music_listening_verified": false,
+    "webpage_model_replaced": false
+  },
+  "limits": [
+    "11 works total; only one independent test work",
+    "Classical string quartets only, no style control",
+    "Two-bar local score windows, not whole-song form",
+    "Source overlap normalization and expressive-score limitations documented in VALIDATION.md"
+  ]
+}

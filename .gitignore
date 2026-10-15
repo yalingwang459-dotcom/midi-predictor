@@ -6,3 +6,12 @@ playwright-report/
 .env.*
 !.env.example
 logs/
+
+# Local corpus, training environment and model weights
+.venv-music/
+__pycache__/
+*.pyc
+training/data/
+training/runs/
+*.pt
+*.pth
