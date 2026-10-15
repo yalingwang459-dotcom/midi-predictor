@@ -1,3 +1,10 @@
+import { assessCandidates } from "../public/music-context.js";
+import {
+  workflowInput,
+  workflowPrompt,
+  validateWorkflowPlan,
+} from "../public/music-workflows.js";
+import { AGENT_SCHEMA } from "./agent-schema.js";
 import http from "node:http";
 import { createHash } from "node:crypto";
 import { appendFile, mkdir } from "node:fs/promises";
@@ -212,7 +219,7 @@ export class LocalNextEngine {
                 num_predict: 192,
                 num_ctx: 2048,
                 temperature: 0.5,
-                seed: 42,
+                seed: 42 + (input.variation || 0),
               },
             },
           });
@@ -238,8 +245,11 @@ export class LocalNextEngine {
             "local_validation_failed",
           );
         }
+        const assessments = assessCandidates(candidates, input);
+        candidates = assessments.map((a) => a.note);
         const result = {
           candidates,
+          assessments,
           cache_hit: false,
           model_called: true,
           model: this.config.model,
@@ -313,6 +323,90 @@ export class LocalNextEngine {
         validation: {
           passed: e.code === "local_validation_failed" ? false : null,
         },
+      });
+      throw e;
+    }
+  }
+  async arrange(value) {
+    let input;
+    try {
+      input = workflowInput(value);
+    } catch (e) {
+      throw new PredictionError(e.message, 400, "invalid_workflow");
+    }
+    if (this.foreground.length >= 8)
+      throw new PredictionError("本地任务排队过多", 429);
+    if (this.currentJob?.prefetch) this.currentJob.controller.abort();
+    const start = performance.now(),
+      key = "arrange:" + this.key(input);
+    try {
+      const result = await this.queued(
+        async (signal) => {
+          let data;
+          try {
+            data = await this.request(this.config.url + "/api/generate", {
+              timeout: this.config.timeout,
+              signal,
+              body: {
+                model: this.config.model,
+                prompt: workflowPrompt(input),
+                format: AGENT_SCHEMA,
+                stream: false,
+                think: false,
+                keep_alive: "10m",
+                options: {
+                  num_predict: 6144,
+                  num_ctx: 8192,
+                  temperature: 0.65,
+                  seed: 42 + (input.variation || 0),
+                },
+              },
+            });
+          } catch (e) {
+            throw new PredictionError(
+              e.code === "ECONNREFUSED"
+                ? "请先打开本机 Ollama"
+                : "本地编曲请求失败：" + e.message,
+              503,
+              "local_arrangement_failed",
+            );
+          }
+          let plan;
+          try {
+            plan = validateWorkflowPlan(JSON.parse(data.response), input);
+          } catch (e) {
+            throw new PredictionError(
+              "声部生成结果验证失败：" + e.message,
+              422,
+              "local_workflow_validation_failed",
+            );
+          }
+          return {
+            plan,
+            model: this.config.model,
+            latency_ms: performance.now() - start,
+            quality: "本地模型实验；结构通过不代表音乐质量已验证",
+          };
+        },
+        false,
+        key,
+      );
+      await this.record({
+        event: "arrangement",
+        input,
+        result,
+        validation: { passed: true },
+      });
+      return result;
+    } catch (e) {
+      await this.record({
+        event: "arrangement_failed",
+        input,
+        validation: {
+          passed: e.code === "local_workflow_validation_failed" ? false : null,
+        },
+        error: { message: e.message, code: e.code },
+        latency_ms: performance.now() - start,
       });
       throw e;
     }

@@ -2,6 +2,14 @@ import { test, expect } from "@playwright/test";
 import fs from "node:fs/promises";
 import { importMidi } from "../public/core.js";
 import { demoPlan, agentInput } from "../public/project.js";
+test.beforeEach(async ({ page }) => {
+  await page.addInitScript(() =>
+    document.addEventListener("DOMContentLoaded", () => {
+      const d = document.getElementById("advancedAgent");
+      if (d) d.open = true;
+    }),
+  );
+});
 async function saved(page) {
   const pending = page.waitForEvent("download");
   await page.locator("#saveProject").click();
@@ -63,7 +71,9 @@ test("手动编辑多轨、混音、撤销重做及自动恢复", async ({ page 
   await page.locator("#canvas").click({ position: { x: 72, y: 445 } });
   expect((await saved(page)).tracks[0].notes).toHaveLength(1);
   await page.locator("#addTrack").click();
-  await page.locator("#trackList .track.active select").selectOption("strings");
+  await page
+    .locator('#trackList .track.active select[aria-label$="音色"]')
+    .selectOption("strings");
   await page.locator("#canvas").click({ position: { x: 116, y: 377 } });
   const project = await saved(page);
   expect(project.tracks).toHaveLength(2);

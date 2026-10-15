@@ -4,6 +4,7 @@ export class AudioEngine {
     this.onFrame = onFrame;
     this.voices = [];
     this.running = false;
+    this.samples = new Map();
   }
   async ready() {
     if (!this.context) {
@@ -44,13 +45,15 @@ export class AudioEngine {
     }
   }
 
-  async play(project, { from = 0, loop = false } = {}) {
+  async play(project, { from = 0, loop = false, to = null } = {}) {
     this.stop();
     const sequence = this.sequence;
     await this.ready();
     if (sequence !== this.sequence) return;
     this.project = structuredClone(project);
     this.startBeat = from;
+    this.loopStart = from;
+    this.toBeat = to;
     this.loop = loop;
     this.running = true;
     this.schedule();
@@ -65,6 +68,8 @@ export class AudioEngine {
         t.notes.map((n) => n.start_beat + n.duration_beats),
       ),
     );
+    if (this.toBeat !== null)
+      this.endBeat = Math.min(this.endBeat, this.toBeat);
     this.origin = ctx.currentTime + 0.08;
     this.mixes = new Map();
     const audible = new Set(audibleTracks(p.tracks).map((t) => t.id));
@@ -76,16 +81,19 @@ export class AudioEngine {
       gain.connect(pan).connect(this.master);
       this.mixes.set(t.id, { gain, pan });
       for (const n of t.notes) {
-        if (n.start_beat + n.duration_beats <= this.startBeat) continue;
+        if (
+          n.start_beat + n.duration_beats <= this.startBeat ||
+          n.start_beat >= this.endBeat
+        )
+          continue;
         const start =
             this.origin +
             Math.max(0, n.start_beat - this.startBeat) * beatSeconds,
           dur =
-            (n.start_beat +
-              n.duration_beats -
+            (Math.min(this.endBeat, n.start_beat + n.duration_beats) -
               Math.max(this.startBeat, n.start_beat)) *
             beatSeconds;
-        this.note(n, t.instrument, start, dur, gain);
+        this.note(n, t.instrument, start, dur, gain, t.id);
       }
     }
     const tick = () => {
@@ -98,7 +106,7 @@ export class AudioEngine {
         if (this.loop) {
           this.releaseMixes();
           this.voices = [];
-          this.startBeat = 0;
+          this.startBeat = this.loopStart;
           this.schedule();
           return;
         }
@@ -117,9 +125,81 @@ export class AudioEngine {
     }
     this.mixes?.clear();
   }
-  note(n, instrument, at, duration, destination) {
+  async loadSample(id, bytes, root) {
+    if (!Number.isInteger(root) || root < 0 || root > 127)
+      throw Error("采样原音高须为0–127");
+    await this.ready();
+    const buffer = await this.context.decodeAudioData(bytes.slice(0));
+    if (buffer.duration < 0.05 || buffer.duration > 30)
+      throw Error("单音采样长度需为0.05–30秒");
+    this.samples.delete(id);
+    this.samples.set(id, { buffer, root });
+    while (this.samples.size > 16)
+      this.samples.delete(this.samples.keys().next().value);
+  }
+  setSampleRoot(id, root) {
+    if (!Number.isInteger(root) || root < 0 || root > 127)
+      throw Error("采样原音高须为0–127");
+    const sample = this.samples.get(id);
+    if (sample) sample.root = root;
+  }
+  clearSample(id) {
+    this.samples.delete(id);
+  }
+  async audition(track, note, tempo) {
+    this.stop();
+    await this.ready();
+    const gain = this.context.createGain(),
+      pan = this.context.createStereoPanner();
+    gain.gain.value = track.volume;
+    pan.pan.value = track.pan;
+    gain.connect(pan).connect(this.master);
+    this.note(
+      note,
+      track.instrument,
+      this.context.currentTime + 0.02,
+      Math.min(2, (note.duration_beats * 60) / tempo),
+      gain,
+      track.id,
+    );
+    setTimeout(() => {
+      gain.disconnect();
+      pan.disconnect();
+    }, 2500);
+  }
+  note(n, instrument, at, duration, destination, trackId) {
     const ctx = this.context,
       env = ctx.createGain();
+    const sample = this.samples.get(trackId);
+    if (sample) {
+      env.connect(destination);
+      const source = ctx.createBufferSource();
+      source.buffer = sample.buffer;
+      source.playbackRate.value = 2 ** ((n.pitch - sample.root) / 12);
+      const available = source.buffer.duration / source.playbackRate.value,
+        hold = Math.max(0.0001, Math.min(duration, available * 0.9)),
+        end = Math.min(available, hold + 0.08);
+      env.gain.setValueAtTime(0.0001, at);
+      env.gain.exponentialRampToValueAtTime(
+        Math.max(0.001, (n.velocity / 127) * 0.6),
+        at + Math.min(0.005, hold / 3),
+      );
+      env.gain.setValueAtTime(
+        Math.max(0.001, (n.velocity / 127) * 0.6),
+        at + hold,
+      );
+      env.gain.exponentialRampToValueAtTime(0.0001, at + end);
+      source.connect(env);
+      source.start(at);
+      source.stop(at + end);
+      this.voices.push(source);
+      source.onended = () => {
+        source.disconnect();
+        env.disconnect();
+        this.voices = this.voices.filter((v) => v !== source);
+      };
+      return;
+    }
     const amplitude = (n.velocity / 127) * 0.22;
     env.connect(destination);
     if (instrument === "drums") {

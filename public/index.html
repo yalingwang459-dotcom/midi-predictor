@@ -65,17 +65,72 @@
       <div class="workspace">
         <aside class="agent">
           <section class="local-predict">
-            <h2>本地下一音符预测 · 实验</h2>
+            <h2>不用指令，直接创作</h2>
             <p class="muted">
-              不用文字提示词，和弦可留空。通用小模型尚未经音乐训练，延迟与质量需实测。
+              先选已有旋律，再点续写或配声部。会参考其他轨道；和弦可留空。模型音乐质量仍需试听。
             </p>
+            <label
+              >创作情形<select id="creativeTask">
+                <option value="next">预测下一音符</option>
+                <option value="phrase">自动续写短句</option>
+                <option value="gap">补全区域内空缺</option>
+                <option value="accompany">给旋律配和弦伴奏</option>
+                <option value="bass">给旋律配贝斯</option>
+                <option value="counter">增加独立对旋律</option>
+                <option value="start">从空白写多声部</option>
+              </select></label
+            >
+            <label
+              >风格<select id="musicStyle">
+                <option value="lyrical">抒情</option>
+                <option value="pop">流行</option>
+                <option value="ambient">氛围</option>
+                <option value="jazz">爵士</option>
+              </select></label
+            >
+            <label
+              >音符密度<select id="musicDensity">
+                <option value="sparse">留白较多</option>
+                <option value="balanced" selected>适中</option>
+                <option value="active">更活跃</option>
+              </select></label
+            >
+            <div class="region-controls">
+              <label
+                >从第几小节<input
+                  id="regionBar"
+                  type="number"
+                  min="1"
+                  max="64"
+                  value="1" /></label
+              ><label
+                >处理小节数<input
+                  id="creativeBars"
+                  type="number"
+                  min="1"
+                  max="4"
+                  value="2"
+              /></label>
+            </div>
+            <button id="makeMusic" class="primary wide">
+              按所选情形生成建议
+            </button>
+            <p class="muted">
+              逐音符优先低延迟；短句与配声部是非实时任务，等待可能更长。原音符不会被覆盖。
+            </p>
+            <label
+              ><input
+                id="useVoices"
+                type="checkbox"
+                checked
+              />参考其他声部</label
+            >
             <label><input id="autoNext" type="checkbox" />编辑后自动预测</label
             ><label
               ><input
                 id="conditionKey"
                 type="checkbox"
-                checked
-              />使用调性条件</label
+              />使用指定调性（默认自动判断）</label
             ><label
               ><input
                 id="conditionChords"
@@ -86,72 +141,76 @@
               点击检查，确认 Ollama 和模型已就绪。
             </p>
             <button id="checkLocal">检查本地模型</button>
+            <button id="moreCandidates">换一组模型候选</button>
             <div id="nextCandidates"></div>
           </section>
           <hr />
-          <h2>作曲 Agent</h2>
-          <p class="muted">
-            描述你要的音乐。Agent 会规划声部并生成可预览的轨道操作。
-          </p>
-          <label
-            >工作模式<select id="predictionMode">
-              <option value="ai">真实 AI Agent</option>
-              <option value="rule">规则流程演示（不是 AI）</option>
-            </select></label
-          >
-          <p id="aiInfo" class="muted">正在读取后端配置…</p>
-          <label
-            >本次任务<select id="task">
-              <option value="compose">从零作曲</option>
-              <option value="accompany">保留旋律，配伴奏</option>
-              <option value="continue">续写选中轨道</option>
-              <option value="edit">重写选中轨道</option>
-            </select></label
-          ><label
-            >处理小节数<input
-              id="bars"
-              type="number"
-              min="1"
-              max="8"
-              value="4" /></label
-          ><label
-            >和弦进行<input
-              id="chords"
-              value="C | G | Am | F"
-              placeholder="C | G | Am | F" /></label
-          ><label
-            >你的创作要求<textarea
-              id="requirements"
-              rows="5"
-              maxlength="2000"
-              placeholder="写四小节温柔抒情的音乐，主旋律用钢琴，加轻柔的分解和弦与贝斯。"
-            ></textarea>
-          </label>
-          <div class="quick-prompts">
-            <button
-              data-task="compose"
-              data-prompt="从零写四小节温柔抒情的音乐，生成主旋律、轻柔钢琴伴奏与贝斯。"
-            >
-              从零开始</button
-            ><button
-              data-task="accompany"
-              data-prompt="保留我已有的旋律，不修改它。为旋律配轻柔的和弦伴奏与贝斯，伴奏不要抢主旋律。"
-            >
-              给我配伴奏</button
-            ><button
-              data-task="continue"
-              data-prompt="延续选中轨道的旋律动机和节奏，写出自然的下一句，结尾回到主音。"
-            >
-              续写一句
-            </button>
-          </div>
-          <button class="primary wide" id="predict">让 Agent 创作</button>
-          <div id="agentMessages" aria-live="polite">
-            <p>
-              先选择任务并输入要求。真实 AI 需要后端 API
-              密钥；规则演示可验证操作流程。
+          <details id="advancedAgent">
+            <summary>高级：文字指令与远程 Agent（可选）</summary>
+            <h2>作曲 Agent</h2>
+            <p class="muted">
+              描述你要的音乐。Agent 会规划声部并生成可预览的轨道操作。
             </p>
-          </div>
+            <label
+              >工作模式<select id="predictionMode">
+                <option value="ai">真实 AI Agent</option>
+                <option value="rule">规则流程演示（不是 AI）</option>
+              </select></label
+            >
+            <p id="aiInfo" class="muted">正在读取后端配置…</p>
+            <label
+              >本次任务<select id="task">
+                <option value="compose">从零作曲</option>
+                <option value="accompany">保留旋律，配伴奏</option>
+                <option value="continue">续写选中轨道</option>
+                <option value="edit">重写选中轨道</option>
+              </select></label
+            ><label
+              >处理小节数<input
+                id="bars"
+                type="number"
+                min="1"
+                max="8"
+                value="4" /></label
+            ><label
+              >和弦进行<input
+                id="chords"
+                value="C | G | Am | F"
+                placeholder="C | G | Am | F" /></label
+            ><label
+              >你的创作要求<textarea
+                id="requirements"
+                rows="5"
+                maxlength="2000"
+                placeholder="写四小节温柔抒情的音乐，主旋律用钢琴，加轻柔的分解和弦与贝斯。"
+              ></textarea>
+            </label>
+            <div class="quick-prompts">
+              <button
+                data-task="compose"
+                data-prompt="从零写四小节温柔抒情的音乐，生成主旋律、轻柔钢琴伴奏与贝斯。"
+              >
+                从零开始</button
+              ><button
+                data-task="accompany"
+                data-prompt="保留我已有的旋律，不修改它。为旋律配轻柔的和弦伴奏与贝斯，伴奏不要抢主旋律。"
+              >
+                给我配伴奏</button
+              ><button
+                data-task="continue"
+                data-prompt="延续选中轨道的旋律动机和节奏，写出自然的下一句，结尾回到主音。"
+              >
+                续写一句
+              </button>
+            </div>
+            <button class="primary wide" id="predict">让 Agent 创作</button>
+            <div id="agentMessages" aria-live="polite">
+              <p>
+                先选择任务并输入要求。真实 AI 需要后端 API
+                密钥；规则演示可验证操作流程。
+              </p>
+            </div>
+          </details>
           <div id="proposal" hidden>
             <h3>待接受的操作</h3>
             <p id="planSummary"></p>
@@ -169,7 +228,8 @@
         <section class="studio">
           <div class="section-title">
             <h2>轨道与时间线</h2>
-            <button id="addTrack">＋ 添加声部</button>
+            <button id="balanceMix">平衡声部音量</button
+            ><button id="addTrack">＋ 添加声部</button>
           </div>
           <div class="arrangement">
             <div id="trackList"></div>
@@ -189,6 +249,28 @@
             ><button id="duplicate">复制此轨</button
             ><button id="deleteTrack">删除此轨</button>
           </div>
+          <section class="audition-tools">
+            <button id="hearTrack">只听选中声部</button
+            ><button id="hearRegion">试听所选区域</button
+            ><button id="compareOriginal">A：听原版</button
+            ><button id="compareSuggestion">B：听建议</button
+            ><label class="file"
+              >载入单音采样<input
+                id="sampleFile"
+                type="file"
+                accept="audio/*,.wav,.mp3,.aif,.aiff" /></label
+            ><label
+              >采样原音高<input
+                id="sampleRoot"
+                type="number"
+                min="0"
+                max="127"
+                value="60" /></label
+            ><button id="clearSample">恢复合成音色</button>
+            <p id="sampleInfo" class="muted">
+              可用自己录制的单个音符作采样，仅在本次会话使用，不上传。默认仍是合成音源。
+            </p>
+          </section>
           <p class="muted help">
             点击空格添加音符；拖动音符移动音高和位置，拖动右侧边缘调整时值；Delete
             删除。标尺点击可设置播放起点。Tab / Esc 在卷帘窗获得焦点时接受 /

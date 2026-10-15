@@ -1,3 +1,9 @@
+import { voicesNear, balancedMix, ROLES } from "./music-context.js";
+import {
+  workflowInput,
+  validateWorkflowPlan,
+  WORKFLOWS,
+} from "./music-workflows.js";
 import { nextInput, decodeCandidates } from "./next-note.js";
 import { example, validateNotes } from "./core.js";
 import {
@@ -43,7 +49,9 @@ let project = emptyProject(),
   drag = null,
   config = null;
 let nextTimer = null,
-  nextController = null;
+  nextController = null,
+  workflowController = null;
+let nextVariation = 0;
 const history = [],
   future = [],
   storageKey = "midi-studio-project-v1";
@@ -67,7 +75,7 @@ const engine = new AudioEngine((beat, active) => {
 const W = 42,
   H = 17,
   L = 55,
-  T = 92;
+  T = 112;
 let high = 84,
   low = 48;
 function status(text) {
@@ -114,6 +122,7 @@ function clearPending() {
 function invalidate() {
   clearTimeout(nextTimer);
   nextController?.abort();
+  workflowController?.abort();
   revision++;
   engine.stop();
   clearPending();
@@ -205,6 +214,20 @@ function renderTracks() {
     number.textContent = " " + t.notes.length + " 音符";
     number.style.fontSize = "10px";
     row.append(name, number);
+    const role = document.createElement("select");
+    role.className = "role";
+    role.setAttribute("aria-label", t.name + "声部角色");
+    for (const [id, label] of Object.entries(ROLES))
+      role.add(new Option(label, id));
+    role.value = t.role;
+    role.disabled = !!pending;
+    role.onchange = safe(() => {
+      selectedId = t.id;
+      edit((p, track) => {
+        track.role = role.value;
+      });
+    });
+    row.append(role);
     const mix = document.createElement("div");
     mix.className = "mix";
     const tone = document.createElement("select");
@@ -644,7 +667,7 @@ $("example").onclick = () => {
   fromBeat = 0;
   render();
   $("task").value = "accompany";
-  status("已载入一条练习旋律。点击“给我配伴奏”，让 Agent 生成其他声部。");
+  status("已载入练习旋律。在左侧选择自动续写、和弦伴奏、贝斯或对旋律，再点击创作按钮。");
 };
 function download(data, name, type) {
   const url = URL.createObjectURL(new Blob([data], { type })),
@@ -715,6 +738,7 @@ $("preview").onchange = () => {
 function cancel() {
   clearTimeout(nextTimer);
   nextController?.abort();
+  workflowController?.abort();
   revision++;
   engine.stop();
   clearPending();
@@ -723,13 +747,14 @@ function cancel() {
 }
 function accept() {
   if (!pending) return;
-  const isLocal = !!pending.local;
+  const isLocal = !!pending.local,
+    isWorkflow = !!pending.workflow;
   if (!pending.local) validatePlan(pending.plan, pending.input);
   const next = structuredClone(previewProject);
   change(next);
   message("已执行这些轨道操作。你可以试听、继续修改，或点击撤销。");
   status("Agent 建议已写入工程；可以撤销或导出多轨 MIDI。");
-  if (isLocal) {
+  if (isLocal && !isWorkflow) {
     status("已接受一个预测音符，可撤销。");
     if ($("autoNext").checked) {
       clearTimeout(nextTimer);
@@ -869,6 +894,7 @@ function scheduleNext() {
   clearTimeout(nextTimer);
   nextController?.abort();
   if (
+    $("creativeTask").value !== "next" ||
     !$("autoNext").checked ||
     !current()?.notes.length ||
     (pending && !pending.local)
@@ -891,6 +917,19 @@ function captureNext() {
     minor: project.minor,
     chords: $("conditionChords").checked ? project.chords : "",
     context: [],
+    voices: $("useVoices").checked
+      ? voicesNear(
+          project,
+          t.id,
+          Math.max(...t.notes.map((n) => n.start_beat + n.duration_beats)),
+          Math.max(...t.notes.map((n) => n.start_beat + n.duration_beats)) +
+            (project.numerator * 4) / project.denominator,
+        )
+      : [],
+    role: t.role,
+    variation: nextVariation,
+    style: $("musicStyle").value,
+    density: $("musicDensity").value,
   });
 }
 async function predictNext() {
@@ -935,7 +974,16 @@ async function predictNext() {
     const buttons = data.candidates.map((n, i) => {
       const button = document.createElement("button");
       button.textContent = `候选 ${i + 1}：${keyNames[n.pitch % 12]}${Math.floor(n.pitch / 12) - 1} · ${n.duration_beats.toFixed(2)} 拍`;
+      const assessment = data.assessments?.[i];
+      if (assessment) {
+        const info = document.createElement("small");
+        info.textContent = assessment.reasons.join(" · ") + "（规则评估）";
+        button.append(info);
+      }
       button.onclick = () => chooseNext(n, input, trackId, buttons, i);
+      button.ondblclick = safe(() =>
+        engine.audition(current(), n, project.tempo),
+      );
       return button;
     });
     chooseNext(data.candidates[0], input, trackId, buttons, 0);
@@ -1010,4 +1058,194 @@ $("checkLocal").onclick = safe(async () => {
       s.model +
       "。这只确认安装状态，不代表预测质量或速度达标。"
     : s.error;
+});
+
+function region() {
+  const unit = (project.numerator * 4) / project.denominator;
+  const bar = +$("regionBar").value,
+    bars = +$("creativeBars").value;
+  if (
+    !Number.isInteger(bar) ||
+    bar < 1 ||
+    bar > 64 ||
+    !Number.isInteger(bars) ||
+    bars < 1 ||
+    bars > 4
+  )
+    throw Error("区域设置无效");
+  return { from: (bar - 1) * unit, to: (bar - 1 + bars) * unit };
+}
+async function generateWorkflow() {
+  if ($("creativeTask").value === "next") return predictNext();
+  if (pending) throw Error("请先接受或取消当前建议");
+  const r = region();
+  const request = {
+    project: structuredClone(project),
+    selected_track_id: selectedId,
+    task: $("creativeTask").value,
+    bars: +$("creativeBars").value,
+    region_start: r.from,
+    style: $("musicStyle").value,
+    density: $("musicDensity").value,
+    use_key: $("conditionKey").checked,
+    use_chords: $("conditionChords").checked,
+    use_voices: $("useVoices").checked,
+  };
+  const input = workflowInput(request),
+    rev = revision;
+  workflowController?.abort();
+  const controller = new AbortController();
+  workflowController = controller;
+  $("makeMusic").disabled = true;
+  status("正在根据旋律与声部上下文生成建议；短句与编曲不是实时预测…");
+  try {
+    const res = await fetch("/api/local/arrange", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(request),
+      signal: controller.signal,
+    });
+    const data = await res.json();
+    if (!res.ok) throw Error(data.error || "本地声部生成失败");
+    if (revision !== rev || controller.signal.aborted) return;
+    validateWorkflowPlan(data.plan, input);
+    pending = { local: true, workflow: true, plan: data.plan, input };
+    previewProject = applyPlan(project, data.plan);
+    const originals = new Set(project.tracks.map((t) => t.id));
+    for (const t of previewProject.tracks)
+      if (!originals.has(t.id)) {
+        t.volume = {
+          melody: 0.7,
+          counter: 0.5,
+          accompaniment: 0.38,
+          bass: 0.5,
+        }[t.role];
+        t.pan =
+          t.role === "counter" ? 0.25 : t.role === "accompaniment" ? -0.2 : 0;
+      }
+    $("proposal").hidden = false;
+    $("planSummary").textContent = data.plan.summary;
+    $("planOperations").replaceChildren(
+      ...data.plan.operations.map((o) => {
+        const li = document.createElement("li");
+        li.textContent = `${o.action === "create" ? "新增声部" : "追加音符"}：${o.name} · ${o.notes.length} 个音符`;
+        return li;
+      }),
+    );
+    $("localInfo").textContent =
+      `${data.model} · ${(data.latency_ms / 1000).toFixed(1)} 秒 · 建议未接受，音乐效果请试听比较`;
+    render();
+    status("原旋律保留。可听原版/建议，或单独试听新声部；接受后才加入工程。");
+  } catch (e) {
+    if (e.name !== "AbortError" && revision === rev) throw e;
+  } finally {
+    if (workflowController === controller) {
+      workflowController = null;
+      $("makeMusic").disabled = false;
+    }
+  }
+}
+$("makeMusic").onclick = safe(generateWorkflow);
+for (const id of [
+  "creativeTask",
+  "creativeBars",
+  "regionBar",
+  "musicStyle",
+  "musicDensity",
+  "useVoices",
+])
+  $(id).onchange = () => {
+    syncCreativeControls();
+    revision++;
+    clearTimeout(nextTimer);
+    nextController?.abort();
+    workflowController?.abort();
+    clearPending();
+    render();
+    scheduleNext();
+  };
+$("balanceMix").onclick = safe(() => {
+  editable();
+  change(balancedMix(project));
+  status("已按声部角色平衡音量，未修改任何音符；可撤销。");
+});
+function auditionProject(include) {
+  return include && pending ? previewProject : project;
+}
+$("hearTrack").onclick = safe(async () => {
+  const p = structuredClone(view()),
+    t = p.tracks.find((t) => t.id === selectedId);
+  if (!t?.notes.length) throw Error("此声部没有音符");
+  p.tracks = [{ ...t, mute: false, solo: false }];
+  await engine.play(p, { from: 0, loop: false });
+  status("只试听选中声部：" + t.name);
+});
+$("hearRegion").onclick = safe(async () => {
+  const p = view(),
+    r = region();
+  if (
+    !p.tracks.some((t) =>
+      t.notes.some(
+        (n) => n.start_beat < r.to && n.start_beat + n.duration_beats > r.from,
+      ),
+    )
+  )
+    throw Error("所选区域没有音符");
+  await engine.play(p, { from: r.from, to: r.to, loop: $("loop").checked });
+  status("正在试听所选区域。");
+});
+for (const [id, include] of [
+  ["compareOriginal", false],
+  ["compareSuggestion", true],
+])
+  $(id).onclick = safe(async () => {
+    const p = auditionProject(include);
+    if (!p.tracks.some((t) => t.notes.length)) throw Error("此版本没有音符");
+    await engine.play(p, { from: 0, loop: false });
+    status(include ? "B：试听建议版本（未接受）" : "A：试听原工程");
+  });
+$("sampleFile").onchange = safe(async () => {
+  const file = $("sampleFile").files[0],
+    t = current();
+  if (!file || !t) return;
+  if (file.size > 10 * 1024 * 1024) throw Error("采样超过10 MB");
+  await engine.loadSample(
+    t.id,
+    await file.arrayBuffer(),
+    +$("sampleRoot").value,
+  );
+  $("sampleInfo").textContent =
+    "已为 " +
+    t.name +
+    " 载入 " +
+    file.name +
+    "。只在本次会话使用，保存的工程不含采样；可恢复合成音色。";
+});
+$("clearSample").onclick = () => {
+  if (current()) engine.clearSample(current().id);
+  $("sampleInfo").textContent = "已恢复合成音色。";
+};
+
+$("moreCandidates").onclick = safe(async () => {
+  nextVariation = (nextVariation + 1) % 10001;
+  revision++;
+  clearPending();
+  render();
+  await predictNext();
+});
+
+function syncCreativeControls() {
+  const next = $("creativeTask").value === "next";
+  $("makeMusic").hidden = next;
+  $("nextNote").hidden = !next;
+  $("moreCandidates").hidden = !next;
+  $("autoNext").closest("label").hidden = !next;
+  document.querySelector(".region-controls").hidden = next;
+  $("makeMusic").textContent =
+    WORKFLOWS[$("creativeTask").value] + " · 生成建议";
+}
+syncCreativeControls();
+
+$("sampleRoot").onchange = safe(() => {
+  if (current()) engine.setSampleRoot(current().id, +$("sampleRoot").value);
 });

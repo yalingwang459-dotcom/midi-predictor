@@ -77,7 +77,7 @@ export function validateProject(p) {
       !t.name.trim() ||
       t.name.length > 60 ||
       !Object.hasOwn(instruments, t.instrument) ||
-      !["melody", "accompaniment", "bass", "drums"].includes(t.role)
+      !["melody", "counter", "accompaniment", "bass", "drums"].includes(t.role)
     )
       throw Error("轨道名称、音色或角色无效");
     if (
@@ -193,7 +193,22 @@ export function projectFromMidi(bytes) {
     ...newTrack(
       t.name,
       t.instrument || "piano",
-      t.instrument === "drums" ? "drums" : "melody",
+      t.instrument === "drums"
+        ? "drums"
+        : t.instrument === "bass"
+          ? "bass"
+          : /对旋律|counter/i.test(t.name)
+            ? "counter"
+            : t.notes.some(
+                  (n, i) =>
+                    i > 0 &&
+                    n.start_beat <
+                      t.notes[i - 1].start_beat +
+                        t.notes[i - 1].duration_beats -
+                        1e-8,
+                )
+              ? "accompaniment"
+              : "melody",
     ),
     notes: t.notes,
     volume: t.volume ?? 0.75,
@@ -278,7 +293,7 @@ export function validatePlan(plan, input) {
       !op.name.trim() ||
       op.name.length > 60 ||
       !Object.hasOwn(instruments, op.instrument) ||
-      !["melody", "accompaniment", "bass", "drums"].includes(op.role)
+      !["melody", "counter", "accompaniment", "bass", "drums"].includes(op.role)
     )
       throw Error("Agent 操作结构无效");
     if (op.action === "create" && op.target_track_id !== "")

@@ -1,6 +1,8 @@
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import path from "node:path";
 import { importMidi } from "../public/core.js";
+import { projectFromMidi } from "../public/project.js";
+import { voicesNear } from "../public/music-context.js";
 import { nextInput } from "../public/next-note.js";
 import { LocalNextEngine } from "../backend/local-next.js";
 const mock = process.argv.includes("--mock");
@@ -9,7 +11,10 @@ if (!file) {
   console.error("用法：npm run eval:local -- 你的旋律.mid [轨道编号，从0开始]");
   process.exit(1);
 }
-const midi = importMidi(await readFile(file)),
+const bytes = await readFile(file),
+  project = projectFromMidi(bytes),
+  useVoices = !process.argv.includes("--without-voices");
+const midi = importMidi(bytes),
   index = Number(process.argv[3] || 0),
   track = midi.tracks[index];
 if (!track) throw Error("轨道编号不存在");
@@ -58,6 +63,24 @@ for (
       denominator: midi.denominator,
       tonic: null,
       chords: "",
+      role: project.tracks[index].role,
+      voices: useVoices
+        ? voicesNear(
+            project,
+            project.tracks[index].id,
+            Math.max(
+              ...notes
+                .slice(Math.max(0, i - 32), i)
+                .map((n) => n.start_beat + n.duration_beats),
+            ),
+            Math.max(
+              ...notes
+                .slice(Math.max(0, i - 32), i)
+                .map((n) => n.start_beat + n.duration_beats),
+            ) +
+              (midi.numerator * 4) / midi.denominator,
+          )
+        : [],
     });
   try {
     const r = await engine.predict(input, { prefetch: false }),
@@ -89,6 +112,7 @@ const summary = {
   mock,
   model: engine.config.model,
   track: track.name,
+  use_other_voices: useVoices,
   samples: rows.length,
   valid: passed.length,
   invalid: rows.length - passed.length,

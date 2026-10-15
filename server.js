@@ -49,7 +49,14 @@ export function createServer({
       json(res, 200, { ai_configured: !!config.apiKey, model: config.model });
       return;
     }
-    if (["/api/predict", "/api/agent", "/api/local/next"].includes(pathname)) {
+    if (
+      [
+        "/api/predict",
+        "/api/agent",
+        "/api/local/next",
+        "/api/local/arrange",
+      ].includes(pathname)
+    ) {
       if (req.method !== "POST") {
         json(res, 405, { error: "请使用 POST 请求" });
         return;
@@ -73,11 +80,13 @@ export function createServer({
         json(
           res,
           200,
-          pathname === "/api/local/next"
-            ? await localEngine.predict(input, {
-                prefetch: input.prefetch !== false,
-              })
-            : await predict(input, { config }),
+          pathname === "/api/local/arrange"
+            ? await localEngine.arrange(input)
+            : pathname === "/api/local/next"
+              ? await localEngine.predict(input, {
+                  prefetch: input.prefetch !== false,
+                })
+              : await predict(input, { config }),
         );
       } catch (e) {
         json(res, e.status || 500, {

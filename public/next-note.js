@@ -1,3 +1,4 @@
+import { normalizeVoices, STYLES, DENSITIES, ROLES } from "./music-context.js";
 import { validateNotes } from "./core.js";
 export const NEXT_SCHEMA = {
   type: "object",
@@ -38,6 +39,10 @@ export function nextInput(value) {
     tonic = null,
     minor = false,
     chords = "",
+    role = "melody",
+    style = "lyrical",
+    density = "balanced",
+    variation = 0,
   } = value;
   if (
     !Number.isFinite(tempo) ||
@@ -56,6 +61,15 @@ export function nextInput(value) {
     chords.length > 500
   )
     throw Error("调性或和弦条件无效");
+  if (
+    !Object.hasOwn(ROLES, role) ||
+    !Object.hasOwn(STYLES, style) ||
+    !Object.hasOwn(DENSITIES, density)
+  )
+    throw Error("声部角色、风格或密度无效");
+  if (!Number.isInteger(variation) || variation < 0 || variation > 10000)
+    throw Error("候选变体编号无效");
+  const voices = normalizeVoices(value.voices ?? []);
   const notes = value.notes
     .map(({ pitch, start_beat, duration_beats, velocity }) => ({
       pitch,
@@ -77,6 +91,11 @@ export function nextInput(value) {
     minor,
     chords,
     context,
+    voices,
+    role,
+    style,
+    density,
+    variation,
   };
 }
 export function decodeCandidates(result, input) {
@@ -134,13 +153,50 @@ export function appendCandidate(input, note) {
   return { ...input, notes: [...input.notes, note] };
 }
 export function promptForNext(input) {
+  let budget = 48;
+  const voices = input.voices
+    .map((v) => {
+      const count = Math.min(12, budget, v.notes.length);
+      budget -= count;
+      return {
+        name: v.name,
+        role: v.role,
+        events: count
+          ? v.notes
+              .slice(-count)
+              .map((n) => [
+                n.pitch,
+                Math.round(n.start_beat * 960),
+                Math.round(n.duration_beats * 960),
+              ])
+          : [],
+      };
+    })
+    .filter((v) => v.events.length);
   // A stable instruction prefix helps runtimes that support automatic prefix caching.
   const instructions =
-    "Predict the NEXT melody note from MIDI history. Return up to 3 alternative events, NOT a sequence. Follow rhythm and motif. Chords/key are optional, do not require them. Units: quarter beat = 960 ticks. gap_ticks is rest AFTER latest note end. Output only JSON matching the schema. No explanations or thinking.";
+    "Predict the NEXT melody note from MIDI history. Return up to 3 alternative events, NOT a sequence. Follow rhythm and motif. Chords/key are optional, do not require them. Units: quarter beat = 960 ticks. gap_ticks is rest AFTER latest note end. Output only JSON matching the schema. Respect voice roles and simultaneous voices: bass below melody, accompaniment does not double or mask lead, countervoices leave rhythmic room. Avoid persistent close semitone collisions unless jazz style. Do not require chords. No explanations or thinking.";
   return (
     instructions +
     "\n" +
     JSON.stringify({
+      melodic_features: {
+        intervals: input.notes
+          .slice(-12)
+          .slice(1)
+          .map((n, i) => n.pitch - input.notes.slice(-12)[i].pitch),
+        durations_ticks: input.notes
+          .slice(-12)
+          .map((n) => Math.round(n.duration_beats * 960)),
+        range: [
+          Math.min(...input.notes.slice(-32).map((n) => n.pitch)),
+          Math.max(...input.notes.slice(-32).map((n) => n.pitch)),
+        ],
+      },
+      role: input.role,
+      style: input.style,
+      density: input.density,
+      voices,
       meter: [input.numerator, input.denominator],
       bpm: input.tempo,
       key: input.tonic === null ? null : [input.tonic, input.minor],

@@ -345,3 +345,64 @@ hr {
   border-top: 1px solid var(--border);
   margin: 12px 0;
 }
+
+.agent .local-predict > label {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 6px;
+  margin: 10px 0;
+}
+.agent .local-predict > label:has(input[type="checkbox"]) {
+  flex-direction: row;
+}
+.region-controls {
+  display: flex;
+  gap: 10px;
+}
+.region-controls label {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  flex: 1;
+}
+.region-controls input {
+  max-width: 100%;
+}
+.audition-tools {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+}
+.audition-tools p {
+  width: 100%;
+  margin: 0;
+}
+details summary {
+  cursor: pointer;
+  color: #a8bedb;
+  font-size: 13px;
+  margin: 12px 0;
+}
+.track .role {
+  font-size: 11px;
+  max-width: 130px;
+  padding: 2px;
+}
+.track {
+  height: 112px;
+}
+#nextCandidates button small {
+  display: block;
+  color: #aabbd0;
+  font-size: 10px;
+}
+.local-predict #nextCandidates button {
+  line-height: 1.5;
+}
+
+[hidden] {
+  display: none !important;
+}
