@@ -75,7 +75,7 @@
                 <option value="ensemble" selected>
                   保留旋律 · 一键完整编配
                 </option>
-                <option value="compose">从空白 · 创作多声部</option>
+                <option value="compose">从空白 · 创作多声部（需空工程）</option>
                 <option value="continue_all">全部声部 · 同步续写</option>
                 <option value="next">预测下一音符（单音实验）</option>
                 <option value="phrase">自动续写短句</option>
@@ -86,6 +86,9 @@
                 <option value="start">从空白写多声部</option>
               </select></label
             >
+            <p class="muted">
+              已有旋律请选择“一键完整编配”。“从空白”需要先点顶部“新建空白”，浏览器可能会自动恢复上次的工程。
+            </p>
             <label
               >使用场景<select id="musicScene">
                 <option value="everyday">日常 / 旅行</option>

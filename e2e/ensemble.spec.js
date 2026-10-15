@@ -233,3 +233,23 @@ test("编曲等待中可点击取消生成，迟到结果不写入工程", async
   expect((await saved(page)).tracks).toEqual(before.tracks);
   await expect(page.locator("#acceptTop")).toBeDisabled();
 });
+
+test("上次关闭建议预览后，再生成完整编配应显示并播放新声部", async ({
+  page,
+}) => {
+  await mockGeneration(page);
+  await page.goto("/");
+  await page.locator("#example").click();
+  await page.locator("#makeMusic").click();
+  await expect(page.locator("#acceptTop")).toBeEnabled();
+  await page.locator("#preview").uncheck();
+  await expect(page.locator("#trackList .track")).toHaveCount(1);
+  await page.locator("#cancelTop").click();
+  await page.locator("#makeMusic").click();
+  await expect(page.locator("#acceptTop")).toBeEnabled();
+  await expect(page.locator("#preview")).toBeChecked();
+  await expect(page.locator("#trackList .track")).toHaveCount(4);
+  await page.locator("#play").click();
+  await expect(page.locator("#status")).toContainText("建议预览");
+  await page.locator("#stop").click();
+});

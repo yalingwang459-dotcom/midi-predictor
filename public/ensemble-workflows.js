@@ -48,7 +48,9 @@ export function ensembleInput(request) {
     start = Math.ceil((Math.max(...active.map(last)) - 1e-8) / bar) * bar;
   } else if (request.task === "compose") {
     if (active.length)
-      throw Error("从空白创作请先新建工程，已有旋律请用“一键完整编配”");
+      throw Error(
+        "从空白创作已停止：工程中已有音符，本次没有调用模型。保留旋律请选“保留旋律 · 一键完整编配”；从零开始请先保存工程，再点顶部“新建空白”。",
+      );
     if (selected.role !== "melody" || selected.instrument === "drums")
       throw Error("空白创作请选中主旋律轨道");
   } else {

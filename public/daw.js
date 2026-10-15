@@ -863,6 +863,7 @@ $("predict").onclick = safe(async () => {
     validatePlan(data.plan, input);
     pending = { plan: data.plan, input, mode, metadata: data };
     previewProject = applyPlan(project, data.plan);
+    $("preview").checked = true;
     $("planSummary").textContent = data.plan.summary;
     $("planOperations").replaceChildren(
       ...data.plan.operations.map((op) => {
@@ -1044,6 +1045,7 @@ function chooseNext(note, input, trackId, buttons, index) {
   };
   pending = { local: true, plan };
   previewProject = applyPlan(project, plan);
+  $("preview").checked = true;
   $("proposal").hidden = false;
   $("planSummary").textContent = plan.summary;
   $("planOperations").replaceChildren();
@@ -1142,6 +1144,7 @@ async function generateWorkflow() {
     validateWorkflowPlan(data.plan, input);
     pending = { local: true, workflow: true, plan: data.plan, input };
     previewProject = applyPlan(project, data.plan);
+    $("preview").checked = true;
     const originals = new Set(project.tracks.map((t) => t.id));
     for (const t of previewProject.tracks)
       if (!originals.has(t.id)) {
