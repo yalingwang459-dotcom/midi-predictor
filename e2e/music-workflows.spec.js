@@ -15,13 +15,11 @@ async function save(page) {
   return JSON.parse(await fs.readFile(await d.path(), "utf8"));
 }
 async function load(page, p) {
-  await page
-    .locator("#openProject")
-    .setInputFiles({
-      name: "project.json",
-      mimeType: "application/json",
-      buffer: Buffer.from(JSON.stringify(p)),
-    });
+  await page.locator("#openProject").setInputFiles({
+    name: "project.json",
+    mimeType: "application/json",
+    buffer: Buffer.from(JSON.stringify(p)),
+  });
 }
 function project() {
   const p = emptyProject();
@@ -215,4 +213,30 @@ test("采样只在浏览器解码试听，不上传；区域播放和声部平�
   await expect(page.locator("#sampleInfo")).toContainText("恢复");
   expect(upload).toBe(false);
   expect(errors).toEqual([]);
+});
+
+test("编曲失败原因显示在生成按钮旁，原工程保留；旧后端明确提示重启", async ({
+  page,
+}) => {
+  await page.goto("/");
+  const p = project();
+  await load(page, p);
+  await page.locator("#creativeTask").selectOption("accompany");
+  await page.route("**/api/local/arrange", (route) =>
+    route.fulfill({
+      status: 422,
+      json: { error: "声部生成结果验证失败：音符超出创作范围" },
+    }),
+  );
+  await page.locator("#makeMusic").click();
+  await expect(page.locator("#workflowStatus")).toContainText(
+    "音符超出创作范围",
+  );
+  expect((await save(page)).tracks).toEqual(p.tracks);
+  await page.route("**/api/local/arrange", (route) =>
+    route.fulfill({ status: 404, body: "Not found" }),
+  );
+  await page.locator("#makeMusic").click();
+  await expect(page.locator("#workflowStatus")).toContainText("停止旧程序");
+  await expect(page.locator("#makeMusic")).toBeEnabled();
 });

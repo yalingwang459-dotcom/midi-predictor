@@ -667,7 +667,9 @@ $("example").onclick = () => {
   fromBeat = 0;
   render();
   $("task").value = "accompany";
-  status("已载入练习旋律。在左侧选择自动续写、和弦伴奏、贝斯或对旋律，再点击创作按钮。");
+  status(
+    "已载入练习旋律。在左侧选择自动续写、和弦伴奏、贝斯或对旋律，再点击创作按钮。",
+  );
 };
 function download(data, name, type) {
   const url = URL.createObjectURL(new Blob([data], { type })),
@@ -1097,6 +1099,8 @@ async function generateWorkflow() {
   const controller = new AbortController();
   workflowController = controller;
   $("makeMusic").disabled = true;
+  $("workflowStatus").textContent =
+    "正在生成声部，请稍候。原旋律保留，成功后将显示可接受的建议。";
   status("正在根据旋律与声部上下文生成建议；短句与编曲不是实时预测…");
   try {
     const res = await fetch("/api/local/arrange", {
@@ -1105,7 +1109,16 @@ async function generateWorkflow() {
       body: JSON.stringify(request),
       signal: controller.signal,
     });
-    const data = await res.json();
+    if (res.status === 404)
+      throw Error(
+        "当前运行的后端没有编曲接口。请停止旧程序，在最新版文件夹重新启动。",
+      );
+    let data;
+    try {
+      data = await res.json();
+    } catch {
+      throw Error("编曲接口未返回有效 JSON，请确认启动的是最新版后端。");
+    }
     if (!res.ok) throw Error(data.error || "本地声部生成失败");
     if (revision !== rev || controller.signal.aborted) return;
     validateWorkflowPlan(data.plan, input);
@@ -1135,6 +1148,15 @@ async function generateWorkflow() {
     $("localInfo").textContent =
       `${data.model} · ${(data.latency_ms / 1000).toFixed(1)} 秒 · 建议未接受，音乐效果请试听比较`;
     render();
+    $("workflowStatus").textContent =
+      "生成成功：" +
+      data.plan.operations
+        .map(
+          (o) =>
+            `${o.action === "create" ? "新增声部" : "追加音符"}「${o.name}」${o.notes.length}个音符`,
+        )
+        .join("；") +
+      "。请试听，再点击顶部“接受 Agent 建议”。";
     status("原旋律保留。可听原版/建议，或单独试听新声部；接受后才加入工程。");
   } catch (e) {
     if (e.name !== "AbortError" && revision === rev) throw e;
@@ -1145,7 +1167,15 @@ async function generateWorkflow() {
     }
   }
 }
-$("makeMusic").onclick = safe(generateWorkflow);
+$("makeMusic").onclick = safe(async () => {
+  try {
+    await generateWorkflow();
+  } catch (e) {
+    $("workflowStatus").textContent =
+      "生成失败：" + e.message + "。原工程未修改。";
+    throw e;
+  }
+});
 for (const id of [
   "creativeTask",
   "creativeBars",
