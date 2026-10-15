@@ -10,13 +10,14 @@
     <main>
       <header>
         <div>
-          <span class="eyebrow">MIDI STUDIO · 作曲 AGENT</span>
+          <span class="eyebrow">MIDI STUDIO · 多声部编曲版 0.3</span>
           <h1>把想法写成音乐</h1>
           <p>从空白开始，或保留你的旋律，让 Agent 帮你编曲。</p>
         </div>
         <div class="project-actions">
           <button id="newProject">新建空白</button
-          ><button id="example">载入练习工程</button
+          ><button id="ensembleExample">多声部示例（人工演示）</button>
+          <button id="example">载入练习工程</button
           ><button id="saveProject">保存工程</button
           ><label class="file"
             >打开工程<input
@@ -65,13 +66,18 @@
       <div class="workspace">
         <aside class="agent">
           <section class="local-predict">
-            <h2>不用指令，直接创作</h2>
+            <h2>场景编曲 · 多声部协同</h2>
             <p class="muted">
-              先选已有旋律，再点续写或配声部。会参考其他轨道；和弦可留空。模型音乐质量仍需试听。
+              选择场景、风格和乐器组合，生成相互配合的旋律、和声、低音与节奏。原音符保留，试听接受后才写入工程。
             </p>
             <label
               >创作情形<select id="creativeTask">
-                <option value="next">预测下一音符</option>
+                <option value="ensemble" selected>
+                  保留旋律 · 一键完整编配
+                </option>
+                <option value="compose">从空白 · 创作多声部</option>
+                <option value="continue_all">全部声部 · 同步续写</option>
+                <option value="next">预测下一音符（单音实验）</option>
                 <option value="phrase">自动续写短句</option>
                 <option value="gap">补全区域内空缺</option>
                 <option value="accompany">给旋律配和弦伴奏</option>
@@ -81,11 +87,33 @@
               </select></label
             >
             <label
+              >使用场景<select id="musicScene">
+                <option value="everyday">日常 / 旅行</option>
+                <option value="study">学习 / 放松 BGM</option>
+                <option value="story">剧情 / 情绪叙事</option>
+                <option value="game">游戏 / 行动</option>
+                <option value="memory">纪念 / 情感表达</option>
+              </select></label
+            >
+            <label
+              >乐器组合<select id="musicPalette">
+                <option value="acoustic">原声：钢琴 / 吉他 / 贝斯</option>
+                <option value="chamber">室内乐：钢琴 / 弦乐 / 长笛</option>
+                <option value="electronic">电子：合成器 / 氛围 / 电钢琴</option>
+              </select></label
+            >
+            <label
+              ><input id="wantCounter" type="checkbox" />增加独立副旋律</label
+            >
+            <label
               >风格<select id="musicStyle">
                 <option value="lyrical">抒情</option>
                 <option value="pop">流行</option>
                 <option value="ambient">氛围</option>
                 <option value="jazz">爵士</option>
+                <option value="folk">民谣</option>
+                <option value="electronic">电子</option>
+                <option value="cinematic">影视</option>
               </select></label
             >
             <label
@@ -108,8 +136,8 @@
                   id="creativeBars"
                   type="number"
                   min="1"
-                  max="4"
-                  value="2"
+                  max="8"
+                  value="8"
               /></label>
             </div>
             <button id="makeMusic" class="primary wide">
@@ -142,6 +170,11 @@
               点击检查，确认 Ollama 和模型已就绪。
             </p>
             <button id="checkLocal">检查本地模型</button>
+            <button id="installArranger">下载编曲模型（约 2.5 GB）</button>
+            <p id="arrangerInfo" role="status">
+              完整编曲使用独立编曲模型；逐音符实验仍使用小模型。下载需要 Ollama
+              开启与联网，不会自动收费。
+            </p>
             <button id="moreCandidates">换一组模型候选</button>
             <div id="nextCandidates"></div>
           </section>
@@ -267,9 +300,10 @@
                 min="0"
                 max="127"
                 value="60" /></label
-            ><button id="clearSample">恢复合成音色</button>
+            ><button id="clearSample">恢复内置音色</button>
             <p id="sampleInfo" class="muted">
-              可用自己录制的单个音符作采样，仅在本次会话使用，不上传。默认仍是合成音源。
+              内置 FluidR3
+              多采样音源（钢琴、吉他、弦乐等），本地加载，不依赖外部音源网站。鼓组为合成音源；也可载入自己的单音采样。
             </p>
           </section>
           <p class="muted help">
@@ -324,8 +358,11 @@
         空白工程已就绪：手动写旋律，或让 Agent 从零作曲。
       </p>
       <footer>
-        蓝色为正式音符，金色为待接受建议。音色为内置合成音源；当前是 MIDI
-        多轨工作台，尚不支持录音或 VST/AU 插件。<a href="legacy.html"
+        蓝色为正式音符，金色为待接受建议。八种乐器使用 FluidR3
+        多采样，鼓组为合成音源。<a href="soundfonts/ATTRIBUTION.md"
+          >音源来源与授权</a
+        >。当前是 MIDI 多轨工作台，尚不支持录音或 VST/AU 插件。<a
+          href="legacy.html"
           >打开旧版单轨界面</a
         >
       </footer>

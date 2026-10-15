@@ -11,6 +11,9 @@ export const STYLES = {
   pop: "流行",
   ambient: "氛围",
   jazz: "爵士",
+  folk: "民谣",
+  electronic: "电子",
+  cinematic: "影视",
 };
 export const DENSITIES = {
   sparse: "留白较多",

@@ -1,3 +1,4 @@
+import { SampleBank } from "./sample-bank.js";
 import { audibleTracks } from "./project.js";
 export class AudioEngine {
   constructor(onFrame) {
@@ -5,6 +6,8 @@ export class AudioEngine {
     this.voices = [];
     this.running = false;
     this.samples = new Map();
+    this.bank = new SampleBank();
+    this.instrumentSamples = new Map();
   }
   async ready() {
     if (!this.context) {
@@ -49,6 +52,7 @@ export class AudioEngine {
     this.stop();
     const sequence = this.sequence;
     await this.ready();
+    await this.prepare(project.tracks);
     if (sequence !== this.sequence) return;
     this.project = structuredClone(project);
     this.startBeat = from;
@@ -57,6 +61,20 @@ export class AudioEngine {
     this.loop = loop;
     this.running = true;
     this.schedule();
+  }
+  async prepare(tracks) {
+    await Promise.all(
+      [
+        ...new Set(
+          tracks
+            .filter((t) => t.notes.length && !this.samples.has(t.id))
+            .map((t) => t.instrument),
+        ),
+      ].map(async (instrument) => {
+        const buffers = await this.bank.load(this.context, instrument);
+        if (buffers) this.instrumentSamples.set(instrument, buffers);
+      }),
+    );
   }
   schedule() {
     const p = this.project,
@@ -148,7 +166,10 @@ export class AudioEngine {
   }
   async audition(track, note, tempo) {
     this.stop();
+    const sequence = this.sequence;
     await this.ready();
+    await this.prepare([{ ...track, notes: [note] }]);
+    if (sequence !== this.sequence) return;
     const gain = this.context.createGain(),
       pan = this.context.createStereoPanner();
     gain.gain.value = track.volume;
@@ -170,15 +191,29 @@ export class AudioEngine {
   note(n, instrument, at, duration, destination, trackId) {
     const ctx = this.context,
       env = ctx.createGain();
-    const sample = this.samples.get(trackId);
+    const sample =
+      this.samples.get(trackId) ||
+      this.bank.closest(this.instrumentSamples.get(instrument), n.pitch);
     if (sample) {
       env.connect(destination);
       const source = ctx.createBufferSource();
       source.buffer = sample.buffer;
       source.playbackRate.value = 2 ** ((n.pitch - sample.root) / 12);
-      const available = source.buffer.duration / source.playbackRate.value,
-        hold = Math.max(0.0001, Math.min(duration, available * 0.9)),
-        end = Math.min(available, hold + 0.08);
+      const available = source.buffer.duration / source.playbackRate.value;
+      const sustain =
+        !this.samples.has(trackId) &&
+        ["strings", "pad", "flute", "synth"].includes(instrument) &&
+        source.buffer.duration > 0.3;
+      if (sustain) {
+        source.loop = true;
+        source.loopStart = source.buffer.duration * 0.35;
+        source.loopEnd = source.buffer.duration * 0.85;
+      }
+      const hold = Math.max(
+          0.0001,
+          sustain ? duration : Math.min(duration, available * 0.9),
+        ),
+        end = sustain ? hold + 0.15 : Math.min(available, hold + 0.08);
       env.gain.setValueAtTime(0.0001, at);
       env.gain.exponentialRampToValueAtTime(
         Math.max(0.001, (n.velocity / 127) * 0.6),

@@ -156,7 +156,10 @@ test("配和弦/贝斯/对旋律各自新建正确角色，旋律与贝斯不重
           action: "create",
           role,
           instrument,
-          notes: [note(role === "bass" ? 36 : 64, 0)],
+          notes:
+            role === "accompaniment"
+              ? [note(48, 0), note(52, 0), note(55, 0)]
+              : [note(role === "bass" ? 36 : 64, 0)],
         }),
       ],
     };
@@ -236,7 +239,7 @@ test("本地无指令编曲调用和验证均有日志，提示包含真实声�
           action: "create",
           role: "accompaniment",
           instrument: "epiano",
-          notes: [note(60, 0), note(64, 0)],
+          notes: [note(60, 0), note(64, 0), note(67, 0)],
         }),
       ],
     };

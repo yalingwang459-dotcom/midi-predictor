@@ -1,7 +1,17 @@
+import {
+  ENSEMBLE_TASKS,
+  ensembleInput,
+  ensemblePrompt,
+  validateEnsemblePlan,
+} from "./ensemble-workflows.js";
+import { compositionBrief } from "./composition-presets.js";
 import { validateProject, applyPlan, exportProjectMidi } from "./project.js";
 import { validateNotes } from "./core.js";
 import { voicesNear, STYLES, DENSITIES } from "./music-context.js";
 export const WORKFLOWS = {
+  ensemble: "一键完整编配",
+  compose: "从空白创作多声部",
+  continue_all: "全部声部同步续写",
   phrase: "续写短句",
   gap: "补全空缺",
   accompany: "配和弦伴奏",
@@ -12,6 +22,7 @@ export const WORKFLOWS = {
 export function workflowInput(request) {
   if (!request || !Object.hasOwn(WORKFLOWS, request.task))
     throw Error("创作情形无效");
+  if (ENSEMBLE_TASKS.includes(request.task)) return ensembleInput(request);
   validateProject(request.project);
   const p = structuredClone(request.project),
     selected = p.tracks.find((t) => t.id === request.selected_track_id);
@@ -80,6 +91,7 @@ export function workflowInput(request) {
     bars,
     style,
     density,
+    brief: compositionBrief(request.scene, style, request.palette),
     window: { start_beat: start, end_beat: end },
     free_intervals: free,
     key_condition: request.use_key === false ? null : [p.tonic, p.minor],
@@ -91,12 +103,14 @@ export function workflowInput(request) {
   };
 }
 export function workflowPrompt(input) {
+  if (ENSEMBLE_TASKS.includes(input.task)) return ensemblePrompt(input);
   const p = input.project,
     selected = p.tracks.find((t) => t.id === input.selected_track_id);
   return (
-    `You are a MIDI composition model. Return executable note operations, no prose beyond a short Chinese summary. Preserve ALL existing notes and other tracks. No fixed chord template: infer harmony from the supplied voices unless chords are explicitly supplied.\nTasks: phrase=append a melodic phrase to selected track; gap=fill ONLY free_intervals, append without touching existing notes; accompany=create one soft polyphonic chord accompaniment; bass=create one monophonic bass part; counter=create one separate counter-role melodic countervoice with independent rhythm that leaves room for the original melody; start=fill the selected empty track with a melody and create soft accompaniment and bass.\nAll times are quarter-note beats, use 1/4 beat grid, valid pitch 0..127, velocity1..127, positive duration. Window is absolute, do not exceed it. No same-pitch overlap in a track. Melody, counter and bass should be monophonic. Respect roles: bass normally below melody, accompaniment quieter and rhythmically supportive, avoid unnecessary voice crossing and persistent close semitone collisions. Style=${input.style}; density=${input.density}. At most 160 generated notes and 3 operations. Existing track action must be append, never replace. New tracks action=create with target_track_id="". Instruments: piano,epiano,strings,bass. Roles: melody,counter,accompaniment,bass.\n` +
+    `You are a MIDI composition model. Return executable note operations, no prose beyond a short Chinese summary. Preserve ALL existing notes and other tracks. No fixed chord template: infer harmony from the supplied voices unless chords are explicitly supplied.\nTasks: phrase=append a melodic phrase to selected track; gap=fill ONLY free_intervals, append without touching existing notes; accompany=create one soft polyphonic chord accompaniment; bass=create one monophonic bass part; counter=create one separate counter-role melodic countervoice with independent rhythm that leaves room for the original melody; start=fill the selected empty track with a melody and create soft accompaniment and bass.\nAll times are quarter-note beats, use 1/4 beat grid, valid pitch 0..127, velocity1..127, positive duration. Window is absolute, do not exceed it. No same-pitch overlap in a track. Melody, counter and bass should be monophonic. Respect roles: bass normally below melody, accompaniment quieter and rhythmically supportive, avoid unnecessary voice crossing and persistent close semitone collisions. Style=${input.style}; density=${input.density}. At most 160 generated notes and 3 operations. Existing track action must be append, never replace. New tracks action=create with target_track_id="". Instruments: piano,epiano,strings,bass,guitar,flute,synth,pad. Roles: melody,counter,accompaniment,bass.\n` +
     JSON.stringify({
       task: input.task,
+      scene_and_style: input.brief,
       window: input.window,
       free_intervals: input.free_intervals,
       key: input.key_condition,
@@ -125,6 +139,8 @@ export function workflowPrompt(input) {
   );
 }
 export function validateWorkflowPlan(plan, input) {
+  if (ENSEMBLE_TASKS.includes(input.task))
+    return validateEnsemblePlan(plan, input);
   if (
     !plan ||
     typeof plan.summary !== "string" ||
@@ -152,7 +168,16 @@ export function validateWorkflowPlan(plan, input) {
       typeof op.name !== "string" ||
       !op.name.trim() ||
       op.name.length > 60 ||
-      !["piano", "epiano", "strings", "bass"].includes(op.instrument) ||
+      ![
+        "piano",
+        "epiano",
+        "strings",
+        "bass",
+        "guitar",
+        "flute",
+        "synth",
+        "pad",
+      ].includes(op.instrument) ||
       !["melody", "counter", "accompaniment", "bass"].includes(op.role)
     )
       throw Error("声部操作结构无效");
@@ -180,6 +205,8 @@ export function validateWorkflowPlan(plan, input) {
     }
     validateNotes(op.notes);
     if (!op.notes.length) throw Error("生成声部为空");
+    if (input.task === "accompany" && op.notes.length < 3)
+      throw Error("和弦伴奏不能只有一个音，至少需要三个音组成和声或分解和弦");
     count += op.notes.length;
     const sorted = [...op.notes].sort((a, b) => a.start_beat - b.start_beat);
     let last = -1;

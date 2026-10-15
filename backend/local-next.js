@@ -1,3 +1,4 @@
+import { ensembleSchema } from "../public/ensemble-workflows.js";
 import { assessCandidates } from "../public/music-context.js";
 import {
   workflowInput,
@@ -35,6 +36,7 @@ export function localConfig(env = process.env) {
   return {
     url: url.origin,
     model: env.LOCAL_MODEL || "qwen3:0.6b",
+    arrangementModel: env.LOCAL_ARRANGEMENT_MODEL || "qwen3:4b",
     timeout,
     cacheSize: 64,
     ttl: 60000,
@@ -114,6 +116,13 @@ export class LocalNextEngine {
       return {
         available: true,
         model: this.config.model,
+        arrangement_model: this.config.arrangementModel || this.config.model,
+        arrangement_ready:
+          tags.models?.some(
+            (m) =>
+              m.name === (this.config.arrangementModel || this.config.model),
+          ) || false,
+        installing: !!this.installing,
         model_ready:
           tags.models?.some((m) => m.name === this.config.model) || false,
         quality: "通用文本 LLM 实验，未进行音乐专用训练",
@@ -123,6 +132,9 @@ export class LocalNextEngine {
       return {
         available: false,
         model: this.config.model,
+        arrangement_model: this.config.arrangementModel || this.config.model,
+        arrangement_ready: false,
+        installing: !!this.installing,
         model_ready: false,
         error: "请打开 Ollama 并下载配置模型",
         stats: this.stats,
@@ -152,7 +164,7 @@ export class LocalNextEngine {
         this.drain();
       });
   }
-  queued(run, prefetch, key) {
+  queued(run, prefetch, key, externalSignal) {
     return new Promise((resolve, reject) => {
       const job = {
         run,
@@ -162,6 +174,31 @@ export class LocalNextEngine {
         prefetch,
         controller: new AbortController(),
       };
+      if (externalSignal) {
+        const cancel = () => {
+          job.controller.abort();
+          if (this.currentJob !== job) {
+            this.foreground = this.foreground.filter((j) => j !== job);
+            this.background = this.background.filter((j) => j !== job);
+            job.reject(new DOMException("编曲已取消", "AbortError"));
+          }
+        };
+        const cleanup = () =>
+          externalSignal.removeEventListener("abort", cancel);
+        job.resolve = (value) => {
+          cleanup();
+          resolve(value);
+        };
+        job.reject = (error) => {
+          cleanup();
+          reject(error);
+        };
+        if (externalSignal.aborted) {
+          cancel();
+          return;
+        }
+        externalSignal.addEventListener("abort", cancel, { once: true });
+      }
       if (prefetch) this.background.push(job);
       else this.foreground.push(job);
       this.drain();
@@ -327,7 +364,27 @@ export class LocalNextEngine {
       throw e;
     }
   }
-  async arrange(value) {
+  async installArranger() {
+    if (this.installing) return this.installing;
+    const model = this.config.arrangementModel || this.config.model;
+    this.installing = this.request(this.config.url + "/api/pull", {
+      timeout: 900000,
+      body: { model, stream: false },
+    })
+      .then(() => ({ model, installed: true }))
+      .catch((e) => {
+        throw new PredictionError(
+          "编曲模型下载失败：" + e.message,
+          503,
+          "model_download_failed",
+        );
+      })
+      .finally(() => {
+        this.installing = null;
+      });
+    return this.installing;
+  }
+  async arrange(value, { signal: externalSignal } = {}) {
     let input;
     try {
       input = workflowInput(value);
@@ -342,54 +399,86 @@ export class LocalNextEngine {
     try {
       const result = await this.queued(
         async (signal) => {
-          let data;
-          try {
-            data = await this.request(this.config.url + "/api/generate", {
-              timeout: this.config.timeout,
-              signal,
-              body: {
-                model: this.config.model,
-                prompt: workflowPrompt(input),
-                format: AGENT_SCHEMA,
-                stream: false,
-                think: false,
-                keep_alive: "10m",
-                options: {
-                  num_predict: 6144,
-                  num_ctx: 8192,
-                  temperature: 0.65,
-                  seed: 42 + (input.variation || 0),
+          const model = this.config.arrangementModel || this.config.model;
+          const attempts = [];
+          let feedback = "";
+          for (let attempt = 0; attempt < 3; attempt++) {
+            let data;
+            try {
+              data = await this.request(this.config.url + "/api/generate", {
+                timeout: Math.max(this.config.timeout, 300000),
+                signal,
+                body: {
+                  model,
+                  prompt: workflowPrompt(input) + feedback,
+                  format: input.requirements
+                    ? ensembleSchema(input)
+                    : AGENT_SCHEMA,
+                  stream: false,
+                  think: false,
+                  keep_alive: "10m",
+                  options: {
+                    num_predict: input.requirements ? 16384 : 6144,
+                    num_ctx: input.requirements ? 16384 : 8192,
+                    temperature: 0.65,
+                    seed: 42 + attempt,
+                  },
                 },
-              },
-            });
-          } catch (e) {
-            throw new PredictionError(
-              e.code === "ECONNREFUSED"
-                ? "请先打开本机 Ollama"
-                : "本地编曲请求失败：" + e.message,
-              503,
-              "local_arrangement_failed",
-            );
+              });
+            } catch (e) {
+              throw new PredictionError(
+                e.code === "ECONNREFUSED"
+                  ? "请先打开本机 Ollama"
+                  : "本地编曲请求失败：" +
+                    e.message +
+                    "。请检查编曲模型是否已下载。",
+                503,
+                "local_arrangement_failed",
+              );
+            }
+            let plan;
+            try {
+              plan = validateWorkflowPlan(JSON.parse(data.response), input);
+            } catch (e) {
+              attempts.push({
+                attempt: attempt + 1,
+                passed: false,
+                error: e.message,
+                result: data.response,
+              });
+              if (attempt === 2) {
+                await this.record({
+                  event: "arrangement_validation_failed",
+                  input,
+                  model,
+                  attempts,
+                });
+                throw new PredictionError(
+                  "声部生成结果验证失败（已纠正重试两次）：" + e.message,
+                  422,
+                  "local_workflow_validation_failed",
+                );
+              }
+              feedback =
+                "\nValidation feedback: " +
+                e.message +
+                ". Regenerate the ENTIRE complete plan for ALL operation_specs, not just one voice. Previous invalid JSON: " +
+                String(data.response).slice(0, 24000);
+              continue;
+            }
+            attempts.push({ attempt: attempt + 1, passed: true });
+            return {
+              plan,
+              model,
+              attempts,
+              latency_ms: performance.now() - start,
+              quality: "本地通用模型；结构完整不代表音乐质量已验证",
+            };
           }
-          let plan;
-          try {
-            plan = validateWorkflowPlan(JSON.parse(data.response), input);
-          } catch (e) {
-            throw new PredictionError(
-              "声部生成结果验证失败：" + e.message,
-              422,
-              "local_workflow_validation_failed",
-            );
-          }
-          return {
-            plan,
-            model: this.config.model,
-            latency_ms: performance.now() - start,
-            quality: "本地模型实验；结构通过不代表音乐质量已验证",
-          };
         },
         false,
         key,
+        externalSignal,
       );
       await this.record({
         event: "arrangement",

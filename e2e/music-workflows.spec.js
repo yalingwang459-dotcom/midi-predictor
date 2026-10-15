@@ -57,6 +57,7 @@ test("默认无需指令，下一音符自动带入其他声部；换组改变�
   });
   await page.goto("/");
   await expect(page.locator("#requirements")).toBeHidden();
+  await page.locator("#creativeTask").selectOption("next");
   await load(page, project());
   await page.locator("#nextNote").click();
   await expect(page.locator("#nextCandidates button")).toHaveCount(1);

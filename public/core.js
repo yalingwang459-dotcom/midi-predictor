@@ -282,13 +282,21 @@ export function importMidi(input) {
         const instrument =
           ch === 9
             ? "drums"
-            : program >= 4 && program <= 7
-              ? "epiano"
-              : program >= 32 && program <= 39
-                ? "bass"
-                : program >= 48 && program <= 55
-                  ? "strings"
-                  : "piano";
+            : program === 24
+              ? "guitar"
+              : program === 73
+                ? "flute"
+                : program === 81
+                  ? "synth"
+                  : program === 89
+                    ? "pad"
+                    : program >= 4 && program <= 7
+                      ? "epiano"
+                      : program >= 32 && program <= 39
+                        ? "bass"
+                        : program >= 48 && program <= 55
+                          ? "strings"
+                          : "piano";
         tracks.push({
           name: channels.length > 1 ? name + " · 通道 " + (ch + 1) : name,
           instrument,

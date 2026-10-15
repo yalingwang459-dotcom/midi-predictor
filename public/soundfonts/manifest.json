@@ -1,0 +1,57 @@
+{
+  "source": "https://github.com/gleitz/midi-js-soundfonts",
+  "revision": "044fab8e1456bfafc5776e86dfd6bb8697149aef",
+  "bank": "FluidR3_GM",
+  "license": "CC BY 3.0 US",
+  "adaptation": "Selected notes every 3 semitones, MIDI pitches 24\u201396, extracted as JSON data URLs; other notes use pitch-shifted playback.",
+  "instruments": {
+    "piano": {
+      "upstream_file": "acoustic_grand_piano-mp3.js",
+      "source_sha256": "00eebe0214c12ff8f32c47c2f7ac92ef352800e868ab0f883b80854486ac4ca6",
+      "samples": 25,
+      "output_sha256": "df0a35304530d5915a8ade7a4670ae3bdfc8122e577ad54a51609aa7b17d6395"
+    },
+    "epiano": {
+      "upstream_file": "electric_piano_1-mp3.js",
+      "source_sha256": "19041530232e66f8d9b00f43ede2fa50f59a55b1a27a81daf864c54d371426b2",
+      "samples": 25,
+      "output_sha256": "605532ace93b0068a5cbdf2eed5658bb7e017f5b0338f26b42133aaf40af28af"
+    },
+    "guitar": {
+      "upstream_file": "acoustic_guitar_nylon-mp3.js",
+      "source_sha256": "5375fa9e0408d960e12b6e4ec120c42bce824d80b18e982b27ddaece146a4f64",
+      "samples": 25,
+      "output_sha256": "a2dcf3693de1f4eecc27fa8e174b87c9acf4653a0c21870191b26d8e9f51d355"
+    },
+    "strings": {
+      "upstream_file": "string_ensemble_1-mp3.js",
+      "source_sha256": "8571395f4c42a989a63e0aed48ad9d79f0ac1a822ff2afd7cb356191be8fd4a2",
+      "samples": 25,
+      "output_sha256": "61856a2859ab0a12ab9107aa0e6a64d98c6adfa50d6f266ba0d0b64f04cfce9e"
+    },
+    "bass": {
+      "upstream_file": "acoustic_bass-mp3.js",
+      "source_sha256": "7b6d656613f2b8e2e73526317543a491c630bd5dab4426c54dae55f67dfd1e91",
+      "samples": 25,
+      "output_sha256": "05c6005f91d1b080a606d812a127c2724448639e62b94d91bc6502d6a5d051d4"
+    },
+    "flute": {
+      "upstream_file": "flute-mp3.js",
+      "source_sha256": "e2e35283876eec60b919beeb8bfa49f46f12dddf5b8c6025e7a45c5d2a24bda5",
+      "samples": 25,
+      "output_sha256": "2008c741a002d4a12147fab5276985c9aaa5b1c01423838379eefd2d91a27d64"
+    },
+    "synth": {
+      "upstream_file": "lead_2_sawtooth-mp3.js",
+      "source_sha256": "de64fdc423efeac7aba38edaf8f47198b5d80f532993b6ebf184b653ac92b6a2",
+      "samples": 25,
+      "output_sha256": "63ea33e384fec87e0346ad2c4380361c0239e391763416150e51bdac681dd6b5"
+    },
+    "pad": {
+      "upstream_file": "pad_2_warm-mp3.js",
+      "source_sha256": "c688aeeb3d42d1630086cec28125bd3281aa78ff798ac0fa77083d14628ef221",
+      "samples": 25,
+      "output_sha256": "d6cd5eb55fba1f1d17237232a62c75591935dada715b0d22da7b65b488e40275"
+    }
+  }
+}

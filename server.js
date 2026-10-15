@@ -46,7 +46,11 @@ export function createServer({
       return;
     }
     if (pathname === "/api/config" && req.method === "GET") {
-      json(res, 200, { ai_configured: !!config.apiKey, model: config.model });
+      json(res, 200, {
+        ai_configured: !!config.apiKey,
+        model: config.model,
+        app_version: "0.3-ensemble",
+      });
       return;
     }
     if (
@@ -55,6 +59,7 @@ export function createServer({
         "/api/agent",
         "/api/local/next",
         "/api/local/arrange",
+        "/api/local/install-arranger",
       ].includes(pathname)
     ) {
       if (req.method !== "POST") {
@@ -74,27 +79,38 @@ export function createServer({
         return;
       }
       active++;
+      const generationController = new AbortController();
+      const cancelGeneration = () => {
+        if (!res.writableEnded) generationController.abort();
+      };
+      res.once("close", cancelGeneration);
       try {
         const input = await readJson(req);
         if (pathname === "/api/agent") input.kind = "daw";
         json(
           res,
           200,
-          pathname === "/api/local/arrange"
-            ? await localEngine.arrange(input)
-            : pathname === "/api/local/next"
-              ? await localEngine.predict(input, {
-                  prefetch: input.prefetch !== false,
+          pathname === "/api/local/install-arranger"
+            ? await localEngine.installArranger()
+            : pathname === "/api/local/arrange"
+              ? await localEngine.arrange(input, {
+                  signal: generationController.signal,
                 })
-              : await predict(input, { config }),
+              : pathname === "/api/local/next"
+                ? await localEngine.predict(input, {
+                    prefetch: input.prefetch !== false,
+                  })
+                : await predict(input, { config }),
         );
       } catch (e) {
-        json(res, e.status || 500, {
-          error: e instanceof PredictionError ? e.message : "后端发生错误",
-          code: e.code || "server_error",
-          request_id: e.requestId || null,
-        });
+        if (!res.destroyed)
+          json(res, e.status || 500, {
+            error: e instanceof PredictionError ? e.message : "后端发生错误",
+            code: e.code || "server_error",
+            request_id: e.requestId || null,
+          });
       } finally {
+        res.off("close", cancelGeneration);
         active--;
       }
       return;
@@ -112,6 +128,7 @@ export function createServer({
       );
       if (!file.startsWith(root + path.sep)) throw Error();
       const data = await readFile(file);
+      res.setHeader("Cache-Control", "no-cache");
       res.setHeader(
         "Content-Type",
         {
@@ -119,6 +136,7 @@ export function createServer({
           ".js": "text/javascript; charset=utf-8",
           ".css": "text/css; charset=utf-8",
           ".wav": "audio/wav",
+          ".json": "application/json; charset=utf-8",
           ".mid": "audio/midi",
         }[path.extname(file)] || "application/octet-stream",
       );

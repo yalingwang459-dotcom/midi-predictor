@@ -4,6 +4,10 @@ export const instruments = {
   epiano: { name: "电钢琴", program: 4 },
   strings: { name: "弦乐", program: 48 },
   bass: { name: "贝斯", program: 32 },
+  guitar: { name: "尼龙吉他", program: 24 },
+  flute: { name: "长笛", program: 73 },
+  synth: { name: "合成主音", program: 81 },
+  pad: { name: "暖氛围", program: 89 },
   drums: { name: "鼓组", program: 0 },
 };
 export const uid = () => globalThis.crypto.randomUUID();

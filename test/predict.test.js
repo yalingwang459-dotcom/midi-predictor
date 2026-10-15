@@ -285,7 +285,11 @@ test("HTTP 集成：响应不泄漏密钥，输入错误和跨站请求不调用
   const url = "http://127.0.0.1:" + server.address().port;
   try {
     const cfg = await (await fetch(url + "/api/config")).json();
-    assert.deepEqual(cfg, { ai_configured: true, model: config.model });
+    assert.deepEqual(cfg, {
+      ai_configured: true,
+      model: config.model,
+      app_version: "0.3-ensemble",
+    });
     const res = await fetch(url + "/api/predict", {
       method: "POST",
       headers: { "Content-Type": "application/json" },

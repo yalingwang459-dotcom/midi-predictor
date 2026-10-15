@@ -1,3 +1,4 @@
+import { ensembleExample } from "./ensemble-example.js";
 import { voicesNear, balancedMix, ROLES } from "./music-context.js";
 import {
   workflowInput,
@@ -176,7 +177,9 @@ function syncControls() {
   $("undo").disabled = !history.length;
   $("redo").disabled = !future.length;
   $("acceptTop").disabled = !pending;
-  $("cancelTop").disabled = !pending;
+  $("cancelTop").disabled = !pending && !workflowController;
+  $("cancelTop").textContent =
+    workflowController && !pending ? "取消生成" : "取消建议";
 }
 function render() {
   syncControls();
@@ -659,6 +662,14 @@ $("newProject").onclick = () => {
   render();
   status("已新建空白工程，可让 Agent 从零创作。");
 };
+$("ensembleExample").onclick = safe(() => {
+  change(ensembleExample());
+  selectedId = project.tracks[0].id;
+  render();
+  status(
+    "已载入人工编写的八小节五声部示例，可直接播放。它不是模型生成结果，也不会在模型失败时自动填入。",
+  );
+});
 $("example").onclick = () => {
   const p = emptyProject();
   p.title = "练习旋律";
@@ -1055,6 +1066,9 @@ $("conditionKey").onchange = () => {
 $("checkLocal").onclick = safe(async () => {
   const res = await fetch("/api/local/status"),
     s = await res.json();
+  $("arrangerInfo").textContent = s.available
+    ? `编曲模型：${s.arrangement_model || s.model} · ${s.arrangement_ready ? "已安装（尚不代表音乐质量达标）" : "尚未安装，请点击下载编曲模型"}`
+    : "请先打开 Ollama，再检查或下载编曲模型。";
   $("localInfo").textContent = s.available
     ? (s.model_ready ? "本地模型已安装：" : "模型尚未下载：") +
       s.model +
@@ -1072,7 +1086,7 @@ function region() {
     bar > 64 ||
     !Number.isInteger(bars) ||
     bars < 1 ||
-    bars > 4
+    bars > 8
   )
     throw Error("区域设置无效");
   return { from: (bar - 1) * unit, to: (bar - 1 + bars) * unit };
@@ -1088,6 +1102,9 @@ async function generateWorkflow() {
     bars: +$("creativeBars").value,
     region_start: r.from,
     style: $("musicStyle").value,
+    scene: $("musicScene").value,
+    palette: $("musicPalette").value,
+    want_counter: $("wantCounter").checked,
     density: $("musicDensity").value,
     use_key: $("conditionKey").checked,
     use_chords: $("conditionChords").checked,
@@ -1099,6 +1116,7 @@ async function generateWorkflow() {
   const controller = new AbortController();
   workflowController = controller;
   $("makeMusic").disabled = true;
+  syncControls();
   $("workflowStatus").textContent =
     "正在生成声部，请稍候。原旋律保留，成功后将显示可接受的建议。";
   status("正在根据旋律与声部上下文生成建议；短句与编曲不是实时预测…");
@@ -1132,6 +1150,7 @@ async function generateWorkflow() {
           counter: 0.5,
           accompaniment: 0.38,
           bass: 0.5,
+          drums: 0.35,
         }[t.role];
         t.pan =
           t.role === "counter" ? 0.25 : t.role === "accompaniment" ? -0.2 : 0;
@@ -1159,11 +1178,14 @@ async function generateWorkflow() {
       "。请试听，再点击顶部“接受 Agent 建议”。";
     status("原旋律保留。可听原版/建议，或单独试听新声部；接受后才加入工程。");
   } catch (e) {
+    if (controller.signal.aborted && workflowController === controller)
+      $("workflowStatus").textContent = "已取消生成，原工程保留。";
     if (e.name !== "AbortError" && revision === rev) throw e;
   } finally {
     if (workflowController === controller) {
       workflowController = null;
       $("makeMusic").disabled = false;
+      syncControls();
     }
   }
 }
@@ -1181,6 +1203,9 @@ for (const id of [
   "creativeBars",
   "regionBar",
   "musicStyle",
+  "musicScene",
+  "musicPalette",
+  "wantCounter",
   "musicDensity",
   "useVoices",
 ])
@@ -1249,11 +1274,11 @@ $("sampleFile").onchange = safe(async () => {
     t.name +
     " 载入 " +
     file.name +
-    "。只在本次会话使用，保存的工程不含采样；可恢复合成音色。";
+    "。只在本次会话使用，保存的工程不含自定义采样；可恢复内置音色。";
 });
 $("clearSample").onclick = () => {
   if (current()) engine.clearSample(current().id);
-  $("sampleInfo").textContent = "已恢复合成音色。";
+  $("sampleInfo").textContent = "已恢复内置多采样音色（鼓组使用合成音色）。";
 };
 
 $("moreCandidates").onclick = safe(async () => {
@@ -1265,7 +1290,19 @@ $("moreCandidates").onclick = safe(async () => {
 });
 
 function syncCreativeControls() {
+  const joint = ["ensemble", "compose", "continue_all"].includes(
+    $("creativeTask").value,
+  );
+  $("creativeBars").max = joint ? "8" : "4";
+  if (+$("creativeBars").value > +$("creativeBars").max)
+    $("creativeBars").value = "2";
+  $("wantCounter").closest("label").hidden = !["ensemble", "compose"].includes(
+    $("creativeTask").value,
+  );
+
   const next = $("creativeTask").value === "next";
+  $("musicScene").closest("label").hidden = next;
+  $("musicPalette").closest("label").hidden = next;
   $("makeMusic").hidden = next;
   $("nextNote").hidden = !next;
   $("moreCandidates").hidden = !next;
@@ -1278,4 +1315,26 @@ syncCreativeControls();
 
 $("sampleRoot").onchange = safe(() => {
   if (current()) engine.setSampleRoot(current().id, +$("sampleRoot").value);
+});
+
+$("installArranger").onclick = safe(async () => {
+  $("installArranger").disabled = true;
+  $("arrangerInfo").textContent =
+    "正在下载编曲模型，可能需要数分钟。请保持 Ollama 和终端运行。";
+  try {
+    const res = await fetch("/api/local/install-arranger", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: "{}",
+    });
+    const data = await res.json();
+    if (!res.ok) throw Error(data.error || "编曲模型下载失败");
+    $("arrangerInfo").textContent =
+      `编曲模型 ${data.model} 已安装，可以生成完整编配。`;
+  } catch (e) {
+    $("arrangerInfo").textContent = e.message;
+    throw e;
+  } finally {
+    $("installArranger").disabled = false;
+  }
 });

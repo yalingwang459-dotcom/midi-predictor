@@ -29,6 +29,7 @@ test("本地逐音符无需提示词或和弦，显示候选；接受前不写�
     await route.fulfill({ json: result });
   });
   await page.goto("/");
+  await page.locator("#creativeTask").selectOption("next");
   await page.locator("#example").click();
   await page.locator("#nextNote").click();
   await expect(page.locator("#nextCandidates button")).toHaveCount(2);
@@ -56,6 +57,7 @@ test("本地模型不可用时说明原因；编辑后自动请求，Esc 取消�
     );
   });
   await page.goto("/");
+  await page.locator("#creativeTask").selectOption("next");
   await page.locator("#example").click();
   await page.locator("#nextNote").click();
   await expect(page.locator("#localInfo")).toContainText("Ollama");
@@ -74,6 +76,7 @@ test("迟到的本地结果不覆盖用户新输入", async ({ page }) => {
     await route.fulfill({ json: result });
   });
   await page.goto("/");
+  await page.locator("#creativeTask").selectOption("next");
   await page.locator("#example").click();
   await page.locator("#nextNote").click();
   await expect(page.locator("#nextNote")).toBeDisabled();
@@ -104,6 +107,7 @@ test("接受下一音符后自动请求新的上下文，不再需要填写提�
     });
   });
   await page.goto("/");
+  await page.locator("#creativeTask").selectOption("next");
   await page.locator("#example").click();
   await page.locator("#autoNext").check();
   await expect(page.locator("#nextCandidates button")).toHaveCount(1);
