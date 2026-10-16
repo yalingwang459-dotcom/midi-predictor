@@ -1,6 +1,25 @@
-# FluidR3 GM samples
+# Bundled instrument samples
 
-This distribution includes selected MP3 samples from **FluidR3_GM.sf2**, the Fluid General MIDI SoundFont by Frank Wen, rendered for MIDI.js and distributed by the [midi-js-soundfonts project](https://github.com/gleitz/midi-js-soundfonts).
+## Piano: Salamander Grand Piano
+
+The piano uses **Salamander Grand Piano**, recorded from a Yamaha C5 by
+**Alexander Holm**, licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+([legal code](https://creativecommons.org/licenses/by/3.0/legalcode)).
+MP3 source: [Tone.js audio, fixed revision efd8296](https://github.com/Tonejs/audio/tree/efd8296360f9526e379bfbe5c1698ff54d6a1d34/salamander).
+The [upstream README and license](https://github.com/Tonejs/audio/blob/efd8296360f9526e379bfbe5c1698ff54d6a1d34/salamander/README)
+describe the original recording and its license.
+
+Adaptation: selected 25 MP3 recordings from MIDI 24 to 96 in minor thirds,
+embedded unchanged as data URLs in piano.json. Per-file source SHA-256 and the
+resulting JSON checksum are in manifest.json. Playback transposes the nearest
+sample, preserves its recorded decay, filters softer notes and adds a damper
+release envelope. This compact Tone.js subset provides **one recorded velocity
+layer**, not the full original 16-layer library; no pedal or resonance samples
+are included. Attribution does not imply endorsement.
+
+## Other instruments: FluidR3 GM
+
+The other seven instruments include selected MP3 samples from **FluidR3_GM.sf2**, the Fluid General MIDI SoundFont by Frank Wen, rendered for MIDI.js and distributed by the [midi-js-soundfonts project](https://github.com/gleitz/midi-js-soundfonts).
 
 Source snapshot: `044fab8e1456bfafc5776e86dfd6bb8697149aef` (FluidR3_GM directory).
 License: **Creative Commons Attribution 3.0 United States** — https://creativecommons.org/licenses/by/3.0/us/ . License legal code: https://creativecommons.org/licenses/by/3.0/us/legalcode .

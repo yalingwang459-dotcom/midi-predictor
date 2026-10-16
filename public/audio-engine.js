@@ -120,7 +120,7 @@ export class AudioEngine {
         this.startBeat +
         Math.max(0, ctx.currentTime - this.origin) / beatSeconds;
       this.onFrame?.(Math.min(beat, this.endBeat), true);
-      if (beat >= this.endBeat + 0.25) {
+      if (beat >= this.endBeat + (this.loop ? 0 : 1.05 / beatSeconds)) {
         if (this.loop) {
           this.releaseMixes();
           this.voices = [];
@@ -186,7 +186,7 @@ export class AudioEngine {
     setTimeout(() => {
       gain.disconnect();
       pan.disconnect();
-    }, 2500);
+    }, 3200);
   }
   note(n, instrument, at, duration, destination, trackId) {
     const ctx = this.context,
@@ -196,6 +196,7 @@ export class AudioEngine {
       this.bank.closest(this.instrumentSamples.get(instrument), n.pitch);
     if (sample) {
       env.connect(destination);
+      const grandPiano = instrument === "piano" && !this.samples.has(trackId);
       const source = ctx.createBufferSource();
       source.buffer = sample.buffer;
       source.playbackRate.value = 2 ** ((n.pitch - sample.root) / 12);
@@ -213,23 +214,37 @@ export class AudioEngine {
           0.0001,
           sustain ? duration : Math.min(duration, available * 0.9),
         ),
-        end = sustain ? hold + 0.15 : Math.min(available, hold + 0.08);
+        end = sustain
+          ? hold + 0.15
+          : Math.min(available, hold + (grandPiano ? 1 : 0.08));
+      const level = Math.max(
+        0.001,
+        (grandPiano ? (n.velocity / 127) ** 1.4 : n.velocity / 127) * 0.6,
+      );
       env.gain.setValueAtTime(0.0001, at);
       env.gain.exponentialRampToValueAtTime(
-        Math.max(0.001, (n.velocity / 127) * 0.6),
+        level,
         at + Math.min(0.005, hold / 3),
       );
-      env.gain.setValueAtTime(
-        Math.max(0.001, (n.velocity / 127) * 0.6),
-        at + hold,
-      );
-      env.gain.exponentialRampToValueAtTime(0.0001, at + end);
-      source.connect(env);
+      env.gain.setValueAtTime(level, at + hold);
+      // Preserve the recording's decay; a damper release replaces the old 80ms cut.
+      if (grandPiano) env.gain.setTargetAtTime(0.0001, at + hold, 0.14);
+      else env.gain.exponentialRampToValueAtTime(0.0001, at + end);
+      let tone;
+      if (grandPiano) {
+        // One recorded layer: soft-strike filtering approximates darker dynamics.
+        tone = ctx.createBiquadFilter();
+        tone.type = "lowpass";
+        tone.frequency.value = 2200 + 11000 * (n.velocity / 127) ** 1.5;
+        tone.Q.value = 0.5;
+        source.connect(tone).connect(env);
+      } else source.connect(env);
       source.start(at);
       source.stop(at + end);
       this.voices.push(source);
       source.onended = () => {
         source.disconnect();
+        tone?.disconnect();
         env.disconnect();
         this.voices = this.voices.filter((v) => v !== source);
       };
