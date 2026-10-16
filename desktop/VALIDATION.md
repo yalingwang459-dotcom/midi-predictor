@@ -33,3 +33,16 @@ Not verified here: macOS linking, app launch, CoreAudio device playback, M4
 latency, long-running dropout behavior, plugin hosting, model integration or
 perceived music quality. The macOS workflow and build script are supplied, not
 claimed to have completed remotely. No finished/signed/notarized app is released.
+
+## CMake C language scope fix
+
+A first macOS build reported `CMAKE_C_COMPILE_OBJECT` missing after JUCE
+configuration. The top-level project enabled only CXX while JUCE enabled C in a
+child directory and added C sources to a parent-owned target. A minimal CXX
+parent / C child / mixed-source executable reproduced the exact generation
+failure with CMake 3.31.6 on Linux. Enabling `LANGUAGES C CXX` at the top level
+allowed reconfiguration of the same previously failed build directory, then
+compilation and execution of the mixed C/C++ executable. No cache deletion or
+SDK re-download was needed. The actual headless build and its three CTest cases
+were rerun after the fix; this does not establish completion of macOS app/device
+validation.
