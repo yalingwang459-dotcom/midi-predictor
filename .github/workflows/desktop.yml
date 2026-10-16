@@ -1,0 +1,32 @@
+name: Native desktop
+on:
+  push:
+    paths: ['desktop/**', 'public/soundfonts/**', '.github/workflows/desktop.yml']
+  pull_request:
+    paths: ['desktop/**', 'public/soundfonts/**', '.github/workflows/desktop.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  core:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git clone --depth 1 --branch 8.0.6 https://github.com/juce-framework/JUCE.git /tmp/studio-juce
+          test "$(git -C /tmp/studio-juce rev-parse HEAD)" = 51a8a6d7aeae7326956d747737ccf1575e61e209
+      - run: cmake -S desktop -B /tmp/studio-build -DSTUDIO_BUILD_APP=OFF -DSTUDIO_BUILD_HEADLESS_AUDIO_TESTS=ON -DJUCE_PATH=/tmp/studio-juce
+      - run: cmake --build /tmp/studio-build --parallel 2
+      - run: ctest --test-dir /tmp/studio-build --output-on-failure
+  mac:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build native app and run core, project and PCM tests
+        run: STUDIO_OPEN_APP=0 bash desktop/build-mac.sh
+      - name: Preserve app bundle
+        run: ditto -c -k --sequesterRsrc --keepParent 'desktop/build/MidiStudio_artefacts/Release/Midi Studio.app' desktop/MidiStudio-mac.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MidiStudio-mac
+          path: desktop/MidiStudio-mac.zip
