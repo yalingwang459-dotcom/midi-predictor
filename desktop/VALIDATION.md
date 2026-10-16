@@ -46,3 +46,16 @@ compilation and execution of the mixed C/C++ executable. No cache deletion or
 SDK re-download was needed. The actual headless build and its three CTest cases
 were rerun after the fix; this does not establish completion of macOS app/device
 validation.
+
+
+## UTF-8 UI fix 0.1.1
+
+The user confirmed a macOS app launch, then supplied a screenshot with mojibake
+on literal button labels while names read from std::string were correct. UI
+literals now use explicit `String::fromUTF8` via `Text.h`, including button
+initializers, combo items, status messages and dialog titles. Updated Main.cpp
+passed the existing JUCE GUI syntax check. An actual JUCE-core executable
+verified the Unicode codepoints for 播放 / 钢琴 and the editing-region label's
+UTF-8 roundtrip. Mac glyph rendering and GUI interaction remain to be checked on
+the user's machine. The updater shell was syntax checked; native AppleScript
+folder selection cannot be executed in this Linux environment.
