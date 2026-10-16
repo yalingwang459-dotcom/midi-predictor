@@ -76,6 +76,24 @@ const engine = new AudioEngine((beat, active) => {
   $("play").disabled = active;
   draw();
 });
+function updatePerformance() {
+  engine.setPerformance($("performanceMode").value === "phrase", $("pianoRoom").checked);
+}
+$("performanceMode").onchange = updatePerformance;
+$("pianoRoom").onchange = updatePerformance;
+$("pianoTest").onclick = safe(async () => {
+  const track = newTrack("钢琴音色测试", "piano", "melody");
+  track.notes = [60, 64, 67, 72, 71, 67, 64, 60].map((pitch, i) => ({
+    pitch, start_beat: i * 0.5, duration_beats: i === 7 ? 1.5 : 0.45,
+    velocity: [55, 62, 72, 86, 77, 68, 58, 50][i],
+  }));
+  const audition = { ...emptyProject(), tempo: 80, bars: 2, tracks: [track] };
+  updatePerformance();
+  await engine.play(audition);
+  $("pianoSource").textContent = "已加载：Salamander 立体声钢琴 · " +
+    ($("pianoRoom").checked ? "小厅空间" : "干声") + "；测试乐句未写入工程";
+  status("钢琴音色测试：固定同一乐句，可关闭空间对比；不是模型生成音乐。");
+});
 const W = 42,
   H = 17,
   L = 55,

@@ -1,3 +1,4 @@
+import { performanceNotes, roomImpulse } from "./performance.js";
 import { SampleBank } from "./sample-bank.js";
 import { audibleTracks } from "./project.js";
 export class AudioEngine {
@@ -5,6 +6,8 @@ export class AudioEngine {
     this.onFrame = onFrame;
     this.voices = [];
     this.running = false;
+    this.expressive = true;
+    this.room = true;
     this.samples = new Map();
     this.bank = new SampleBank();
     this.instrumentSamples = new Map();
@@ -15,9 +18,26 @@ export class AudioEngine {
       this.master = this.context.createGain();
       this.master.gain.value = 0.65;
       const compressor = this.context.createDynamicsCompressor();
+      // Avoid the Web Audio defaults (-24dB / 12:1), which flatten soft phrases.
+      compressor.threshold.value = -12;
+      compressor.knee.value = 10;
+      compressor.ratio.value = 3;
+      compressor.attack.value = 0.01;
+      compressor.release.value = 0.2;
       this.master.connect(compressor).connect(this.context.destination);
+      this.roomInput = this.context.createGain();
+      this.roomInput.gain.value = this.room ? 0.12 : 0;
+      const convolver = this.context.createConvolver();
+      convolver.buffer = roomImpulse(this.context);
+      this.roomOutput = this.context.createGain();
+      this.roomInput.connect(convolver).connect(this.roomOutput).connect(this.master);
     }
     await this.context.resume();
+  }
+  setPerformance(expressive, room) {
+    this.expressive = expressive;
+    this.room = room;
+    if (this.roomInput) this.roomInput.gain.setTargetAtTime(room ? 0.12 : 0, this.context.currentTime, 0.03);
   }
   stop() {
     this.sequence = (this.sequence || 0) + 1;
@@ -28,6 +48,7 @@ export class AudioEngine {
         v.stop();
       } catch {}
     this.voices = [];
+    if (this.roomOutput) this.roomOutput.gain.value = 0;
     this.releaseMixes();
     this.onFrame?.(this.startBeat || 0, false);
   }
@@ -89,6 +110,7 @@ export class AudioEngine {
     if (this.toBeat !== null)
       this.endBeat = Math.min(this.endBeat, this.toBeat);
     this.origin = ctx.currentTime + 0.08;
+    if (this.roomOutput) this.roomOutput.gain.value = 1;
     this.mixes = new Map();
     const audible = new Set(audibleTracks(p.tracks).map((t) => t.id));
     for (const t of p.tracks) {
@@ -97,8 +119,9 @@ export class AudioEngine {
       gain.gain.value = audible.has(t.id) ? t.volume : 0;
       pan.pan.value = t.pan;
       gain.connect(pan).connect(this.master);
+      if (t.instrument === "piano" && this.roomInput) pan.connect(this.roomInput);
       this.mixes.set(t.id, { gain, pan });
-      for (const n of t.notes) {
+      for (const n of performanceNotes(t, p, this.expressive)) {
         if (
           n.start_beat + n.duration_beats <= this.startBeat ||
           n.start_beat >= this.endBeat
@@ -120,7 +143,7 @@ export class AudioEngine {
         this.startBeat +
         Math.max(0, ctx.currentTime - this.origin) / beatSeconds;
       this.onFrame?.(Math.min(beat, this.endBeat), true);
-      if (beat >= this.endBeat + (this.loop ? 0 : 1.05 / beatSeconds)) {
+      if (beat >= this.endBeat + (this.loop ? 0 : (this.room ? 2.25 : 1.05) / beatSeconds)) {
         if (this.loop) {
           this.releaseMixes();
           this.voices = [];

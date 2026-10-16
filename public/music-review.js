@@ -87,6 +87,30 @@ export function reviewMusic(plan, input) {
   const harmony = generated.filter((n) => n.role === "accompaniment");
   if (harmony.length && new Set(harmony.map((n) => pc(n.pitch))).size < 2)
     add("single_pitch_harmony", "和声声部仅有一个音级，可能没有提供和声支持");
+  // These observations describe repetition, not aesthetic failures: minimal
+  // music may deliberately use equal durations, dynamics and repeated bars.
+  for (const operation of plan.operations) {
+    const notes = ordered(operation.notes);
+    if (notes.length < 8 || operation.role === "drums") continue;
+    const velocities = notes.map(n => n.velocity);
+    if (Math.max(...velocities) - Math.min(...velocities) <= 4)
+      add("flat_dynamics", `${operation.name}的生成力度几乎相同，可能缺少乐句强弱；可对比乐句演奏，但演奏处理不能修复作曲`);
+    const starts = [...new Set(notes.map(n => rounded(n.start_beat)))];
+    const gaps = starts.slice(1).map((t, i) => rounded(t - starts[i]));
+    if (gaps.length >= 7 && new Set(gaps).size === 1 && new Set(notes.map(n => rounded(n.duration_beats))).size === 1)
+      add("uniform_rhythm", `${operation.name}连续使用等间隔、等时值音符；请确认是否符合目标风格，而非缺少节奏发展`);
+    if (operation.role === "accompaniment") {
+      const cells = new Map();
+      for (const n of notes) {
+        const index = Math.floor((n.start_beat + 1e-6) / bar);
+        if (!cells.has(index)) cells.set(index, []);
+        cells.get(index).push([rounded(n.start_beat - index * bar), n.pitch, rounded(n.duration_beats)]);
+      }
+      const signatures = [...cells.values()].map(cell => JSON.stringify(cell));
+      if (signatures.length >= 4 && new Set(signatures).size === 1)
+        add("unchanged_accompaniment", `${operation.name}至少四小节的音高和节奏完全相同；可能是有意的固定音型，也可能缺少和声或织体发展`);
+    }
+  }
   const drums = generated.filter((n) => n.role === "drums"),
     bars = input.window
       ? (input.window.end_beat - input.window.start_beat) / bar

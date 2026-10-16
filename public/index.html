@@ -10,7 +10,7 @@
     <main>
       <header>
         <div>
-          <span class="eyebrow">MIDI STUDIO · 多声部编曲版 0.4.1 · 钢琴音色更新</span>
+          <span class="eyebrow">MIDI STUDIO · 多声部编曲版 0.4.2 · 演奏对比</span>
           <h1>把想法写成音乐</h1>
           <p>从空白开始，或保留你的旋律，让 Agent 帮你编曲。</p>
         </div>
@@ -62,6 +62,12 @@
         ><button id="undo">撤销</button><button id="redo">重做</button
         ><button id="acceptTop" disabled>接受 Agent 建议</button
         ><button id="cancelTop" disabled>取消建议</button>
+      </section>
+      <section class="transport" aria-label="演奏与钢琴试听">
+        <label>演奏<select id="performanceMode"><option value="phrase">乐句演奏</option><option value="score">原始力度</option></select></label>
+        <label><input id="pianoRoom" type="checkbox" checked />钢琴小厅空间</label>
+        <button id="pianoTest">试听内置钢琴（无需生成）</button>
+        <span id="pianoSource" class="muted">钢琴：Salamander · 单力度层；演奏处理不改变曲谱</span>
       </section>
       <div class="workspace">
         <aside class="agent">

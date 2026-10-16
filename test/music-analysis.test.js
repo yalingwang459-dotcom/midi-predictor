@@ -306,3 +306,17 @@ test("真实本地 HTTP 接口把模拟模型紧凑输出还原为多轨计划�
     await rm(dir, { recursive: true, force: true });
   }
 });
+
+test('report exposes mechanical repetition without rejecting intentional ostinatos', () => {
+  const input = workflowInput(request());
+  const plan = ensembleFixture(input);
+  const report = reviewMusic(plan, input);
+  assert.ok(report.issues.some(x => x.code === 'flat_dynamics'));
+  assert.ok(report.issues.some(x => x.code === 'uniform_rhythm'));
+  assert.ok(report.issues.some(x => x.code === 'unchanged_accompaniment'));
+  assert.deepEqual(report.blocking_errors, []);
+  const harmony = plan.operations.find(o => o.role === 'accompaniment');
+  harmony.notes.forEach(n => { n.pitch += Math.floor(n.start_beat / 4) * 2; });
+  const changed = reviewMusic(plan, input);
+  assert.ok(!changed.issues.some(x => x.code === 'unchanged_accompaniment'));
+});
