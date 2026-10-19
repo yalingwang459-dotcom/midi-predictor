@@ -1,0 +1,86 @@
+"""Regression for extracted source timestamps leaving stale native objects."""
+import ast
+import os
+from pathlib import Path
+import shutil
+import subprocess
+import tempfile
+import unittest
+
+ROOT = Path(__file__).resolve().parent.parent
+UPDATER = (ROOT / '更新已有桌面版.command').read_text()
+PAYLOAD = UPDATER.split("<<'PY'\n", 1)[1].split('\nPY\n', 1)[0]
+FILES = next(ast.literal_eval(node.value) for node in ast.parse(PAYLOAD).body
+             if isinstance(node, ast.Assign)
+             and any(isinstance(t, ast.Name) and t.id == 'files' for t in node.targets))
+OLD_TIME = 315532800
+
+
+class NativeUpdateTests(unittest.TestCase):
+    def payload(self, root):
+        for relative in FILES:
+            file = root / relative
+            file.parent.mkdir(parents=True, exist_ok=True)
+            file.write_text('// fixture\n')
+            os.utime(file, (OLD_TIME, OLD_TIME))
+
+    def update(self, source, target):
+        subprocess.run(['python3', '-c', PAYLOAD, str(source), str(target)],
+                       check=True, capture_output=True, text=True)
+
+    def test_backup_refresh_and_user_files(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory); source = root/'source'; target = root/'target'
+            self.payload(source); self.payload(target)
+            original = target/'desktop/src/ProjectIO.cpp'
+            original.write_text('// old implementation\n')
+            user_file = target/'user-song.json'; user_file.write_text('keep this score')
+            self.update(source, target)
+            self.assertEqual(original.read_bytes(), (source/'desktop/src/ProjectIO.cpp').read_bytes())
+            self.assertGreater(original.stat().st_mtime, OLD_TIME)
+            backups = list((target/'desktop/.update-backups').glob('*/desktop/src/ProjectIO.cpp'))
+            self.assertEqual(len(backups), 1)
+            self.assertEqual(backups[0].read_text(), '// old implementation\n')
+            self.assertEqual(user_file.read_text(), 'keep this score')
+
+    def test_same_folder_still_refreshes_sources(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory); self.payload(root)
+            self.update(root, root)
+            self.assertGreater((root/'desktop/src/ProjectIO.cpp').stat().st_mtime, OLD_TIME)
+            self.assertFalse((root/'desktop/.update-backups').exists())
+
+    def test_incremental_link_recovers_from_stale_implementation(self):
+        # Exercise a real compiler/linker, not just timestamp assertions.
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory); source = root/'source'; target = root/'target'
+            self.payload(source); self.payload(target)
+            impl = target/'desktop/src/ProjectIO.cpp'
+            main = target/'desktop/src/Main.cpp'
+            impl.write_text('int legacy(){return 0;}\n')
+            main.write_text('int legacy(); int main(){return legacy();}\n')
+            (root/'CMakeLists.txt').write_text(
+                'cmake_minimum_required(VERSION 3.22)\nproject(UpdateLink LANGUAGES CXX)\n'
+                'add_executable(probe target/desktop/src/Main.cpp target/desktop/src/ProjectIO.cpp)\n')
+            def build(*args):
+                return subprocess.run(['cmake', *args], cwd=root, capture_output=True, text=True)
+            self.assertEqual(build('-S', '.', '-B', 'build').returncode, 0)
+            self.assertEqual(build('--build', 'build').returncode, 0)
+            new_impl = source/'desktop/src/ProjectIO.cpp'
+            new_main = source/'desktop/src/Main.cpp'
+            new_impl.write_text('int legacy(){return 0;} int projectJson(){return 0;}\n')
+            new_main.write_text('int projectJson(); int main(){return projectJson();}\n')
+            for file in (new_impl, new_main): os.utime(file, (OLD_TIME, OLD_TIME))
+            shutil.copy2(new_impl, impl); shutil.copy2(new_main, main)
+            main.touch()  # New caller compiles while implementation object stays stale.
+            broken = build('--build', 'build')
+            self.assertNotEqual(broken.returncode, 0)
+            self.assertIn('projectJson', broken.stderr + broken.stdout)
+            self.update(source, target)
+            fixed = build('--build', 'build')
+            self.assertEqual(fixed.returncode, 0, fixed.stdout + fixed.stderr)
+            self.assertEqual(subprocess.run([str(root/'build/probe')]).returncode, 0)
+
+
+if __name__ == '__main__':
+    unittest.main()

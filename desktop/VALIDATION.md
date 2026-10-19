@@ -1,5 +1,25 @@
 # Native foundation validation
 
+## Incremental updater timestamp regression — 2026-10-19
+
+A user macOS build compiled the new Main.cpp but failed to link
+`studio::projectJson(studio::Score const&)`. The release ZIP contained the
+implementation, but all its entries had ZipInfo's default 1980 timestamp.
+The updater's `copy2` preserved those timestamps, permitting an existing
+ProjectIO object to remain stale. A real CMake/compiler/linker fixture reproduced
+the undefined-symbol failure with a newly compiled caller and the stale object.
+
+The updater now refreshes copied C++/header/CMake input timestamps, including
+in-place updates, so the implementation rebuilds without deleting SDKs or user
+files. New archives also store source timestamps rather than the 1980 default.
+`python3 scripts/test-desktop-update.py -v` checks backups, preserved user files,
+in-place refresh and recovery of the actual failing incremental link. This is
+a Linux reproduction; it does not claim a completed macOS link or device test.
+
+An already-extracted update can be recovered by closing the app, running
+`touch src/*.cpp src/*.h` in the original project's `desktop` directory and
+then running `bash build-mac.sh`. No SDK, weights or project deletion is needed.
+
 2026-10-16; Linux x86_64, GCC 14.2, CMake 3.31.6, fixed JUCE 8.0.6
 `51a8a6d7aeae7326956d747737ccf1575e61e209`.
 

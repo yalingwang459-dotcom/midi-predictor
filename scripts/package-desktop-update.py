@@ -1,5 +1,6 @@
 """Package reviewed desktop source updates; never bundle models, secrets or SDKs."""
 from pathlib import Path
+import time
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 ROOT=Path(__file__).resolve().parent.parent
 FILES=['更新已有桌面版.command','启动桌面AI.command','desktop/CMakeLists.txt','desktop/build-mac.sh',
@@ -12,6 +13,9 @@ with ZipFile(output,'w',ZIP_DEFLATED) as archive:
     for relative in FILES:
         source=ROOT/relative
         item=ZipInfo('桌面续写接入0.2/'+relative)
+        # ZipInfo otherwise defaults to 1980; that can hide changed sources
+        # from an incremental native build after extraction.
+        item.date_time=time.localtime(max(source.stat().st_mtime,315532800))[:6]
         item.create_system=3
         item.external_attr=(0o100755 if source.suffix in ('.sh','.command') else 0o100644)<<16
         item.compress_type=ZIP_DEFLATED

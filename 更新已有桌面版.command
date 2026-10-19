@@ -32,5 +32,13 @@ if source.resolve() != target.resolve():
         destination.parent.mkdir(parents=True,exist_ok=True)
         shutil.copy2(source/name,destination)
     print('原文件已备份：'+str(backup),flush=True)
+# ZIP extraction and copy2 can preserve timestamps older than existing object
+# files. Refresh all build inputs, even when updating from the target folder
+# itself, so CMake cannot link a new Main.cpp against stale ProjectIO objects.
+for name in files:
+    destination = target/name
+    if destination.suffix in ('.cpp', '.h') or destination.name == 'CMakeLists.txt':
+        destination.touch()
+print('已刷新编译源文件，重新编译AI接入；保留JUCE、工程和模型。',flush=True)
 PY
 bash "$target_root/desktop/build-mac.sh"
