@@ -1,0 +1,553 @@
+{
+  "version": 1,
+  "title": "真实多乐器生成验证",
+  "chords": "",
+  "tempo": 80,
+  "numerator": 4,
+  "denominator": 4,
+  "bars": 2,
+  "tonic": 0,
+  "minor": false,
+  "tracks": [
+    {
+      "id": "lead",
+      "name": "原旋律",
+      "instrument": "piano",
+      "role": "melody",
+      "notes": [
+        {
+          "pitch": 60,
+          "start_beat": 0.0,
+          "duration_beats": 0.4,
+          "velocity": 80
+        },
+        {
+          "pitch": 64,
+          "start_beat": 0.5,
+          "duration_beats": 0.4,
+          "velocity": 80
+        },
+        {
+          "pitch": 67,
+          "start_beat": 1.0,
+          "duration_beats": 0.4,
+          "velocity": 80
+        },
+        {
+          "pitch": 72,
+          "start_beat": 1.5,
+          "duration_beats": 0.4,
+          "velocity": 80
+        },
+        {
+          "pitch": 67,
+          "start_beat": 2.0,
+          "duration_beats": 0.4,
+          "velocity": 80
+        },
+        {
+          "pitch": 64,
+          "start_beat": 2.5,
+          "duration_beats": 0.4,
+          "velocity": 80
+        },
+        {
+          "pitch": 62,
+          "start_beat": 3.0,
+          "duration_beats": 0.4,
+          "velocity": 80
+        },
+        {
+          "pitch": 60,
+          "start_beat": 3.5,
+          "duration_beats": 0.4,
+          "velocity": 80
+        },
+        {
+          "pitch": 64,
+          "start_beat": 4.0,
+          "duration_beats": 0.4,
+          "velocity": 80
+        },
+        {
+          "pitch": 67,
+          "start_beat": 4.5,
+          "duration_beats": 0.4,
+          "velocity": 80
+        },
+        {
+          "pitch": 69,
+          "start_beat": 5.0,
+          "duration_beats": 0.4,
+          "velocity": 80
+        },
+        {
+          "pitch": 67,
+          "start_beat": 5.5,
+          "duration_beats": 0.4,
+          "velocity": 80
+        },
+        {
+          "pitch": 65,
+          "start_beat": 6.0,
+          "duration_beats": 0.4,
+          "velocity": 80
+        },
+        {
+          "pitch": 64,
+          "start_beat": 6.5,
+          "duration_beats": 0.4,
+          "velocity": 80
+        },
+        {
+          "pitch": 62,
+          "start_beat": 7.0,
+          "duration_beats": 0.4,
+          "velocity": 80
+        },
+        {
+          "pitch": 60,
+          "start_beat": 7.5,
+          "duration_beats": 0.4,
+          "velocity": 80
+        }
+      ],
+      "volume": 0.75,
+      "pan": 0,
+      "mute": false,
+      "solo": false
+    },
+    {
+      "name": "吉他",
+      "instrument": "guitar",
+      "role": "accompaniment",
+      "notes": [
+        {
+          "pitch": 48,
+          "start_beat": 1.25,
+          "duration_beats": 0.1875,
+          "velocity": 90
+        },
+        {
+          "pitch": 52,
+          "start_beat": 1.5,
+          "duration_beats": 0.1875,
+          "velocity": 90
+        },
+        {
+          "pitch": 55,
+          "start_beat": 1.75,
+          "duration_beats": 0.1875,
+          "velocity": 90
+        },
+        {
+          "pitch": 60,
+          "start_beat": 2.0,
+          "duration_beats": 0.8125,
+          "velocity": 90
+        },
+        {
+          "pitch": 48,
+          "start_beat": 3.25,
+          "duration_beats": 0.1875,
+          "velocity": 90
+        },
+        {
+          "pitch": 52,
+          "start_beat": 3.5,
+          "duration_beats": 0.1875,
+          "velocity": 90
+        },
+        {
+          "pitch": 55,
+          "start_beat": 3.75,
+          "duration_beats": 0.1875,
+          "velocity": 90
+        },
+        {
+          "pitch": 48,
+          "start_beat": 5.25,
+          "duration_beats": 0.1875,
+          "velocity": 90
+        },
+        {
+          "pitch": 52,
+          "start_beat": 5.5,
+          "duration_beats": 0.1875,
+          "velocity": 90
+        },
+        {
+          "pitch": 55,
+          "start_beat": 5.75,
+          "duration_beats": 0.1875,
+          "velocity": 90
+        },
+        {
+          "pitch": 60,
+          "start_beat": 6.0,
+          "duration_beats": 0.8125,
+          "velocity": 90
+        },
+        {
+          "pitch": 48,
+          "start_beat": 7.25,
+          "duration_beats": 0.1875,
+          "velocity": 90
+        },
+        {
+          "pitch": 52,
+          "start_beat": 7.5,
+          "duration_beats": 0.1875,
+          "velocity": 90
+        }
+      ],
+      "volume": 0.5,
+      "pan": 0,
+      "id": "generated-0",
+      "mute": false,
+      "solo": false
+    },
+    {
+      "name": "低音",
+      "instrument": "bass",
+      "role": "bass",
+      "notes": [
+        {
+          "pitch": 41,
+          "start_beat": 0.0,
+          "duration_beats": 0.8125,
+          "velocity": 100
+        },
+        {
+          "pitch": 36,
+          "start_beat": 1.25,
+          "duration_beats": 0.1875,
+          "velocity": 90
+        },
+        {
+          "pitch": 40,
+          "start_beat": 1.5,
+          "duration_beats": 0.1875,
+          "velocity": 90
+        },
+        {
+          "pitch": 41,
+          "start_beat": 2.0,
+          "duration_beats": 0.8125,
+          "velocity": 90
+        },
+        {
+          "pitch": 36,
+          "start_beat": 3.25,
+          "duration_beats": 0.1875,
+          "velocity": 90
+        },
+        {
+          "pitch": 40,
+          "start_beat": 3.5,
+          "duration_beats": 0.1875,
+          "velocity": 90
+        },
+        {
+          "pitch": 41,
+          "start_beat": 4.0,
+          "duration_beats": 0.8125,
+          "velocity": 100
+        },
+        {
+          "pitch": 36,
+          "start_beat": 5.25,
+          "duration_beats": 0.1875,
+          "velocity": 90
+        },
+        {
+          "pitch": 40,
+          "start_beat": 5.5,
+          "duration_beats": 0.1875,
+          "velocity": 90
+        },
+        {
+          "pitch": 41,
+          "start_beat": 6.0,
+          "duration_beats": 0.8125,
+          "velocity": 90
+        },
+        {
+          "pitch": 36,
+          "start_beat": 7.25,
+          "duration_beats": 0.1875,
+          "velocity": 90
+        },
+        {
+          "pitch": 40,
+          "start_beat": 7.5,
+          "duration_beats": 0.1875,
+          "velocity": 90
+        }
+      ],
+      "volume": 0.6,
+      "pan": 0,
+      "id": "generated-1",
+      "mute": false,
+      "solo": false
+    },
+    {
+      "name": "弦乐",
+      "instrument": "strings",
+      "role": "accompaniment",
+      "notes": [
+        {
+          "pitch": 81,
+          "start_beat": 7.75,
+          "duration_beats": 0.125,
+          "velocity": 100
+        }
+      ],
+      "volume": 0.5,
+      "pan": 0,
+      "id": "generated-2",
+      "mute": false,
+      "solo": false
+    },
+    {
+      "name": "鼓",
+      "instrument": "drums",
+      "role": "drums",
+      "notes": [
+        {
+          "pitch": 42,
+          "start_beat": 0.0,
+          "duration_beats": 0.1875,
+          "velocity": 100
+        },
+        {
+          "pitch": 35,
+          "start_beat": 0.0,
+          "duration_beats": 0.1875,
+          "velocity": 100
+        },
+        {
+          "pitch": 49,
+          "start_beat": 0.0,
+          "duration_beats": 0.1875,
+          "velocity": 100
+        },
+        {
+          "pitch": 42,
+          "start_beat": 0.5,
+          "duration_beats": 0.1875,
+          "velocity": 100
+        },
+        {
+          "pitch": 35,
+          "start_beat": 0.5,
+          "duration_beats": 0.1875,
+          "velocity": 90
+        },
+        {
+          "pitch": 42,
+          "start_beat": 0.75,
+          "duration_beats": 0.1875,
+          "velocity": 90
+        },
+        {
+          "pitch": 35,
+          "start_beat": 0.75,
+          "duration_beats": 0.1875,
+          "velocity": 100
+        },
+        {
+          "pitch": 42,
+          "start_beat": 1.0,
+          "duration_beats": 0.1875,
+          "velocity": 100
+        },
+        {
+          "pitch": 38,
+          "start_beat": 1.0,
+          "duration_beats": 0.1875,
+          "velocity": 100
+        },
+        {
+          "pitch": 42,
+          "start_beat": 1.5,
+          "duration_beats": 0.1875,
+          "velocity": 100
+        },
+        {
+          "pitch": 42,
+          "start_beat": 2.0,
+          "duration_beats": 0.1875,
+          "velocity": 100
+        },
+        {
+          "pitch": 35,
+          "start_beat": 2.0,
+          "duration_beats": 0.1875,
+          "velocity": 100
+        },
+        {
+          "pitch": 42,
+          "start_beat": 2.5,
+          "duration_beats": 0.1875,
+          "velocity": 100
+        },
+        {
+          "pitch": 35,
+          "start_beat": 2.5,
+          "duration_beats": 0.1875,
+          "velocity": 90
+        },
+        {
+          "pitch": 42,
+          "start_beat": 2.75,
+          "duration_beats": 0.1875,
+          "velocity": 90
+        },
+        {
+          "pitch": 35,
+          "start_beat": 2.75,
+          "duration_beats": 0.1875,
+          "velocity": 100
+        },
+        {
+          "pitch": 42,
+          "start_beat": 3.0,
+          "duration_beats": 0.1875,
+          "velocity": 100
+        },
+        {
+          "pitch": 38,
+          "start_beat": 3.0,
+          "duration_beats": 0.1875,
+          "velocity": 100
+        },
+        {
+          "pitch": 42,
+          "start_beat": 3.5,
+          "duration_beats": 0.1875,
+          "velocity": 100
+        },
+        {
+          "pitch": 42,
+          "start_beat": 4.0,
+          "duration_beats": 0.1875,
+          "velocity": 100
+        },
+        {
+          "pitch": 35,
+          "start_beat": 4.0,
+          "duration_beats": 0.1875,
+          "velocity": 100
+        },
+        {
+          "pitch": 42,
+          "start_beat": 4.25,
+          "duration_beats": 0.1875,
+          "velocity": 90
+        },
+        {
+          "pitch": 42,
+          "start_beat": 4.5,
+          "duration_beats": 0.1875,
+          "velocity": 100
+        },
+        {
+          "pitch": 35,
+          "start_beat": 4.75,
+          "duration_beats": 0.1875,
+          "velocity": 90
+        },
+        {
+          "pitch": 42,
+          "start_beat": 4.75,
+          "duration_beats": 0.1875,
+          "velocity": 100
+        },
+        {
+          "pitch": 51,
+          "start_beat": 4.75,
+          "duration_beats": 0.1875,
+          "velocity": 70
+        },
+        {
+          "pitch": 42,
+          "start_beat": 5.0,
+          "duration_beats": 0.1875,
+          "velocity": 100
+        },
+        {
+          "pitch": 38,
+          "start_beat": 5.0,
+          "duration_beats": 0.1875,
+          "velocity": 100
+        },
+        {
+          "pitch": 42,
+          "start_beat": 5.5,
+          "duration_beats": 0.1875,
+          "velocity": 100
+        },
+        {
+          "pitch": 42,
+          "start_beat": 6.0,
+          "duration_beats": 0.1875,
+          "velocity": 100
+        },
+        {
+          "pitch": 35,
+          "start_beat": 6.0,
+          "duration_beats": 0.1875,
+          "velocity": 100
+        },
+        {
+          "pitch": 42,
+          "start_beat": 6.5,
+          "duration_beats": 0.1875,
+          "velocity": 100
+        },
+        {
+          "pitch": 35,
+          "start_beat": 6.5,
+          "duration_beats": 0.1875,
+          "velocity": 90
+        },
+        {
+          "pitch": 51,
+          "start_beat": 6.5,
+          "duration_beats": 0.1875,
+          "velocity": 70
+        },
+        {
+          "pitch": 42,
+          "start_beat": 6.75,
+          "duration_beats": 0.1875,
+          "velocity": 100
+        },
+        {
+          "pitch": 42,
+          "start_beat": 7.0,
+          "duration_beats": 0.1875,
+          "velocity": 100
+        },
+        {
+          "pitch": 38,
+          "start_beat": 7.0,
+          "duration_beats": 0.1875,
+          "velocity": 100
+        },
+        {
+          "pitch": 42,
+          "start_beat": 7.5,
+          "duration_beats": 0.1875,
+          "velocity": 100
+        }
+      ],
+      "volume": 0.5,
+      "pan": 0,
+      "id": "generated-3",
+      "mute": false,
+      "solo": false
+    }
+  ]
+}

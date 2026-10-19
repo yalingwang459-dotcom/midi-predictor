@@ -6,6 +6,9 @@ import shutil
 import subprocess
 import tempfile
 import unittest
+import contextlib
+import io
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parent.parent
 UPDATER = (ROOT / '更新已有桌面版.command').read_text()
@@ -13,6 +16,9 @@ PAYLOAD = UPDATER.split("<<'PY'\n", 1)[1].split('\nPY\n', 1)[0]
 FILES = next(ast.literal_eval(node.value) for node in ast.parse(PAYLOAD).body
              if isinstance(node, ast.Assign)
              and any(isinstance(t, ast.Name) and t.id == 'files' for t in node.targets))
+for node in ast.parse(PAYLOAD).body:
+    if isinstance(node,ast.AugAssign) and isinstance(node.target,ast.Name) and node.target.id=='files':
+        FILES+=ast.literal_eval(node.value)
 OLD_TIME = 315532800
 
 
@@ -80,6 +86,28 @@ class NativeUpdateTests(unittest.TestCase):
             fixed = build('--build', 'build')
             self.assertEqual(fixed.returncode, 0, fixed.stdout + fixed.stderr)
             self.assertEqual(subprocess.run([str(root/'build/probe')]).returncode, 0)
+
+
+class ServiceRootTests(unittest.TestCase):
+    code=(ROOT/'启动多乐器AI.command').read_text().split("<<'PY'\n",1)[1].split('\nPY\n',1)[0]
+    def installed(self,root):
+        (root/'desktop/.deps/JUCE/.git').mkdir(parents=True)
+        (root/'training').mkdir()
+        (root/'training/multitrack_backend.py').touch()
+    def select(self,home,current):
+        with patch('pathlib.Path.home',return_value=home),patch('sys.argv',['launcher',str(current)]),contextlib.redirect_stdout(io.StringIO()):
+            namespace={};exec(compile(self.code,'root-selector','exec'),namespace)
+        return namespace['selected']
+    def test_package_launcher_reuses_existing_project(self):
+        with tempfile.TemporaryDirectory() as directory:
+            home=Path(directory);original=home/'Downloads/midi-predictor-original';self.installed(original)
+            package=home/'Downloads/多乐器编配0.3';package.mkdir()
+            self.assertEqual(self.select(home,package),original)
+    def test_current_installed_project_is_preferred(self):
+        with tempfile.TemporaryDirectory() as directory:
+            home=Path(directory);current=home/'project';self.installed(current)
+            self.installed(home/'Downloads/midi-predictor-other')
+            self.assertEqual(self.select(home,current),current)
 
 
 if __name__ == '__main__':

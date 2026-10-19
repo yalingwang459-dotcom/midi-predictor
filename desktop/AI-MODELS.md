@@ -29,20 +29,54 @@ adapter remains an experimental baseline, not the default user setup.
   revision, requires SHA256 file metadata and verifies actual bytes. It does not
   download a corpus, train, use OpenAI, or use Ollama.
 
-**Unverified:** model metadata and the pinned card are now reachable. The
-weight's official redirect host `us.aws.cdn.hf.co` still returned a proxy 403.
-No actual
-Aria weights were downloaded in this run. Mac MLX execution, exact checkpoint
-key compatibility under strict loading, musical output and latency are untested.
-No music-quality improvement or working end-to-end Aria session is claimed.
-If strict loading fails, inspect the real checkpoint/model mapping rather than
-turning off strictness and retaining random initial parameters.
+**Verification update:** the fixed official Aria weights were downloaded and
+SHA256-verified. Strict Torch loading and real CPU generation passed in cloud
+validation. The user supplied actual Mac MLX health responses showing the same
+hash and native connection. After the cache-bound call-contract fix, the user
+reported the basic continuation function working. No measured M4 latency or
+independent listening-quality assessment is inferred from that report.
 
-A network draft adds the observed official artifact host `us.aws.cdn.hf.co` alongside `huggingface.co` and the existing custom domains. It requires
-publication to take effect. After access is available, inspect any official
-artifact redirect before adding only its necessary host; the launcher explicitly uses the supported HTTP download transport (`HF_HUB_DISABLE_XET=1`), with TLS and SHA256 checks retained; do not use arbitrary
-mirrors to bypass the refusal. This cloud setting does not configure the user's
-Mac network and does not make MLX executable on Linux.
+## Multitrack backend 0.3: SkyTNT MIDI-Model
+
+- Official source: https://github.com/SkyTNT/midi-model ; fixed source revision
+  `f504d5cb58f769ab0f2909c679238f6621034573`.
+- Public non-gated weights: https://huggingface.co/skytnt/midi-model-tv2o-medium .
+  Fixed revision `0f8f265d4330f4e46527ac2313200254c5757f5f`.
+- Official source LICENSE and fixed model card declare Apache-2.0. Vendored code
+  includes LICENSE/NOTICE; only its tokenizer import was made package-relative.
+- `model.safetensors`: 467,701,064 bytes; SHA256
+  `82ac8b2217f8f66f79737e444fe60c686d3cbfee54b0c8ef717f701213bbbb83`.
+- `config.json` SHA256:
+  `1f393e1e8c630ddc81a976348ee246549d613f0a117dc0622eed49918dfcb511`.
+- 233,842,688 actual parameters loaded with strict=True. Real CPU generation
+  produced separate guitar, bass and strings from an original melody.
+- This is a multitrack MIDI model, separate from Aria. It is not instruction-tuned
+  and this integration does not claim calibrated style recognition/control.
+
+### What the current accompaniment method does
+
+The original selected melody is injected into the model context in chronological
+order. Between observed melody onsets the model predicts new note events under
+requested-instrument, time, pitch-range, non-overlap and coverage constraints.
+Pitch, duration and velocity choices use pretrained logits. There is no hardcoded
+chord progression, fixed accompaniment library or random fallback. This method
+is **constrained autoregressive decoding**, not native bidirectional infilling:
+future melody is only seen when injected, and unselected existing tracks are
+preserved but are not model conditions. This limits arrangement coherence.
+
+Requests cover 1/2/4 bars of 4/4, up to four new instruments and 256 generated
+notes; invalid/empty/missing parts reject the whole draft. Model timing is
+quantized to 1/16 of a quarter-note beat; original project notes are unchanged.
+The native UI currently offers guitar, bass, strings and optional synthesized
+GM percussion. Existing playback sources are reused; this is not a soundfont
+quality update.
+
+On Apple Silicon the second model uses PyTorch MPS when available; CPU is the
+explicitly reported fallback device. Aria keeps MLX. No M4 inference time or
+listening result for the multitrack backend is claimed yet. The local 0.3 service
+loads both genuine models, then takes over only the port listener positively
+identified as training.desktop_service. Startup reuses the installed Aria cache
+and first downloads about 468 MB for the additional model; no training runs.
 
 ## Multitrack candidate considered: GETMusic
 

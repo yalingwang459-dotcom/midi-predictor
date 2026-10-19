@@ -1,0 +1,9 @@
+# CPU or Apple MPS multitrack inference; no MLX or training corpus required.
+-r inference-requirements.txt
+numpy==2.2.6
+safetensors==0.6.2
+huggingface-hub==0.36.0
+transformers==4.46.3
+peft==0.13.2
+accelerate==1.15.0
+Pillow==11.3.0

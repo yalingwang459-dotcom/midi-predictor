@@ -40,6 +40,42 @@ int main() {
         generated.getDynamicObject()->setProperty("start_beat",0.0);
         rejected=false; try { studio::applySuggestion(score,"lead",response); } catch(...) { rejected=true; }
         if(!rejected) throw std::runtime_error("AI overwrote original time range");
+        // Multiple new instrument tracks must be an atomic draft, not melody
+        // replacement or an incremental mutation when a later part is invalid.
+        juce::var arrangement(new juce::DynamicObject());
+        arrangement.getDynamicObject()->setProperty("kind","accompaniment");
+        arrangement.getDynamicObject()->setProperty("source_track_id","lead");
+        arrangement.getDynamicObject()->setProperty("start_beat",0.0);
+        arrangement.getDynamicObject()->setProperty("end_beat",4.0);
+        juce::Array<juce::var> parts;
+        for(const auto& instrument:std::vector<std::string>{"guitar","bass","strings"}) {
+            juce::var part(new juce::DynamicObject());
+            part.getDynamicObject()->setProperty("instrument",juce::String(instrument));
+            part.getDynamicObject()->setProperty("name",juce::String(instrument));
+            part.getDynamicObject()->setProperty("volume",.5);
+            part.getDynamicObject()->setProperty("pan",0.0);
+            part.getDynamicObject()->setProperty("notes",notes);
+            parts.add(part);
+        }
+        arrangement.getDynamicObject()->setProperty("tracks",parts);
+        const auto arranged=studio::applyAccompaniment(score,"lead",arrangement,0,4,{"guitar","bass","strings"});
+        if(arranged.tracks.size()!=5 || score.tracks.size()!=2 || arranged.tracks[0].notes.size()!=2 || arranged.tracks[1].notes.size()!=1 || arranged.tracks[2].instrument!="guitar")
+            throw std::runtime_error("Multitrack draft did not preserve existing score");
+        const auto multiMidi=directory.getChildFile("arrangement.mid");
+        studio::writeMidi(multiMidi,arranged);const auto multiImported=studio::readMidi(multiMidi);
+        if(multiImported.tracks.size()!=5 || multiImported.tracks[2].instrument!="guitar" || multiImported.tracks[4].instrument!="strings")
+            throw std::runtime_error("Multitrack MIDI lost instrument programs");
+        studio::writeProject(json,arranged);const auto multiRestored=studio::readProject(json);
+        if(multiRestored.tracks.size()!=5 || multiRestored.tracks[0].notes.size()!=score.tracks[0].notes.size())
+            throw std::runtime_error("Multitrack JSON save lost original melody");
+        studio::History arranging(score);arranging.commit(arranged);arranging.undo();
+        if(arranging.score().tracks.size()!=2) throw std::runtime_error("Multitrack acceptance was not one undoable edit");
+        arranging.redo();
+        if(arranging.score().tracks.size()!=5) throw std::runtime_error("Multitrack redo lost instruments");
+        parts.getReference(2).getDynamicObject()->setProperty("instrument","guitar");
+        arrangement.getDynamicObject()->setProperty("tracks",parts);
+        rejected=false;try{studio::applyAccompaniment(score,"lead",arrangement,0,4,{"guitar","bass","strings"});}catch(...){rejected=true;}
+        if(!rejected || score.tracks.size()!=2) throw std::runtime_error("Malformed later part was partially accepted");
         studio::StudioEngine engine;
         engine.load(score); engine.prepareToPlay(257,48000);
         juce::AudioBuffer<float> buffer(2,257);

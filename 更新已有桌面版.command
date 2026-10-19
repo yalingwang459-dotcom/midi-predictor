@@ -2,7 +2,7 @@
 set -euo pipefail
 source_root="$(cd "$(dirname "$0")" && pwd)"
 trap 'result=$?; if [ "$result" -ne 0 ]; then echo "更新未完成，请保留上面的错误信息。"; fi; read -r -p "按回车关闭此窗口…"; exit "$result"' EXIT
-printf '%s\n' '请先关闭 Midi Studio。接下来选择原来成功构建桌面版的项目文件夹。' '更新续写界面和本地模型服务；备份原文件，保留JUCE、工程和权重，不启动训练。'
+printf '%s\n' '请先关闭 Midi Studio。接下来选择原来成功构建桌面版的项目文件夹。' '更新0.3多乐器编配界面和本地模型服务；备份原文件，保留JUCE、工程和权重，不启动训练。'
 target_root="$(osascript -e 'POSIX path of (choose folder with prompt "请选择之前的原项目文件夹（里面有 desktop 文件夹和构建桌面版.command）")')"
 target_root="${target_root%/}"
 if [[ ! -f "$target_root/desktop/build-mac.sh" || ! -d "$target_root/desktop/.deps/JUCE/.git" ]]; then
@@ -21,6 +21,13 @@ files = ['desktop/CMakeLists.txt', 'desktop/build-mac.sh',
          'training/__init__.py', 'training/desktop_service.py', 'training/aria_backend.py', 'training/predict.py',
          'training/model.py', 'training/tokenizer.py', 'training/train.py',
          'training/aria-requirements.txt', 'training/inference-requirements.txt', '启动桌面AI.command']
+files += ['training/multitrack_backend.py','training/multitrack-requirements.txt','training/multitrack-inference-requirements.txt','启动多乐器AI.command',
+          'desktop/README.md','desktop/AI-MODELS.md',
+          'desktop/examples/README.md','desktop/examples/multitrack-model-example.json',
+          'desktop/examples/multitrack-model-example.mid','desktop/examples/multitrack-model-example.wav','desktop/examples/multitrack-validation.json',
+          'training/vendor/__init__.py','training/vendor/skytnt/__init__.py',
+          'training/vendor/skytnt/midi_model.py','training/vendor/skytnt/midi_tokenizer.py',
+          'training/vendor/skytnt/LICENSE','training/vendor/skytnt/NOTICE']
 if source.resolve() != target.resolve():
     for name in files:
         if not (source/name).is_file(): raise SystemExit('更新包不完整，未更新：'+name)

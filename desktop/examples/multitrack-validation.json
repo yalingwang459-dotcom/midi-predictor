@@ -1,0 +1,40 @@
+{
+  "status": 200,
+  "model": {
+    "ready": true,
+    "model": "midi-model-tv2o-medium",
+    "sha256": "82ac8b2217f8f66f79737e444fe60c686d3cbfee54b0c8ef717f701213bbbb83",
+    "repository": "skytnt/midi-model-tv2o-medium",
+    "revision": "0f8f265d4330f4e46527ac2313200254c5757f5f",
+    "device": "cpu",
+    "capabilities": [
+      "constrained_multitrack_accompaniment"
+    ],
+    "conditioning": "selected melody injected chronologically; other original tracks preserved but not model conditions",
+    "music_quality_verified": false
+  },
+  "original_preserved": true,
+  "tracks": [
+    {
+      "instrument": "guitar",
+      "notes": 13
+    },
+    {
+      "instrument": "bass",
+      "notes": 12
+    },
+    {
+      "instrument": "strings",
+      "notes": 1
+    },
+    {
+      "instrument": "drums",
+      "notes": 38
+    }
+  ],
+  "timing": {
+    "total_ms": 6931.371257000137
+  },
+  "mac_mps_verified": false,
+  "music_quality_verified": false
+}

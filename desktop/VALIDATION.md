@@ -1,5 +1,49 @@
 # Native foundation validation
 
+## Multitrack accompaniment 0.3 — 2026-10-19
+
+The user reported the basic Mac Aria continuation working after the 0.2 cache
+fix. This release keeps that model and adds a separate multitrack model; it
+does not present instrument remapping of Aria as learned arrangement.
+
+Actual pretrained evidence, Linux CPU (four threads):
+
+- Downloaded fixed SkyTNT `model.safetensors` (467,701,064 bytes), verified SHA256
+  `82ac8b2217f8f66f79737e444fe60c686d3cbfee54b0c8ef717f701213bbbb83`
+  and fixed config hash, and strictly loaded all 233,842,688 parameters.
+- The production HuggingFace download/cache and checksum function also passed.
+- Real one-bar generation returned guitar/bass/strings, without modifying the
+  condition. A two-bar HTTP test initially omitted strings; the request now
+  constrains last available decoding slots to still-missing requested parts,
+  instead of filling missing parts with hand-written notes.
+- The subsequent real HTTP 200 test preserved the original 16-note melody and
+  generated guitar (13), bass (12), strings (1), drums (38). Generation took
+  6,931 ms on this CPU. This is not M4 latency or evidence of good musicality.
+- Result JSON/MIDI, model hash and counts are in `desktop/examples`. A standalone
+  native renderer read that actual JSON and rendered all five tracks through
+  the existing sampled engine to 24-bit stereo WAV; finite non-silent PCM,
+  sum-square energy 160.621, peak 0.119509. No soundfont or loudness processing
+  was added. This is a preview artifact, not a new GUI WAV-export feature.
+
+Integration checks include original-track preservation, exact requested region
+and instrument validation, whole-draft rejection of a malformed later track,
+one-step accept/undo/redo, five-track JSON/MIDI program roundtrips and GUI syntax.
+Python checks distinguish old piano-only service requests, model routing,
+instrument/time validation, constrained decoding coverage and original inputs.
+Executed: 21 targeted Python tests, 4 native CTest cases, 5 updater/root-selector
+tests and 4 diagnostic-launcher tests passed. GUI syntax was rerun after the
+final preview-selection/drag guard change; it is not an interactive Mac test.
+Launchers refuse to stop unrelated port listeners; the new service finishes
+loading before replacing a positively identified old local model service.
+
+The four added dependency pins have actual macOS arm64 / Python 3.11 wheel
+downloads verified. macOS GUI build, PyTorch MPS inference, mixed MLX/MPS device
+operation, perceived quality and style control remain unverified here. The
+generation method is chronological melody injection with constrained decoding,
+not native bidirectional infilling; other original tracks are preserved but
+not model conditions. Only 4/4, 1/2/4-bar regions and up to four new parts are
+enabled. No corpus download or training was started.
+
 ## Aria MLX cache-bound fix — 2026-10-19
 
 The user's real Mac traceback reached pinned upstream

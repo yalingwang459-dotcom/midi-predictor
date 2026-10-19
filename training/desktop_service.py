@@ -5,6 +5,9 @@ import argparse
 import hashlib
 import json
 import math
+import os
+import signal
+import subprocess
 import threading
 import time
 import traceback
@@ -19,9 +22,7 @@ def numeric(value, low, high):
     return isinstance(value, (int, float)) and not isinstance(value, bool) and math.isfinite(value) and low <= value <= high
 
 
-def prepare_request(value, *, solo=False):
-    # Pure validation/serialization; the model libraries load only when a checkpoint is supplied.
-    from .tokenizer import prefix, encode_events, tid, TPB, MAX_TICKS
+def validate_project_request(value):
     if not isinstance(value, dict):
         raise ValueError('续写请求须为对象')
     project = value.get('project', {})
@@ -30,9 +31,6 @@ def prepare_request(value, *, solo=False):
     tempo, n, d = project.get('tempo'), project.get('numerator'), project.get('denominator')
     if not numeric(tempo, 20, 300) or type(n) is not int or not 1 <= n <= 16 or d not in (2, 4, 8, 16):
         raise ValueError('速度或拍号无效')
-    bars = value.get('bars', 1)
-    if type(bars) is not int or bars not in (1, 2):
-        raise ValueError('本版续写范围为1或2小节')
     tracks = project.get('tracks')
     if not isinstance(tracks, list) or not 1 <= len(tracks) <= 16:
         raise ValueError('轨道数量无效')
@@ -53,6 +51,18 @@ def prepare_request(value, *, solo=False):
     selected = next((t for t in tracks if t['id'] == value.get('selected_track_id')), None)
     if not selected or not selected['notes']:
         raise ValueError('请先选中有音符的声部，再点击 AI 续写')
+    return project, selected
+
+
+def prepare_request(value, *, solo=False):
+    # Pure validation/serialization; the model libraries load only when a checkpoint is supplied.
+    from .tokenizer import prefix, encode_events, tid, TPB, MAX_TICKS
+    project, selected = validate_project_request(value)
+    tempo, n, d = project['tempo'], project['numerator'], project['denominator']
+    tracks = project['tracks']
+    bars = value.get('bars', 1)
+    if type(bars) is not int or bars not in (1, 2):
+        raise ValueError('本版续写范围为1或2小节')
     bar = n * 4 / d
     last = max(note['start_beat'] + note['duration_beats'] for note in selected['notes'])
     start = math.ceil((last - 1e-8) / bar) * bar
@@ -141,6 +151,21 @@ class CheckpointEngine:
             self.lock.release()
 
 
+class StudioEngines:
+    supports_accompaniment=True
+    def __init__(self,piano,multitrack):
+        self.piano=piano;self.multitrack=multitrack
+        self.info={**piano.info,'multitrack':multitrack.info}
+        self.lock=threading.Lock()
+    def generate(self,value):
+        if not isinstance(value,dict):raise ValueError('音乐请求须为对象')
+        task=value.get('task','continue')
+        if task not in ('continue','accompany'):raise ValueError('音乐任务无效')
+        if not self.lock.acquire(blocking=False):raise RuntimeError('音乐模型忙，请等待当前任务完成')
+        try:return (self.multitrack if task=='accompany' else self.piano).generate(value)
+        finally:self.lock.release()
+
+
 def make_server(engine, port=54329):
     class Handler(BaseHTTPRequestHandler):
         def log_message(self, *args):
@@ -176,6 +201,8 @@ def make_server(engine, port=54329):
                     raise ValueError('请求体为空或超过2MB')
                 self.connection.settimeout(15)
                 value = json.loads(self.rfile.read(length))
+                if isinstance(value,dict) and value.get('task')=='accompany' and not getattr(engine,'supports_accompaniment',False):
+                    raise ValueError('当前服务只支持钢琴续写；请启动0.3版多乐器AI服务')
                 started = time.perf_counter()
                 result = engine.generate(value)
                 result['request_ms'] = (time.perf_counter()-started)*1000
@@ -192,22 +219,45 @@ def make_server(engine, port=54329):
     return ThreadingHTTPServer(('127.0.0.1', port), Handler)
 
 
+def replace_existing_service(port):
+    """Only the identified listener running this module may be replaced."""
+    args=['lsof','-nP','-t',f'-iTCP:{port}','-sTCP:LISTEN']
+    result=subprocess.run(args,capture_output=True,text=True)
+    pids=sorted(set(result.stdout.split()))
+    for pid in pids:
+        command=subprocess.run(['ps','-p',pid,'-o','command='],capture_output=True,text=True).stdout
+        if 'training.desktop_service' not in command.split() or int(pid)==os.getpid():
+            raise ValueError(f'端口{port}被其他程序占用，未停止该程序：PID {pid}')
+    for pid in pids:
+        try:os.kill(int(pid),signal.SIGTERM)
+        except ProcessLookupError:pass
+    for _ in range(50):
+        if not subprocess.run(args,capture_output=True,text=True).stdout.strip():return
+        time.sleep(.1)
+    raise ValueError('原AI服务尚未退出，未强制终止，请保留当前提示')
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--checkpoint')
-    parser.add_argument('--backend', choices=['checkpoint', 'aria'], default='checkpoint')
+    parser.add_argument('--backend', choices=['checkpoint', 'aria', 'studio'], default='checkpoint')
     parser.add_argument('--cache', default=str(Path(__file__).parent/'runs/aria-cache'))
     parser.add_argument('--port', type=int, default=54329)
     parser.add_argument('--device', default='auto')
+    parser.add_argument('--replace-existing',action='store_true')
     args = parser.parse_args()
     try:
-        if args.backend == 'aria':
+        if args.backend in ('aria','studio'):
             import platform
             if platform.system() != 'Darwin' or platform.machine() != 'arm64':
                 raise ValueError('Aria MLX需要Apple Silicon Mac，未自动下载或启动其他模型')
             from .aria_backend import AriaEngine, download_checkpoint
             path, revision = (args.checkpoint, None) if args.checkpoint else download_checkpoint(args.cache)
             engine = AriaEngine(path, revision)
+            if args.backend == 'studio':
+                from .multitrack_backend import MultitrackEngine, download_model
+                config_path,weight_path=download_model(Path(args.cache).parent/'multitrack-cache')
+                engine=StudioEngines(engine,MultitrackEngine(config_path,weight_path,args.device))
         else:
             if not args.checkpoint or not Path(args.checkpoint).is_file():
                 raise ValueError('找不到训练权重，不会自动训练或回退到随机模型')
@@ -215,6 +265,8 @@ def main():
     except Exception as e:
         parser.error('模型加载失败：' + str(e))
     print('音乐模型已加载：' + json.dumps(engine.info, ensure_ascii=False), flush=True)
+    if args.replace_existing:
+        replace_existing_service(args.port)
     server = make_server(engine, args.port)
     print('桌面 AI 已就绪，监听本机端口 ' + str(server.server_port) + '；保持此窗口打开。', flush=True)
     try:
