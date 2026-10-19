@@ -8,7 +8,14 @@ adapter remains an experimental baseline, not the default user setup.
 
 - Official source: https://github.com/EleutherAI/aria
 - Inspected revision: `c2f67bc90b49335543c0249fe00fb84a9337faf8`.
-- Official weights: https://huggingface.co/loubb/aria-medium-gen .
+- Confirmed official weights: `model-gen.safetensors` in
+  https://huggingface.co/loubb/aria-medium-base . The separate `aria-medium-gen`
+  repository returned 401 on 2026-10-19; it is not the download source.
+- Pinned model revision: `5a1ef36c5007ee10fbe57d61d96725a7244bd2b2`.
+- Confirmed size: 2,634,170,640 bytes (about 2.63 GB).
+- Confirmed LFS SHA256: `5e6b07ee2680f0044deea30da613d89b12e3e30d012d1812b388d6b8d8306c90`.
+- Both the pinned model card and API declare Apache-2.0, public/non-gated.
+- The pinned model card explicitly links its generation model to this file.
 - The official README's **License and Attribution** explicitly states that models
   and MIDI tooling are Apache-2.0; the code LICENSE is Apache-2.0 too.
 - The official README provides an Apple Silicon MLX implementation and real-time
@@ -22,16 +29,18 @@ adapter remains an experimental baseline, not the default user setup.
   revision, requires SHA256 file metadata and verifies actual bytes. It does not
   download a corpus, train, use OpenAI, or use Ollama.
 
-**Unverified:** cloud requests to HuggingFace returned a proxy 403. No actual
+**Unverified:** model metadata and the pinned card are now reachable. The
+weight's official redirect host `us.aws.cdn.hf.co` still returned a proxy 403.
+No actual
 Aria weights were downloaded in this run. Mac MLX execution, exact checkpoint
 key compatibility under strict loading, musical output and latency are untested.
 No music-quality improvement or working end-to-end Aria session is claimed.
 If strict loading fails, inspect the real checkpoint/model mapping rather than
 turning off strictness and retaining random initial parameters.
 
-A network draft adds `huggingface.co` to existing custom domains. It requires
+A network draft adds the observed official artifact host `us.aws.cdn.hf.co` alongside `huggingface.co` and the existing custom domains. It requires
 publication to take effect. After access is available, inspect any official
-artifact redirect before adding only its necessary host; do not use arbitrary
+artifact redirect before adding only its necessary host; the launcher explicitly uses the supported HTTP download transport (`HF_HUB_DISABLE_XET=1`), with TLS and SHA256 checks retained; do not use arbitrary
 mirrors to bypass the refusal. This cloud setting does not configure the user's
 Mac network and does not make MLX executable on Linux.
 

@@ -16,4 +16,4 @@ if [[ ! -x .venv-aria/bin/python ]]; then "$ai_python" -m venv .venv-aria; fi
   'aria @ git+https://github.com/EleutherAI/aria.git@c2f67bc90b49335543c0249fe00fb84a9337faf8'
 echo '启动预训练 Aria 钢琴续写模型。不训练，不调用 OpenAI。首次需要下载官方音乐权重并校验，后续复用缓存。'
 echo '此后端是钢琴续写，不是多乐器编曲；Mac实际听感和延迟仍需验收。'
-.venv-aria/bin/python -u -m training.desktop_service --backend aria
+HF_HUB_DISABLE_XET=1 .venv-aria/bin/python -u -m training.desktop_service --backend aria

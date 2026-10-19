@@ -82,3 +82,23 @@ source/docs were inspected; actual weights were blocked by HuggingFace 403.
 Therefore real Aria generation, strict checkpoint key compatibility, Mac
 performance and subjective quality remain **unverified**, not passed.
 See AI-MODELS.md for sources, license evidence and remaining gates.
+
+## Official Aria download-source correction — 2026-10-19
+
+After the model-site rule became available, `loubb/aria-medium-gen` returned 401.
+The public, non-gated `loubb/aria-medium-base` API and pinned model card identify
+`model-gen.safetensors` as the generation-tuned artifact. Metadata inspected at
+revision `5a1ef36c5007ee10fbe57d61d96725a7244bd2b2`: 2,634,170,640 bytes;
+LFS SHA256 `5e6b07ee2680f0044deea30da613d89b12e3e30d012d1812b388d6b8d8306c90`;
+Apache-2.0. Downloader pins that exact repo/file/revision/size/hash and refuses
+changed metadata or bytes. Manually supplied Aria weights must match that hash.
+
+A non-following official HEAD response identified a 302 to `us.aws.cdn.hf.co`.
+The actual artifact request still returned proxy 403. That exact host was added
+to the existing network draft; publishing is still required. No mirrors, disabled
+TLS checks or authentication bypass were used. No actual model weights were
+transferred, and actual MLX inference / Mac latency remain unverified.
+
+11 targeted adapter tests passed, including regression checks for canonical
+public file selection and metadata changes rejected before download. Downloader
+fixtures do not represent a real weight transfer or musical generation.

@@ -7,6 +7,13 @@ import time
 from pathlib import Path
 
 
+ARIA_REPOSITORY = 'loubb/aria-medium-base'
+ARIA_FILENAME = 'model-gen.safetensors'
+ARIA_REVISION = '5a1ef36c5007ee10fbe57d61d96725a7244bd2b2'
+ARIA_SHA256 = '5e6b07ee2680f0044deea30da613d89b12e3e30d012d1812b388d6b8d8306c90'
+ARIA_BYTES = 2634170640
+
+
 def hash_file(path):
     checksum=hashlib.sha256()
     with open(path,'rb') as stream:
@@ -18,19 +25,22 @@ def hash_file(path):
 def download_checkpoint(cache):
     """Resolve official revision, require its SHA256 metadata, verify actual bytes."""
     import re
-    from huggingface_hub import HfApi, hf_hub_download, hf_hub_url, get_hf_file_metadata
-    repository='loubb/aria-medium-gen'
-    revision=HfApi().model_info(repository).sha
+    from huggingface_hub import hf_hub_download, hf_hub_url, get_hf_file_metadata
+    repository=ARIA_REPOSITORY
+    filename=ARIA_FILENAME
+    revision=ARIA_REVISION
     if not re.fullmatch('[0-9a-f]{40}',revision or ''):
         raise ValueError('未获得不可变模型版本，停止下载')
-    meta=get_hf_file_metadata(hf_hub_url(repository,'model.safetensors',revision=revision))
+    meta=get_hf_file_metadata(hf_hub_url(repository,filename,revision=revision))
     if not isinstance(meta.size,int) or not 0<meta.size<=8*1024**3:
         raise ValueError('官方权重大小未知或超出8GB限制，停止下载')
     expected=(meta.etag or '').strip('"')
     if not re.fullmatch('[0-9a-f]{64}',expected):
         raise ValueError('权重源未提供可验证的SHA256，停止下载')
+    if expected != ARIA_SHA256 or meta.size != ARIA_BYTES:
+        raise ValueError('官方文件元数据与已核实版本不符，停止下载')
     print(f'准备获取官方 Aria 钢琴权重，大小 {meta.size} 字节；缓存可复用，不会训练。',flush=True)
-    path=hf_hub_download(repository,'model.safetensors',revision=revision,cache_dir=str(cache))
+    path=hf_hub_download(repository,filename,revision=revision,cache_dir=str(cache))
     if hash_file(path)!=expected:
         raise ValueError('音乐权重校验失败，停止加载')
     return path,revision
@@ -62,12 +72,15 @@ class AriaEngine:
         import platform
         if platform.system()!='Darwin' or platform.machine()!='arm64':
             raise ValueError('此 Aria 后端需要 Apple Silicon Mac；未回退到随机或聊天模型')
+        checksum=hash_file(path)
+        if checksum != ARIA_SHA256:
+            raise ValueError('权重不是已核实的 Aria model-gen.safetensors；没有加载或保留随机参数')
         from aria.run import _load_inference_model_mlx
         from ariautils.tokenizer import AbsTokenizer
         # Strict loading: missing parameters must fail rather than keep initialized values.
         self.model=_load_inference_model_mlx(str(path),'medium',strict=True)
         self.tokenizer=AbsTokenizer()
-        self.info={'ready':True,'model':'aria-medium-gen','sha256':hash_file(path),
+        self.info={'ready':True,'model':'aria-medium-gen','sha256':checksum, 'repository':ARIA_REPOSITORY, 'filename':ARIA_FILENAME,
                    'revision':revision,'trained_steps':None,'device':'mlx','capabilities':['solo_piano_continuation'],
                    'music_quality_verified':False}
         self.lock=threading.Lock()
