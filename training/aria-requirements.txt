@@ -2,7 +2,9 @@
 torch==2.9.1
 mido==1.3.3
 numpy==2.2.6
-mlx==0.26.0
+# 0.26.0 is not published on PyPI. 0.25.2 is published and satisfies
+# the pinned Aria revision's mlx<=0.26 requirement.
+mlx==0.25.2
 safetensors==0.6.2
 jsonlines==4.0.0
 tqdm==4.67.1

@@ -1,5 +1,15 @@
 # Native foundation validation
 
+## Mac MLX package pin correction — 2026-10-19
+
+The user's actual launcher failed because `mlx==0.26.0` is not published on
+PyPI. The pin is now `mlx==0.25.2`, a published version within the fixed Aria
+source revision's declared `mlx<=0.26` range. Actual pip downloads of the
+macOS 15 arm64 wheels for CPython 3.11, 3.12 and 3.13 succeeded, and each wheel's
+metadata reports version 0.25.2 and Requires-Python >=3.9. This verifies package
+availability, not execution of MLX or model loading on macOS. Existing users
+only need the requirements correction and launcher restart, not a GUI rebuild.
+
 ## Incremental updater timestamp regression — 2026-10-19
 
 A user macOS build compiled the new Main.cpp but failed to link
