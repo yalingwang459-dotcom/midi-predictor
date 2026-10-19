@@ -14,6 +14,34 @@ ARIA_SHA256 = '5e6b07ee2680f0044deea30da613d89b12e3e30d012d1812b388d6b8d8306c90'
 ARIA_BYTES = 2634170640
 
 
+class AriaMLXSamplingModel:
+    """Bridge the pinned sampler to its model's required cache slice bounds.
+
+    Upstream prefill/decode pass offset but omit max_kv_pos. The inner
+    Transformer nevertheless slices with max_kv_pos + 1, so None crashes.
+    Keep original weights/attention; supply the last actual cache position.
+    """
+    def __init__(self, model):
+        self.model = model
+
+    def eval(self):
+        return self.model.eval()
+
+    def setup_cache(self, **kwargs):
+        return self.model.setup_cache(**kwargs)
+
+    def __call__(self, idxs, input_pos, offset, max_kv_pos=None, pad_idxs=None):
+        if input_pos.ndim != 1 or input_pos.size == 0:
+            raise ValueError('Aria缓存位置为空或维度错误')
+        last = int(input_pos[-1].item())
+        bound = last if max_kv_pos is None else int(max_kv_pos.item() if hasattr(max_kv_pos, 'item') else max_kv_pos)
+        if last < 0 or bound < last:
+            raise ValueError('Aria缓存边界早于当前音符位置')
+        offset = int(offset.item() if hasattr(offset, 'item') else offset)
+        return self.model(idxs=idxs, input_pos=input_pos, offset=offset,
+                          max_kv_pos=bound, pad_idxs=pad_idxs)
+
+
 def hash_file(path):
     checksum=hashlib.sha256()
     with open(path,'rb') as stream:
@@ -131,7 +159,7 @@ class AriaEngine:
             if len(prompt)>7000:
                 raise ValueError('钢琴上下文过长，拒绝静默截断')
             mx.random.seed(prepared['seed'])
-            tokens=sample_batch(model=self.model,tokenizer=self.tokenizer,prompt=prompt,num_variations=1,
+            tokens=sample_batch(model=AriaMLXSamplingModel(self.model),tokenizer=self.tokenizer,prompt=prompt,num_variations=1,
                                 max_new_tokens=512,temp=.95,force_end=False,min_p=.035)[0]
             if tokens[:len(prompt)]!=prompt:
                 raise ValueError('模型改变了条件前缀，结果未使用')

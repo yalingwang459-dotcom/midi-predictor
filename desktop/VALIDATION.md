@@ -1,5 +1,26 @@
 # Native foundation validation
 
+## Aria MLX cache-bound fix — 2026-10-19
+
+The user's real Mac traceback reached pinned upstream
+`aria/inference/model_mlx.py:209`, where `max_kv_pos + 1` failed because the
+sampler's prefill call omitted the optional argument and propagated None. This
+was an upstream sampler/model call-contract mismatch, not a missing checkpoint.
+
+`AriaMLXSamplingModel` now forwards the last real input position as the cache
+bound when omitted and converts scalar offsets to Python integers. It delegates
+the original model, weight loading, cache allocation and attention; it does not
+alter logits, synthesize notes or patch installed upstream packages. Prefill and
+one-token decode regressions reproduce the None-bound failure and verify causal
+cache results, preserved input and rejected invalid positions. Four launcher
+tests cover the bundled adapter backup/update and guarded service restart.
+
+The dedicated `aria-mlx-cache-fix-0.2.zip` contains the adapter and existing
+restart launcher. It reuses local weights and installed dependencies, without
+GUI rebuilding. These are Linux contract regressions; real Mac MLX generation
+must still be rerun after installing the fix. No new listening/latency result is
+claimed.
+
 ## Inference failure diagnostics — 2026-10-19
 
 The user confirmed a real MLX health response and a native 0.2 connection showing

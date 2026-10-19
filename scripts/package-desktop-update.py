@@ -35,3 +35,16 @@ with ZipFile(diagnostic,'w',ZIP_DEFLATED) as archive:
 with ZipFile(diagnostic) as archive:
     assert archive.read('诊断桌面AI.command')==(ROOT/'诊断桌面AI.command').read_bytes()
 print(f'{diagnostic.name}: verified standalone diagnostic launcher')
+cache_fix=ROOT/'desktop/updates/aria-mlx-cache-fix-0.2.zip'
+with ZipFile(cache_fix,'w',ZIP_DEFLATED) as archive:
+    for relative in ['诊断桌面AI.command','training/aria_backend.py']:
+        source=ROOT/relative
+        item=ZipInfo('MLX续写修复/'+source.name,date_time=time.localtime(source.stat().st_mtime)[:6])
+        item.create_system=3
+        item.external_attr=(0o100755 if source.suffix=='.command' else 0o100644)<<16
+        item.compress_type=ZIP_DEFLATED
+        archive.writestr(item,source.read_bytes())
+with ZipFile(cache_fix) as archive:
+    assert archive.read('MLX续写修复/aria_backend.py')==(ROOT/'training/aria_backend.py').read_bytes()
+    assert archive.read('MLX续写修复/诊断桌面AI.command')==(ROOT/'诊断桌面AI.command').read_bytes()
+print(f'{cache_fix.name}: verified cache-bound fix and restart launcher')

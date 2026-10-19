@@ -22,6 +22,20 @@ cache = root/'training/runs/aria-cache'
 weights = list(cache.glob('models--loubb--aria-medium-base/snapshots/*/model-gen.safetensors'))
 if not weights:
     raise SystemExit('原项目缓存没有找到Aria权重，未停止原服务或重新下载；请保留本提示。')
+# The cache-fix package carries the reviewed adapter next to this launcher.
+adapter_patch = Path(sys.argv[1])/'aria_backend.py'
+if adapter_patch.is_file():
+    replacement = adapter_patch.read_text()
+    tree = ast.parse(replacement)
+    names = {node.name for node in tree.body if isinstance(node,ast.ClassDef)}
+    if not {'AriaEngine','AriaMLXSamplingModel'} <= names or '5e6b07ee2680f0044deea30da613d89b12e3e30d012d1812b388d6b8d8306c90' not in replacement:
+        raise SystemExit('修复文件格式或官方权重标识不符，未更新或停止服务。')
+    adapter = root/'training/aria_backend.py'
+    if not adapter.is_file(): raise SystemExit('原项目缺少Aria适配器，未停止服务。')
+    backup = adapter.with_name('aria_backend.py.before-mlx-cache-fix')
+    if not backup.exists(): backup.write_bytes(adapter.read_bytes())
+    adapter.write_text(replacement)
+    print('已更新MLX缓存位置兼容修复；原适配器已备份，权重未改动。',flush=True)
 service = root/'training/desktop_service.py'
 text = service.read_text()
 old = "            except Exception:\n                self.reply(500, {'error': '音乐模型推理失败；原工程未改动'})"

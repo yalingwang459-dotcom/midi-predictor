@@ -59,4 +59,18 @@ class DiagnosticTests(unittest.TestCase):
                 commands.assert_not_called();kill.assert_not_called()
             self.assertEqual(service.read_text(),before)
 
+    def test_cache_fix_bundle_updates_adapter_with_backup(self):
+        with tempfile.TemporaryDirectory() as directory:
+            home=Path(directory);root,_=self.fixture(home)
+            adapter=root/'training/aria_backend.py';adapter.write_text('# old adapter\n')
+            bundle=home/'bundle';bundle.mkdir()
+            replacement=(ROOT/'training/aria_backend.py').read_text()
+            (bundle/'aria_backend.py').write_text(replacement)
+            answers=[SimpleNamespace(stdout=''),SimpleNamespace(stdout='')]
+            with patch('pathlib.Path.home',return_value=home),patch('sys.argv',['diagnostic',str(bundle)]),patch('subprocess.run',side_effect=answers),patch('os.kill') as kill,patch('os.chdir'),patch('os.execv',side_effect=ExecReached),patch.dict('os.environ',{},clear=False),contextlib.redirect_stdout(io.StringIO()):
+                with self.assertRaises(ExecReached):exec(compile(PAYLOAD,'launcher','exec'),{})
+                kill.assert_not_called()
+            self.assertEqual(adapter.read_text(),replacement)
+            self.assertEqual(adapter.with_name('aria_backend.py.before-mlx-cache-fix').read_text(),'# old adapter\n')
+
 if __name__=='__main__':unittest.main()
