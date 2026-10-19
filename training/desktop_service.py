@@ -7,6 +7,7 @@ import json
 import math
 import threading
 import time
+import traceback
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
@@ -183,8 +184,11 @@ def make_server(engine, port=54329):
                 self.reply(422, {'error': str(e)})
             except RuntimeError as e:
                 self.reply(503, {'error': str(e)})
-            except Exception:
-                self.reply(500, {'error': '音乐模型推理失败；原工程未改动'})
+            except Exception as error:
+                # Keep the real traceback in the local service terminal. Do not
+                # log the request body, project notes, environment or weights.
+                traceback.print_exc()
+                self.reply(500, {'error': f'音乐模型推理失败（{type(error).__name__}）；原工程未改动。请查看AI服务终端末尾错误。'})
     return ThreadingHTTPServer(('127.0.0.1', port), Handler)
 
 

@@ -1,5 +1,22 @@
 # Native foundation validation
 
+## Inference failure diagnostics — 2026-10-19
+
+The user confirmed a real MLX health response and a native 0.2 connection showing
+the verified Aria hash. Actual generation still returned the service's generic
+HTTP 500; the underlying exception is not yet known. The service now prints its
+real traceback locally and returns its exception type without logging the request
+body, environment or weights. A new HTTP regression exercises this failure path;
+12 targeted Python cases pass. This does not establish successful Mac inference.
+
+The standalone `ai-diagnostics-0.2.zip` launcher locates an installed project,
+checks for its existing weights, backs up and enables tracebacks in older service
+code, verifies the module owning port 54329 before terminating it, and restarts
+the existing environment with an explicit local checkpoint. It does not install,
+download or train. Three launcher tests verify restart/backup, refusal to kill an
+unrelated process and refusal to change anything when weights are missing. Mac
+shell/MLX execution and the user's actual inference exception remain to diagnose.
+
 ## Mac MLX package pin correction — 2026-10-19
 
 The user's actual launcher failed because `mlx==0.26.0` is not published on

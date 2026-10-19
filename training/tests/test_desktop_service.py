@@ -3,6 +3,7 @@ import http.client
 import json
 import threading
 import unittest
+from unittest.mock import patch
 from training.desktop_service import prepare_request, convert_result, make_server
 from training.tokenizer import TOKENS, TPB
 
@@ -14,6 +15,24 @@ def request():
 
 
 class DesktopServiceTests(unittest.TestCase):
+    def test_unexpected_inference_failure_reports_type_and_logs_traceback(self):
+        class BrokenEngine:
+            def generate(self, value):
+                raise TypeError('diagnostic fixture details')
+        server=make_server(BrokenEngine(),0)
+        worker=threading.Thread(target=server.serve_forever,daemon=True); worker.start()
+        try:
+            with patch('training.desktop_service.traceback.print_exc') as log:
+                connection=http.client.HTTPConnection('127.0.0.1',server.server_port,timeout=3)
+                connection.request('POST','/continue',json.dumps(request()),
+                    {'Content-Type':'application/json','X-Studio-Client':'native-v1'})
+                response=connection.getresponse(); body=json.loads(response.read()); connection.close()
+                self.assertEqual(response.status,500)
+                self.assertIn('TypeError',body['error'])
+                self.assertNotIn('diagnostic fixture details',body['error'])
+                log.assert_called_once_with()
+        finally:
+            server.shutdown(); server.server_close(); worker.join()
     def test_real_conditions_no_target_leak_or_score_mutation(self):
         value=request(); original=copy.deepcopy(value)
         prepared=prepare_request(value)
