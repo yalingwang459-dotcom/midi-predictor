@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.22)
 # JUCE adds C sources to targets owned by this directory. Enabling C only in
 # JUCE's subdirectory leaves this scope without CMAKE_C_COMPILE_OBJECT.
-project(MidiStudioDesktop VERSION 0.1.0 LANGUAGES C CXX)
+project(MidiStudioDesktop VERSION 0.2.0 LANGUAGES C CXX)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 add_library(studio_core INTERFACE)
@@ -86,4 +86,17 @@ if(STUDIO_BUILD_HEADLESS_AUDIO_TESTS AND NOT APPLE)
   add_test(NAME studio_gui_syntax COMMAND "${CMAKE_CXX_COMPILER}" -std=c++17 -fsyntax-only
     -DJUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1 -DJUCE_STANDALONE_APPLICATION=1 -DJUCE_WEB_BROWSER=0 -DJUCE_USE_CURL=0
     "-I${JUCE_PATH}/modules" "-I${generated}" "${CMAKE_CURRENT_SOURCE_DIR}/src/Main.cpp")
+endif()
+
+if(STUDIO_BUILD_HEADLESS_AUDIO_TESTS AND NOT APPLE)
+  find_package(Python3 REQUIRED COMPONENTS Interpreter)
+  add_executable(studio_ai_client_tests tests/ClientTests.cpp
+    "${JUCE_PATH}/modules/juce_events/juce_events.cpp")
+  target_link_libraries(studio_ai_client_tests PRIVATE studio_audio_core)
+  target_compile_definitions(studio_ai_client_tests PRIVATE JUCE_MODAL_LOOPS_PERMITTED=1)
+  add_test(NAME studio_native_ai_protocol COMMAND "${Python3_EXECUTABLE}"
+    "${CMAKE_CURRENT_SOURCE_DIR}/tests/client_fixture.py" "$<TARGET_FILE:studio_ai_client_tests>")
+  set_tests_properties(studio_native_ai_protocol PROPERTIES
+    WORKING_DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}/.."
+    ENVIRONMENT "PYTHONPATH=${CMAKE_CURRENT_SOURCE_DIR}/..")
 endif()

@@ -39,7 +39,7 @@ def record_header(tokens):
 
 
 @torch.no_grad()
-def predict(model, row, device, *, seed=42, temperature=.8, max_events=256):
+def predict(model, row, device, *, seed=42, temperature=.8, max_events=256, allowed_tracks=None):
     if temperature <= 0 or max_events < 1:
         raise ValueError("temperature和max_events必须为正数")
     if device.type == "mps":
@@ -50,7 +50,11 @@ def predict(model, row, device, *, seed=42, temperature=.8, max_events=256):
     torch.manual_seed(seed)
     prefix = row["tokens"][:row["target_start"]]
     header = record_header(prefix)
-    allowed_tracks = [i for i,t in enumerate(header["tracks"]) if row["task"] == "CONTINUE" or t["role"] != "melody"]
+    eligible_tracks = [i for i,t in enumerate(header["tracks"]) if row["task"] == "CONTINUE" or t["role"] != "melody"]
+    if allowed_tracks is None:
+        allowed_tracks = eligible_tracks
+    elif not allowed_tracks or any(type(i) is not int or i not in eligible_tracks for i in allowed_tracks):
+        raise ValueError("生成轨道不在条件元数据允许范围内")
     minimum = header["length"] // 2 if row["task"] == "CONTINUE" else 0
     if len(prefix) + 6 > model.cfg.context:
         raise ValueError("上下文不足以生成一个完整事件")

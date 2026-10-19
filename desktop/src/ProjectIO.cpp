@@ -58,7 +58,7 @@ Score readProject(const juce::File& file) {
     }
     validate(score); return score;
 }
-void writeProject(const juce::File& file, const Score& score) {
+juce::var projectJson(const Score& score) {
     validate(score);
     auto value = object();
     put(value, "version", 1); put(value, "title", juce::String(score.title)); put(value, "chords", juce::String(score.chords));
@@ -77,7 +77,10 @@ void writeProject(const juce::File& file, const Score& score) {
         put(track, "notes", notes); tracks.add(track);
     }
     put(value, "tracks", tracks);
-    const auto json = juce::JSON::toString(value);
+    return value;
+}
+void writeProject(const juce::File& file, const Score& score) {
+    const auto json = juce::JSON::toString(projectJson(score));
     atomicWrite(file, juce::MemoryBlock(json.toRawUTF8(), json.getNumBytesAsUTF8()));
 }
 Score readMidi(const juce::File& file) {

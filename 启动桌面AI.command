@@ -1,0 +1,19 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")"
+trap 'result=$?; if [ "$result" -ne 0 ]; then echo "音乐模型尚未连接；没有修改工程，也没有自动训练。请保留上面的错误信息。"; fi; read -r -p "按回车关闭窗口…"; exit "$result"' EXIT
+if [[ "$(uname -s)" != Darwin || "$(uname -m)" != arm64 ]]; then echo '本版预训练钢琴模型需要 Apple Silicon Mac。'; exit 1; fi
+ai_python=""
+for candidate in python3.13 python3.12 python3.11 python3; do
+  if command -v "$candidate" >/dev/null 2>&1 && "$candidate" -c 'import sys; sys.exit(0 if (3,11)<=sys.version_info[:2]<=(3,13) else 1)' 2>/dev/null; then ai_python="$candidate"; break; fi
+done
+if [[ -z "$ai_python" ]]; then echo '需要 Python 3.11–3.13；请安装后重新打开本文件。'; exit 1; fi
+if [[ ! -x .venv-aria/bin/python ]]; then "$ai_python" -m venv .venv-aria; fi
+.venv-aria/bin/python -m pip install -r training/aria-requirements.txt
+# Keep upstream versions fixed; --no-deps avoids replacing pinned ariautils with upstream HEAD.
+.venv-aria/bin/python -m pip install --no-deps \
+  'ariautils @ git+https://github.com/EleutherAI/aria-utils.git@7c815755c6889a784b6a1b3343e9e8daa3e7d128' \
+  'aria @ git+https://github.com/EleutherAI/aria.git@c2f67bc90b49335543c0249fe00fb84a9337faf8'
+echo '启动预训练 Aria 钢琴续写模型。不训练，不调用 OpenAI。首次需要下载官方音乐权重并校验，后续复用缓存。'
+echo '此后端是钢琴续写，不是多乐器编曲；Mac实际听感和延迟仍需验收。'
+.venv-aria/bin/python -u -m training.desktop_service --backend aria

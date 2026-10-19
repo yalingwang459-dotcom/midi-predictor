@@ -2,29 +2,35 @@
 set -euo pipefail
 source_root="$(cd "$(dirname "$0")" && pwd)"
 trap 'result=$?; if [ "$result" -ne 0 ]; then echo "更新未完成，请保留上面的错误信息。"; fi; read -r -p "按回车关闭此窗口…"; exit "$result"' EXIT
-printf '%s\n' '请先关闭 Midi Studio。接下来选择你之前成功构建桌面版的原项目文件夹。' '这次只更新界面代码，备份原文件，保留已下载的 JUCE、音源和工程。'
-target_root="$(osascript -e 'POSIX path of (choose folder with prompt "请选择之前的 midi-predictor 项目文件夹（里面有 desktop 文件夹和构建桌面版.command）")')"
+printf '%s\n' '请先关闭 Midi Studio。接下来选择原来成功构建桌面版的项目文件夹。' '更新续写界面和本地模型服务；备份原文件，保留JUCE、工程和权重，不启动训练。'
+target_root="$(osascript -e 'POSIX path of (choose folder with prompt "请选择之前的原项目文件夹（里面有 desktop 文件夹和构建桌面版.command）")')"
 target_root="${target_root%/}"
 if [[ ! -f "$target_root/desktop/build-mac.sh" || ! -d "$target_root/desktop/.deps/JUCE/.git" ]]; then
-  echo '选中的不是已经构建过桌面版的项目文件夹；没有修改任何文件。请重新打开脚本并选择原来的项目。' >&2
+  echo '没有找到已构建过的原项目，未修改文件；请重新选择。' >&2
   exit 1
 fi
-if [[ "$source_root" != "$target_root" ]]; then
-  backup="$target_root/desktop/.update-backups/$(date +%Y%m%d-%H%M%S)"
-  mkdir -p "$backup"
-  cp "$target_root/desktop/src/Main.cpp" "$backup/Main.cpp"
-  cp "$target_root/desktop/CMakeLists.txt" "$backup/CMakeLists.txt"
-  if [[ -f "$target_root/desktop/src/Text.h" ]]; then cp "$target_root/desktop/src/Text.h" "$backup/Text.h"; fi
-  cp "$source_root/desktop/src/Main.cpp" "$target_root/desktop/src/Main.cpp"
-  cp "$source_root/desktop/src/Text.h" "$target_root/desktop/src/Text.h"
-  python3 - "$target_root/desktop/CMakeLists.txt" <<'PY'
-import sys
+python3 - "$source_root" "$target_root" <<'PY'
 from pathlib import Path
-p = Path(sys.argv[1])
-s = p.read_text(encoding='utf-8')
-s = s.replace('project(MidiStudioDesktop VERSION 0.1.0 LANGUAGES CXX)', 'project(MidiStudioDesktop VERSION 0.1.0 LANGUAGES C CXX)')
-p.write_text(s, encoding='utf-8')
+import shutil, sys, time
+source, target = map(Path, sys.argv[1:])
+files = ['desktop/CMakeLists.txt', 'desktop/build-mac.sh',
+         'desktop/src/Main.cpp', 'desktop/src/Text.h', 'desktop/src/AIClient.h', 'desktop/src/AISuggestion.h',
+         'desktop/src/ProjectIO.cpp', 'desktop/src/ProjectIO.h', 'desktop/src/Score.h',
+         'desktop/src/StudioEngine.cpp', 'desktop/src/StudioEngine.h',
+         'desktop/tests/CoreTests.cpp', 'desktop/tests/IOTests.cpp', 'desktop/tests/ClientTests.cpp', 'desktop/tests/client_fixture.py',
+         'training/__init__.py', 'training/desktop_service.py', 'training/aria_backend.py', 'training/predict.py',
+         'training/model.py', 'training/tokenizer.py', 'training/train.py',
+         'training/aria-requirements.txt', 'training/inference-requirements.txt', '启动桌面AI.command']
+if source.resolve() != target.resolve():
+    for name in files:
+        if not (source/name).is_file(): raise SystemExit('更新包不完整，未更新：'+name)
+    backup = target/'desktop/.update-backups'/str(time.time_ns())
+    for name in files:
+        destination = target/name
+        if destination.exists():
+            saved = backup/name; saved.parent.mkdir(parents=True,exist_ok=True); shutil.copy2(destination,saved)
+        destination.parent.mkdir(parents=True,exist_ok=True)
+        shutil.copy2(source/name,destination)
+    print('原文件已备份：'+str(backup),flush=True)
 PY
-  printf '原文件已备份到：%s\n' "$backup"
-fi
 bash "$target_root/desktop/build-mac.sh"

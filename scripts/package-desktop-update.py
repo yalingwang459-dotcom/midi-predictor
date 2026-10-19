@@ -1,0 +1,22 @@
+"""Package reviewed desktop source updates; never bundle models, secrets or SDKs."""
+from pathlib import Path
+from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
+ROOT=Path(__file__).resolve().parent.parent
+FILES=['更新已有桌面版.command','启动桌面AI.command','desktop/CMakeLists.txt','desktop/build-mac.sh',
+       'desktop/README.md','desktop/AI-MODELS.md',
+       *['desktop/src/'+n for n in ['Main.cpp','Text.h','AIClient.h','AISuggestion.h','ProjectIO.cpp','ProjectIO.h','Score.h','StudioEngine.cpp','StudioEngine.h']],
+       *['desktop/tests/'+n for n in ['CoreTests.cpp','IOTests.cpp','ClientTests.cpp','client_fixture.py']],
+       *['training/'+n for n in ['__init__.py','desktop_service.py','aria_backend.py','predict.py','model.py','tokenizer.py','train.py','aria-requirements.txt','inference-requirements.txt']]]
+output=ROOT/'desktop/updates/ai-continuation-0.2.zip'
+with ZipFile(output,'w',ZIP_DEFLATED) as archive:
+    for relative in FILES:
+        source=ROOT/relative
+        item=ZipInfo('桌面续写接入0.2/'+relative)
+        item.create_system=3
+        item.external_attr=(0o100755 if source.suffix in ('.sh','.command') else 0o100644)<<16
+        item.compress_type=ZIP_DEFLATED
+        archive.writestr(item,source.read_bytes())
+with ZipFile(output) as archive:
+    for relative in FILES:
+        assert archive.read('桌面续写接入0.2/'+relative)==(ROOT/relative).read_bytes()
+print(f'{output.name}: {output.stat().st_size} bytes; {len(FILES)} reviewed files verified')

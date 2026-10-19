@@ -59,3 +59,26 @@ verified the Unicode codepoints for 播放 / 钢琴 and the editing-region label
 UTF-8 roundtrip. Mac glyph rendering and GUI interaction remain to be checked on
 the user's machine. The updater shell was syntax checked; native AppleScript
 folder selection cannot be executed in this Linux environment.
+
+## Native AI bridge 0.2 — 2026-10-19
+
+Executed on Linux with GCC 14.2, JUCE 8.0.6 and Python 3.12:
+
+- 4/4 CTest cases: existing core/PCM checks plus suggestion application that
+  preserves source/other tracks, acceptance/undo, wrong-region rejection, actual
+  background native HTTP transport and UI callback (local protocol fixture),
+  and updated Main.cpp GUI syntax.
+- 9/9 targeted Python tests: real input token mapping and immutable conditions,
+  absolute output offsets, wrong-track/overlap rejection, context limits, actual
+  loopback HTTP/error/origin handling, refusal of an untrained checkpoint,
+  selected-track grammar with a deterministic protocol model, and Aria region
+  extraction/explicit solo context. Fixtures test mechanics, not learned music.
+- Both Mac launcher/updater shells pass bash syntax checking. AppleScript folder
+  selection and Mac pip/MLX installation were not executed on Linux.
+
+No previous trained weights exist in the current cloud checkout, and the user
+confirmed they have no best.pt either. No training was started. Official Aria
+source/docs were inspected; actual weights were blocked by HuggingFace 403.
+Therefore real Aria generation, strict checkpoint key compatibility, Mac
+performance and subjective quality remain **unverified**, not passed.
+See AI-MODELS.md for sources, license evidence and remaining gates.
