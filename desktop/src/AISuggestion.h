@@ -53,7 +53,7 @@ inline Score applyAccompaniment(const Score& original, const std::string& source
        std::abs(number(response["end_beat"])-end)>1e-6 || end>64*original.barBeats())
         throw std::runtime_error("编配区间与请求不符");
     const auto& parts=*response["tracks"].getArray();
-    if(instruments.empty() || instruments.size()>4 || parts.size()!=static_cast<int>(instruments.size()) || original.tracks.size()+instruments.size()>16)
+    if(instruments.empty() || instruments.size()>5 || parts.size()!=static_cast<int>(instruments.size()) || original.tracks.size()+instruments.size()>16)
         throw std::runtime_error("模型没有返回所有选定乐器，或轨道数量超限");
     if(std::none_of(original.tracks.begin(),original.tracks.end(),[&](const Track& t){return t.id==sourceId;}))
         throw std::runtime_error("原旋律轨不存在");
@@ -73,7 +73,7 @@ inline Score applyAccompaniment(const Score& original, const std::string& source
         track.role=track.instrument=="bass" ? "bass" : track.instrument=="drums" ? "drums" : "accompaniment";
         track.volume=number(part["volume"]); track.pan=number(part["pan"]);
         const auto& notes=*part["notes"].getArray();
-        if(notes.isEmpty() || (total+=notes.size())>256) throw std::runtime_error("编配音符为空或超过256个");
+        if(notes.isEmpty() || (total+=notes.size())>1024) throw std::runtime_error("编配音符为空或超过1024个");
         for(const auto& v:notes) {
             const double pitch=number(v["pitch"]), velocity=number(v["velocity"]);
             if(!v.isObject() || pitch!=std::floor(pitch) || pitch<0 || pitch>127 || velocity!=std::floor(velocity) || velocity<1 || velocity>127)

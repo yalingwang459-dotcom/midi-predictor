@@ -15,8 +15,9 @@ FILES=['更新已有桌面版.command','启动桌面AI.command','启动多乐器
        *['desktop/tests/'+n for n in ['CoreTests.cpp','IOTests.cpp','ClientTests.cpp','client_fixture.py']],
        *['training/'+n for n in ['__init__.py','desktop_service.py','aria_backend.py','harmony.py','multitrack_backend.py','predict.py','model.py','tokenizer.py','train.py','aria-requirements.txt','multitrack-requirements.txt','multitrack-inference-requirements.txt','inference-requirements.txt',
           'vendor/__init__.py','vendor/skytnt/__init__.py','vendor/skytnt/midi_model.py','vendor/skytnt/midi_tokenizer.py','vendor/skytnt/LICENSE','vendor/skytnt/NOTICE']]]
-output=ROOT/'desktop/updates/tone-harmony-0.3.1.zip'
-prefix='音源与和声0.3.1/'
+FILES=[name for name in FILES if '/examples/' not in name]+['training/melody_arranger.py','desktop/AUTO-ARRANGE.md']
+output=ROOT/'desktop/updates/melody-arranger-0.3.2.zip'
+prefix='旋律自动配器0.3.2/'
 with ZipFile(output,'w',ZIP_DEFLATED) as archive:
     for relative in FILES:
         source=ROOT/relative
@@ -28,15 +29,9 @@ with ZipFile(output,'w',ZIP_DEFLATED) as archive:
         item.external_attr=(0o100755 if source.suffix in ('.sh','.command') else 0o100644)<<16
         item.compress_type=ZIP_DEFLATED
         archive.writestr(item,source.read_bytes())
-    for preview in sorted((ROOT/'desktop/examples/tone-harmony-comparison').glob('*.wav')):
-        item=ZipInfo(prefix+'先试听/'+preview.name,date_time=time.localtime(preview.stat().st_mtime)[:6])
-        item.create_system=3;item.external_attr=0o100644<<16;item.compress_type=ZIP_DEFLATED
-        archive.writestr(item,preview.read_bytes())
 with ZipFile(output) as archive:
     for relative in FILES:
         assert archive.read(prefix+relative)==(ROOT/relative).read_bytes()
-    for preview in (ROOT/'desktop/examples/tone-harmony-comparison').glob('*.wav'):
-        assert archive.read(prefix+'先试听/'+preview.name)==preview.read_bytes()
 print(f'{output.name}: {output.stat().st_size} bytes; {len(FILES)} reviewed files verified')
 diagnostic=ROOT/'desktop/updates/ai-diagnostics-0.2.zip'
 with ZipFile(diagnostic,'w',ZIP_DEFLATED) as archive:

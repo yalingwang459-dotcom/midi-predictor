@@ -155,7 +155,7 @@ class StudioEngines:
     supports_accompaniment=True
     def __init__(self,piano,multitrack):
         self.piano=piano;self.multitrack=multitrack
-        self.info={**piano.info,'multitrack':multitrack.info}
+        self.info={**piano.info,'multitrack':multitrack.info,'native_protocol':2,'melody_arranger':True}
         self.lock=threading.Lock()
     def generate(self,value):
         if not isinstance(value,dict):raise ValueError('音乐请求须为对象')
@@ -164,9 +164,9 @@ class StudioEngines:
             from .multitrack_backend import prepare_accompaniment
             prepared=prepare_accompaniment(value)
             return {'kind':'harmony','harmony':prepared['harmony']}
-        if task not in ('continue','accompany'):raise ValueError('音乐任务无效')
+        if task not in ('continue','accompany','arrange_melody'):raise ValueError('音乐任务无效')
         if not self.lock.acquire(blocking=False):raise RuntimeError('音乐模型忙，请等待当前任务完成')
-        try:return (self.multitrack if task=='accompany' else self.piano).generate(value)
+        try:return (self.multitrack if task in ('accompany','arrange_melody') else self.piano).generate(value)
         finally:self.lock.release()
 
 
@@ -205,8 +205,8 @@ def make_server(engine, port=54329):
                     raise ValueError('请求体为空或超过2MB')
                 self.connection.settimeout(15)
                 value = json.loads(self.rfile.read(length))
-                if isinstance(value,dict) and value.get('task')=='accompany' and not getattr(engine,'supports_accompaniment',False):
-                    raise ValueError('当前服务只支持钢琴续写；请启动0.3版多乐器AI服务')
+                if isinstance(value,dict) and value.get('task') in ('accompany','arrange_melody') and not getattr(engine,'supports_accompaniment',False):
+                    raise ValueError('当前服务只支持钢琴续写；请启动0.3.2版多乐器AI服务')
                 started = time.perf_counter()
                 result = engine.generate(value)
                 result['request_ms'] = (time.perf_counter()-started)*1000

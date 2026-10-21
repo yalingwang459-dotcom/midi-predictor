@@ -94,6 +94,7 @@ class ServiceRootTests(unittest.TestCase):
         (root/'desktop/.deps/JUCE/.git').mkdir(parents=True)
         (root/'training').mkdir()
         (root/'training/multitrack_backend.py').touch()
+        (root/'training/melody_arranger.py').touch()
     def select(self,home,current):
         with patch('pathlib.Path.home',return_value=home),patch('sys.argv',['launcher',str(current)]),contextlib.redirect_stdout(io.StringIO()):
             namespace={};exec(compile(self.code,'root-selector','exec'),namespace)
@@ -109,6 +110,30 @@ class ServiceRootTests(unittest.TestCase):
             self.installed(home/'Downloads/midi-predictor-other')
             self.assertEqual(self.select(home,current),current)
 
+
+class UpdateRootTests(unittest.TestCase):
+    code=UPDATER.split("<<'TARGET_PY'\n",1)[1].split('\nTARGET_PY\n',1)[0]
+    def installed(self,path):
+        (path/'desktop/.deps/JUCE/.git').mkdir(parents=True)
+        (path/'desktop/build-mac.sh').touch()
+    def select(self,home,current):
+        output=io.StringIO()
+        with patch('pathlib.Path.home',return_value=home),patch('sys.argv',['updater',str(current)]),contextlib.redirect_stdout(output):
+            exec(compile(self.code,'update-root','exec'),{})
+        return output.getvalue().strip()
+    def test_unique_built_project_is_detected_without_a_folder_dialog(self):
+        with tempfile.TemporaryDirectory() as directory:
+            home=Path(directory);project=home/'Downloads/midi-predictor-main';self.installed(project)
+            self.assertEqual(self.select(home,home/'package'),str(project))
+    def test_ambiguous_projects_require_selection(self):
+        with tempfile.TemporaryDirectory() as directory:
+            home=Path(directory)
+            self.installed(home/'Downloads/midi-predictor-a');self.installed(home/'Documents/midi-predictor-b')
+            self.assertEqual(self.select(home,home/'package'),'')
+    def test_updating_inside_the_built_project_stays_in_place(self):
+        with tempfile.TemporaryDirectory() as directory:
+            home=Path(directory);project=home/'Documents/midi-predictor-main';self.installed(project)
+            self.assertEqual(self.select(home,project),str(project))
 
 if __name__ == '__main__':
     unittest.main()

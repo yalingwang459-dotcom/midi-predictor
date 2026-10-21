@@ -20,7 +20,7 @@ struct Score {
     int numerator = 4, denominator = 4, tonic = 0, bars = 4;
     bool minor = false;
     int harmonyStartBar = 1, harmonyBars = 2;
-    bool harmonyGuidance = true;
+    bool harmonyGuidance = false;
     std::vector<Track> tracks;
     double barBeats() const { return numerator * 4.0 / denominator; }
     double endBeat() const {

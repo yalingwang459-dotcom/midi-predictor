@@ -1,0 +1,32 @@
+{
+  "http_statuses": [
+    200,
+    200
+  ],
+  "same_seed": 47,
+  "input_melodies_differ": true,
+  "accompaniment_changed": true,
+  "original_tracks_unchanged": true,
+  "model": {
+    "ready": true,
+    "model": "midi-model-tv2o-medium",
+    "sha256": "82ac8b2217f8f66f79737e444fe60c686d3cbfee54b0c8ef717f701213bbbb83",
+    "repository": "skytnt/midi-model-tv2o-medium",
+    "revision": "0f8f265d4330f4e46527ac2313200254c5757f5f",
+    "device": "cpu",
+    "capabilities": [
+      "constrained_multitrack_accompaniment"
+    ],
+    "conditioning": "optional whole-region heuristic harmony guides logits; melody events injected chronologically; per-bar part coverage/duration constraints; other original tracks preserved, not model conditions",
+    "music_quality_verified": false
+  },
+  "platform": "Linux CPU; not Mac MPS",
+  "music_quality_verified": false,
+  "native_client_verified": true,
+  "actual_native_pcm": {
+    "frames": 278597,
+    "raw_rms": 0.0383206,
+    "raw_peak": 0.188884,
+    "gain": 1
+  }
+}

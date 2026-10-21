@@ -60,7 +60,7 @@ def prepare_accompaniment(value):
     if type(seed) is not int or not 0<=seed<=2147483644:raise ValueError('随机种子无效')
     from .harmony import plan_harmony
     harmony=plan_harmony(source,start,end,value.get('chords'))
-    guided=value.get('harmony_guidance',True)
+    guided=value.get('harmony_guidance',False)
     if type(guided) is not bool:raise ValueError('和声引导开关须为布尔值')
     return dict(project=project,selected=selected,source=source,instruments=instruments,start=start,end=end,seed=seed,harmony=harmony,guided=guided)
 
@@ -83,10 +83,13 @@ class MultitrackEngine:
         self.tokenizer=self.model.tokenizer;self.lock=threading.Lock()
         self.info=dict(ready=True,model='midi-model-tv2o-medium',sha256=WEIGHT_SHA,
             repository=REPOSITORY,revision=REVISION,device=str(self.device),capabilities=['constrained_multitrack_accompaniment'],
-            conditioning='whole-region heuristic harmony guides logits; melody events injected chronologically; per-bar part coverage/duration constraints; other original tracks preserved, not model conditions',music_quality_verified=False)
+            conditioning='optional whole-region heuristic harmony guides logits; melody events injected chronologically; per-bar part coverage/duration constraints; other original tracks preserved, not model conditions',music_quality_verified=False)
 
     def generate(self,value):
-        prepared=prepare_accompaniment(value)
+        if isinstance(value,dict) and value.get('task')=='arrange_melody':
+            from .melody_arranger import prepare_melody_arrangement
+            prepared=prepare_melody_arrangement(value)
+        else:prepared=prepare_accompaniment(value)
         if not self.lock.acquire(blocking=False):raise RuntimeError('多乐器模型忙，请等待当前任务完成')
         try:return self._generate(prepared)
         finally:self.lock.release()
@@ -96,6 +99,9 @@ class MultitrackEngine:
         from transformers import DynamicCache
         from .desktop_service import PROGRAMS
         started=time.perf_counter();tok=self.tokenizer;model=self.model
+        rich=p.get('rich',False)
+        from .melody_arranger import MIX,POLYPHONY,RANGES as RICH_RANGES
+        maximum_events=1024 if rich else 256
         rng=torch.Generator(device='cpu').manual_seed(p['seed'])
         context=[[tok.bos_id]+[tok.pad_id]*(tok.max_token_seq-1)]
         def row(event):
@@ -124,6 +130,11 @@ class MultitrackEngine:
             if not any(n[0]==boundary for n in known):known.append((boundary,None,0,0))
         known.sort(key=lambda n:(n[0],-1 if n[1] is None else n[1]))
         cache=DynamicCache();used=0;last_tick=0;last_quarter=0;active={};generated=0;last_hidden=None
+        def available(part,tick):
+            return not rich or sum(until>tick for (track,pitch),until in active.items() if track==part['track'])<POLYPHONY[part['instrument']]
+        def valid_fractions(quarter,stop,at):
+            return [fraction for fraction in range(max(0,max(last_tick,at)-quarter*16),min(15,stop-1-quarter*16,int(total_ticks-8 if rich else total_ticks-1)-quarter*16)+1)
+                    if any(available(candidate,quarter*16+fraction) for candidate in parts)]
         def covered(part,bar):
             a=p['start']+bar*4;b=a+4
             return any(n['start_beat']<b and n['start_beat']+n['duration_beats']>a for n in part['notes'])
@@ -169,9 +180,9 @@ class MultitrackEngine:
                 current_bar=at//64
                 closing_bar=at%64==0 or stop//64>current_bar or index==len(known)
                 # Bound compute/density; no hand-written accompaniment notes.
-                budget=min(24,max(4,math.ceil((stop-at)/16*8)))
+                budget=min(24,max(len(parts) if rich else 4,math.ceil((stop-at)/16*8)))
                 for event_index in range(budget):
-                    if generated>=256:raise ValueError('生成超过256音符限制，请缩短小节或减少乐器')
+                    if generated>=maximum_events:raise ValueError('生成音符达到上限，请缩短旋律或减少小节；没有交付截断伴奏')
                     hidden=forward();token_cache=DynamicCache();sequence=[];event=[];part=None;onset=None
                     for i,name in enumerate(['event',*tok.events['note']]):
                         x=None if not sequence else torch.tensor([[sequence[-1]]],dtype=torch.long,device=self.device)
@@ -180,26 +191,29 @@ class MultitrackEngine:
                             # Fulfil requested instrumentation during decoding,
                             # never by adding hand-written notes after generation.
                             missing_parts=[candidate for candidate in parts if not covered(candidate,current_bar)]
-                            allowed=[tok.event_ids['note']]
-                            if not closing_bar or not missing_parts:allowed.append(tok.eos_id)
-                        elif name=='time1':allowed=parameter(name,range(max(0,at//16-last_quarter),(stop-1)//16-last_quarter+1))
+                            can_start=any(valid_fractions(last_quarter+delta,stop,at) for delta in range(max(0,at//16-last_quarter),(stop-1)//16-last_quarter+1))
+                            allowed=[tok.event_ids['note']] if can_start else []
+                            if not can_start or not closing_bar or not missing_parts:allowed.append(tok.eos_id)
+                        elif name=='time1':allowed=parameter(name,[delta for delta in range(max(0,at//16-last_quarter),(stop-1)//16-last_quarter+1) if valid_fractions(last_quarter+delta,stop,at)])
                         elif name=='time2':
                             quarter=last_quarter+event[0]
-                            allowed=parameter(name,range(max(0,last_tick-quarter*16),min(15,stop-1-quarter*16)+1))
+                            allowed=parameter(name,valid_fractions(quarter,stop,at))
                         elif name=='track':
                             missing_parts=[candidate for candidate in parts if not covered(candidate,current_bar)]
                             eligible=missing_parts if closing_bar and budget-event_index<=len(missing_parts) else parts
-                            allowed=parameter(name,[part['track'] for part in eligible])
+                            eligible=[candidate for candidate in eligible if available(candidate,onset)]
+                            if not eligible:eligible=[candidate for candidate in parts if available(candidate,onset)]
+                            allowed=parameter(name,[candidate['track'] for candidate in eligible])
                         elif name=='channel':allowed=parameter(name,[part['channel']])
                         elif name=='pitch':
-                            lo,hi=RANGES.get(part['instrument'],(36,96))
+                            lo,hi=(RICH_RANGES if rich else RANGES).get(part['instrument'],(36,96))
                             candidates=[pitch for pitch in range(lo,hi+1) if active.get((part['track'],pitch),-1)<=onset]
                             allowed=parameter(name,candidates)
                         elif name=='velocity':allowed=parameter(name,range(1,128))
                         else:
                             remaining=total_ticks-onset
-                            minimum={'strings':16,'pad':16,'bass':4,'guitar':2}.get(part['instrument'],1)
-                            maximum={'strings':64,'pad':64,'bass':32,'guitar':32,'drums':16}.get(part['instrument'],64)
+                            minimum={'strings':16,'pad':8 if rich else 16,'bass':4,'guitar':2,'epiano':4 if rich else 1}.get(part['instrument'],1)
+                            maximum={'strings':64,'pad':128 if rich else 64,'bass':48 if rich else 32,'guitar':32,'drums':16}.get(part['instrument'],64)
                             allowed=parameter(name,range(min(minimum,remaining),min(maximum,remaining)+1))
                         token=choose(logits,allowed);sequence.append(token)
                         if name=='event':
@@ -220,7 +234,7 @@ class MultitrackEngine:
         for part in parts:
             instrument=part['instrument']
             tracks.append(dict(name=NAMES[instrument],instrument=instrument,role='bass' if instrument=='bass' else 'drums' if instrument=='drums' else 'accompaniment',
-                notes=part['notes'],volume=.5 if instrument!='bass' else .6,pan=0))
-        return dict(kind='accompaniment',source_track_id=p['selected']['id'],start_beat=p['start'],end_beat=p['end'],tracks=tracks,
-            harmony=p['harmony'],harmony_guidance=p['guided'],context_track_ids=[p['selected']['id']],model=self.info,timing={'total_ms':(time.perf_counter()-started)*1000},
+                notes=part['notes'],volume=MIX[instrument][0] if rich else .5 if instrument!='bass' else .6,pan=MIX[instrument][1] if rich else 0))
+        return dict(kind='accompaniment',arrangement_mode='selected_melody_full_band' if rich else 'custom_parts',source_track_id=p['selected']['id'],start_beat=p['start'],end_beat=p['end'],tracks=tracks,
+            harmony=p['harmony'],harmony_guidance=p['guided'],source_note_count=len(p['source']),context_track_ids=[p['selected']['id']],model={**self.info,'conditioning':'live selected melody and generated parts in one cache; no A-demo notes and no chord-pitch bias'} if rich else self.info,timing={'total_ms':(time.perf_counter()-started)*1000},
             music_quality_verified=False,decoding='16 subdivisions per quarter; learned note events under per-bar coverage, range, duration and optional harmony logit preferences; melody forced, no rule note filling')

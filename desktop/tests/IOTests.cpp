@@ -77,6 +77,19 @@ int main(int argc, char** argv) {
         arrangement.getDynamicObject()->setProperty("tracks",parts);
         rejected=false;try{studio::applyAccompaniment(score,"lead",arrangement,0,4,{"guitar","bass","strings"});}catch(...){rejected=true;}
         if(!rejected || score.tracks.size()!=2) throw std::runtime_error("Malformed later part was partially accepted");
+        juce::Array<juce::var> fullBand;
+        for(const auto& instrument:std::vector<std::string>{"epiano","bass","drums","guitar","pad"}) {
+            juce::var part(new juce::DynamicObject());
+            part.getDynamicObject()->setProperty("instrument",juce::String(instrument));
+            part.getDynamicObject()->setProperty("name",juce::String(instrument));
+            part.getDynamicObject()->setProperty("volume",.5);part.getDynamicObject()->setProperty("pan",0.0);
+            part.getDynamicObject()->setProperty("notes",notes);fullBand.add(part);
+        }
+        arrangement.getDynamicObject()->setProperty("tracks",fullBand);
+        const auto full=studio::applyAccompaniment(score,"lead",arrangement,0,4,{"epiano","bass","drums","guitar","pad"});
+        if(full.tracks.size()!=7 || full.tracks[0].notes.size()!=score.tracks[0].notes.size() || full.tracks[1].notes.size()!=score.tracks[1].notes.size()) throw std::runtime_error("One-click arrangement did not append five parts atomically");
+        studio::History fullHistory(score);fullHistory.commit(full);fullHistory.undo();
+        if(fullHistory.score().tracks.size()!=2) throw std::runtime_error("Full arrangement undo lost original tracks");
         studio::StudioEngine engine;
         engine.load(score); engine.prepareToPlay(257,48000);
         juce::AudioBuffer<float> buffer(2,257);
@@ -98,7 +111,7 @@ int main(int argc, char** argv) {
         if(!engine.hasSoundFont()) throw std::runtime_error("SF2 not loaded");
         // Exercise the complete GM sample bank, real velocity response, drums,
         // stereo pan and sample-offset events through the actual engine.
-        for(const auto* id:{"piano","guitar","bass","strings","drums"}) {
+        for(const auto* id:{"piano","epiano","guitar","bass","strings","pad","drums"}) {
             auto probe=score; probe.bars=1; probe.tracks.resize(1); probe.tracks[0].instrument=id;
             probe.tracks[0].notes={{id==std::string("drums")?38:60,.13,.35,95}};
             engine.load(probe); engine.prepareToPlay(257,48000);
