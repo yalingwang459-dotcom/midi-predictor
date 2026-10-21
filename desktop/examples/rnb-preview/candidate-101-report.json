@@ -1,0 +1,36 @@
+{
+  "model": {
+    "ready": true,
+    "model": "midi-model-tv2o-medium",
+    "sha256": "82ac8b2217f8f66f79737e444fe60c686d3cbfee54b0c8ef717f701213bbbb83",
+    "repository": "skytnt/midi-model-tv2o-medium",
+    "revision": "0f8f265d4330f4e46527ac2313200254c5757f5f",
+    "device": "cpu",
+    "capabilities": [
+      "offline_ensemble_continuation_experiment"
+    ],
+    "conditioning": "all five authored prompt tracks in one continuous cache; no heuristic chord bias",
+    "music_quality_verified": false
+  },
+  "prompt_bars": 4,
+  "generated_region": [
+    16,
+    64
+  ],
+  "seed": 101,
+  "generated_notes": {
+    "epiano": 145,
+    "bass": 48,
+    "drums": 160,
+    "guitar": 27,
+    "pad": 33
+  },
+  "total_generated_notes": 413,
+  "total_ms": 29128.548710999894,
+  "harmony_guidance": false,
+  "reference_audio_used_as_model_input": false,
+  "new_training": false,
+  "music_quality_verified": false,
+  "termination": "EOS or exhausted legal onsets; last half beat reserved for release; no synthetic closing chord",
+  "method": "all five prompt parts condition one continuous KV cache; learned continuation after four authored bars; no pitch-class harmony bias"
+}
