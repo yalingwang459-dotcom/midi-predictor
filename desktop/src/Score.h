@@ -19,6 +19,8 @@ struct Score {
     double tempo = 80;
     int numerator = 4, denominator = 4, tonic = 0, bars = 4;
     bool minor = false;
+    int harmonyStartBar = 1, harmonyBars = 2;
+    bool harmonyGuidance = true;
     std::vector<Track> tracks;
     double barBeats() const { return numerator * 4.0 / denominator; }
     double endBeat() const {
@@ -38,7 +40,8 @@ inline void validate(const Score& score) {
         score.numerator < 1 || score.numerator > 16 ||
         (score.denominator != 2 && score.denominator != 4 && score.denominator != 8 && score.denominator != 16) ||
         score.bars < 1 || score.bars > 64 || score.tonic < 0 || score.tonic > 11 ||
-        score.tracks.empty() || score.tracks.size() > 16)
+        score.tracks.empty() || score.tracks.size() > 16 || score.harmonyStartBar<1 ||
+        (score.harmonyBars!=1 && score.harmonyBars!=2 && score.harmonyBars!=4) || score.harmonyStartBar-1+score.harmonyBars>64)
         throw std::runtime_error("工程速度、拍号、小节或轨道数量无效");
     size_t count = 0;
     std::vector<std::string> ids;

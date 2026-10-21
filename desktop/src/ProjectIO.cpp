@@ -43,6 +43,9 @@ Score readProject(const juce::File& file) {
     score.tempo = number(value, "tempo"); score.numerator = integer(value, "numerator");
     score.denominator = integer(value, "denominator"); score.bars = integer(value, "bars");
     score.tonic = integer(value, "tonic"); score.minor = boolean(value, "minor");
+    if(value.hasProperty("harmony_start_bar")) score.harmonyStartBar=integer(value,"harmony_start_bar");
+    if(value.hasProperty("harmony_bars")) score.harmonyBars=integer(value,"harmony_bars");
+    if(value.hasProperty("harmony_guidance")) score.harmonyGuidance=boolean(value,"harmony_guidance");
     const auto tracks = field(value, "tracks");
     if (!tracks.isArray() || tracks.size() > 16) throw std::runtime_error("轨道列表无效");
     int total = 0;
@@ -64,6 +67,7 @@ juce::var projectJson(const Score& score) {
     put(value, "version", 1); put(value, "title", juce::String(score.title)); put(value, "chords", juce::String(score.chords));
     put(value, "tempo", score.tempo); put(value, "numerator", score.numerator); put(value, "denominator", score.denominator);
     put(value, "bars", score.bars); put(value, "tonic", score.tonic); put(value, "minor", score.minor);
+    put(value,"harmony_start_bar",score.harmonyStartBar);put(value,"harmony_bars",score.harmonyBars);put(value,"harmony_guidance",score.harmonyGuidance);
     juce::Array<juce::var> tracks;
     for (const auto& t : score.tracks) {
         auto track = object();

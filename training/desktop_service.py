@@ -160,6 +160,10 @@ class StudioEngines:
     def generate(self,value):
         if not isinstance(value,dict):raise ValueError('音乐请求须为对象')
         task=value.get('task','continue')
+        if task=='analyze_harmony':
+            from .multitrack_backend import prepare_accompaniment
+            prepared=prepare_accompaniment(value)
+            return {'kind':'harmony','harmony':prepared['harmony']}
         if task not in ('continue','accompany'):raise ValueError('音乐任务无效')
         if not self.lock.acquire(blocking=False):raise RuntimeError('音乐模型忙，请等待当前任务完成')
         try:return (self.multitrack if task=='accompany' else self.piano).generate(value)

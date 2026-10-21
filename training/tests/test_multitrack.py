@@ -22,17 +22,19 @@ class MultitrackRequestTests(unittest.TestCase):
                 return -2*torch.arange(tok.vocab_size,dtype=torch.float32).reshape(1,1,-1)
         engine=object.__new__(MultitrackEngine);engine.device=torch.device('cpu');engine.tokenizer=tok
         engine.model=Protocol();engine.lock=threading.Lock();engine.info={'model':'protocol-fixture'}
-        value=request();value.update(bars=1,instruments=['guitar','bass','strings'])
+        value=request();value.update(bars=2,instruments=['guitar','bass','strings'])
         value['project']['tracks'][0]['notes']=value['project']['tracks'][0]['notes'][:1]
         before=copy.deepcopy(value);result=engine.generate(value)
         self.assertEqual(value,before)
         self.assertEqual([t['instrument'] for t in result['tracks']],value['instruments'])
         for track in result['tracks']:
             self.assertTrue(track['notes'])
+            for bar in range(value['bars']):
+                self.assertTrue(any(n['start_beat']<(bar+1)*4 and n['start_beat']+n['duration_beats']>bar*4 for n in track['notes']))
             active={}
             for note in track['notes']:
                 self.assertGreaterEqual(note['start_beat'],0)
-                self.assertLessEqual(note['start_beat']+note['duration_beats'],4)
+                self.assertLessEqual(note['start_beat']+note['duration_beats'],8)
                 self.assertLessEqual(active.get(note['pitch'],-1),note['start_beat'])
                 active[note['pitch']]=note['start_beat']+note['duration_beats']
 

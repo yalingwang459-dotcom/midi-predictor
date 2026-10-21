@@ -2,14 +2,14 @@
 #include "StudioEngine.h"
 #include "AISuggestion.h"
 #include <iostream>
-int main() {
+int main(int argc, char** argv) {
     const auto directory=juce::File::getSpecialLocation(juce::File::tempDirectory).getChildFile(juce::Uuid().toString());
     directory.createDirectory();
     try {
         studio::Score score; score.tempo=110;
         studio::Track a; a.id="lead"; a.notes={{60,0,1,80},{67,1,1,100}};
         studio::Track b; b.id="bass"; b.instrument="bass"; b.notes={{36,0,2,60}};
-        score.tracks={a,b};
+        score.tracks={a,b}; score.chords="C | G";score.harmonyStartBar=2;score.harmonyBars=2;score.harmonyGuidance=false;
         const auto json=directory.getChildFile("roundtrip.json");
         studio::writeProject(json,score); const auto restored=studio::readProject(json);
         if(restored.tracks.size()!=2 || restored.tracks[1].instrument!="bass" || restored.tracks[0].notes[1].velocity!=100)
@@ -66,6 +66,7 @@ int main() {
         if(multiImported.tracks.size()!=5 || multiImported.tracks[2].instrument!="guitar" || multiImported.tracks[4].instrument!="strings")
             throw std::runtime_error("Multitrack MIDI lost instrument programs");
         studio::writeProject(json,arranged);const auto multiRestored=studio::readProject(json);
+        if(multiRestored.harmonyStartBar!=2 || multiRestored.harmonyBars!=2 || multiRestored.harmonyGuidance || multiRestored.chords!="C | G") throw std::runtime_error("Harmony settings lost in project roundtrip");
         if(multiRestored.tracks.size()!=5 || multiRestored.tracks[0].notes.size()!=score.tracks[0].notes.size())
             throw std::runtime_error("Multitrack JSON save lost original melody");
         studio::History arranging(score);arranging.commit(arranged);arranging.undo();
@@ -92,6 +93,36 @@ int main() {
         engine.releaseResources(); engine.getNextAudioBlock({&buffer,0,257});
         if(buffer.getMagnitude(0,257)!=0) throw std::runtime_error("Stop did not silence output");
         std::cout<<"JSON/MIDI roundtrip, invalid project rejection, actual MP3 decode, stereo mix and stop passed; PCM energy "<<energy<<'\n';
+        if(argc!=2) throw std::runtime_error("Missing SF2 fixture path");
+        engine.loadSoundFont(juce::File(argv[1]));
+        if(!engine.hasSoundFont()) throw std::runtime_error("SF2 not loaded");
+        // Exercise the complete GM sample bank, real velocity response, drums,
+        // stereo pan and sample-offset events through the actual engine.
+        for(const auto* id:{"piano","guitar","bass","strings","drums"}) {
+            auto probe=score; probe.bars=1; probe.tracks.resize(1); probe.tracks[0].instrument=id;
+            probe.tracks[0].notes={{id==std::string("drums")?38:60,.13,.35,95}};
+            engine.load(probe); engine.prepareToPlay(257,48000);
+            double fontEnergy=0;
+            for(int block=0;block<400;++block) {
+                engine.getNextAudioBlock({&buffer,0,257});
+                for(int c=0;c<2;++c) for(int n=0;n<257;++n) {
+                    const auto x=buffer.getSample(c,n);
+                    if(!std::isfinite(x) || std::abs(x)>.981) throw std::runtime_error("Invalid SF2 PCM");
+                    fontEnergy+=x*x;
+                    if(static_cast<int64_t>(block)*257+n < std::llround(.13*60/probe.tempo*48000) && x!=0) throw std::runtime_error("SF2 note played before its scheduled sample");
+                }
+            }
+            if(fontEnergy<.001) throw std::runtime_error("SF2 instrument silent");
+            engine.releaseResources();engine.getNextAudioBlock({&buffer,0,257});
+            if(buffer.getMagnitude(0,257)!=0) throw std::runtime_error("SF2 stop failed");
+        }
+        bool badFont=false;try { engine.loadSoundFont(directory.getChildFile("missing.sf2")); } catch(...) { badFont=true; }
+        if(!badFont || !engine.hasSoundFont()) throw std::runtime_error("Failed font replacement lost original bank");
+        engine.useSoundFont(false);engine.setRoom(true);engine.load(score);engine.prepareToPlay(257,48000);
+        double roomEnergy=0;
+        for(int i=0;i<400;++i) {engine.getNextAudioBlock({&buffer,0,257});roomEnergy+=buffer.getRMSLevel(0,0,257);}
+        if(roomEnergy<.001) throw std::runtime_error("Legacy comparison/reverb silent");
+        engine.releaseResources();
         directory.deleteRecursively();
     } catch(const std::exception& error) { directory.deleteRecursively(); std::cerr<<error.what()<<'\n'; return 1; }
 }

@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.22)
 # JUCE adds C sources to targets owned by this directory. Enabling C only in
 # JUCE's subdirectory leaves this scope without CMAKE_C_COMPILE_OBJECT.
-project(MidiStudioDesktop VERSION 0.3.0 LANGUAGES C CXX)
+project(MidiStudioDesktop VERSION 0.3.1 LANGUAGES C CXX)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 add_library(studio_core INTERFACE)
@@ -33,7 +33,7 @@ if(STUDIO_BUILD_APP)
     add_executable(studio_io_tests tests/IOTests.cpp src/ProjectIO.cpp src/StudioEngine.cpp)
     target_link_libraries(studio_io_tests PRIVATE studio_core StudioSamples juce::juce_audio_formats)
     target_compile_definitions(studio_io_tests PRIVATE JUCE_USE_CURL=0 JUCE_USE_MP3AUDIOFORMAT=1)
-    add_test(NAME studio_io_and_pcm COMMAND studio_io_tests)
+    add_test(NAME studio_io_and_pcm COMMAND studio_io_tests "${CMAKE_CURRENT_SOURCE_DIR}/../public/soundfonts/GeneralUser-GS.sf2")
   endif()
   target_sources(MidiStudio PRIVATE src/Main.cpp src/ProjectIO.cpp src/StudioEngine.cpp)
   target_compile_definitions(MidiStudio PRIVATE JUCE_WEB_BROWSER=0 JUCE_USE_CURL=0
@@ -46,7 +46,14 @@ if(STUDIO_BUILD_APP)
       "${CMAKE_CURRENT_SOURCE_DIR}/../public/soundfonts/ATTRIBUTION.md"
       "${CMAKE_CURRENT_SOURCE_DIR}/../public/soundfonts/SALAMANDER-README.txt"
       "${CMAKE_CURRENT_SOURCE_DIR}/../public/soundfonts/manifest.json"
-      "$<TARGET_BUNDLE_DIR:MidiStudio>/Contents/Resources/SoundfontLicenses")
+      "${CMAKE_CURRENT_SOURCE_DIR}/../public/soundfonts/GENERALUSER-LICENSE.txt"
+      "${CMAKE_CURRENT_SOURCE_DIR}/../public/soundfonts/GENERALUSER-SOURCE.json"
+      "${CMAKE_CURRENT_SOURCE_DIR}/vendor/tinysoundfont/LICENSE"
+      "${CMAKE_CURRENT_SOURCE_DIR}/vendor/tinysoundfont/NOTICE"
+      "$<TARGET_BUNDLE_DIR:MidiStudio>/Contents/Resources/SoundfontLicenses"
+    COMMAND "${CMAKE_COMMAND}" -E copy_if_different
+      "${CMAKE_CURRENT_SOURCE_DIR}/../public/soundfonts/GeneralUser-GS.sf2"
+      "$<TARGET_BUNDLE_DIR:MidiStudio>/Contents/Resources/GeneralUser-GS.sf2")
 endif()
 
 # Linux CI verifies the real codecs/renderer without opening a device or
@@ -81,7 +88,7 @@ if(STUDIO_BUILD_HEADLESS_AUDIO_TESTS AND NOT APPLE)
   target_link_libraries(studio_audio_core PUBLIC studio_core pthread dl rt)
   add_executable(studio_io_tests tests/IOTests.cpp)
   target_link_libraries(studio_io_tests PRIVATE studio_audio_core)
-  add_test(NAME studio_io_and_pcm COMMAND studio_io_tests)
+  add_test(NAME studio_io_and_pcm COMMAND studio_io_tests "${CMAKE_CURRENT_SOURCE_DIR}/../public/soundfonts/GeneralUser-GS.sf2")
   file(WRITE "${generated}/JuceHeader.h" "#include <juce_audio_utils/juce_audio_utils.h>\n")
   add_test(NAME studio_gui_syntax COMMAND "${CMAKE_CXX_COMPILER}" -std=c++17 -fsyntax-only
     -DJUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1 -DJUCE_STANDALONE_APPLICATION=1 -DJUCE_WEB_BROWSER=0 -DJUCE_USE_CURL=0

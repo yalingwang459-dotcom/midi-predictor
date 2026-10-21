@@ -1,0 +1,457 @@
+{
+  "model": {
+    "ready": true,
+    "model": "midi-model-tv2o-medium",
+    "sha256": "82ac8b2217f8f66f79737e444fe60c686d3cbfee54b0c8ef717f701213bbbb83",
+    "repository": "skytnt/midi-model-tv2o-medium",
+    "revision": "0f8f265d4330f4e46527ac2313200254c5757f5f",
+    "device": "cpu",
+    "capabilities": [
+      "constrained_multitrack_accompaniment"
+    ],
+    "conditioning": "whole-region heuristic harmony guides logits; melody events injected chronologically; per-bar part coverage/duration constraints; other original tracks preserved, not model conditions",
+    "music_quality_verified": false
+  },
+  "seed": 42,
+  "melody_unchanged": true,
+  "musical_quality_verified": false,
+  "source_sha256": "72ba59ae606358d481b210f604bc112b51c67db85e07711db559724875981642",
+  "runs": [
+    {
+      "guided": false,
+      "harmony": {
+        "method": "duration/metrical melody support + key fit + sequence voice leading; heuristic, not trained chord recognition",
+        "key": "C大调",
+        "key_ambiguous": true,
+        "key_alternatives": [
+          "C大调",
+          "A小调",
+          "G大调"
+        ],
+        "chords": [
+          "C",
+          "F",
+          "Am",
+          "G"
+        ],
+        "automatic_chords": [
+          "C",
+          "F",
+          "Am",
+          "G"
+        ],
+        "user_override": false,
+        "bars": [
+          {
+            "bar": 1,
+            "start_beat": 0,
+            "evidence": [
+              {
+                "pitch_class": "C",
+                "weight": 1.9
+              },
+              {
+                "pitch_class": "D",
+                "weight": 0.8
+              },
+              {
+                "pitch_class": "E",
+                "weight": 1.1
+              },
+              {
+                "pitch_class": "G",
+                "weight": 0.9
+              }
+            ],
+            "candidates": [
+              {
+                "chord": "C",
+                "score": 2.743
+              },
+              {
+                "chord": "Am",
+                "score": 2.107
+              },
+              {
+                "chord": "Cm",
+                "score": 1.981
+              }
+            ],
+            "empty": false,
+            "chord": "C",
+            "pitch_classes": [
+              0,
+              4,
+              7
+            ],
+            "root": 0
+          },
+          {
+            "bar": 2,
+            "start_beat": 4,
+            "evidence": [
+              {
+                "pitch_class": "C",
+                "weight": 0.9
+              },
+              {
+                "pitch_class": "F",
+                "weight": 1.9
+              },
+              {
+                "pitch_class": "G",
+                "weight": 0.8
+              },
+              {
+                "pitch_class": "A",
+                "weight": 1.1
+              }
+            ],
+            "candidates": [
+              {
+                "chord": "F",
+                "score": 2.643
+              },
+              {
+                "chord": "Dm",
+                "score": 2.107
+              },
+              {
+                "chord": "Fm",
+                "score": 1.881
+              }
+            ],
+            "empty": false,
+            "chord": "F",
+            "pitch_classes": [
+              0,
+              5,
+              9
+            ],
+            "root": 5
+          },
+          {
+            "bar": 3,
+            "start_beat": 8,
+            "evidence": [
+              {
+                "pitch_class": "C",
+                "weight": 1.1
+              },
+              {
+                "pitch_class": "E",
+                "weight": 0.9
+              },
+              {
+                "pitch_class": "A",
+                "weight": 1.9
+              },
+              {
+                "pitch_class": "B",
+                "weight": 0.8
+              }
+            ],
+            "candidates": [
+              {
+                "chord": "Am",
+                "score": 2.643
+              },
+              {
+                "chord": "F",
+                "score": 2.107
+              },
+              {
+                "chord": "F#dim",
+                "score": 2.001
+              }
+            ],
+            "empty": false,
+            "chord": "Am",
+            "pitch_classes": [
+              0,
+              4,
+              9
+            ],
+            "root": 9
+          },
+          {
+            "bar": 4,
+            "start_beat": 12,
+            "evidence": [
+              {
+                "pitch_class": "D",
+                "weight": 0.9
+              },
+              {
+                "pitch_class": "G",
+                "weight": 1.9
+              },
+              {
+                "pitch_class": "A",
+                "weight": 0.8
+              },
+              {
+                "pitch_class": "B",
+                "weight": 1.1
+              }
+            ],
+            "candidates": [
+              {
+                "chord": "G",
+                "score": 2.643
+              },
+              {
+                "chord": "Em",
+                "score": 2.107
+              },
+              {
+                "chord": "Gm",
+                "score": 1.881
+              }
+            ],
+            "empty": false,
+            "chord": "G",
+            "pitch_classes": [
+              2,
+              7,
+              11
+            ],
+            "root": 7
+          }
+        ],
+        "calibrated_probability": false,
+        "limitation": "每小节一个三和弦；不识别转调、七和弦、借用和弦或风格。候选分数不是概率，须试听。"
+      },
+      "time_ms": 9245.364132002578,
+      "notes": {
+        "guitar": 71,
+        "bass": 26,
+        "strings": 8,
+        "drums": 31
+      },
+      "strong_onsets_in_planned_chord": {
+        "hits": 7,
+        "total": 14,
+        "aesthetic_score": false
+      }
+    },
+    {
+      "guided": true,
+      "harmony": {
+        "method": "duration/metrical melody support + key fit + sequence voice leading; heuristic, not trained chord recognition",
+        "key": "C大调",
+        "key_ambiguous": true,
+        "key_alternatives": [
+          "C大调",
+          "A小调",
+          "G大调"
+        ],
+        "chords": [
+          "C",
+          "F",
+          "Am",
+          "G"
+        ],
+        "automatic_chords": [
+          "C",
+          "F",
+          "Am",
+          "G"
+        ],
+        "user_override": false,
+        "bars": [
+          {
+            "bar": 1,
+            "start_beat": 0,
+            "evidence": [
+              {
+                "pitch_class": "C",
+                "weight": 1.9
+              },
+              {
+                "pitch_class": "D",
+                "weight": 0.8
+              },
+              {
+                "pitch_class": "E",
+                "weight": 1.1
+              },
+              {
+                "pitch_class": "G",
+                "weight": 0.9
+              }
+            ],
+            "candidates": [
+              {
+                "chord": "C",
+                "score": 2.743
+              },
+              {
+                "chord": "Am",
+                "score": 2.107
+              },
+              {
+                "chord": "Cm",
+                "score": 1.981
+              }
+            ],
+            "empty": false,
+            "chord": "C",
+            "pitch_classes": [
+              0,
+              4,
+              7
+            ],
+            "root": 0
+          },
+          {
+            "bar": 2,
+            "start_beat": 4,
+            "evidence": [
+              {
+                "pitch_class": "C",
+                "weight": 0.9
+              },
+              {
+                "pitch_class": "F",
+                "weight": 1.9
+              },
+              {
+                "pitch_class": "G",
+                "weight": 0.8
+              },
+              {
+                "pitch_class": "A",
+                "weight": 1.1
+              }
+            ],
+            "candidates": [
+              {
+                "chord": "F",
+                "score": 2.643
+              },
+              {
+                "chord": "Dm",
+                "score": 2.107
+              },
+              {
+                "chord": "Fm",
+                "score": 1.881
+              }
+            ],
+            "empty": false,
+            "chord": "F",
+            "pitch_classes": [
+              0,
+              5,
+              9
+            ],
+            "root": 5
+          },
+          {
+            "bar": 3,
+            "start_beat": 8,
+            "evidence": [
+              {
+                "pitch_class": "C",
+                "weight": 1.1
+              },
+              {
+                "pitch_class": "E",
+                "weight": 0.9
+              },
+              {
+                "pitch_class": "A",
+                "weight": 1.9
+              },
+              {
+                "pitch_class": "B",
+                "weight": 0.8
+              }
+            ],
+            "candidates": [
+              {
+                "chord": "Am",
+                "score": 2.643
+              },
+              {
+                "chord": "F",
+                "score": 2.107
+              },
+              {
+                "chord": "F#dim",
+                "score": 2.001
+              }
+            ],
+            "empty": false,
+            "chord": "Am",
+            "pitch_classes": [
+              0,
+              4,
+              9
+            ],
+            "root": 9
+          },
+          {
+            "bar": 4,
+            "start_beat": 12,
+            "evidence": [
+              {
+                "pitch_class": "D",
+                "weight": 0.9
+              },
+              {
+                "pitch_class": "G",
+                "weight": 1.9
+              },
+              {
+                "pitch_class": "A",
+                "weight": 0.8
+              },
+              {
+                "pitch_class": "B",
+                "weight": 1.1
+              }
+            ],
+            "candidates": [
+              {
+                "chord": "G",
+                "score": 2.643
+              },
+              {
+                "chord": "Em",
+                "score": 2.107
+              },
+              {
+                "chord": "Gm",
+                "score": 1.881
+              }
+            ],
+            "empty": false,
+            "chord": "G",
+            "pitch_classes": [
+              2,
+              7,
+              11
+            ],
+            "root": 7
+          }
+        ],
+        "calibrated_probability": false,
+        "limitation": "每小节一个三和弦；不识别转调、七和弦、借用和弦或风格。候选分数不是概率，须试听。"
+      },
+      "time_ms": 9582.829567996669,
+      "notes": {
+        "guitar": 72,
+        "bass": 8,
+        "strings": 18,
+        "drums": 38
+      },
+      "strong_onsets_in_planned_chord": {
+        "hits": 21,
+        "total": 34,
+        "aesthetic_score": false
+      }
+    }
+  ]
+}

@@ -58,7 +58,11 @@ def prepare_accompaniment(value):
     if len(source)>256:raise ValueError('旋律窗口超过256个音符，请缩短区域')
     seed=value.get('seed',42)
     if type(seed) is not int or not 0<=seed<=2147483644:raise ValueError('随机种子无效')
-    return dict(project=project,selected=selected,source=source,instruments=instruments,start=start,end=end,seed=seed)
+    from .harmony import plan_harmony
+    harmony=plan_harmony(source,start,end,value.get('chords'))
+    guided=value.get('harmony_guidance',True)
+    if type(guided) is not bool:raise ValueError('和声引导开关须为布尔值')
+    return dict(project=project,selected=selected,source=source,instruments=instruments,start=start,end=end,seed=seed,harmony=harmony,guided=guided)
 
 
 class MultitrackEngine:
@@ -79,7 +83,7 @@ class MultitrackEngine:
         self.tokenizer=self.model.tokenizer;self.lock=threading.Lock()
         self.info=dict(ready=True,model='midi-model-tv2o-medium',sha256=WEIGHT_SHA,
             repository=REPOSITORY,revision=REVISION,device=str(self.device),capabilities=['constrained_multitrack_accompaniment'],
-            conditioning='selected melody injected chronologically; other original tracks preserved but not model conditions',music_quality_verified=False)
+            conditioning='whole-region heuristic harmony guides logits; melody events injected chronologically; per-bar part coverage/duration constraints; other original tracks preserved, not model conditions',music_quality_verified=False)
 
     def generate(self,value):
         prepared=prepare_accompaniment(value)
@@ -115,16 +119,35 @@ class MultitrackEngine:
             tick=round((note['start_beat']-p['start'])*16)
             duration=min(2047,max(1,round(note['duration_beats']*16)),total_ticks-tick)
             if duration>0:known.append((tick,note['pitch'],duration,note['velocity']))
-        known.sort();cache=DynamicCache();used=0;last_tick=0;last_quarter=0;active={};generated=0
+        # Silent bar boundaries schedule decoding, without injecting invented notes.
+        for boundary in range(64,total_ticks,64):
+            if not any(n[0]==boundary for n in known):known.append((boundary,None,0,0))
+        known.sort(key=lambda n:(n[0],-1 if n[1] is None else n[1]))
+        cache=DynamicCache();used=0;last_tick=0;last_quarter=0;active={};generated=0;last_hidden=None
+        def covered(part,bar):
+            a=p['start']+bar*4;b=a+4
+            return any(n['start_beat']<b and n['start_beat']+n['duration_beats']>a for n in part['notes'])
         def forward():
-            nonlocal used
+            nonlocal used,last_hidden
+            if used==len(context):return last_hidden
             pending=torch.tensor([context[used:]],dtype=torch.long,device=self.device)
-            hidden=model.forward(pending,cache=cache)[:,-1];used=len(context)
+            hidden=model.forward(pending,cache=cache)[:,-1];used=len(context);last_hidden=hidden
             return hidden
         def choose(logits,ids):
             if not ids:raise ValueError('当前生成约束无有效候选，原曲未改')
             indexes=torch.tensor(ids,device=logits.device)
-            scores=torch.softmax(logits[0,indexes].float()/.9,dim=-1).cpu()
+            scores=logits[0,indexes].float()
+            if name=='track':
+                # Prefer parts not yet active this bar; keep model choice among them.
+                offsets=[]
+                for token in ids:
+                    candidate=next(x for x in parts if x['track']==token-tok.parameter_ids['track'][0])
+                    offsets.append(1.8 if not covered(candidate,current_bar) else 0)
+                scores=scores+torch.tensor(offsets,device=scores.device)
+            if p['guided'] and name=='pitch' and part is not None:
+                from .harmony import pitch_bias
+                scores=scores+torch.tensor([pitch_bias(p['harmony'],p['start']+onset/16,part['instrument'],token-tok.parameter_ids['pitch'][0]) for token in ids],device=scores.device)
+            scores=torch.softmax(scores/.9,dim=-1).cpu()
             if not torch.isfinite(scores).all():raise ValueError('多乐器模型概率出现非有限值')
             order=torch.argsort(scores,descending=True)[:min(20,len(ids))]
             probs=scores[order];mass=probs.cumsum(0)-probs
@@ -137,10 +160,15 @@ class MultitrackEngine:
                 at=known[index][0]
                 while index<len(known) and known[index][0]==at:
                     tick,pitch,duration,velocity=known[index]
-                    append(['note',tick//16-last_quarter,tick%16,1,0,pitch,velocity,duration])
-                    last_quarter=tick//16;last_tick=tick;index+=1
+                    if pitch is not None:
+                        append(['note',tick//16-last_quarter,tick%16,1,0,pitch,velocity,duration])
+                        last_quarter=tick//16;last_tick=tick
+                    index+=1
                 stop=known[index][0] if index<len(known) else total_ticks
-                # Bound compute/density, not pitches, harmony or patterns.
+                last_tick=max(last_tick,at)
+                current_bar=at//64
+                closing_bar=at%64==0 or stop//64>current_bar or index==len(known)
+                # Bound compute/density; no hand-written accompaniment notes.
                 budget=min(24,max(4,math.ceil((stop-at)/16*8)))
                 for event_index in range(budget):
                     if generated>=256:raise ValueError('生成超过256音符限制，请缩短小节或减少乐器')
@@ -151,23 +179,28 @@ class MultitrackEngine:
                         if name=='event':
                             # Fulfil requested instrumentation during decoding,
                             # never by adding hand-written notes after generation.
-                            missing_parts=[part for part in parts if not part['notes']]
+                            missing_parts=[candidate for candidate in parts if not covered(candidate,current_bar)]
                             allowed=[tok.event_ids['note']]
-                            if index<len(known) or not missing_parts:allowed.append(tok.eos_id)
-                        elif name=='time1':allowed=parameter(name,range(0,(stop-1)//16-last_quarter+1))
+                            if not closing_bar or not missing_parts:allowed.append(tok.eos_id)
+                        elif name=='time1':allowed=parameter(name,range(max(0,at//16-last_quarter),(stop-1)//16-last_quarter+1))
                         elif name=='time2':
                             quarter=last_quarter+event[0]
                             allowed=parameter(name,range(max(0,last_tick-quarter*16),min(15,stop-1-quarter*16)+1))
                         elif name=='track':
-                            missing_parts=[part for part in parts if not part['notes']]
-                            eligible=missing_parts if index==len(known) and budget-event_index<=len(missing_parts) else parts
+                            missing_parts=[candidate for candidate in parts if not covered(candidate,current_bar)]
+                            eligible=missing_parts if closing_bar and budget-event_index<=len(missing_parts) else parts
                             allowed=parameter(name,[part['track'] for part in eligible])
                         elif name=='channel':allowed=parameter(name,[part['channel']])
                         elif name=='pitch':
                             lo,hi=RANGES.get(part['instrument'],(36,96))
-                            allowed=parameter(name,[pitch for pitch in range(lo,hi+1) if active.get((part['track'],pitch),-1)<=onset])
+                            candidates=[pitch for pitch in range(lo,hi+1) if active.get((part['track'],pitch),-1)<=onset]
+                            allowed=parameter(name,candidates)
                         elif name=='velocity':allowed=parameter(name,range(1,128))
-                        else:allowed=parameter(name,range(1,min(2047,total_ticks-onset)+1))
+                        else:
+                            remaining=total_ticks-onset
+                            minimum={'strings':16,'pad':16,'bass':4,'guitar':2}.get(part['instrument'],1)
+                            maximum={'strings':64,'pad':64,'bass':32,'guitar':32,'drums':16}.get(part['instrument'],64)
+                            allowed=parameter(name,range(min(minimum,remaining),min(maximum,remaining)+1))
                         token=choose(logits,allowed);sequence.append(token)
                         if name=='event':
                             if token==tok.eos_id:break
@@ -181,13 +214,13 @@ class MultitrackEngine:
                     last_quarter+=delta;last_tick=onset;generated+=1
                     active[(track,pitch)]=onset+duration
                     part['notes'].append(dict(pitch=pitch,start_beat=p['start']+onset/16,duration_beats=duration/16,velocity=velocity))
-        missing=[NAMES[part['instrument']] for part in parts if not part['notes']]
-        if missing:raise ValueError('模型未生成这些乐器的音符：'+'、'.join(missing)+'；没有用规则填充，请重试或减少乐器')
+        missing=[NAMES[part['instrument']]+'第'+str(bar+1)+'小节' for part in parts for bar in range(total_ticks//64) if not covered(part,bar)]
+        if missing:raise ValueError('模型未生成这些声部小节的音符：'+'、'.join(missing)+'；没有用规则填充，请重试或减少乐器')
         tracks=[]
         for part in parts:
             instrument=part['instrument']
             tracks.append(dict(name=NAMES[instrument],instrument=instrument,role='bass' if instrument=='bass' else 'drums' if instrument=='drums' else 'accompaniment',
                 notes=part['notes'],volume=.5 if instrument!='bass' else .6,pan=0))
         return dict(kind='accompaniment',source_track_id=p['selected']['id'],start_beat=p['start'],end_beat=p['end'],tracks=tracks,
-            context_track_ids=[p['selected']['id']],model=self.info,timing={'total_ms':(time.perf_counter()-started)*1000},
-            music_quality_verified=False,decoding='16 subdivisions per quarter; forced known melody events; learned new note events under instrument coverage/range/time constraints')
+            harmony=p['harmony'],harmony_guidance=p['guided'],context_track_ids=[p['selected']['id']],model=self.info,timing={'total_ms':(time.perf_counter()-started)*1000},
+            music_quality_verified=False,decoding='16 subdivisions per quarter; learned note events under per-bar coverage, range, duration and optional harmony logit preferences; melody forced, no rule note filling')

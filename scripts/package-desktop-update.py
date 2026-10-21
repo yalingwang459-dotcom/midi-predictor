@@ -4,15 +4,19 @@ import time
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 ROOT=Path(__file__).resolve().parent.parent
 FILES=['更新已有桌面版.command','启动桌面AI.command','启动多乐器AI.command','诊断桌面AI.command','desktop/CMakeLists.txt','desktop/build-mac.sh',
-       'desktop/README.md','desktop/AI-MODELS.md',
+       'desktop/README.md','desktop/AI-MODELS.md','desktop/TONE-HARMONY.md',
+       'public/soundfonts/GeneralUser-GS.sf2','public/soundfonts/GENERALUSER-LICENSE.txt','public/soundfonts/GENERALUSER-SOURCE.json',
+       'desktop/vendor/tinysoundfont/tsf.h','desktop/vendor/tinysoundfont/LICENSE','desktop/vendor/tinysoundfont/NOTICE',
+       'desktop/examples/harmony-source.json','desktop/examples/harmony-guided.json','desktop/examples/harmony-unguided.json','desktop/examples/harmony-validation.json',
+       *[str(path.relative_to(ROOT)) for path in sorted((ROOT/'desktop/examples/tone-harmony-comparison').glob('*'))],
        'public/soundfonts/ATTRIBUTION.md','public/soundfonts/SALAMANDER-README.txt','public/soundfonts/manifest.json',
        *['desktop/examples/'+n for n in ['README.md','multitrack-model-example.json','multitrack-model-example.mid','multitrack-model-example.wav','multitrack-validation.json']],
        *['desktop/src/'+n for n in ['Main.cpp','Text.h','AIClient.h','AISuggestion.h','ProjectIO.cpp','ProjectIO.h','Score.h','StudioEngine.cpp','StudioEngine.h']],
        *['desktop/tests/'+n for n in ['CoreTests.cpp','IOTests.cpp','ClientTests.cpp','client_fixture.py']],
-       *['training/'+n for n in ['__init__.py','desktop_service.py','aria_backend.py','multitrack_backend.py','predict.py','model.py','tokenizer.py','train.py','aria-requirements.txt','multitrack-requirements.txt','multitrack-inference-requirements.txt','inference-requirements.txt',
+       *['training/'+n for n in ['__init__.py','desktop_service.py','aria_backend.py','harmony.py','multitrack_backend.py','predict.py','model.py','tokenizer.py','train.py','aria-requirements.txt','multitrack-requirements.txt','multitrack-inference-requirements.txt','inference-requirements.txt',
           'vendor/__init__.py','vendor/skytnt/__init__.py','vendor/skytnt/midi_model.py','vendor/skytnt/midi_tokenizer.py','vendor/skytnt/LICENSE','vendor/skytnt/NOTICE']]]
-output=ROOT/'desktop/updates/multi-instrument-0.3.zip'
-prefix='多乐器编配0.3/'
+output=ROOT/'desktop/updates/tone-harmony-0.3.1.zip'
+prefix='音源与和声0.3.1/'
 with ZipFile(output,'w',ZIP_DEFLATED) as archive:
     for relative in FILES:
         source=ROOT/relative
@@ -24,16 +28,15 @@ with ZipFile(output,'w',ZIP_DEFLATED) as archive:
         item.external_attr=(0o100755 if source.suffix in ('.sh','.command') else 0o100644)<<16
         item.compress_type=ZIP_DEFLATED
         archive.writestr(item,source.read_bytes())
-    # Put an immediately playable preview beside the update launcher for users
-    # who want to hear the actual model output before installing anything.
-    preview=ROOT/'desktop/examples/multitrack-model-example.wav'
-    item=ZipInfo(prefix+'先试听-真实多乐器.wav',date_time=time.localtime(preview.stat().st_mtime)[:6])
-    item.create_system=3;item.external_attr=0o100644<<16;item.compress_type=ZIP_DEFLATED
-    archive.writestr(item,preview.read_bytes())
+    for preview in sorted((ROOT/'desktop/examples/tone-harmony-comparison').glob('*.wav')):
+        item=ZipInfo(prefix+'先试听/'+preview.name,date_time=time.localtime(preview.stat().st_mtime)[:6])
+        item.create_system=3;item.external_attr=0o100644<<16;item.compress_type=ZIP_DEFLATED
+        archive.writestr(item,preview.read_bytes())
 with ZipFile(output) as archive:
     for relative in FILES:
         assert archive.read(prefix+relative)==(ROOT/relative).read_bytes()
-    assert archive.read(prefix+'先试听-真实多乐器.wav')==preview.read_bytes()
+    for preview in (ROOT/'desktop/examples/tone-harmony-comparison').glob('*.wav'):
+        assert archive.read(prefix+'先试听/'+preview.name)==preview.read_bytes()
 print(f'{output.name}: {output.stat().st_size} bytes; {len(FILES)} reviewed files verified')
 diagnostic=ROOT/'desktop/updates/ai-diagnostics-0.2.zip'
 with ZipFile(diagnostic,'w',ZIP_DEFLATED) as archive:
