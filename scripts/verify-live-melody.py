@@ -39,6 +39,8 @@ try:
     model=engine.info,platform='Linux CPU; not Mac MPS',music_quality_verified=False,native_client_verified=False)
  if args.native_client:
   subprocess.run([str(args.native_client),str(out/'melody-a-source.json'),str(out/'native-accepted-project.json')],check=True,timeout=180)
+  accepted=out/'native-accepted-project.json'
+  accepted.write_bytes(accepted.read_bytes().replace(b'\r\n',b'\n'))
   proof['native_client_verified']=True
  if args.renderer and args.native_client:
   with tempfile.TemporaryDirectory() as temporary:
