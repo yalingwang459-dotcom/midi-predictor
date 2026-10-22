@@ -25,8 +25,42 @@
         "conditioning": "last 64 events of selected track; one-event greedy decoding",
         "music_quality_verified": false
       },
+      "explanation": {
+        "context_pitches": [
+          60
+        ],
+        "pitch_candidates": [
+          {
+            "pitch": 60,
+            "probability": 0.19498172402381897
+          },
+          {
+            "pitch": 62,
+            "probability": 0.17750054597854614
+          },
+          {
+            "pitch": 63,
+            "probability": 0.09260036796331406
+          },
+          {
+            "pitch": 65,
+            "probability": 0.06787696480751038
+          },
+          {
+            "pitch": 64,
+            "probability": 0.06342868506908417
+          }
+        ],
+        "pitch_conditioning": "given context and already chosen next onset, track and channel",
+        "selection": "greedy argmax",
+        "constraints": {
+          "max_rest_beats": 2,
+          "max_duration_beats": 4,
+          "allow_repeated_pitch": true
+        }
+      },
       "context_notes": 1,
-      "request_ms": 91.25827199022751,
+      "request_ms": 104.87663900130428,
       "performance_certified": false,
       "decoding": "one note event; greedy constrained token decoding"
     },
@@ -54,8 +88,42 @@
         "conditioning": "last 64 events of selected track; one-event greedy decoding",
         "music_quality_verified": false
       },
+      "explanation": {
+        "context_pitches": [
+          67
+        ],
+        "pitch_candidates": [
+          {
+            "pitch": 67,
+            "probability": 0.26977935433387756
+          },
+          {
+            "pitch": 69,
+            "probability": 0.13287942111492157
+          },
+          {
+            "pitch": 66,
+            "probability": 0.09525980055332184
+          },
+          {
+            "pitch": 71,
+            "probability": 0.0652346983551979
+          },
+          {
+            "pitch": 70,
+            "probability": 0.06239043548703194
+          }
+        ],
+        "pitch_conditioning": "given context and already chosen next onset, track and channel",
+        "selection": "greedy argmax",
+        "constraints": {
+          "max_rest_beats": 2,
+          "max_duration_beats": 4,
+          "allow_repeated_pitch": true
+        }
+      },
       "context_notes": 1,
-      "request_ms": 80.987360997824,
+      "request_ms": 84.02648899937049,
       "performance_certified": false,
       "decoding": "one note event; greedy constrained token decoding"
     },
@@ -83,8 +151,42 @@
         "conditioning": "last 64 events of selected track; one-event greedy decoding",
         "music_quality_verified": false
       },
+      "explanation": {
+        "context_pitches": [
+          60
+        ],
+        "pitch_candidates": [
+          {
+            "pitch": 60,
+            "probability": 0.19498172402381897
+          },
+          {
+            "pitch": 62,
+            "probability": 0.17750054597854614
+          },
+          {
+            "pitch": 63,
+            "probability": 0.09260036796331406
+          },
+          {
+            "pitch": 65,
+            "probability": 0.06787696480751038
+          },
+          {
+            "pitch": 64,
+            "probability": 0.06342868506908417
+          }
+        ],
+        "pitch_conditioning": "given context and already chosen next onset, track and channel",
+        "selection": "greedy argmax",
+        "constraints": {
+          "max_rest_beats": 2,
+          "max_duration_beats": 4,
+          "allow_repeated_pitch": true
+        }
+      },
       "context_notes": 1,
-      "request_ms": 84.92284901149105,
+      "request_ms": 79.02494999871124,
       "performance_certified": false,
       "decoding": "one note event; greedy constrained token decoding"
     }

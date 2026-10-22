@@ -43,7 +43,7 @@ def generate(engine, value):
         context.append(tokens)
     with torch.inference_mode():
         hidden=engine.model.forward(torch.tensor([context],dtype=torch.long,device=engine.device),cache=DynamicCache())[:,-1]
-        cache=DynamicCache(); sequence=[]; attributes={}
+        cache=DynamicCache(); sequence=[]; attributes={}; pitch_candidates=[]
         for name in ['event',*tok.events['note']]:
             x=None if not sequence else torch.tensor([[sequence[-1]]],dtype=torch.long,device=engine.device)
             logits=engine.model.forward_token(hidden if not sequence else None,x,cache=cache)[:,-1]
@@ -63,11 +63,21 @@ def generate(engine, value):
                 allowed=[tok.parameter_ids[name][v] for v in values]
             if not allowed:raise ValueError('下一个音符无有效候选')
             # Greedy baseline: stable suggestions, no random fallback or rule pitches.
+            if name=='pitch':
+                # Conditional pitch distribution at this exact decode step;
+                # not a calibrated quality/confidence score for a full note.
+                probabilities=torch.softmax(logits[0,allowed].float(),dim=-1)
+                top=torch.topk(probabilities,5)
+                pitch_candidates=[dict(pitch=allowed[index]-tok.parameter_ids['pitch'][0],probability=prob)
+                                  for index,prob in zip(top.indices.cpu().tolist(),top.values.cpu().tolist())]
             token=allowed[int(logits[0,allowed].argmax().item())]
             sequence.append(token)
             if name!='event':attributes[name]=token-tok.parameter_ids[name][0]
     note=dict(pitch=attributes['pitch'],start_beat=origin+((quarter+attributes['time1'])*16+attributes['time2'])/16,
               duration_beats=attributes['duration']/16,velocity=attributes['velocity'])
     return dict(kind='next_note',track_id=track['id'],notes=[note],model={**engine.info,'capabilities':['next_note'],'conditioning':'last 64 events of selected track; one-event greedy decoding'},
+                explanation=dict(context_pitches=[e[5] for e in events[3:]],pitch_candidates=pitch_candidates,
+                    pitch_conditioning='given context and already chosen next onset, track and channel',
+                    selection='greedy argmax',constraints=dict(max_rest_beats=2,max_duration_beats=4,allow_repeated_pitch=True)),
                 context_notes=len(events)-3,request_ms=(time.perf_counter()-started)*1000,
                 performance_certified=False,decoding='one note event; greedy constrained token decoding')

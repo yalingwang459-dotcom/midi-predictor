@@ -19,13 +19,16 @@ public:
         setSize(1200, 800);
         setWantsKeyboardFocus(true);
         addAndMakeVisible(noteCompletion);
+        addAndMakeVisible(predictionEvidence);
+        predictionEvidence.setMultiLine(true); predictionEvidence.setReadOnly(true); predictionEvidence.setScrollbarsShown(true);
+        predictionEvidence.setText(uiText("预测依据：写入音符后，显示真实音高候选排名。分数不是好听程度，也不是准确率。"));
         noteCompletion.setToggleState(true,juce::dontSendNotification);
         noteCompletion.onClick=[this] { invalidateNote(); if(noteCompletion.getToggleState()) scheduleNote(); };
         for (auto* button : {&play, &stop, &add, &open, &save, &importMidi, &exportMidi, &undo, &redo, &mute, &solo, &checkAI, &continueAI, &arrangeAI, &previewAI, &acceptAI, &cancelAI, &analyzeHarmony, &loadFont, &compareFont, &autoArrange}) addAndMakeVisible(button);
         for(auto* toggle:{&useGuitar,&useBass,&useStrings,&useDrums, &guideHarmony, &roomSound, &showAdvanced}) addAndMakeVisible(toggle);
         for (auto* label : {&status, &title, &clock, &model, &timelineTitle, &rollTitle, &tempoTitle, &volumeTitle, &panTitle, &autoHint}) addAndMakeVisible(label);
         for (auto* control : std::initializer_list<juce::Component*>{&instrument, &trackChoice, &tempo, &volume, &pan, &arrangeStart, &arrangeLength, &arrangeLabel, &chordEditor, &harmonyReport, &soundLabel}) addAndMakeVisible(control);
-        title.setText(uiText("Midi Studio · 原生桌面开发版 0.4.2 · 单音符补全（实验版）"), juce::dontSendNotification);
+        title.setText(uiText("Midi Studio · 原生桌面开发版 0.4.3 · 单音符补全（实验版）"), juce::dontSendNotification);
         arrangeLabel.setText(uiText("编配乐器 / 从小节"),juce::dontSendNotification);
         for(auto* toggle:{&useGuitar,&useBass,&useStrings}) toggle->setToggleState(true,juce::dontSendNotification);
         arrangeStart.setRange(1,64,1); arrangeStart.setValue(1); arrangeStart.setTextBoxStyle(juce::Slider::TextBoxLeft,false,45,24);
@@ -147,6 +150,7 @@ public:
         }
         row=bounds.removeFromTop(34); loadFont.setBounds(row.removeFromLeft(110).reduced(2)); compareFont.setBounds(row.removeFromLeft(125).reduced(2)); roomSound.setBounds(row.removeFromLeft(95)); soundLabel.setBounds(row);
         status.setBounds(bounds.removeFromBottom(45));
+        predictionEvidence.setBounds(bounds.removeFromBottom(90).reduced(0,3));
         timelineTitle.setBounds(bounds.removeFromTop(26));
         timeline = bounds.removeFromTop(juce::jmin(220,bounds.getHeight()/3)).reduced(0,8);
         rollTitle.setBounds(bounds.removeFromTop(26));
@@ -377,7 +381,9 @@ private:
         status.setText(uiText("已接受一个预测音符，可撤销；正在预测下一个。"),juce::dontSendNotification);
         grabKeyboardFocus();
     }
-    void invalidateNote() { ++noteSerial; ghostValid=false; noteDue=0; updateSuggestionButtons(); }
+    void invalidateNote() { ++noteSerial; ghostValid=false; noteDue=0; updateSuggestionButtons();
+        predictionEvidence.setText(uiText("预测依据：当前无有效预测；写入音符后更新。"),false);
+    }
     void scheduleNote() {
         if(noteCompletion.getToggleState() && !aiBusy && !hasSuggestion)
             noteDue=juce::Time::getMillisecondCounterHiRes()+100;
@@ -412,6 +418,18 @@ private:
             score.tracks[static_cast<size_t>(safe->selected)].notes.push_back(candidate);
             try { studio::validate(score); } catch(...) { return; }
             safe->ghost=candidate; safe->ghostValid=true; safe->updateSuggestionButtons();
+            const auto explanation=result["explanation"];
+            if(explanation.isObject()) {
+                auto pitchName=[](int pitch) { const char* names[]={"C","C#","D","D#","E","F","F#","G","G#","A","A#","B"}; return juce::String(names[juce::jlimit(0,127,pitch)%12])+juce::String(pitch/12-1); };
+                juce::String text=uiText("依据：当前轨道最近 ")+result["context_notes"].toString()+uiText(" 个音；末尾音符：");
+                if(auto* pitches=explanation["context_pitches"].getArray())
+                    for(int i=juce::jmax(0,pitches->size()-8);i<pitches->size();++i) text+=pitchName(static_cast<int>((*pitches)[i]))+" ";
+                text+=uiText("\n音高候选（已选定起始时间等条件下的模型概率）：");
+                if(auto* candidates=explanation["pitch_candidates"].getArray()) for(const auto& item:*candidates)
+                    text+=pitchName(static_cast<int>(item["pitch"]))+" "+juce::String(static_cast<double>(item["probability"])*100,1)+"%   ";
+                text+=uiText("\n选择最高分；允许同音重复；新音不早于前文结束，休止≤2拍，时长≤4拍。概率不代表好听程度或预测准确率。");
+                safe->predictionEvidence.setText(text,false);
+            } else safe->predictionEvidence.setText(uiText("服务未返回预测依据，请重启更新后的“启动音符补全AI.command”。"),false);
             safe->status.setText(uiText("下一个音符 · Tab接受 / Esc取消 · 实测请求 ")+juce::String(juce::Time::getMillisecondCounterHiRes()-sent,0)+" ms",juce::dontSendNotification);
             safe->repaint();
         })) { noteBusy=false; scheduleNote(); }
@@ -500,7 +518,7 @@ private:
     bool fontEnabled=true;
     juce::TextButton analyzeHarmony {uiText("分析和声")}, loadFont {uiText("加载SF2音源")}, compareFont {uiText("切换新/旧音源")};
     juce::ToggleButton guideHarmony {uiText("和声引导")}, roomSound {uiText("少量混响")};
-    juce::TextEditor chordEditor, harmonyReport;
+    juce::TextEditor chordEditor, harmonyReport, predictionEvidence;
     juce::Label soundLabel;
     juce::Label arrangeLabel;
     juce::Label status, title, clock, model, timelineTitle, rollTitle, tempoTitle, volumeTitle, panTitle;
@@ -518,7 +536,7 @@ public:
 class Application final : public juce::JUCEApplication {
 public:
     const juce::String getApplicationName() override { return "Midi Studio"; }
-    const juce::String getApplicationVersion() override { return "0.4.2"; }
+    const juce::String getApplicationVersion() override { return "0.4.3"; }
     void initialise(const juce::String&) override { window=std::make_unique<Window>(); }
     void shutdown() override { window.reset(); }
 private: std::unique_ptr<Window> window;
