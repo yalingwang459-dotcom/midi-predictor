@@ -155,7 +155,7 @@ class StudioEngines:
     supports_accompaniment=True
     def __init__(self,piano,multitrack):
         self.piano=piano;self.multitrack=multitrack
-        self.info={**piano.info,'multitrack':multitrack.info,'native_protocol':2,'melody_arranger':True}
+        self.info={**piano.info,'multitrack':multitrack.info,'native_protocol':2,'melody_arranger':True,'next_note_protocol':1,'prediction_evidence':True,'repetition_control':True}
         self.lock=threading.Lock()
     def generate(self,value):
         if not isinstance(value,dict):raise ValueError('音乐请求须为对象')

@@ -21,7 +21,7 @@ private:
         try {
             juce::StreamingSocket socket;
             if (!socket.connect("127.0.0.1", 54329, 2500))
-                throw std::runtime_error("尚未连接音乐模型。请双击“启动多乐器AI.command”并保持其终端窗口打开。");
+                throw std::runtime_error("尚未连接音乐模型。请双击“启动音符补全AI.command”并保持其终端窗口打开。");
             const auto payload = checkHealth ? juce::String() : juce::JSON::toString(body, true);
             const auto header = (checkHealth ? juce::String("GET /health") : juce::String("POST /continue")) +
                 " HTTP/1.0\r\nHost: 127.0.0.1:54329\r\nX-Studio-Client: native-v1\r\nContent-Type: application/json\r\nConnection: close\r\nContent-Length: " +
@@ -34,7 +34,7 @@ private:
                 data += sent; left -= sent;
             }
             juce::MemoryBlock response;
-            const auto deadline = juce::Time::getMillisecondCounterHiRes() + (checkHealth ? 5000 : 180000);
+            const auto deadline = juce::Time::getMillisecondCounterHiRes() + (checkHealth ? 5000 : body["task"].toString()=="next_note" ? 5000 : 180000);
             char chunk[8192];
             while (!threadShouldExit()) {
                 if (juce::Time::getMillisecondCounterHiRes() > deadline) throw std::runtime_error("音乐模型响应超时；原工程已保留");

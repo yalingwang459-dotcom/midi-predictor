@@ -82,7 +82,7 @@ class MultitrackEngine:
         self.model.eval().to(self.device,dtype=torch.float32)
         self.tokenizer=self.model.tokenizer;self.lock=threading.Lock()
         self.info=dict(ready=True,model='midi-model-tv2o-medium',sha256=WEIGHT_SHA,
-            repository=REPOSITORY,revision=REVISION,device=str(self.device),capabilities=['constrained_multitrack_accompaniment'],
+            repository=REPOSITORY,revision=REVISION,device=str(self.device),capabilities=['constrained_multitrack_accompaniment','next_note'],next_note_protocol=1,prediction_evidence=True,repetition_control=True,
             conditioning='optional whole-region heuristic harmony guides logits; melody events injected chronologically; per-bar part coverage/duration constraints; other original tracks preserved, not model conditions',music_quality_verified=False)
 
     def generate(self,value):

@@ -1,6 +1,7 @@
 #include "ProjectIO.h"
 #include "StudioEngine.h"
 #include "AISuggestion.h"
+#include "NextNoteSuggestion.h"
 #include <iostream>
 int main(int argc, char** argv) {
     const auto directory=juce::File::getSpecialLocation(juce::File::tempDirectory).getChildFile(juce::Uuid().toString());
@@ -10,6 +11,27 @@ int main(int argc, char** argv) {
         studio::Track a; a.id="lead"; a.notes={{60,0,1,80},{67,1,1,100}};
         studio::Track b; b.id="bass"; b.instrument="bass"; b.notes={{36,0,2,60}};
         score.tracks={a,b}; score.chords="C | G";score.harmonyStartBar=2;score.harmonyBars=2;score.harmonyGuidance=false;
+        // Exercise the exact helper used by both Tab/button acceptance and preview.
+        juce::var next=juce::JSON::parse(R"({"kind":"next_note","track_id":"lead","notes":[{"pitch":69,"start_beat":2,"duration_beats":0.5,"velocity":85}],"model":{"ready":true,"model":"midi-model-tv2o-medium","sha256":"82ac8b2217f8f66f79737e444fe60c686d3cbfee54b0c8ef717f701213bbbb83"}})");
+        const auto nextNote=studio::readNextNote(score,"lead",next);
+        const auto preview=studio::withNextNote(score,"lead",nextNote);
+        if(score.tracks[0].notes.size()!=2 || preview.tracks[0].notes.size()!=3 || preview.tracks[1].notes.size()!=1) throw std::runtime_error("Preview changed original score or other track");
+        studio::History singleHistory(score);singleHistory.commit(preview);
+        const auto acceptedFile=directory.getChildFile("accepted.json");
+        studio::writeProject(acceptedFile,singleHistory.score());
+        const auto accepted=studio::readProject(acceptedFile);
+        if(accepted.tracks[0].notes.size()!=3 || accepted.tracks[0].notes.back().pitch!=69) throw std::runtime_error("Accepted note not saved");
+        if(!singleHistory.undo() || singleHistory.score().tracks[0].notes.size()!=2 || !singleHistory.redo() || singleHistory.score().tracks[0].notes.size()!=3) throw std::runtime_error("Single-note undo/redo failed");
+        for(const auto* field:{"pitch","velocity","duration_beats","start_beat"}) {
+            const auto original=next["notes"][0][field];
+            next["notes"][0].getDynamicObject()->setProperty(field,field==std::string("pitch") ? juce::var(60.5) : field==std::string("velocity") ? juce::var(true) : juce::var(-1));
+            bool invalid=false;try { studio::readNextNote(score,"lead",next); } catch(...) {invalid=true;}
+            if(!invalid) throw std::runtime_error("Invalid next-note field accepted");
+            next["notes"][0].getDynamicObject()->setProperty(field,original);
+        }
+        bool wrongTrack=false;try {studio::readNextNote(score,"bass",next);} catch(...) {wrongTrack=true;}
+        if(!wrongTrack) throw std::runtime_error("Prediction accepted onto wrong track");
+        std::cout<<"One-note preview, accept, save, undo/redo, invalid fields and wrong-track rejection passed\n";
         const auto json=directory.getChildFile("roundtrip.json");
         studio::writeProject(json,score); const auto restored=studio::readProject(json);
         if(restored.tracks.size()!=2 || restored.tracks[1].instrument!="bass" || restored.tracks[0].notes[1].velocity!=100)
