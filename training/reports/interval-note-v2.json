@@ -1,0 +1,215 @@
+{
+  "model_type": "interval-note-gru",
+  "parameters": 440849,
+  "checkpoint_bytes": 1769491,
+  "training_steps": 6660,
+  "selected_steps": 2220,
+  "selected_epoch": 4,
+  "dataset": {
+    "version": 1,
+    "dataset": "openscore-single-next-note",
+    "license": "CC0-1.0",
+    "repository": "https://github.com/OpenScore/StringQuartets",
+    "commit": "9be3df2ace482130fe031b9e8a647cdf112ed243",
+    "source_manifest_sha256": "0fa03061ba2a48c9b0f3c241f6e8050276cc071cee43ace660c6b2a5f414ab0f",
+    "max_length": 100,
+    "smoke_only": false,
+    "song_counts": {
+      "validation": 1,
+      "test": 1,
+      "train": 9
+    },
+    "sample_counts": {
+      "train": 71020,
+      "validation": 4327,
+      "test": 4060
+    },
+    "files": {
+      "train.jsonl": "bff16b2eb60f9116047ce4d5dc5d415792eb4529288dbf29ad86c131b9890c84",
+      "validation.jsonl": "e325d41ad829dff3a334c9cb598961606a0b1fd67318afeaf149e7097b06289c",
+      "test.jsonl": "8f2cb92116caf3cdf445a3fb65169b50295db5c9b753249543875e953841005c"
+    },
+    "style_labels": [
+      "Western classical string quartet; independent monophonic runs, not pop/R&B"
+    ],
+    "conditioning": "last 1\u201316 notes; fixed neutral metadata, no future notes",
+    "works": {
+      "Haydn,_Joseph/String_Quartet_in_E-flat_major,_Hob.III9,_Op.2_No.3": "validation",
+      "Haydn,_Joseph/String_Quartet_in_B-flat_major,_Hob.III12,_Op.2_No.6": "test",
+      "Borodin,_Alexander/String_Quartet_No.2": "train",
+      "Haydn,_Joseph/String_Quartet_in_E-flat_major,_Hob.III64,_Op.64_No.6": "train",
+      "Schubert,_Franz/String_Quartet_in_E_major,_D.353,_No.11": "train",
+      "Mozart,_Wolfgang_Amadeus/String_Quartet_No.7_in_E-flat_major,_K.160159a": "train",
+      "Haydn,_Joseph/String_Quartet_in_G_major,_Hob.III21,_Op.9_No.3": "train",
+      "Gounod,_Charles/String_Quartet_No.3_in_A_minor": "train",
+      "Bridge,_Frank/String_Quartet_No.2,_H.115": "train",
+      "Mozart,_Wolfgang_Amadeus/String_Quartet_No.5_in_F_major,_K.158": "train",
+      "Ravel,_Maurice/String_Quartet_in_F_major": "train"
+    }
+  },
+  "selection": "minimum validation pitch NLL; test evaluated only after fixed training schedule",
+  "validation": {
+    "all": {
+      "examples": 4327,
+      "pitch_accuracy": 0.3274786174297333,
+      "repeat_last_accuracy": 0.20221862196922302,
+      "continue_last_interval_accuracy": 0.14883290231227875
+    },
+    "repeated": {
+      "examples": 875,
+      "pitch_accuracy": 0.5954285860061646,
+      "repeat_last_accuracy": 1.0,
+      "continue_last_interval_accuracy": 0.48914286494255066
+    },
+    "nonrepeated": {
+      "examples": 3452,
+      "pitch_accuracy": 0.25955966114997864,
+      "repeat_last_accuracy": 0.0,
+      "continue_last_interval_accuracy": 0.0625724196434021
+    },
+    "turns": {
+      "examples": 1720,
+      "pitch_accuracy": 0.24534884095191956,
+      "repeat_last_accuracy": 0.0,
+      "continue_last_interval_accuracy": 0.0
+    },
+    "continues": {
+      "examples": 1243,
+      "pitch_accuracy": 0.3185840845108032,
+      "repeat_last_accuracy": 0.0,
+      "continue_last_interval_accuracy": 0.1737731248140335
+    },
+    "leaps": {
+      "examples": 1104,
+      "pitch_accuracy": 0.07880435138940811,
+      "repeat_last_accuracy": 0.0,
+      "continue_last_interval_accuracy": 0.006340579595416784
+    }
+  },
+  "test": {
+    "all": {
+      "examples": 4060,
+      "pitch_accuracy": 0.31625616550445557,
+      "repeat_last_accuracy": 0.18497537076473236,
+      "continue_last_interval_accuracy": 0.15763546526432037
+    },
+    "repeated": {
+      "examples": 751,
+      "pitch_accuracy": 0.6138482093811035,
+      "repeat_last_accuracy": 1.0,
+      "continue_last_interval_accuracy": 0.45006656646728516
+    },
+    "nonrepeated": {
+      "examples": 3309,
+      "pitch_accuracy": 0.2487156242132187,
+      "repeat_last_accuracy": 0.0,
+      "continue_last_interval_accuracy": 0.09126624464988708
+    },
+    "turns": {
+      "examples": 1502,
+      "pitch_accuracy": 0.21171770989894867,
+      "repeat_last_accuracy": 0.0,
+      "continue_last_interval_accuracy": 0.0
+    },
+    "continues": {
+      "examples": 1374,
+      "pitch_accuracy": 0.34861716628074646,
+      "repeat_last_accuracy": 0.0,
+      "continue_last_interval_accuracy": 0.21979621052742004
+    },
+    "leaps": {
+      "examples": 1002,
+      "pitch_accuracy": 0.04890219494700432,
+      "repeat_last_accuracy": 0.0,
+      "continue_last_interval_accuracy": 0.007984031923115253
+    }
+  },
+  "latency_ms": {
+    "median": 0.803154005552642,
+    "p95": 0.9568579989718273
+  },
+  "scope": "Linux CPU 4 threads, loaded model only; not Mac GUI/MPS/8GB verification",
+  "limitations": [
+    "Same test work was previously inspected in v1; not a new untouched benchmark",
+    "Classical independent staff excerpts; no pop/R&B or user style training",
+    "Exact original-note accuracy is not perceived musical quality",
+    "No phrase-boundary supervision or human preference training",
+    "Only one validation work and one test work"
+  ],
+  "installed_in_desktop": false,
+  "music_quality_verified": false,
+  "logs": [
+    {
+      "epoch": 1,
+      "steps": 555,
+      "validation_pitch_nll": 2.521489481246028,
+      "elapsed_seconds": 18.475384622011916
+    },
+    {
+      "epoch": 2,
+      "steps": 1110,
+      "validation_pitch_nll": 2.3961717373288365,
+      "elapsed_seconds": 34.46791687801306
+    },
+    {
+      "epoch": 3,
+      "steps": 1665,
+      "validation_pitch_nll": 2.3653328888736422,
+      "elapsed_seconds": 56.7865579900099
+    },
+    {
+      "epoch": 4,
+      "steps": 2220,
+      "validation_pitch_nll": 2.331681824788393,
+      "elapsed_seconds": 84.29665252901032
+    },
+    {
+      "epoch": 5,
+      "steps": 2775,
+      "validation_pitch_nll": 2.340479442366337,
+      "elapsed_seconds": 116.01846472200123
+    },
+    {
+      "epoch": 6,
+      "steps": 3330,
+      "validation_pitch_nll": 2.3476727606656786,
+      "elapsed_seconds": 140.37243234000925
+    },
+    {
+      "epoch": 7,
+      "steps": 3885,
+      "validation_pitch_nll": 2.367211338551898,
+      "elapsed_seconds": 163.62985968700377
+    },
+    {
+      "epoch": 8,
+      "steps": 4440,
+      "validation_pitch_nll": 2.388589624943126,
+      "elapsed_seconds": 179.93209857500915
+    },
+    {
+      "epoch": 9,
+      "steps": 4995,
+      "validation_pitch_nll": 2.4173456751393863,
+      "elapsed_seconds": 196.55892391400994
+    },
+    {
+      "epoch": 10,
+      "steps": 5550,
+      "validation_pitch_nll": 2.436432011716493,
+      "elapsed_seconds": 213.3606173450098
+    },
+    {
+      "epoch": 11,
+      "steps": 6105,
+      "validation_pitch_nll": 2.501983600261169,
+      "elapsed_seconds": 229.67098659600015
+    },
+    {
+      "epoch": 12,
+      "steps": 6660,
+      "validation_pitch_nll": 2.547220151199048,
+      "elapsed_seconds": 250.1424462710129
+    }
+  ]
+}

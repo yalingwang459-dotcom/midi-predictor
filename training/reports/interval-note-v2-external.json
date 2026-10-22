@@ -1,0 +1,706 @@
+{
+  "training_steps": 2220,
+  "training_work_count": 9,
+  "new_work_count": 10,
+  "summary": {
+    "all": {
+      "examples": 68337,
+      "pitch_accuracy": 0.3060860148967616,
+      "repeat_last_accuracy": 0.17027379018686803,
+      "continue_interval_accuracy": 0.1582451673324846,
+      "direction_accuracy": 0.51338220875953
+    },
+    "repeated": {
+      "examples": 11636,
+      "pitch_accuracy": 0.5119456858026813,
+      "repeat_last_accuracy": 1.0,
+      "continue_interval_accuracy": 0.4266930216569268,
+      "direction_accuracy": 0.5119456858026813
+    },
+    "nonrepeated": {
+      "examples": 56701,
+      "pitch_accuracy": 0.26384014391280575,
+      "repeat_last_accuracy": 0.0,
+      "continue_interval_accuracy": 0.10315514717553483,
+      "direction_accuracy": 0.5136770074601859
+    },
+    "turns": {
+      "examples": 25778,
+      "pitch_accuracy": 0.24420048103033595,
+      "repeat_last_accuracy": 0.0,
+      "continue_interval_accuracy": 0.0,
+      "direction_accuracy": 0.5600512064551167
+    },
+    "continues": {
+      "examples": 23608,
+      "pitch_accuracy": 0.33005760759064723,
+      "repeat_last_accuracy": 0.0,
+      "continue_interval_accuracy": 0.24775499830565909,
+      "direction_accuracy": 0.5386733310742121
+    },
+    "leaps": {
+      "examples": 13858,
+      "pitch_accuracy": 0.06566604127579738,
+      "repeat_last_accuracy": 0.0,
+      "continue_interval_accuracy": 0.007143888006927407,
+      "direction_accuracy": 0.4708471640929427
+    }
+  },
+  "works": [
+    {
+      "work_id": "Beach,_Amy/String_Quartet,_Op._89",
+      "score_id": "14387632",
+      "sha256": "119b2fb1d44c50f54eab420820fbc88b476a97183197f93080be5728024a609b",
+      "metrics": {
+        "all": {
+          "examples": 3708,
+          "pitch_hits": 1210,
+          "repeat_hits": 1287,
+          "continue_hits": 838,
+          "direction_hits": 1656
+        },
+        "repeated": {
+          "examples": 1287,
+          "pitch_hits": 585,
+          "repeat_hits": 1287,
+          "continue_hits": 534,
+          "direction_hits": 585
+        },
+        "nonrepeated": {
+          "examples": 2421,
+          "pitch_hits": 625,
+          "repeat_hits": 0,
+          "continue_hits": 304,
+          "direction_hits": 1071
+        },
+        "turns": {
+          "examples": 919,
+          "pitch_hits": 299,
+          "repeat_hits": 0,
+          "continue_hits": 0,
+          "direction_hits": 484
+        },
+        "continues": {
+          "examples": 701,
+          "pitch_hits": 201,
+          "repeat_hits": 0,
+          "continue_hits": 304,
+          "direction_hits": 358
+        },
+        "leaps": {
+          "examples": 564,
+          "pitch_hits": 89,
+          "repeat_hits": 0,
+          "continue_hits": 0,
+          "direction_hits": 245
+        }
+      },
+      "top3_hits": 2120,
+      "predicted_repeats": 1268
+    },
+    {
+      "work_id": "Mozart,_Wolfgang_Amadeus/String_Quartet_No.18_in_A_major,_K.464_(Op._10,_No._5)",
+      "score_id": "7070781",
+      "sha256": "15fdbe79a7fc88936e4cc2ba99d40010f5ef944194820b5c9244e92c76de6eb6",
+      "metrics": {
+        "all": {
+          "examples": 929,
+          "pitch_hits": 333,
+          "repeat_hits": 155,
+          "continue_hits": 190,
+          "direction_hits": 497
+        },
+        "repeated": {
+          "examples": 155,
+          "pitch_hits": 106,
+          "repeat_hits": 155,
+          "continue_hits": 93,
+          "direction_hits": 106
+        },
+        "nonrepeated": {
+          "examples": 774,
+          "pitch_hits": 227,
+          "repeat_hits": 0,
+          "continue_hits": 97,
+          "direction_hits": 391
+        },
+        "turns": {
+          "examples": 331,
+          "pitch_hits": 76,
+          "repeat_hits": 0,
+          "continue_hits": 0,
+          "direction_hits": 174
+        },
+        "continues": {
+          "examples": 375,
+          "pitch_hits": 149,
+          "repeat_hits": 0,
+          "continue_hits": 97,
+          "direction_hits": 213
+        },
+        "leaps": {
+          "examples": 141,
+          "pitch_hits": 3,
+          "repeat_hits": 0,
+          "continue_hits": 3,
+          "direction_hits": 45
+        }
+      },
+      "top3_hits": 621,
+      "predicted_repeats": 205
+    },
+    {
+      "work_id": "Saint-Georges,_Joseph_Bologne/String_Quartet_in_C_minor,_Op.1_No.4",
+      "score_id": "8437280",
+      "sha256": "96a57a5246fa11bf623d888019aa7e92e3fea3275fe98c1ec26fd489aa31caa1",
+      "metrics": {
+        "all": {
+          "examples": 2316,
+          "pitch_hits": 785,
+          "repeat_hits": 479,
+          "continue_hits": 344,
+          "direction_hits": 1276
+        },
+        "repeated": {
+          "examples": 479,
+          "pitch_hits": 287,
+          "repeat_hits": 479,
+          "continue_hits": 255,
+          "direction_hits": 287
+        },
+        "nonrepeated": {
+          "examples": 1837,
+          "pitch_hits": 498,
+          "repeat_hits": 0,
+          "continue_hits": 89,
+          "direction_hits": 989
+        },
+        "turns": {
+          "examples": 962,
+          "pitch_hits": 254,
+          "repeat_hits": 0,
+          "continue_hits": 0,
+          "direction_hits": 581
+        },
+        "continues": {
+          "examples": 647,
+          "pitch_hits": 213,
+          "repeat_hits": 0,
+          "continue_hits": 89,
+          "direction_hits": 345
+        },
+        "leaps": {
+          "examples": 504,
+          "pitch_hits": 44,
+          "repeat_hits": 0,
+          "continue_hits": 1,
+          "direction_hits": 290
+        }
+      },
+      "top3_hits": 1378,
+      "predicted_repeats": 543
+    },
+    {
+      "work_id": "Mayer,_Emilie/String_Quartet_in_F_Major",
+      "score_id": "8915514",
+      "sha256": "55586034e4525ee7ac57ce285e882c123462abf8589d420cab149068b3c0ff2b",
+      "metrics": {
+        "all": {
+          "examples": 9524,
+          "pitch_hits": 2996,
+          "repeat_hits": 825,
+          "continue_hits": 1162,
+          "direction_hits": 5142
+        },
+        "repeated": {
+          "examples": 825,
+          "pitch_hits": 335,
+          "repeat_hits": 825,
+          "continue_hits": 301,
+          "direction_hits": 335
+        },
+        "nonrepeated": {
+          "examples": 8699,
+          "pitch_hits": 2661,
+          "repeat_hits": 0,
+          "continue_hits": 861,
+          "direction_hits": 4807
+        },
+        "turns": {
+          "examples": 4287,
+          "pitch_hits": 1273,
+          "repeat_hits": 0,
+          "continue_hits": 0,
+          "direction_hits": 2402
+        },
+        "continues": {
+          "examples": 3850,
+          "pitch_hits": 1317,
+          "repeat_hits": 0,
+          "continue_hits": 861,
+          "direction_hits": 2209
+        },
+        "leaps": {
+          "examples": 1790,
+          "pitch_hits": 101,
+          "repeat_hits": 0,
+          "continue_hits": 7,
+          "direction_hits": 871
+        }
+      },
+      "top3_hits": 5664,
+      "predicted_repeats": 1011
+    },
+    {
+      "work_id": "Strauss,_Richard/String_Quartet_in_A_major,_Op.2",
+      "score_id": "9608209",
+      "sha256": "cef0326b2b13732ef41e1fe973a7e861bfb662d675a84c892f4cff45e3cef86b",
+      "metrics": {
+        "all": {
+          "examples": 12543,
+          "pitch_hits": 3417,
+          "repeat_hits": 2034,
+          "continue_hits": 1570,
+          "direction_hits": 6200
+        },
+        "repeated": {
+          "examples": 2034,
+          "pitch_hits": 906,
+          "repeat_hits": 2034,
+          "continue_hits": 581,
+          "direction_hits": 906
+        },
+        "nonrepeated": {
+          "examples": 10509,
+          "pitch_hits": 2511,
+          "repeat_hits": 0,
+          "continue_hits": 989,
+          "direction_hits": 5294
+        },
+        "turns": {
+          "examples": 4401,
+          "pitch_hits": 960,
+          "repeat_hits": 0,
+          "continue_hits": 0,
+          "direction_hits": 2488
+        },
+        "continues": {
+          "examples": 4510,
+          "pitch_hits": 1354,
+          "repeat_hits": 0,
+          "continue_hits": 989,
+          "direction_hits": 2378
+        },
+        "leaps": {
+          "examples": 2750,
+          "pitch_hits": 134,
+          "repeat_hits": 0,
+          "continue_hits": 33,
+          "direction_hits": 1207
+        }
+      },
+      "top3_hits": 6502,
+      "predicted_repeats": 2581
+    },
+    {
+      "work_id": "Beethoven,_Ludwig_van/String_Quartet_No.16_in_F_major,_Op.135",
+      "score_id": "12397213",
+      "sha256": "501b8da10740b8a1441a4b26286205cab8070766e6775d56f4e941510c02967f",
+      "metrics": {
+        "all": {
+          "examples": 8304,
+          "pitch_hits": 2486,
+          "repeat_hits": 1479,
+          "continue_hits": 1412,
+          "direction_hits": 4079
+        },
+        "repeated": {
+          "examples": 1479,
+          "pitch_hits": 790,
+          "repeat_hits": 1479,
+          "continue_hits": 721,
+          "direction_hits": 790
+        },
+        "nonrepeated": {
+          "examples": 6825,
+          "pitch_hits": 1696,
+          "repeat_hits": 0,
+          "continue_hits": 691,
+          "direction_hits": 3289
+        },
+        "turns": {
+          "examples": 3012,
+          "pitch_hits": 549,
+          "repeat_hits": 0,
+          "continue_hits": 0,
+          "direction_hits": 1533
+        },
+        "continues": {
+          "examples": 2932,
+          "pitch_hits": 1042,
+          "repeat_hits": 0,
+          "continue_hits": 691,
+          "direction_hits": 1505
+        },
+        "leaps": {
+          "examples": 1857,
+          "pitch_hits": 90,
+          "repeat_hits": 0,
+          "continue_hits": 11,
+          "direction_hits": 903
+        }
+      },
+      "top3_hits": 4653,
+      "predicted_repeats": 1753
+    },
+    {
+      "work_id": "Beethoven,_Ludwig_van/String_Quartet_No.2,_Op.18_No.2",
+      "score_id": "8853405",
+      "sha256": "c5738904d33cc978f7bdb8f0bb9d89f7fe6866908a6da5ff486c0326a1d80c88",
+      "metrics": {
+        "all": {
+          "examples": 9683,
+          "pitch_hits": 3172,
+          "repeat_hits": 1805,
+          "continue_hits": 1706,
+          "direction_hits": 4930
+        },
+        "repeated": {
+          "examples": 1805,
+          "pitch_hits": 1088,
+          "repeat_hits": 1805,
+          "continue_hits": 817,
+          "direction_hits": 1088
+        },
+        "nonrepeated": {
+          "examples": 7878,
+          "pitch_hits": 2084,
+          "repeat_hits": 0,
+          "continue_hits": 889,
+          "direction_hits": 3842
+        },
+        "turns": {
+          "examples": 3671,
+          "pitch_hits": 930,
+          "repeat_hits": 0,
+          "continue_hits": 0,
+          "direction_hits": 2061
+        },
+        "continues": {
+          "examples": 3167,
+          "pitch_hits": 1036,
+          "repeat_hits": 0,
+          "continue_hits": 889,
+          "direction_hits": 1529
+        },
+        "leaps": {
+          "examples": 1945,
+          "pitch_hits": 176,
+          "repeat_hits": 0,
+          "continue_hits": 23,
+          "direction_hits": 886
+        }
+      },
+      "top3_hits": 5870,
+      "predicted_repeats": 2486
+    },
+    {
+      "work_id": "Spohr,_Louis/String_Quartet_No.1,_Op.4_No.1",
+      "score_id": "27975730",
+      "sha256": "b167c93cf02fb2f5502100f5ff07056c7e838164056736a21ad6c50bcf9883f9",
+      "metrics": {
+        "all": {
+          "examples": 4644,
+          "pitch_hits": 1721,
+          "repeat_hits": 890,
+          "continue_hits": 972,
+          "direction_hits": 2623
+        },
+        "repeated": {
+          "examples": 890,
+          "pitch_hits": 561,
+          "repeat_hits": 890,
+          "continue_hits": 513,
+          "direction_hits": 561
+        },
+        "nonrepeated": {
+          "examples": 3754,
+          "pitch_hits": 1160,
+          "repeat_hits": 0,
+          "continue_hits": 459,
+          "direction_hits": 2062
+        },
+        "turns": {
+          "examples": 1692,
+          "pitch_hits": 464,
+          "repeat_hits": 0,
+          "continue_hits": 0,
+          "direction_hits": 963
+        },
+        "continues": {
+          "examples": 1632,
+          "pitch_hits": 639,
+          "repeat_hits": 0,
+          "continue_hits": 459,
+          "direction_hits": 987
+        },
+        "leaps": {
+          "examples": 1026,
+          "pitch_hits": 103,
+          "repeat_hits": 0,
+          "continue_hits": 0,
+          "direction_hits": 464
+        }
+      },
+      "top3_hits": 2820,
+      "predicted_repeats": 1088
+    },
+    {
+      "work_id": "Glinka,_Mikhail/String_Quartet",
+      "score_id": "14720995",
+      "sha256": "80d08ecb870219e7867ad28674332517c7da86fcd99b7bf7b5ab5a66c911be5f",
+      "metrics": {
+        "all": {
+          "examples": 7896,
+          "pitch_hits": 2816,
+          "repeat_hits": 1397,
+          "continue_hits": 1378,
+          "direction_hits": 4169
+        },
+        "repeated": {
+          "examples": 1397,
+          "pitch_hits": 734,
+          "repeat_hits": 1397,
+          "continue_hits": 636,
+          "direction_hits": 734
+        },
+        "nonrepeated": {
+          "examples": 6499,
+          "pitch_hits": 2082,
+          "repeat_hits": 0,
+          "continue_hits": 742,
+          "direction_hits": 3435
+        },
+        "turns": {
+          "examples": 2758,
+          "pitch_hits": 708,
+          "repeat_hits": 0,
+          "continue_hits": 0,
+          "direction_hits": 1419
+        },
+        "continues": {
+          "examples": 2933,
+          "pitch_hits": 1294,
+          "repeat_hits": 0,
+          "continue_hits": 742,
+          "direction_hits": 1838
+        },
+        "leaps": {
+          "examples": 1263,
+          "pitch_hits": 74,
+          "repeat_hits": 0,
+          "continue_hits": 5,
+          "direction_hits": 553
+        }
+      },
+      "top3_hits": 5072,
+      "predicted_repeats": 1694
+    },
+    {
+      "work_id": "Carre\u00f1o,_Teresa/String_Quartet",
+      "score_id": "7330550",
+      "sha256": "e324dc7aa5da2ef12a07a8a45db538c5c06cae3f55e3dec04b008225707ff900",
+      "metrics": {
+        "all": {
+          "examples": 8790,
+          "pitch_hits": 1981,
+          "repeat_hits": 1285,
+          "continue_hits": 1242,
+          "direction_hits": 4511
+        },
+        "repeated": {
+          "examples": 1285,
+          "pitch_hits": 565,
+          "repeat_hits": 1285,
+          "continue_hits": 514,
+          "direction_hits": 565
+        },
+        "nonrepeated": {
+          "examples": 7505,
+          "pitch_hits": 1416,
+          "repeat_hits": 0,
+          "continue_hits": 728,
+          "direction_hits": 3946
+        },
+        "turns": {
+          "examples": 3745,
+          "pitch_hits": 782,
+          "repeat_hits": 0,
+          "continue_hits": 0,
+          "direction_hits": 2332
+        },
+        "continues": {
+          "examples": 2861,
+          "pitch_hits": 547,
+          "repeat_hits": 0,
+          "continue_hits": 728,
+          "direction_hits": 1355
+        },
+        "leaps": {
+          "examples": 2018,
+          "pitch_hits": 96,
+          "repeat_hits": 0,
+          "continue_hits": 16,
+          "direction_hits": 1061
+        }
+      },
+      "top3_hits": 3963,
+      "predicted_repeats": 1448
+    }
+  ],
+  "prompts": [
+    {
+      "name": "two_same",
+      "context": [
+        79,
+        79
+      ],
+      "candidates": [
+        {
+          "pitch": 79,
+          "probability": 0.26290300488471985
+        },
+        {
+          "pitch": 77,
+          "probability": 0.10284419357776642
+        },
+        {
+          "pitch": 80,
+          "probability": 0.09766785800457001
+        },
+        {
+          "pitch": 81,
+          "probability": 0.06764368712902069
+        },
+        {
+          "pitch": 75,
+          "probability": 0.056564442813396454
+        }
+      ]
+    },
+    {
+      "name": "descending",
+      "context": [
+        79,
+        77,
+        75,
+        73,
+        71,
+        69,
+        68,
+        66,
+        64,
+        63
+      ],
+      "candidates": [
+        {
+          "pitch": 64,
+          "probability": 0.3951184153556824
+        },
+        {
+          "pitch": 61,
+          "probability": 0.24109354615211487
+        },
+        {
+          "pitch": 66,
+          "probability": 0.17362646758556366
+        },
+        {
+          "pitch": 59,
+          "probability": 0.04313098266720772
+        },
+        {
+          "pitch": 65,
+          "probability": 0.02250390499830246
+        }
+      ]
+    },
+    {
+      "name": "motif",
+      "context": [
+        60,
+        64,
+        67,
+        64,
+        60,
+        64,
+        67
+      ],
+      "candidates": [
+        {
+          "pitch": 64,
+          "probability": 0.42904147505760193
+        },
+        {
+          "pitch": 70,
+          "probability": 0.2093762755393982
+        },
+        {
+          "pitch": 71,
+          "probability": 0.06467906385660172
+        },
+        {
+          "pitch": 69,
+          "probability": 0.060855936259031296
+        },
+        {
+          "pitch": 62,
+          "probability": 0.05058819800615311
+        }
+      ]
+    },
+    {
+      "name": "turn",
+      "context": [
+        60,
+        62,
+        64,
+        65,
+        64,
+        62
+      ],
+      "candidates": [
+        {
+          "pitch": 60,
+          "probability": 0.4137292802333832
+        },
+        {
+          "pitch": 64,
+          "probability": 0.3375674784183502
+        },
+        {
+          "pitch": 63,
+          "probability": 0.05194114148616791
+        },
+        {
+          "pitch": 65,
+          "probability": 0.04204497113823891
+        },
+        {
+          "pitch": 61,
+          "probability": 0.03443285822868347
+        }
+      ]
+    }
+  ],
+  "aggregate_top3_accuracy": 0.5657696416289858,
+  "no_repetition_or_direction_rule": true,
+  "installed_in_desktop": false,
+  "music_quality_verified": false,
+  "limitations": [
+    "Exact original notes and motion direction are objective proxies, not aesthetic ratings",
+    "Additional works from same classical collection, no pop/R&B or modern-production validation",
+    "Only original 9 works used for weight training; best epoch chosen from original validation work",
+    "Illustrative prompts inspected only after checkpoint selection, not used as training data"
+  ]
+}
