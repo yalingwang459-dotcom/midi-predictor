@@ -13,3 +13,10 @@ class NextNoteTests(unittest.TestCase):
  def test_context_bounded(self):
   v=self.value();v['project']['tracks'][0]['notes']=[dict(pitch=60,start_beat=i/2,duration_beats=.5,velocity=80) for i in range(100)]
   self.assertEqual(len(prepare(v)[2]),67)
+ def test_repeat_policy_is_optional_and_allows_first_repeat(self):
+  from training.next_note import repetition_adjustment
+  self.assertEqual(repetition_adjustment([67],True),(67,1,0.0))
+  self.assertEqual(repetition_adjustment([67,67],True),(67,2,3.0))
+  self.assertEqual(repetition_adjustment([67,67],False),(67,2,0.0))
+  self.assertEqual(repetition_adjustment([67,67,69],True),(69,1,0.0))
+  with self.assertRaises(ValueError):repetition_adjustment([67],'yes')

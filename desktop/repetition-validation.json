@@ -1,0 +1,157 @@
+{
+  "scope": "Linux CPU real weights; not Mac UI or music-quality certification",
+  "results": [
+    {
+      "enabled": false,
+      "note": {
+        "pitch": 79,
+        "start_beat": 1.0,
+        "duration_beats": 0.5,
+        "velocity": 80
+      },
+      "explanation": {
+        "context_pitches": [
+          79,
+          79
+        ],
+        "pitch_candidates": [
+          {
+            "pitch": 79,
+            "probability": 0.6895566582679749
+          },
+          {
+            "pitch": 78,
+            "probability": 0.05128605663776398
+          },
+          {
+            "pitch": 77,
+            "probability": 0.033102065324783325
+          },
+          {
+            "pitch": 81,
+            "probability": 0.032456208020448685
+          },
+          {
+            "pitch": 80,
+            "probability": 0.02613484300673008
+          }
+        ],
+        "pitch_conditioning": "given context and already chosen next onset, track and channel",
+        "selection": "greedy with optional repetition penalty",
+        "ranked_candidates": [
+          {
+            "pitch": 79,
+            "weight": 0.6895566582679749,
+            "raw_probability": 0.6895566582679749
+          },
+          {
+            "pitch": 78,
+            "weight": 0.05128605663776398,
+            "raw_probability": 0.05128605663776398
+          },
+          {
+            "pitch": 77,
+            "weight": 0.033102065324783325,
+            "raw_probability": 0.033102065324783325
+          },
+          {
+            "pitch": 81,
+            "weight": 0.032456208020448685,
+            "raw_probability": 0.032456208020448685
+          },
+          {
+            "pitch": 80,
+            "weight": 0.02613484300673008,
+            "raw_probability": 0.02613484300673008
+          }
+        ],
+        "repetition": {
+          "enabled": false,
+          "run_length": 2,
+          "penalty_logits": 0.0
+        },
+        "constraints": {
+          "max_rest_beats": 2,
+          "max_duration_beats": 4,
+          "allow_repeated_pitch": true
+        }
+      }
+    },
+    {
+      "enabled": true,
+      "note": {
+        "pitch": 78,
+        "start_beat": 1.0,
+        "duration_beats": 0.5,
+        "velocity": 80
+      },
+      "explanation": {
+        "context_pitches": [
+          79,
+          79
+        ],
+        "pitch_candidates": [
+          {
+            "pitch": 79,
+            "probability": 0.6895566582679749
+          },
+          {
+            "pitch": 78,
+            "probability": 0.05128605663776398
+          },
+          {
+            "pitch": 77,
+            "probability": 0.033102065324783325
+          },
+          {
+            "pitch": 81,
+            "probability": 0.032456208020448685
+          },
+          {
+            "pitch": 80,
+            "probability": 0.02613484300673008
+          }
+        ],
+        "pitch_conditioning": "given context and already chosen next onset, track and channel",
+        "selection": "greedy with optional repetition penalty",
+        "ranked_candidates": [
+          {
+            "pitch": 78,
+            "weight": 0.14875254034996033,
+            "raw_probability": 0.05128605663776398
+          },
+          {
+            "pitch": 79,
+            "weight": 0.09957529604434967,
+            "raw_probability": 0.6895566582679749
+          },
+          {
+            "pitch": 77,
+            "weight": 0.09601081907749176,
+            "raw_probability": 0.033102065324783325
+          },
+          {
+            "pitch": 81,
+            "weight": 0.09413754940032959,
+            "raw_probability": 0.032456208020448685
+          },
+          {
+            "pitch": 80,
+            "weight": 0.0758027508854866,
+            "raw_probability": 0.02613484300673008
+          }
+        ],
+        "repetition": {
+          "enabled": true,
+          "run_length": 2,
+          "penalty_logits": 3.0
+        },
+        "constraints": {
+          "max_rest_beats": 2,
+          "max_duration_beats": 4,
+          "allow_repeated_pitch": true
+        }
+      }
+    }
+  ]
+}
