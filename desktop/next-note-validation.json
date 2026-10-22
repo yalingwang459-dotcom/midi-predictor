@@ -1,0 +1,92 @@
+{
+  "platform": "Linux CPU, 4 threads; not M1 certification",
+  "results": [
+    {
+      "kind": "next_note",
+      "track_id": "melody",
+      "notes": [
+        {
+          "pitch": 60,
+          "start_beat": 0.5,
+          "duration_beats": 0.5,
+          "velocity": 80
+        }
+      ],
+      "model": {
+        "ready": true,
+        "model": "midi-model-tv2o-medium",
+        "sha256": "82ac8b2217f8f66f79737e444fe60c686d3cbfee54b0c8ef717f701213bbbb83",
+        "repository": "skytnt/midi-model-tv2o-medium",
+        "revision": "0f8f265d4330f4e46527ac2313200254c5757f5f",
+        "device": "cpu",
+        "capabilities": [
+          "next_note"
+        ],
+        "conditioning": "last 64 events of selected track; one-event greedy decoding",
+        "music_quality_verified": false
+      },
+      "context_notes": 1,
+      "request_ms": 91.25827199022751,
+      "performance_certified": false,
+      "decoding": "one note event; greedy constrained token decoding"
+    },
+    {
+      "kind": "next_note",
+      "track_id": "melody",
+      "notes": [
+        {
+          "pitch": 67,
+          "start_beat": 0.5,
+          "duration_beats": 0.5,
+          "velocity": 80
+        }
+      ],
+      "model": {
+        "ready": true,
+        "model": "midi-model-tv2o-medium",
+        "sha256": "82ac8b2217f8f66f79737e444fe60c686d3cbfee54b0c8ef717f701213bbbb83",
+        "repository": "skytnt/midi-model-tv2o-medium",
+        "revision": "0f8f265d4330f4e46527ac2313200254c5757f5f",
+        "device": "cpu",
+        "capabilities": [
+          "next_note"
+        ],
+        "conditioning": "last 64 events of selected track; one-event greedy decoding",
+        "music_quality_verified": false
+      },
+      "context_notes": 1,
+      "request_ms": 80.987360997824,
+      "performance_certified": false,
+      "decoding": "one note event; greedy constrained token decoding"
+    },
+    {
+      "kind": "next_note",
+      "track_id": "melody",
+      "notes": [
+        {
+          "pitch": 60,
+          "start_beat": 0.5,
+          "duration_beats": 0.5,
+          "velocity": 80
+        }
+      ],
+      "model": {
+        "ready": true,
+        "model": "midi-model-tv2o-medium",
+        "sha256": "82ac8b2217f8f66f79737e444fe60c686d3cbfee54b0c8ef717f701213bbbb83",
+        "repository": "skytnt/midi-model-tv2o-medium",
+        "revision": "0f8f265d4330f4e46527ac2313200254c5757f5f",
+        "device": "cpu",
+        "capabilities": [
+          "next_note"
+        ],
+        "conditioning": "last 64 events of selected track; one-event greedy decoding",
+        "music_quality_verified": false
+      },
+      "context_notes": 1,
+      "request_ms": 84.92284901149105,
+      "performance_certified": false,
+      "decoding": "one note event; greedy constrained token decoding"
+    }
+  ]
+}

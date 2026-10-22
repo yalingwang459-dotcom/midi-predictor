@@ -86,6 +86,11 @@ class MultitrackEngine:
             conditioning='optional whole-region heuristic harmony guides logits; melody events injected chronologically; per-bar part coverage/duration constraints; other original tracks preserved, not model conditions',music_quality_verified=False)
 
     def generate(self,value):
+        if isinstance(value,dict) and value.get('task')=='next_note':
+            from .next_note import generate
+            if not self.lock.acquire(blocking=False):raise RuntimeError('模型忙')
+            try:return generate(self,value)
+            finally:self.lock.release()
         if isinstance(value,dict) and value.get('task')=='arrange_melody':
             from .melody_arranger import prepare_melody_arrangement
             prepared=prepare_melody_arrangement(value)

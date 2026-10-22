@@ -17,11 +17,15 @@ class Studio final : public juce::Component, private juce::Timer {
 public:
     Studio() : history(blank()) {
         setSize(1200, 800);
+        setWantsKeyboardFocus(true);
+        addAndMakeVisible(noteCompletion);
+        noteCompletion.setToggleState(true,juce::dontSendNotification);
+        noteCompletion.onClick=[this] { invalidateNote(); if(noteCompletion.getToggleState()) scheduleNote(); };
         for (auto* button : {&play, &stop, &add, &open, &save, &importMidi, &exportMidi, &undo, &redo, &mute, &solo, &checkAI, &continueAI, &arrangeAI, &previewAI, &acceptAI, &cancelAI, &analyzeHarmony, &loadFont, &compareFont, &autoArrange}) addAndMakeVisible(button);
         for(auto* toggle:{&useGuitar,&useBass,&useStrings,&useDrums, &guideHarmony, &roomSound, &showAdvanced}) addAndMakeVisible(toggle);
         for (auto* label : {&status, &title, &clock, &model, &timelineTitle, &rollTitle, &tempoTitle, &volumeTitle, &panTitle, &autoHint}) addAndMakeVisible(label);
         for (auto* control : std::initializer_list<juce::Component*>{&instrument, &trackChoice, &tempo, &volume, &pan, &arrangeStart, &arrangeLength, &arrangeLabel, &chordEditor, &harmonyReport, &soundLabel}) addAndMakeVisible(control);
-        title.setText(uiText("Midi Studio · 原生桌面开发版 0.3.2 · 旋律自动配器"), juce::dontSendNotification);
+        title.setText(uiText("Midi Studio · 原生桌面开发版 0.4.0 · 单音符补全（实验版）"), juce::dontSendNotification);
         arrangeLabel.setText(uiText("编配乐器 / 从小节"),juce::dontSendNotification);
         for(auto* toggle:{&useGuitar,&useBass,&useStrings}) toggle->setToggleState(true,juce::dontSendNotification);
         arrangeStart.setRange(1,64,1); arrangeStart.setValue(1); arrangeStart.setTextBoxStyle(juce::Slider::TextBoxLeft,false,45,24);
@@ -86,7 +90,7 @@ public:
             track.id = juce::Uuid().toString().toStdString(); track.name = uiText("声部 ").toStdString() + std::to_string(score.tracks.size()+1);
             score.tracks.push_back(track); history.commit(score); selected = static_cast<int>(score.tracks.size())-1; stopPlayback(); refresh();
         }); };
-        trackChoice.onChange = [this] { selected = trackChoice.getSelectedId()-1; refresh(); };
+        trackChoice.onChange = [this] { invalidateNote(); selected = trackChoice.getSelectedId()-1; refresh(); };
         instrument.onChange = [this] { edit([this](studio::Score& s) {
             s.tracks[static_cast<size_t>(selected)].instrument = ids[static_cast<size_t>(instrument.getSelectedId()-1)];
         }); };
@@ -118,7 +122,9 @@ public:
         trackChoice.setBounds(row.removeFromLeft(180).reduced(2)); instrument.setBounds(row.removeFromLeft(135).reduced(2));
         mute.setBounds(row.removeFromLeft(70).reduced(2)); solo.setBounds(row.removeFromLeft(70).reduced(2));
         volumeTitle.setBounds(row.removeFromLeft(42)); volume.setBounds(row.removeFromLeft(155)); panTitle.setBounds(row.removeFromLeft(42)); pan.setBounds(row.removeFromLeft(155));
-        row=bounds.removeFromTop(38); autoArrange.setBounds(row.removeFromLeft(220).reduced(2)); autoHint.setBounds(row);
+        row=bounds.removeFromTop(32); noteCompletion.setBounds(row);
+        autoArrange.setVisible(showAdvanced.getToggleState()); autoHint.setVisible(showAdvanced.getToggleState());
+        if(showAdvanced.getToggleState()) { row=bounds.removeFromTop(38); autoArrange.setBounds(row.removeFromLeft(220).reduced(2)); autoHint.setBounds(row); }
         row = bounds.removeFromTop(40);
         for(auto* button:{&checkAI,&previewAI,&acceptAI,&cancelAI}) button->setBounds(row.removeFromLeft(150).reduced(2));
         showAdvanced.setBounds(row.removeFromLeft(230));
@@ -174,16 +180,28 @@ public:
             g.setColour(hasSuggestion && (addedTrack || i>=history.score().tracks[static_cast<size_t>(selected)].notes.size()) ? juce::Colour(0xffffc366) : juce::Colour(0xff65a6ff));
             g.fillRect(noteRect(visibleNotes[i]));
         }
+        if (ghostValid) { g.setColour(juce::Colour(0x887fddc4)); g.fillRect(noteRect(ghost)); }
         if (engine.isPlaying()) {
             g.setColour(juce::Colours::coral);
             g.drawVerticalLine(roll.getX()+static_cast<int>(engine.beat()*roll.getWidth()/length), static_cast<float>(roll.getY()), static_cast<float>(roll.getBottom()));
         }
+    }
+    bool keyPressed(const juce::KeyPress& key) override {
+        if(key.getKeyCode()==juce::KeyPress::escapeKey) { invalidateNote(); repaint(); return true; }
+        if(key.getKeyCode()==juce::KeyPress::tabKey && ghostValid) {
+            const auto n=ghost; invalidateNote();
+            edit([&](studio::Score& score) { score.tracks[static_cast<size_t>(selected)].notes.push_back(n); });
+            return true;
+        }
+        return false;
     }
     void mouseDoubleClick(const juce::MouseEvent& e) override {
         if (!roll.contains(e.getPosition())) return;
         edit([&](studio::Score& s) { auto n = pointNote(e.getPosition()); s.tracks[static_cast<size_t>(selected)].notes.push_back(n); });
     }
     void mouseDown(const juce::MouseEvent& e) override {
+        grabKeyboardFocus();
+        invalidateNote();
         dragIndex = -1;
         if (timeline.contains(e.getPosition())) {
             const int height = juce::jmax(12,timeline.getHeight()/static_cast<int>(displayed().tracks.size()));
@@ -201,12 +219,13 @@ public:
         if (index<0 || e.getDistanceFromDragStart()<4 || hasSuggestion || aiBusy) return;
         if(selected<0 || static_cast<size_t>(selected)>=dragScore.tracks.size() || static_cast<size_t>(index)>=dragScore.tracks[static_cast<size_t>(selected)].notes.size()) return;
         run([&] { auto n = pointNote(e.getPosition()); auto& target=dragScore.tracks[static_cast<size_t>(selected)].notes[static_cast<size_t>(index)];
-            target.start=n.start; target.pitch=n.pitch; history.commit(dragScore); refresh(); });
+            target.start=n.start; target.pitch=n.pitch; history.commit(dragScore); refresh(); scheduleNote(); });
     }
 private:
     const studio::Score& displayed() const { return hasSuggestion ? suggestion : history.score(); }
-    void clearAI() { ++jobSerial; ai.cancel(); aiBusy=false; hasSuggestion=false; dragIndex=-1; autoMelodyId.clear(); }
+    void clearAI() { invalidateNote(); ++jobSerial; ai.cancel(); aiBusy=false; hasSuggestion=false; dragIndex=-1; autoMelodyId.clear(); }
     void startAI(bool health, bool accompany=false, bool analyze=false, bool automatic=false) { run([&] {
+        invalidateNote();
         accompany=accompany || automatic;
         if (hasSuggestion || aiBusy) throw std::runtime_error("请先接受或取消当前AI建议");
         dragIndex=-1;
@@ -273,7 +292,7 @@ private:
                 const auto multi=response["multitrack"];
                 const bool multiReady=multi.isObject() && static_cast<bool>(multi["ready"]) && multi["model"].toString()=="midi-model-tv2o-medium" && multi["sha256"].toString().length()==64;
                 if(health && multiReady) safe->model.setText(uiText("Aria + MIDI-Model · ")+multi["device"].toString()+uiText(" · ")+multi["sha256"].toString().substring(0,8),juce::dontSendNotification);
-                if(health) safe->status.setText(static_cast<bool>(response["melody_arranger"]) ? uiText("旋律自动配器已就绪。选中你写的旋律轨，点击蓝色“按这条旋律自动配器”；原音符保留。") : uiText("服务尚未支持旋律自动配器，请关闭旧AI终端，重新启动0.3.2版多乐器AI。"),juce::dontSendNotification);
+                if(health) { safe->status.setText(uiText("模型已连接；双击网格写音符，等待淡色预测，Tab接受 / Esc取消。"),juce::dontSendNotification); safe->scheduleNote(); }
                 else {
                     if(automatic && response["arrangement_mode"].toString()!="selected_melody_full_band") throw std::runtime_error("音乐服务版本不符，请关闭旧AI终端并重新启动多乐器AI");
                     safe->suggestion=accompany ? studio::applyAccompaniment(source,id,response,arrangeFrom,arrangeTo,requested) : studio::applySuggestion(source,id,response);
@@ -322,12 +341,53 @@ private:
         harmonyReport.setText(report,false);
     }
     template<class F> void run(F action) { try { action(); } catch(const std::exception& error) { status.setText(juce::String::fromUTF8(error.what()),juce::dontSendNotification); } }
+    void invalidateNote() { ++noteSerial; ghostValid=false; noteDue=0; }
+    void scheduleNote() {
+        if(noteCompletion.getToggleState() && !aiBusy && !hasSuggestion)
+            noteDue=juce::Time::getMillisecondCounterHiRes()+100;
+    }
+    void requestNote() {
+        if(aiBusy || hasSuggestion || !noteCompletion.getToggleState()) return;
+        const auto& track=history.score().tracks[static_cast<size_t>(selected)];
+        if(track.notes.empty() || track.instrument=="drums") return;
+        auto* object=new juce::DynamicObject();
+        object->setProperty("task","next_note");
+        object->setProperty("project",studio::projectJson(history.score()));
+        object->setProperty("selected_track_id",juce::String(track.id));
+        const auto serial=noteSerial; const auto trackId=track.id;
+        const double sent=juce::Time::getMillisecondCounterHiRes();
+        juce::Component::SafePointer<Studio> safe(this);
+        noteBusy=true;
+        if(!noteClient.request(juce::var(object),false,[safe,serial,trackId,sent](juce::var result,juce::String error) {
+            if(!safe) return;
+            safe->noteBusy=false;
+            if(serial!=safe->noteSerial || safe->history.score().tracks[static_cast<size_t>(safe->selected)].id!=trackId) return;
+            if(error.isNotEmpty()) { safe->status.setText(uiText("单音符补全：")+error,juce::dontSendNotification); return; }
+            auto* notes=result["notes"].getArray();
+            if(result["kind"].toString()!="next_note" || result["track_id"].toString()!=juce::String(trackId) || !notes || notes->size()!=1) return;
+            const auto n=(*notes)[0];
+            for(const auto* field:{"pitch","start_beat","duration_beats","velocity"}) {
+                const auto value=n[field]; if(!value.isInt() && !value.isInt64() && !value.isDouble()) return;
+            }
+            studio::Note candidate {static_cast<int>(n["pitch"]),static_cast<double>(n["start_beat"]),static_cast<double>(n["duration_beats"]),static_cast<int>(n["velocity"])};
+            auto score=safe->history.score();
+            double end=0; for(const auto& previous:score.tracks[static_cast<size_t>(safe->selected)].notes) end=std::max(end,previous.start+previous.duration);
+            if(candidate.start+1e-6<end) return;
+            score.tracks[static_cast<size_t>(safe->selected)].notes.push_back(candidate);
+            try { studio::validate(score); } catch(...) { return; }
+            safe->ghost=candidate; safe->ghostValid=true;
+            safe->status.setText(uiText("下一个音符 · Tab接受 / Esc取消 · 实测请求 ")+juce::String(juce::Time::getMillisecondCounterHiRes()-sent,0)+" ms",juce::dontSendNotification);
+            safe->repaint();
+        })) { noteBusy=false; scheduleNote(); }
+    }
     template<class F> void edit(F action) { run([&] {
         if(hasSuggestion || aiBusy) throw std::runtime_error("请先接受或取消AI建议");
-        stopPlayback(); auto score=history.score(); action(score); history.commit(score); refresh();
+        invalidateNote(); stopPlayback(); auto score=history.score(); action(score); history.commit(score); refresh(); scheduleNote();
     }); }
     void stopPlayback() { player.setSource(nullptr); repaint(); }
-    void timerCallback() override { clock.setText(juce::String(engine.beat(),2)+uiText(" 拍"),juce::dontSendNotification); repaint(); }
+    void timerCallback() override {
+        if(noteDue>0 && juce::Time::getMillisecondCounterHiRes()>=noteDue && !noteBusy) { noteDue=0; requestNote(); }
+        clock.setText(juce::String(engine.beat(),2)+uiText(" 拍"),juce::dontSendNotification); repaint(); }
     void refresh() {
         previewAI.setEnabled(hasSuggestion); acceptAI.setEnabled(hasSuggestion); cancelAI.setEnabled(hasSuggestion || aiBusy);
         continueAI.setEnabled(!hasSuggestion && !aiBusy); checkAI.setEnabled(!hasSuggestion && !aiBusy);
@@ -376,7 +436,12 @@ private:
         });
     }
     studio::History history;
-    studio::AIClient ai;
+    studio::AIClient ai, noteClient;
+    juce::ToggleButton noteCompletion {uiText("单音符自动补全 · Tab接受 / Esc取消（实验版，延迟未认证）")};
+    studio::Note ghost;
+    bool ghostValid=false, noteBusy=false;
+    int noteSerial=0;
+    double noteDue=0;
     studio::Score suggestion;
     bool hasSuggestion=false, aiBusy=false;
     int jobSerial=0, variation=0, arrangeVariation=0;
@@ -417,7 +482,7 @@ public:
 class Application final : public juce::JUCEApplication {
 public:
     const juce::String getApplicationName() override { return "Midi Studio"; }
-    const juce::String getApplicationVersion() override { return "0.3.2"; }
+    const juce::String getApplicationVersion() override { return "0.4.0"; }
     void initialise(const juce::String&) override { window=std::make_unique<Window>(); }
     void shutdown() override { window.reset(); }
 private: std::unique_ptr<Window> window;

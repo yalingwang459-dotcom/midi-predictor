@@ -15,9 +15,9 @@ FILES=['更新已有桌面版.command','启动桌面AI.command','启动多乐器
        *['desktop/tests/'+n for n in ['CoreTests.cpp','IOTests.cpp','ClientTests.cpp','client_fixture.py']],
        *['training/'+n for n in ['__init__.py','desktop_service.py','aria_backend.py','harmony.py','multitrack_backend.py','predict.py','model.py','tokenizer.py','train.py','aria-requirements.txt','multitrack-requirements.txt','multitrack-inference-requirements.txt','inference-requirements.txt',
           'vendor/__init__.py','vendor/skytnt/__init__.py','vendor/skytnt/midi_model.py','vendor/skytnt/midi_tokenizer.py','vendor/skytnt/LICENSE','vendor/skytnt/NOTICE']]]
-FILES=[name for name in FILES if '/examples/' not in name]+['training/melody_arranger.py','desktop/AUTO-ARRANGE.md']
-output=ROOT/'desktop/updates/melody-arranger-0.3.2.zip'
-prefix='旋律自动配器0.3.2/'
+FILES=[name for name in FILES if '/examples/' not in name]+['training/melody_arranger.py','desktop/AUTO-ARRANGE.md','training/next_note.py','启动音符补全AI.command','desktop/NEXT-NOTE.md']
+output=ROOT/'desktop/updates/next-note-0.4.0.zip'
+prefix='单音符补全0.4.0/'
 with ZipFile(output,'w',ZIP_DEFLATED) as archive:
     for relative in FILES:
         source=ROOT/relative

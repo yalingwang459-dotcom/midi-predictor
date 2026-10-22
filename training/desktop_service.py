@@ -164,9 +164,9 @@ class StudioEngines:
             from .multitrack_backend import prepare_accompaniment
             prepared=prepare_accompaniment(value)
             return {'kind':'harmony','harmony':prepared['harmony']}
-        if task not in ('continue','accompany','arrange_melody'):raise ValueError('音乐任务无效')
+        if task not in ('continue','accompany','arrange_melody','next_note'):raise ValueError('音乐任务无效')
         if not self.lock.acquire(blocking=False):raise RuntimeError('音乐模型忙，请等待当前任务完成')
-        try:return (self.multitrack if task in ('accompany','arrange_melody') else self.piano).generate(value)
+        try:return (self.multitrack if task in ('accompany','arrange_melody','next_note') else self.piano).generate(value)
         finally:self.lock.release()
 
 
@@ -229,7 +229,7 @@ def replace_existing_service(port):
     result=subprocess.run(args,capture_output=True,text=True)
     pids=sorted(set(result.stdout.split()))
     for pid in pids:
-        command=subprocess.run(['ps','-p',pid,'-o','command='],capture_output=True,text=True).stdout
+        command=subprocess.run(['ps','-ww','-p',pid,'-o','command='],capture_output=True,text=True).stdout
         if 'training.desktop_service' not in command.split() or int(pid)==os.getpid():
             raise ValueError(f'端口{port}被其他程序占用，未停止该程序：PID {pid}')
     for pid in pids:
@@ -244,14 +244,18 @@ def replace_existing_service(port):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--checkpoint')
-    parser.add_argument('--backend', choices=['checkpoint', 'aria', 'studio'], default='checkpoint')
+    parser.add_argument('--backend', choices=['checkpoint', 'aria', 'studio', 'note'], default='checkpoint')
     parser.add_argument('--cache', default=str(Path(__file__).parent/'runs/aria-cache'))
     parser.add_argument('--port', type=int, default=54329)
     parser.add_argument('--device', default='auto')
     parser.add_argument('--replace-existing',action='store_true')
     args = parser.parse_args()
     try:
-        if args.backend in ('aria','studio'):
+        if args.backend == 'note':
+            from .multitrack_backend import MultitrackEngine, download_model
+            config_path,weight_path=download_model(Path(args.cache).parent/'multitrack-cache')
+            engine=MultitrackEngine(config_path,weight_path,args.device)
+        elif args.backend in ('aria','studio'):
             import platform
             if platform.system() != 'Darwin' or platform.machine() != 'arm64':
                 raise ValueError('Aria MLX需要Apple Silicon Mac，未自动下载或启动其他模型')
