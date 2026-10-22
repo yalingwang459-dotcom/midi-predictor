@@ -25,7 +25,7 @@ public:
         for(auto* toggle:{&useGuitar,&useBass,&useStrings,&useDrums, &guideHarmony, &roomSound, &showAdvanced}) addAndMakeVisible(toggle);
         for (auto* label : {&status, &title, &clock, &model, &timelineTitle, &rollTitle, &tempoTitle, &volumeTitle, &panTitle, &autoHint}) addAndMakeVisible(label);
         for (auto* control : std::initializer_list<juce::Component*>{&instrument, &trackChoice, &tempo, &volume, &pan, &arrangeStart, &arrangeLength, &arrangeLabel, &chordEditor, &harmonyReport, &soundLabel}) addAndMakeVisible(control);
-        title.setText(uiText("Midi Studio · 原生桌面开发版 0.4.0 · 单音符补全（实验版）"), juce::dontSendNotification);
+        title.setText(uiText("Midi Studio · 原生桌面开发版 0.4.1 · 单音符补全（实验版）"), juce::dontSendNotification);
         arrangeLabel.setText(uiText("编配乐器 / 从小节"),juce::dontSendNotification);
         for(auto* toggle:{&useGuitar,&useBass,&useStrings}) toggle->setToggleState(true,juce::dontSendNotification);
         arrangeStart.setRange(1,64,1); arrangeStart.setValue(1); arrangeStart.setTextBoxStyle(juce::Slider::TextBoxLeft,false,45,24);
@@ -144,7 +144,7 @@ public:
         timelineTitle.setBounds(bounds.removeFromTop(26));
         timeline = bounds.removeFromTop(juce::jmin(220,bounds.getHeight()/3)).reduced(0,8);
         rollTitle.setBounds(bounds.removeFromTop(26));
-        roll = bounds.reduced(0,8); repaint();
+        roll = bounds.reduced(0,8); pianoKeys=roll.removeFromLeft(64); repaint();
     }
     void paint(juce::Graphics& g) override {
         g.fillAll(juce::Colour(0xff101824));
@@ -163,6 +163,26 @@ public:
             }
         }
         const int pitchRows=rollHighPitch-rollLowPitch+1;
+        // Same integer row edges as the grid: all semitones remain aligned.
+        g.setColour(juce::Colour(0xff080d14)); g.fillRect(pianoKeys);
+        const char* pitchNames[]={"C","C#","D","D#","E","F","F#","G","G#","A","A#","B"};
+        for(int pitch=rollHighPitch;pitch>=rollLowPitch;--pitch) {
+            const int row=rollHighPitch-pitch;
+            const int y=roll.getY()+row*roll.getHeight()/pitchRows;
+            const int bottom=roll.getY()+(row+1)*roll.getHeight()/pitchRows;
+            const int pc=pitch%12;
+            const bool black=pc==1 || pc==3 || pc==6 || pc==8 || pc==10;
+            juce::Rectangle<int> key(pianoKeys.getX(),y,black ? 42 : pianoKeys.getWidth()-1,bottom-y);
+            g.setColour(black ? juce::Colour(0xff202938) : juce::Colour(0xffe0e5eb));
+            g.fillRect(key);
+            g.setColour(juce::Colour(0xff697586)); g.drawHorizontalLine(bottom-1,static_cast<float>(key.getX()),static_cast<float>(key.getRight()));
+            if(bottom-y>=9 && (!black || bottom-y>=13)) {
+                g.setColour(black ? juce::Colours::white : juce::Colour(0xff202938));
+                g.setFont(static_cast<float>(juce::jmin(11,bottom-y)));
+                g.drawText(juce::String(pitchNames[pc])+juce::String(pitch/12-1),key.reduced(2,0),juce::Justification::centredRight);
+            }
+        }
+
         for (int i=0; i<=pitchRows; ++i) {
             const int y = roll.getY()+i*roll.getHeight()/pitchRows;
             g.setColour((rollHighPitch-i)%12==0 ? juce::Colour(0xff54708b) : juce::Colour(0xff26374b));
@@ -468,7 +488,7 @@ private:
     juce::Label soundLabel;
     juce::Label arrangeLabel;
     juce::Label status, title, clock, model, timelineTitle, rollTitle, tempoTitle, volumeTitle, panTitle;
-    juce::Rectangle<int> timeline, roll;
+    juce::Rectangle<int> timeline, roll, pianoKeys;
     std::unique_ptr<juce::FileChooser> chooser;
 };
 class Window final : public juce::DocumentWindow {
@@ -482,7 +502,7 @@ public:
 class Application final : public juce::JUCEApplication {
 public:
     const juce::String getApplicationName() override { return "Midi Studio"; }
-    const juce::String getApplicationVersion() override { return "0.4.0"; }
+    const juce::String getApplicationVersion() override { return "0.4.1"; }
     void initialise(const juce::String&) override { window=std::make_unique<Window>(); }
     void shutdown() override { window.reset(); }
 private: std::unique_ptr<Window> window;
