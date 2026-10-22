@@ -1,0 +1,268 @@
+{
+  "task": "single_next_note",
+  "parameters": 953984,
+  "trained_steps": 600,
+  "dataset": {
+    "version": 1,
+    "dataset": "openscore-single-next-note",
+    "license": "CC0-1.0",
+    "repository": "https://github.com/OpenScore/StringQuartets",
+    "commit": "9be3df2ace482130fe031b9e8a647cdf112ed243",
+    "source_manifest_sha256": "0fa03061ba2a48c9b0f3c241f6e8050276cc071cee43ace660c6b2a5f414ab0f",
+    "max_length": 100,
+    "smoke_only": false,
+    "song_counts": {
+      "validation": 1,
+      "test": 1,
+      "train": 9
+    },
+    "sample_counts": {
+      "train": 71020,
+      "validation": 4327,
+      "test": 4060
+    },
+    "files": {
+      "train.jsonl": "bff16b2eb60f9116047ce4d5dc5d415792eb4529288dbf29ad86c131b9890c84",
+      "validation.jsonl": "e325d41ad829dff3a334c9cb598961606a0b1fd67318afeaf149e7097b06289c",
+      "test.jsonl": "8f2cb92116caf3cdf445a3fb65169b50295db5c9b753249543875e953841005c"
+    },
+    "style_labels": [
+      "Western classical string quartet; independent monophonic runs, not pop/R&B"
+    ],
+    "conditioning": "last 1\u201316 notes; fixed neutral metadata, no future notes",
+    "works": {
+      "Haydn,_Joseph/String_Quartet_in_E-flat_major,_Hob.III9,_Op.2_No.3": "validation",
+      "Haydn,_Joseph/String_Quartet_in_B-flat_major,_Hob.III12,_Op.2_No.6": "test",
+      "Borodin,_Alexander/String_Quartet_No.2": "train",
+      "Haydn,_Joseph/String_Quartet_in_E-flat_major,_Hob.III64,_Op.64_No.6": "train",
+      "Schubert,_Franz/String_Quartet_in_E_major,_D.353,_No.11": "train",
+      "Mozart,_Wolfgang_Amadeus/String_Quartet_No.7_in_E-flat_major,_K.160159a": "train",
+      "Haydn,_Joseph/String_Quartet_in_G_major,_Hob.III21,_Op.9_No.3": "train",
+      "Gounod,_Charles/String_Quartet_No.3_in_A_minor": "train",
+      "Bridge,_Frank/String_Quartet_No.2,_H.115": "train",
+      "Mozart,_Wolfgang_Amadeus/String_Quartet_No.5_in_F_major,_K.158": "train",
+      "Ravel,_Maurice/String_Quartet_in_F_major": "train"
+    }
+  },
+  "evaluated_examples": 256,
+  "selection": "evenly spaced held-out test targets; test work disjoint from training and validation",
+  "free_running_pitch_accuracy": 0.11328125,
+  "repeat_last_pitch_accuracy": 0.18359375,
+  "predicted_repeat_rate": 0.234375,
+  "actual_repeat_rate": 0.18359375,
+  "beats_start_mae": 0.6298828125,
+  "latency_ms": {
+    "median": 4.494401000556536,
+    "p95": 5.276501004118472
+  },
+  "scope": "Linux CPU 4 threads, loaded model, excludes HTTP/UI; not M1 certification",
+  "beats_repeat_baseline": false,
+  "music_quality_verified": false,
+  "installed_in_desktop": false,
+  "examples": [
+    {
+      "predicted": [
+        24,
+        0,
+        74,
+        6,
+        92
+      ],
+      "actual": [
+        18,
+        0,
+        82,
+        6,
+        92
+      ],
+      "previous_pitch": 77
+    },
+    {
+      "predicted": [
+        228,
+        0,
+        76,
+        6,
+        92
+      ],
+      "actual": [
+        216,
+        0,
+        77,
+        12,
+        92
+      ],
+      "previous_pitch": 82
+    },
+    {
+      "predicted": [
+        228,
+        0,
+        69,
+        12,
+        92
+      ],
+      "actual": [
+        204,
+        0,
+        68,
+        12,
+        92
+      ],
+      "previous_pitch": 70
+    },
+    {
+      "predicted": [
+        204,
+        0,
+        76,
+        6,
+        92
+      ],
+      "actual": [
+        204,
+        0,
+        84,
+        6,
+        92
+      ],
+      "previous_pitch": 84
+    },
+    {
+      "predicted": [
+        216,
+        0,
+        74,
+        6,
+        92
+      ],
+      "actual": [
+        180,
+        0,
+        72,
+        12,
+        92
+      ],
+      "previous_pitch": 72
+    },
+    {
+      "predicted": [
+        252,
+        0,
+        76,
+        12,
+        60
+      ],
+      "actual": [
+        252,
+        0,
+        72,
+        12,
+        60
+      ],
+      "previous_pitch": 82
+    },
+    {
+      "predicted": [
+        228,
+        0,
+        74,
+        6,
+        60
+      ],
+      "actual": [
+        216,
+        0,
+        69,
+        6,
+        60
+      ],
+      "previous_pitch": 70
+    },
+    {
+      "predicted": [
+        228,
+        0,
+        74,
+        6,
+        60
+      ],
+      "actual": [
+        210,
+        0,
+        70,
+        6,
+        68
+      ],
+      "previous_pitch": 72
+    },
+    {
+      "predicted": [
+        204,
+        0,
+        65,
+        6,
+        68
+      ],
+      "actual": [
+        198,
+        0,
+        65,
+        6,
+        68
+      ],
+      "previous_pitch": 65
+    },
+    {
+      "predicted": [
+        120,
+        0,
+        74,
+        6,
+        60
+      ],
+      "actual": [
+        114,
+        0,
+        75,
+        6,
+        68
+      ],
+      "previous_pitch": 75
+    },
+    {
+      "predicted": [
+        168,
+        0,
+        65,
+        3,
+        124
+      ],
+      "actual": [
+        153,
+        0,
+        64,
+        2,
+        124
+      ],
+      "previous_pitch": 65
+    },
+    {
+      "predicted": [
+        256,
+        0,
+        62,
+        3,
+        124
+      ],
+      "actual": [
+        132,
+        0,
+        65,
+        3,
+        124
+      ],
+      "previous_pitch": 58
+    }
+  ]
+}

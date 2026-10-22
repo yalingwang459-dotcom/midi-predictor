@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "dataset": "openscore-single-next-note",
+  "dataset_license": "CC0-1.0",
+  "smoke_only": false,
+  "model_type": "causal-midi-event-transformer",
+  "parameters": 953984,
+  "device": "cpu",
+  "baseline_validation_loss": 7.869713396754602,
+  "step": 600,
+  "phase": "completed",
+  "trained": true,
+  "ready_for_evaluation": true,
+  "style_labels": [
+    "Western classical string quartet; independent monophonic runs, not pop/R&B"
+  ],
+  "song_counts": {
+    "validation": 1,
+    "test": 1,
+    "train": 9
+  },
+  "data_hash": "2fa01c9b7ea1941ce4bbb642678fdce6ce12935ad8c533e36face00bc1514f19",
+  "music_quality_verified": false,
+  "elapsed_seconds": 117.01866070299002,
+  "updated_at": "2026-10-22T07:56:08Z",
+  "train_loss": 1.0248924493789673,
+  "validation": {
+    "loss": 1.169660946738967,
+    "token_accuracy": 0.6849241198674987,
+    "tokens": 25962,
+    "perplexity": 3.220900396591941,
+    "by_event_field": {
+      "position": {
+        "loss": 2.7463374956667437,
+        "token_accuracy": 0.35151375086665126,
+        "tokens": 4327
+      },
+      "track": {
+        "loss": 0.005771872791760177,
+        "token_accuracy": 0.9997688929974579,
+        "tokens": 4327
+      },
+      "pitch": {
+        "loss": 3.000146021709614,
+        "token_accuracy": 0.0905939449965334,
+        "tokens": 4327
+      },
+      "duration": {
+        "loss": 0.9090142564132193,
+        "token_accuracy": 0.7425467991680148,
+        "tokens": 4327
+      },
+      "velocity": {
+        "loss": 0.3516768404151982,
+        "token_accuracy": 0.9251213311763347,
+        "tokens": 4327
+      },
+      "end": {
+        "loss": 0.005026149727715778,
+        "token_accuracy": 1.0,
+        "tokens": 4327
+      }
+    },
+    "music_quality_verified": false
+  },
+  "best_validation_loss": 1.169660946738967,
+  "test": {
+    "loss": 1.2530628154234738,
+    "token_accuracy": 0.65935960591133,
+    "tokens": 24360,
+    "perplexity": 3.501049621603413,
+    "by_event_field": {
+      "position": {
+        "loss": 3.0665926627924875,
+        "token_accuracy": 0.26945812807881775,
+        "tokens": 4060
+      },
+      "track": {
+        "loss": 0.005303847026355161,
+        "token_accuracy": 0.9997536945812808,
+        "tokens": 4060
+      },
+      "pitch": {
+        "loss": 2.9276549992302954,
+        "token_accuracy": 0.11354679802955665,
+        "tokens": 4060
+      },
+      "duration": {
+        "loss": 1.0068987165178571,
+        "token_accuracy": 0.7147783251231528,
+        "tokens": 4060
+      },
+      "velocity": {
+        "loss": 0.5067572231950431,
+        "token_accuracy": 0.8586206896551725,
+        "tokens": 4060
+      },
+      "end": {
+        "loss": 0.005170892142309931,
+        "token_accuracy": 1.0,
+        "tokens": 4060
+      }
+    },
+    "music_quality_verified": false
+  }
+}
