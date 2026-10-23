@@ -24,7 +24,7 @@ results=[]
 with torch.inference_mode():
  for row,song,fp in new:
   if fp in old_hashes:raise ValueError('Exact old/new music duplicate')
-  rows=[sample for t in song['tracks'] if not t['is_drum'] for sample in samples(t['notes'],row['work_id'],t['program'])]
+  rows=[sample for t in song['tracks'] if not t['is_drum'] for sample in samples(t['notes'],row['work_id'],t['program'],boundaries=set(row.get('conversion',{}).get('window_boundaries_beats',[]))|{time for time,_ in song['meters'][1:]}|{time for time,_ in song['tempos'][1:]})]
   if not rows:continue
   x,y,last,prior,_=dataset(rows);pred=[];top3=[]
   for begin in range(0,len(x),256):

@@ -1,0 +1,192 @@
+{
+  "scope": "Reproduction of actual old sampler; source-notation navigation boundaries are not necessarily phrase boundaries",
+  "dataset": "CC0 OpenScore StringQuartets",
+  "commit": "9be3df2ace482130fe031b9e8a647cdf112ed243",
+  "works": 11,
+  "totals": {
+    "samples": 79407,
+    "crosses_navigation_or_meter_tempo_boundary": 11516,
+    "either_problem": 14321,
+    "contains_polyphonic_component_note": 3499,
+    "target_rest_exceeds_runtime_two_beats": 902,
+    "source_notes": 90598,
+    "polyphonic_source_notes": 8519
+  },
+  "by_staff": {
+    "0": {
+      "samples": 23012,
+      "crosses_navigation_or_meter_tempo_boundary": 3167,
+      "either_problem": 3831,
+      "contains_polyphonic_component_note": 851,
+      "target_rest_exceeds_runtime_two_beats": 192,
+      "source_notes": 24749,
+      "polyphonic_source_notes": 1380
+    },
+    "1": {
+      "samples": 21092,
+      "contains_polyphonic_component_note": 1054,
+      "either_problem": 3569,
+      "target_rest_exceeds_runtime_two_beats": 195,
+      "crosses_navigation_or_meter_tempo_boundary": 2704,
+      "source_notes": 24809,
+      "polyphonic_source_notes": 3230
+    },
+    "2": {
+      "samples": 19748,
+      "target_rest_exceeds_runtime_two_beats": 233,
+      "crosses_navigation_or_meter_tempo_boundary": 2943,
+      "either_problem": 3603,
+      "contains_polyphonic_component_note": 850,
+      "source_notes": 22704,
+      "polyphonic_source_notes": 2367
+    },
+    "3": {
+      "samples": 15555,
+      "target_rest_exceeds_runtime_two_beats": 282,
+      "crosses_navigation_or_meter_tempo_boundary": 2702,
+      "either_problem": 3318,
+      "source_notes": 18336,
+      "polyphonic_source_notes": 1542,
+      "contains_polyphonic_component_note": 744
+    }
+  },
+  "per_work": [
+    {
+      "work_id": "Haydn,_Joseph/String_Quartet_in_E-flat_major,_Hob.III9,_Op.2_No.3",
+      "counts": {
+        "samples": 4327,
+        "crosses_navigation_or_meter_tempo_boundary": 1015,
+        "either_problem": 1099,
+        "contains_polyphonic_component_note": 117,
+        "target_rest_exceeds_runtime_two_beats": 56,
+        "source_notes": 4640,
+        "polyphonic_source_notes": 253
+      }
+    },
+    {
+      "work_id": "Haydn,_Joseph/String_Quartet_in_B-flat_major,_Hob.III12,_Op.2_No.6",
+      "counts": {
+        "samples": 4060,
+        "crosses_navigation_or_meter_tempo_boundary": 1216,
+        "either_problem": 1230,
+        "target_rest_exceeds_runtime_two_beats": 40,
+        "contains_polyphonic_component_note": 21,
+        "source_notes": 4349,
+        "polyphonic_source_notes": 267
+      }
+    },
+    {
+      "work_id": "Borodin,_Alexander/String_Quartet_No.2",
+      "counts": {
+        "samples": 11040,
+        "target_rest_exceeds_runtime_two_beats": 81,
+        "crosses_navigation_or_meter_tempo_boundary": 1895,
+        "either_problem": 2088,
+        "contains_polyphonic_component_note": 231,
+        "source_notes": 14068,
+        "polyphonic_source_notes": 1617
+      }
+    },
+    {
+      "work_id": "Haydn,_Joseph/String_Quartet_in_E-flat_major,_Hob.III64,_Op.64_No.6",
+      "counts": {
+        "samples": 6315,
+        "contains_polyphonic_component_note": 72,
+        "either_problem": 645,
+        "crosses_navigation_or_meter_tempo_boundary": 577,
+        "target_rest_exceeds_runtime_two_beats": 72,
+        "source_notes": 6843,
+        "polyphonic_source_notes": 210
+      }
+    },
+    {
+      "work_id": "Schubert,_Franz/String_Quartet_in_E_major,_D.353,_No.11",
+      "counts": {
+        "samples": 11475,
+        "target_rest_exceeds_runtime_two_beats": 72,
+        "crosses_navigation_or_meter_tempo_boundary": 838,
+        "either_problem": 897,
+        "contains_polyphonic_component_note": 98,
+        "source_notes": 12376,
+        "polyphonic_source_notes": 709
+      }
+    },
+    {
+      "work_id": "Mozart,_Wolfgang_Amadeus/String_Quartet_No.7_in_E-flat_major,_K.160159a",
+      "counts": {
+        "samples": 4645,
+        "contains_polyphonic_component_note": 361,
+        "either_problem": 512,
+        "target_rest_exceeds_runtime_two_beats": 45,
+        "crosses_navigation_or_meter_tempo_boundary": 215,
+        "source_notes": 5013,
+        "polyphonic_source_notes": 330
+      }
+    },
+    {
+      "work_id": "Haydn,_Joseph/String_Quartet_in_G_major,_Hob.III21,_Op.9_No.3",
+      "counts": {
+        "samples": 4931,
+        "target_rest_exceeds_runtime_two_beats": 78,
+        "contains_polyphonic_component_note": 101,
+        "either_problem": 573,
+        "crosses_navigation_or_meter_tempo_boundary": 472,
+        "source_notes": 5154,
+        "polyphonic_source_notes": 191
+      }
+    },
+    {
+      "work_id": "Gounod,_Charles/String_Quartet_No.3_in_A_minor",
+      "counts": {
+        "samples": 6493,
+        "contains_polyphonic_component_note": 226,
+        "either_problem": 653,
+        "target_rest_exceeds_runtime_two_beats": 85,
+        "crosses_navigation_or_meter_tempo_boundary": 484,
+        "source_notes": 7369,
+        "polyphonic_source_notes": 524
+      }
+    },
+    {
+      "work_id": "Bridge,_Frank/String_Quartet_No.2,_H.115",
+      "counts": {
+        "samples": 11617,
+        "contains_polyphonic_component_note": 1105,
+        "either_problem": 2545,
+        "crosses_navigation_or_meter_tempo_boundary": 1565,
+        "target_rest_exceeds_runtime_two_beats": 93,
+        "source_notes": 13404,
+        "polyphonic_source_notes": 1839
+      }
+    },
+    {
+      "work_id": "Mozart,_Wolfgang_Amadeus/String_Quartet_No.5_in_F_major,_K.158",
+      "counts": {
+        "samples": 3023,
+        "target_rest_exceeds_runtime_two_beats": 107,
+        "crosses_navigation_or_meter_tempo_boundary": 354,
+        "either_problem": 377,
+        "contains_polyphonic_component_note": 23,
+        "source_notes": 3334,
+        "polyphonic_source_notes": 15
+      }
+    },
+    {
+      "work_id": "Ravel,_Maurice/String_Quartet_in_F_major",
+      "counts": {
+        "samples": 11481,
+        "crosses_navigation_or_meter_tempo_boundary": 2885,
+        "either_problem": 3702,
+        "target_rest_exceeds_runtime_two_beats": 173,
+        "contains_polyphonic_component_note": 1144,
+        "source_notes": 14048,
+        "polyphonic_source_notes": 2564
+      }
+    }
+  ],
+  "limits": [
+    "These are data-quality findings, not a quantified causal attribution of all model failures",
+    "All four quartet staves were mixed as note-sequence examples; they are not verified solo melody annotations"
+  ],
+  "weights_changed": false
+}
