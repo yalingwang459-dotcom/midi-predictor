@@ -1,0 +1,758 @@
+{
+  "dataset": "mozart-cadence-personal-research-v8",
+  "license": "CC-BY-NC-SA-4.0",
+  "revision": "5337257a5318711e6302cfe85c3f1a6ade3c6271",
+  "use_scope": "User confirmed temporary personal noncommercial experiment; keep separate from commercial candidates",
+  "citation": "Hentschel, Neuwirth & Rohrmeier (2021), doi:10.5334/tismir.63",
+  "sample_counts": {
+    "train": 24330,
+    "validation": 5426,
+    "test": 7504
+  },
+  "composition_splits": {
+    "K279": "test",
+    "K280": "validation",
+    "K281": "train",
+    "K282": "train",
+    "K283": "train",
+    "K284": "train",
+    "K309": "test",
+    "K310": "validation",
+    "K311": "train",
+    "K330": "train",
+    "K331": "train",
+    "K332": "train",
+    "K333": "test",
+    "K457": "validation",
+    "K533": "train",
+    "K545": "train",
+    "K570": "train",
+    "K576": "train"
+  },
+  "files": {
+    "train.jsonl": "d345b9556a250782904d2d908a0e0e89bdb11524c15b2ec9844f67017fb567a9",
+    "validation.jsonl": "200a04c9dfbf4eb1d7477858e4738cc022dfa2fecf443c015699e849678ad117",
+    "test.jsonl": "463fb081532f02a2ad93667b1ad30671ffcdf4b3a88a94dc528bdb349f012847"
+  },
+  "works": [
+    {
+      "movement": "K279-1",
+      "composition": "K279",
+      "split": "test",
+      "samples": 778,
+      "dropped": {
+        "tie_grace_or_duration": 54,
+        "measure_with_ties": 148
+      },
+      "notes_sha256": "07a390c585dfa7b94d3fae19b3a9f10e9a2fa4bcf4a0c47a3a986bd2b49bf48f",
+      "measures_sha256": "66811085131f48f867e8f098e44de9903bf666d444f2537b52c75979a1a769ec",
+      "harmonies_sha256": "fe50912d969fb810f314805d4da335b027cdcbae146e0edad1a55528208cb5cd"
+    },
+    {
+      "movement": "K279-2",
+      "composition": "K279",
+      "split": "test",
+      "samples": 220,
+      "dropped": {
+        "tie_grace_or_duration": 41,
+        "measure_with_ties": 56
+      },
+      "notes_sha256": "b65b1df7452a44cc63aa2e066a487e78fe75a8b428e1c148e6515553758e2a81",
+      "measures_sha256": "76ecf55227a637e348aaa542d3c3129218f20aeca494bb87e4851c6c972d036a",
+      "harmonies_sha256": "9fbcd0723e1a96fdaadda8acd0579e39bbca6e4c4c8bae5bf64bab6fc507eed5"
+    },
+    {
+      "movement": "K279-3",
+      "composition": "K279",
+      "split": "test",
+      "samples": 564,
+      "dropped": {
+        "tie_grace_or_duration": 26
+      },
+      "notes_sha256": "c230bb13d9daad4a764c091b06624a2502a49965f7e71f7e5d7c10647d091fee",
+      "measures_sha256": "31eeda1913235a0c1540ee0ec3c9ea39bc5ab87e6105889bbbcab8b542479b4e",
+      "harmonies_sha256": "b8c34dc0a42f332fb1fafc279dd225d4c9da94359c60187162cf30223657aac3"
+    },
+    {
+      "movement": "K280-1",
+      "composition": "K280",
+      "split": "validation",
+      "samples": 810,
+      "dropped": {
+        "tie_grace_or_duration": 28,
+        "measure_with_ties": 16
+      },
+      "notes_sha256": "f7c65953ef47e13d42cd6ab5a05933790e45da40b131cdfe696b5f79ba7f7baf",
+      "measures_sha256": "7908449d6cb11e3702f129a61d828b3746e52d381a100cc97655449948c02dc8",
+      "harmonies_sha256": "d5d2d346bf5ef23090306dc47bf091964ddf8d5fb492857181d93439dfb82622"
+    },
+    {
+      "movement": "K280-2",
+      "composition": "K280",
+      "split": "validation",
+      "samples": 105,
+      "dropped": {
+        "measure_with_ties": 74,
+        "tie_grace_or_duration": 7
+      },
+      "notes_sha256": "0a8a857500ac278c41bdc701bbd713302234fde6c463e523af28646b503eaac7",
+      "measures_sha256": "2cfda4ae5c800c027e2d27cd8855876650bfa5c2096e841b6e39a40e1df66b14",
+      "harmonies_sha256": "2d696ccd9c342ffc8740c4297be96870fa99d25b70db597643974ff07253c936"
+    },
+    {
+      "movement": "K280-3",
+      "composition": "K280",
+      "split": "validation",
+      "samples": 507,
+      "dropped": {
+        "tie_grace_or_duration": 36
+      },
+      "notes_sha256": "3c328c7d0716907dd7dbe05418c79e6ed36db4a2dfbe5a9d99ae6db13de65eca",
+      "measures_sha256": "2206ff44396aca0b6455f7a3f37007e31b98dad2ebe4c64b6cca8e8939522b2e",
+      "harmonies_sha256": "116b5183f89956bb3569578ab62d1386fc9fd94807375a3d34071617f381b16a"
+    },
+    {
+      "movement": "K281-1",
+      "composition": "K281",
+      "split": "train",
+      "samples": 784,
+      "dropped": {
+        "tie_grace_or_duration": 20,
+        "measure_with_ties": 76
+      },
+      "notes_sha256": "201154abd6b34008e0000001a65438607fce00e4a5f0f5d58820cd9c6c843a60",
+      "measures_sha256": "d5dcc863bbf0fae7b2b1a2292f8eed8a4c3bdb776e22a946c4fd60fb2b24a30e",
+      "harmonies_sha256": "a0b6710e62034ca07c4ae47d46510186510fc5849bbf77ad868dd003f5759211"
+    },
+    {
+      "movement": "K281-2",
+      "composition": "K281",
+      "split": "train",
+      "samples": 301,
+      "dropped": {
+        "measure_with_ties": 56,
+        "tie_grace_or_duration": 20
+      },
+      "notes_sha256": "c9f0229e3724c2f7e3505ac15cf3c9da9e21d2421dc70557d0530070bf5d70fb",
+      "measures_sha256": "b63851165d9575d791a1a6168144bbd0dc794c2fc01462c84fd5ed260704d4ef",
+      "harmonies_sha256": "e42314f16dbb6e7f7faefd385ec40eb12e027437bac78965447c8ad0e902c690"
+    },
+    {
+      "movement": "K281-3",
+      "composition": "K281",
+      "split": "train",
+      "samples": 744,
+      "dropped": {
+        "tie_grace_or_duration": 64,
+        "measure_with_ties": 127
+      },
+      "notes_sha256": "49a905799fc3590d3f85ccff7e81cc508a06ad5346d743f3c007aee889cbe40e",
+      "measures_sha256": "365fcb8a8e246f6c99c8097eb2e76767bdca8a50a5b15c233a21fc301e9c283c",
+      "harmonies_sha256": "ae4a36ef023db9b254da00d58092778096017446560222fccd7bb28a9ecff856"
+    },
+    {
+      "movement": "K282-1",
+      "composition": "K282",
+      "split": "train",
+      "samples": 282,
+      "dropped": {
+        "measure_with_ties": 134,
+        "tie_grace_or_duration": 21
+      },
+      "notes_sha256": "1610d8b2afbbb5fbe277c436c8e03182e93dad77b5d9558783d22a31b523b7d5",
+      "measures_sha256": "22ffefd00532871d8cb8c57262b57e4e9d5c31a581e466e39fd91e26d7b1e563",
+      "harmonies_sha256": "4a3797c2635c202715137c9a1030aa3be21e316221a57603b061872c0112278c"
+    },
+    {
+      "movement": "K282-2",
+      "composition": "K282",
+      "split": "train",
+      "samples": 292,
+      "dropped": {
+        "tie_grace_or_duration": 11
+      },
+      "notes_sha256": "c232c8512b7e55daf67eef4f347755084dabc879076fd31879f707864e94400c",
+      "measures_sha256": "c173882997cf55d8df83278cb83b3a45d7686a40bc965c66c51087cd4febce3e",
+      "harmonies_sha256": "1eabd7789ae577a9e2f5728948ba683ac1e0af232341c02d23c871c5abc53bae"
+    },
+    {
+      "movement": "K282-3",
+      "composition": "K282",
+      "split": "train",
+      "samples": 379,
+      "dropped": {
+        "tie_grace_or_duration": 17,
+        "measure_with_ties": 47
+      },
+      "notes_sha256": "d2f0ed5620e269020f4a6267d2099e22c1e3e70287fe943639022446a7867463",
+      "measures_sha256": "e28d841b9b93c713eb0917545479f4892661d4c496f90547e9ebedd183d34fc1",
+      "harmonies_sha256": "799a8859e0ee526b5d49cbbf5d85fbf5e5c7403ac3940e7c7a983dc3e02ee5fe"
+    },
+    {
+      "movement": "K283-1",
+      "composition": "K283",
+      "split": "train",
+      "samples": 666,
+      "dropped": {
+        "measure_with_ties": 47,
+        "tie_grace_or_duration": 15
+      },
+      "notes_sha256": "61bba75d0d10f5f9ba06f88c73ca5155735ba3cfde51fd936df2d85ee5b08098",
+      "measures_sha256": "d13aa7bdea81037cd2b05f85c3cc05d62ca6ba5786c5ff2b7d5a9ad1c8d21f9a",
+      "harmonies_sha256": "83026eca3a662995d2eb342a5f05fd8efec9f565e87b775b78a6ff6e09149ef7"
+    },
+    {
+      "movement": "K283-2",
+      "composition": "K283",
+      "split": "train",
+      "samples": 353,
+      "dropped": {
+        "tie_grace_or_duration": 21,
+        "unknown_position": 22,
+        "measure_with_ties": 11
+      },
+      "notes_sha256": "d02019f9ca298ff098801e117491ecc1b1a95e95d01ac11eb0c3a4850a250f12",
+      "measures_sha256": "343cf9cdb728e30c3cd8038a5470275d64eb5f66d98870ddfc3f6fccf8d3d5f3",
+      "harmonies_sha256": "b4e4a45fe6524125051d1cbfd4203bf9194c5ac523b8ec843a6a442c3b00fa15"
+    },
+    {
+      "movement": "K283-3",
+      "composition": "K283",
+      "split": "train",
+      "samples": 527,
+      "dropped": {
+        "tie_grace_or_duration": 10,
+        "measure_with_ties": 52
+      },
+      "notes_sha256": "c020fb0e36bd2b43315ac7445176b9203c7cfbcb527534ccee341a9a1039177b",
+      "measures_sha256": "1ad5ad74fff9713efa1112b4794b72c649e01897c953ab670bb0756458eedeb0",
+      "harmonies_sha256": "da8bb53d2650706b4c03b95fecd2440bb4d833b335203ea67e406a46dafa843e"
+    },
+    {
+      "movement": "K284-1",
+      "composition": "K284",
+      "split": "train",
+      "samples": 1078,
+      "dropped": {
+        "tie_grace_or_duration": 22,
+        "measure_with_ties": 52
+      },
+      "notes_sha256": "29286541f5827e3837fb433dccfce6f0ca1361bd1329db1a724eaa50dbe2e6e5",
+      "measures_sha256": "f915826ee586ff2901ff44bff6f913189634edbe181c6de7e8e91864a49c183c",
+      "harmonies_sha256": "1f00b421ba827e02aafa067f977572b80db48d2def7b374a1a59e4c10d66dac6"
+    },
+    {
+      "movement": "K284-2",
+      "composition": "K284",
+      "split": "train",
+      "samples": 537,
+      "dropped": {
+        "measure_with_ties": 77,
+        "tie_grace_or_duration": 17
+      },
+      "notes_sha256": "5c72538f2d06752fc44c534fa6fda6435224b33bfdc06be05150a7194cfc9095",
+      "measures_sha256": "adde8cc6175c8d8149e2ba339b5ff833931c6678bbb20c5c7cf22918c533be78",
+      "harmonies_sha256": "1794d2615377714be2e32ef418799f63e50d708ed7ebebc2a3c3cc82759b5c27"
+    },
+    {
+      "movement": "K284-3",
+      "composition": "K284",
+      "split": "train",
+      "samples": 1462,
+      "dropped": {
+        "tie_grace_or_duration": 45,
+        "measure_with_ties": 278
+      },
+      "notes_sha256": "3ef40aab8413362552970ac46ddabc3336ccdc075826b4a3988081272892f149",
+      "measures_sha256": "c13b2ee5fef373521c92445518148332b346e7021f03549f6c4b11dd16ff1407",
+      "harmonies_sha256": "4a136db94c7672e1c6eca78c0fa3b3ab5753345f02307177704d5adc8d539a70"
+    },
+    {
+      "movement": "K309-1",
+      "composition": "K309",
+      "split": "test",
+      "samples": 781,
+      "dropped": {
+        "tie_grace_or_duration": 53,
+        "measure_with_ties": 76
+      },
+      "notes_sha256": "d41cbe9b896e9c4eb3c9858b00b2597803894642a74715b7dbb0657374908330",
+      "measures_sha256": "8752ace36c4c0bc33e8732fcbd6de2071ec77ad26ca3e41cddb6f31a96b6dde3",
+      "harmonies_sha256": "9519668b2015cd1e1099c56dfde65745d08db1a0ac15788a7e876b21720f293f"
+    },
+    {
+      "movement": "K309-2",
+      "composition": "K309",
+      "split": "test",
+      "samples": 523,
+      "dropped": {
+        "tie_grace_or_duration": 40,
+        "measure_with_ties": 142
+      },
+      "notes_sha256": "15a1ccfda4c4f5f6b65720d62f83a56ecee6721582c6c0fd7effb5c96bccfe7c",
+      "measures_sha256": "e054a87cac6cab6f5fbd368fd0196c75aa3ef2283e19cfdfaec8fc84cf209d33",
+      "harmonies_sha256": "70d0c3695b92f625e90691362d09559b0e4c4edab35f8053f7aea7c45f5a519c"
+    },
+    {
+      "movement": "K309-3",
+      "composition": "K309",
+      "split": "test",
+      "samples": 1556,
+      "dropped": {
+        "tie_grace_or_duration": 86,
+        "measure_with_ties": 102
+      },
+      "notes_sha256": "d0cc497c42e1d1b8e9030684064c6cf21d38d5cf4ddb954a6e9e12838c189214",
+      "measures_sha256": "47c41cf69e85ff7de5cce7405edb25ce39b8fec4c72e19910244659d8293dccd",
+      "harmonies_sha256": "10c5921cd2e80d822ef115a5052a1454057b288b71f252355eaaff60acbebc25"
+    },
+    {
+      "movement": "K310-1",
+      "composition": "K310",
+      "split": "validation",
+      "samples": 1074,
+      "dropped": {
+        "tie_grace_or_duration": 20,
+        "measure_with_ties": 85
+      },
+      "notes_sha256": "ce4a795466c2fd36c8ef24aac91a5a25bc2910b4873f02b94d69a483bb5559f4",
+      "measures_sha256": "4c829d4e11c1916c5005727e346613a3d0d379204330753222223fb25ced74f1",
+      "harmonies_sha256": "7ce85f8fb8a2ae63a2d313eee89758f4bcfaad80868c0061861a934eed6bae1a"
+    },
+    {
+      "movement": "K310-2",
+      "composition": "K310",
+      "split": "validation",
+      "samples": 608,
+      "dropped": {
+        "measure_with_ties": 133,
+        "tie_grace_or_duration": 64
+      },
+      "notes_sha256": "99d5f471c26378304ed6cf36e92699a0cec1941c749f45d873d3abb1ce8230fa",
+      "measures_sha256": "ee261ffba8dc084ddd40a3a357192d65e26c9a876da0070af1349c1a29a49aec",
+      "harmonies_sha256": "a1e08a5cd06d9f654ca4ecb2cfb9d1582e6979f5b2fcee20c9d7daf929adfc3e"
+    },
+    {
+      "movement": "K310-3",
+      "composition": "K310",
+      "split": "validation",
+      "samples": 449,
+      "dropped": {
+        "tie_grace_or_duration": 44,
+        "measure_with_ties": 31,
+        "unknown_position": 1
+      },
+      "notes_sha256": "9f28a9392a354d95fe57efd51b57edb08b14d3f16620d1e4b6c6107cf60dd44e",
+      "measures_sha256": "7333d5fe6f8bacdfb4a8e7b786c65a52ee71dc8975b651b7b371e65aaa39528b",
+      "harmonies_sha256": "775aaadefe86e331a579e56bba81b468c63ae4d9abc4cb2574f6a078859730e5"
+    },
+    {
+      "movement": "K311-1",
+      "composition": "K311",
+      "split": "train",
+      "samples": 830,
+      "dropped": {
+        "tie_grace_or_duration": 34
+      },
+      "notes_sha256": "9c94d92e2c5021ec2434f3e436c0ce571703691335f3ec09ea7af660c408f842",
+      "measures_sha256": "9149a7caf17a7fc3374829769ab78a132ab4fae6ab37503ccc867572abd3be1c",
+      "harmonies_sha256": "8ff319ae55ab6e19851201a7266b40efa31af141b0bc9376d900e8209283af33"
+    },
+    {
+      "movement": "K311-2",
+      "composition": "K311",
+      "split": "train",
+      "samples": 271,
+      "dropped": {
+        "tie_grace_or_duration": 49,
+        "unknown_position": 6,
+        "measure_with_ties": 95
+      },
+      "notes_sha256": "893b1c66fb3491119f2ee7b2119e538169ccfe223b7748fadf446e85c22a590f",
+      "measures_sha256": "3fe5d608f4214e3b1f35bdf0e146fc4f982b038d10d02a4b141bd749a6cfbe01",
+      "harmonies_sha256": "1c0903e5fd6c7d0488ee4409ab329576dcb914216af267f8db03efb47aa89fba"
+    },
+    {
+      "movement": "K311-3",
+      "composition": "K311",
+      "split": "train",
+      "samples": 1164,
+      "dropped": {
+        "tie_grace_or_duration": 133,
+        "measure_with_ties": 219
+      },
+      "notes_sha256": "4f5308e505a854edc474e13c1027e69d03a2e5e221d4f154536078c269e9b1f0",
+      "measures_sha256": "6c1aec7d3368d3cb08d519a86f784e269e02f92db084b5dcf99c3ae773f2279a",
+      "harmonies_sha256": "3b7f449392745aefb657505927199954fb7bf073692ffe8a0f78636c0a316149"
+    },
+    {
+      "movement": "K330-1",
+      "composition": "K330",
+      "split": "train",
+      "samples": 1120,
+      "dropped": {
+        "tie_grace_or_duration": 42,
+        "measure_with_ties": 35
+      },
+      "notes_sha256": "9cc5a2a88d3e7ec0ae8ca5703453660235bf25eaf82ba19af523bff813302a4f",
+      "measures_sha256": "c361fb825dbafe320227d47f2bb730d3d1fb1873fc6d1a1c6aa0034671be4f64",
+      "harmonies_sha256": "4788f97ed8d7a705b59fc16f185e086444fde83520b9e338c4aa2ee10b0f5b35"
+    },
+    {
+      "movement": "K330-2",
+      "composition": "K330",
+      "split": "train",
+      "samples": 227,
+      "dropped": {
+        "tie_grace_or_duration": 27,
+        "measure_with_ties": 22
+      },
+      "notes_sha256": "c3d0bccac5f39a76bd0591800a25843c83cd3ff5740832ad3f82bb6532b77829",
+      "measures_sha256": "f5c7bcb935298405052afe2f6f40eeca5567324c485f453b2e93d87f428723eb",
+      "harmonies_sha256": "65860153cf039f8a07f5d0fa899558c2b5215fa5b9617443d92e66ae7277c053"
+    },
+    {
+      "movement": "K330-3",
+      "composition": "K330",
+      "split": "train",
+      "samples": 765,
+      "dropped": {
+        "tie_grace_or_duration": 31,
+        "measure_with_ties": 160
+      },
+      "notes_sha256": "f6a48a522badd4f949e829f2840a485dfc12aae543ff0efa5498ee7b07bee358",
+      "measures_sha256": "afb1d04e3cdcfe10d9e97a7153e1ae05e2d69be7b9d0c96fca87a91d45599abd",
+      "harmonies_sha256": "9ff210bf1c59faf46effe394187c6ac86d22e0d20c10752e0fb4e6640e3f2498"
+    },
+    {
+      "movement": "K331-1",
+      "composition": "K331",
+      "split": "train",
+      "samples": 959,
+      "dropped": {
+        "tie_grace_or_duration": 50,
+        "measure_with_ties": 120,
+        "unknown_position": 60
+      },
+      "notes_sha256": "15c13487525d3922a1027f591393d67f4fddff260d7a2ed53d2b6c1f62e04ac6",
+      "measures_sha256": "66f4f8862cf19d9e6d7c89e8ef9f1bee0e317863ff1b5575011861085e6945bc",
+      "harmonies_sha256": "27266f7206feac651874f998f4fd4ed3d9719c6c2c7ada74b6c3bbf154916c29"
+    },
+    {
+      "movement": "K331-2",
+      "composition": "K331",
+      "split": "train",
+      "samples": 339,
+      "dropped": {
+        "tie_grace_or_duration": 19,
+        "unknown_position": 6
+      },
+      "notes_sha256": "7fd63c2e5fd3a76f1f21b4554d46994f2e4ded9d324d7c686784683b63ecab1f",
+      "measures_sha256": "053d21954d52562b8bde77a9b064614bc09b3ad6154a98534d845c5dbb4955fb",
+      "harmonies_sha256": "83b2729ae706feff8636da4db7a2a8139cb70ebea2295511b6676538b51728f3"
+    },
+    {
+      "movement": "K331-3",
+      "composition": "K331",
+      "split": "train",
+      "samples": 371,
+      "dropped": {
+        "tie_grace_or_duration": 64,
+        "unknown_position": 2,
+        "measure_with_ties": 2
+      },
+      "notes_sha256": "ff61409a54a1d34d4b2151fcde2e2845a9ed74ea5f5dc5a8a46cdb4248cdaaa1",
+      "measures_sha256": "be163ca47999a8880f2420307c340be4f1f5ba9b479030dd61aa4e010a39b733",
+      "harmonies_sha256": "54ba2ae7d6509f58abd45389858db338bd161d76532188751a953e1669b739c3"
+    },
+    {
+      "movement": "K332-1",
+      "composition": "K332",
+      "split": "train",
+      "samples": 553,
+      "dropped": {
+        "tie_grace_or_duration": 32,
+        "measure_with_ties": 66
+      },
+      "notes_sha256": "9518554dc7ec9bb09d22b46fa7283ce744a87976ec1cad3f99b658ea3be676de",
+      "measures_sha256": "7b58ae984fe7e07ceeca8ce1f8061f3000685801f4897b245aedbe0bc480ea67",
+      "harmonies_sha256": "d0ff65a67ad5ecaab7464c7de03a63d05cc4e6a83e57495bc9600fa84793c9cb"
+    },
+    {
+      "movement": "K332-2",
+      "composition": "K332",
+      "split": "train",
+      "samples": 212,
+      "dropped": {
+        "tie_grace_or_duration": 65,
+        "measure_with_ties": 251
+      },
+      "notes_sha256": "70c5342eae2c0a66aab9879a77bb60d3de1f98d85bd1dece9700d23449c6a498",
+      "measures_sha256": "19884d4ceec4005fd6ae78489fb5b88837f1d45a48a867d408f6127ce083f9bb",
+      "harmonies_sha256": "df385e2e87ce4a8f2ee7cf8dcf5a8517a8d2a201b8292e72f2a1c7476e6c8baf"
+    },
+    {
+      "movement": "K332-3",
+      "composition": "K332",
+      "split": "train",
+      "samples": 1406,
+      "dropped": {
+        "measure_with_ties": 159,
+        "tie_grace_or_duration": 8
+      },
+      "notes_sha256": "62deb08107497ffc80ff16a393f0ad480ec0736b5a84909193a76863df087b46",
+      "measures_sha256": "359d288284c9169f2b7de196303290a5e01ed6213a859cba9a388524cae4dc95",
+      "harmonies_sha256": "3220b92660ac8659d26ec2be178d27504ef13cca9c3acfaf14da7399e1f6dcfa"
+    },
+    {
+      "movement": "K333-1",
+      "composition": "K333",
+      "split": "test",
+      "samples": 1240,
+      "dropped": {
+        "tie_grace_or_duration": 32,
+        "measure_with_ties": 91
+      },
+      "notes_sha256": "40f4ce51a41000025bc71c7f1fccdf34c90cfed53216a6ff755df4224d3c2458",
+      "measures_sha256": "7fa973ac443a449fa3f4cd18ada093a6b7c8ed1a66bc4244542a0957dab2497f",
+      "harmonies_sha256": "7fe4cb22f2e3c70f4e93982221be311f538d3bfe518329d1aab25e8252929114"
+    },
+    {
+      "movement": "K333-2",
+      "composition": "K333",
+      "split": "test",
+      "samples": 323,
+      "dropped": {
+        "tie_grace_or_duration": 21,
+        "measure_with_ties": 165,
+        "unknown_position": 10
+      },
+      "notes_sha256": "0c2a9343cfed827c05adf53a38824022a9444a24020d36fae4777c57ec787235",
+      "measures_sha256": "25e6af93d074dda10190be6221afe69e6e2d712a92cc6b5582f27f9f2019462d",
+      "harmonies_sha256": "8e3f45a11e8c11578de85f0bdb4d21002d8be08f376b18be28c86d98a45e713a"
+    },
+    {
+      "movement": "K333-3",
+      "composition": "K333",
+      "split": "test",
+      "samples": 1519,
+      "dropped": {
+        "tie_grace_or_duration": 62,
+        "measure_with_ties": 27
+      },
+      "notes_sha256": "4dc6a8e715968c668a577f3cdf2364873c55aebd0b4f0d5a861f3000e1cfddcb",
+      "measures_sha256": "f3a6d20d3e1f88f67ffdbb8615e7376cd553e1201fa0240d3ef0632aeeaae630",
+      "harmonies_sha256": "6889e4a29440e5abab13c6dad8e270bfcae09c8dbe0c1564c18ee4d7e8dd2bf3"
+    },
+    {
+      "movement": "K457-1",
+      "composition": "K457",
+      "split": "validation",
+      "samples": 838,
+      "dropped": {
+        "measure_with_ties": 99,
+        "tie_grace_or_duration": 2
+      },
+      "notes_sha256": "bd5466f59814eed7c9e0980748037d72f0bf85293935a03c440d656b9b6af199",
+      "measures_sha256": "06993e85ce0ab660a3ba559cc2987c77b6fa4c6010e6078fef7f2e76bab3db3e",
+      "harmonies_sha256": "347fa8278e003cede4ed3adbbb315ed30d1e8eebf845ff3cc0a1afcc2a3c9010"
+    },
+    {
+      "movement": "K457-2",
+      "composition": "K457",
+      "split": "validation",
+      "samples": 416,
+      "dropped": {
+        "measure_with_ties": 453,
+        "tie_grace_or_duration": 34
+      },
+      "notes_sha256": "fc751e3ceffc99d9f2e8622f8f4c9b84079b155180ba348a570ffd2285ca58d1",
+      "measures_sha256": "3dc4d981b4b3733001c4aefee1c17100035ad6c918d91d1cded60bb43dbdcf6a",
+      "harmonies_sha256": "4a7ce4bc53d4af6043a7270201c2b073cca4145e0aadc8c5be678940cbed948b"
+    },
+    {
+      "movement": "K457-3",
+      "composition": "K457",
+      "split": "validation",
+      "samples": 619,
+      "dropped": {
+        "measure_with_ties": 172,
+        "tie_grace_or_duration": 30
+      },
+      "notes_sha256": "6d04cca176fad38577b2d46b64dcaf5e910f75d0a2e6dd5752f71cd7d5cd2a41",
+      "measures_sha256": "3ea50cee4f850964e7b5bc0bca2aed0e45eca702444e32bf9de38ddaa03358da",
+      "harmonies_sha256": "e2d397977447976864388f8e226b019d0ca0ec673e9aad22ab3d3dc79faf5b6d"
+    },
+    {
+      "movement": "K533-1",
+      "composition": "K533",
+      "split": "train",
+      "samples": 1362,
+      "dropped": {
+        "tie_grace_or_duration": 6,
+        "measure_with_ties": 279
+      },
+      "notes_sha256": "ab448cad4103256bdf3974474c5598aa7d9a47be41a04e72da89ae0fff99dd35",
+      "measures_sha256": "28f3646e9fd05a7a2fb0a1e8658922f75238651429971cb555d7a6f5582e41c7",
+      "harmonies_sha256": "6b637e5ea48440b399b8fbe5ab36414580528d390db9451a21ccbeb40a3f65ea"
+    },
+    {
+      "movement": "K533-2",
+      "composition": "K533",
+      "split": "train",
+      "samples": 430,
+      "dropped": {
+        "tie_grace_or_duration": 11,
+        "measure_with_ties": 458
+      },
+      "notes_sha256": "0f9e3c6f3c72b14aa2458c068ba2bf1b173ccf1fcc11add0282720713e88c520",
+      "measures_sha256": "edd35a16ef29fabe84210cc202aa2420217d640898ad2ad7ae8aaab6d46411a2",
+      "harmonies_sha256": "c9fd70dcd8c5ce5ce978040a104f7475e331b330751d664f6d33aac914e5b647"
+    },
+    {
+      "movement": "K533-3",
+      "composition": "K533",
+      "split": "train",
+      "samples": 1068,
+      "dropped": {
+        "measure_with_ties": 237,
+        "tie_grace_or_duration": 21,
+        "unknown_position": 4
+      },
+      "notes_sha256": "b08c08e5340d18ce52ded32e2716e2ab826e5f1a87767262b98c4d5499b21b7b",
+      "measures_sha256": "8d9ee9200383749e39d175dc7d582f695d65ce6fd464a597ca208d5fe17f873a",
+      "harmonies_sha256": "3823f01b8309b5802aaa648d2027fcec2c3309b89e18ab2a48c9956dcc2f2493"
+    },
+    {
+      "movement": "K545-1",
+      "composition": "K545",
+      "split": "train",
+      "samples": 545,
+      "dropped": {
+        "tie_grace_or_duration": 11
+      },
+      "notes_sha256": "6e67611704cf0ecb83d10ee574f2095180b30a0b121ff8ed983d30e51cde0551",
+      "measures_sha256": "ba453205a0c39871ce01f1f4d84df4e9c7ae3d686a29f783a02702c5143643f4",
+      "harmonies_sha256": "1dc046fcc155b80ca11aa90d0c27ae6cf8b4fb06814eb81aa1407975300d2706"
+    },
+    {
+      "movement": "K545-2",
+      "composition": "K545",
+      "split": "train",
+      "samples": 395,
+      "dropped": {
+        "measure_with_ties": 146
+      },
+      "notes_sha256": "c803175719e2750f62da266d331d1ff1137890617155056c897c13dc418ab965",
+      "measures_sha256": "3cbed15ab23e34924fe3b5f4445daa36d45b0752dbce68e949ac8d7f382a9c94",
+      "harmonies_sha256": "bb91a77a4213faa8387995e87081ed1d0769ad47dda922a24b83b1e93621f8e5"
+    },
+    {
+      "movement": "K545-3",
+      "composition": "K545",
+      "split": "train",
+      "samples": 338,
+      "dropped": {},
+      "notes_sha256": "199a2a2761c577129a5b62682f26c77480fdf590dbad08928b5e78f962d52b92",
+      "measures_sha256": "2c8fc00082a039466e7c27d04929a1b9cc3adfe32f17b7ac66f59d03be1e56b9",
+      "harmonies_sha256": "73ca26a19042b55113f9d47d4b3b57001d5edbc55ac9e3323c71d4b6ff38a039"
+    },
+    {
+      "movement": "K570-1",
+      "composition": "K570",
+      "split": "train",
+      "samples": 1028,
+      "dropped": {
+        "tie_grace_or_duration": 6
+      },
+      "notes_sha256": "0b8501f172b6498d202ffba50cd8ee55e25581f2a115c0c4d57cb632c5a76f1f",
+      "measures_sha256": "5e5b5a551cdf0de8e7eaff03c00cc05e41ef66dd58e16df76f78d1c3f51c88ce",
+      "harmonies_sha256": "02e1258d2c900dda09d882126b8cfd48394680e8d930e56878663b99a26db6d4"
+    },
+    {
+      "movement": "K570-2",
+      "composition": "K570",
+      "split": "train",
+      "samples": 352,
+      "dropped": {
+        "unknown_position": 17,
+        "measure_with_ties": 70
+      },
+      "notes_sha256": "f71eb4f0f1b5daba2bc886d448bb4e5ab8581fe163342e430dd66aa6d2ed714c",
+      "measures_sha256": "48c083d35c6719b7517426c370e308f64703ad1a8446c556f1917386817ce403",
+      "harmonies_sha256": "0a7be114d02abeb12e80b79795fb488218a5dc73eeba67a90f94c9b9f007486f"
+    },
+    {
+      "movement": "K570-3",
+      "composition": "K570",
+      "split": "train",
+      "samples": 541,
+      "dropped": {
+        "tie_grace_or_duration": 8,
+        "measure_with_ties": 15
+      },
+      "notes_sha256": "f334c3e9eb5cbd7460e754e52a4b5bbe298c9adf2580ed31b90f12ce50068fa0",
+      "measures_sha256": "864d36229ca972cc7bb6c46b3ea97a90155fbd8aba436169d27d68f2f13c2fda",
+      "harmonies_sha256": "4dc16ab70213f24e6e3d984c36ccd22fa44f055157543cb7b6efb81dab913553"
+    },
+    {
+      "movement": "K576-1",
+      "composition": "K576",
+      "split": "train",
+      "samples": 1004,
+      "dropped": {
+        "measure_with_ties": 120,
+        "tie_grace_or_duration": 4
+      },
+      "notes_sha256": "a7d9926e023386c5182cffd159d84f128f3f941c73ebc2c7afd5bd6ed4542815",
+      "measures_sha256": "a690921ad13546134481656135683d4f0fd58678c5d9bc894732b491cd35acfc",
+      "harmonies_sha256": "d2fcf2b1608590daeb2fc83fa300b1943c1008a6cd22b2e5064c4aa562a7c0ca"
+    },
+    {
+      "movement": "K576-2",
+      "composition": "K576",
+      "split": "train",
+      "samples": 525,
+      "dropped": {
+        "measure_with_ties": 218
+      },
+      "notes_sha256": "5a2ea9a12f7a0673496ad65f59dc4ef23f8a4930fb6fad31a1c52e93eaa025df",
+      "measures_sha256": "0aff62edecaaa0ade70bfcaae358d330a65152bb9ae5af118d1965f06c2abdef",
+      "harmonies_sha256": "fe8bff2e740975bebc8cef624226b332c01992f78079ab1a4630fc7f76879fc2"
+    },
+    {
+      "movement": "K576-3",
+      "composition": "K576",
+      "split": "train",
+      "samples": 1120,
+      "dropped": {
+        "measure_with_ties": 69
+      },
+      "notes_sha256": "be2ad2aea054fa43fe01d953ad5939469f7132e811e6e8dfb299f72b551b4ca2",
+      "measures_sha256": "99a0d570289a5544806717104cb9771060d24a1ae71ca14b6f393451bb4f8de3",
+      "harmonies_sha256": "40d8b228f9c05336f75d23746046f07ad1834945e4b9bcf4fadf799c5608910d"
+    }
+  ],
+  "label_counts": {
+    "train": {
+      "cadence": 383,
+      "phrase": 547
+    },
+    "validation": {
+      "cadence": 76,
+      "phrase": 94
+    },
+    "test": {
+      "cadence": 138,
+      "phrase": 186
+    }
+  },
+  "limitations": [
+    "Staff1 voice1 is a candidate, not verified melodic role",
+    "Drop entire overlapping chord components, never top-note selection",
+    "Ties/grace/cross-bar sustains excluded; repeat/meter resets; unknown positions excluded",
+    "Only exactly coinciding human annotation positions supervise auxiliary outputs; blanks unknown, not negatives",
+    "No dynamics supervision; no commercial or musical-quality certification"
+  ],
+  "installed_in_desktop": false
+}
