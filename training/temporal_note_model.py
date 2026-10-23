@@ -32,7 +32,7 @@ class TemporalNoteModel(IntervalNoteModel):
         self.timing_projection=nn.Linear(16,80,bias=False)
         nn.init.zeros_(self.timing_projection.weight)
 
-    def forward(self,x):
+    def forward(self,x,return_hidden=False):
         embedded=torch.cat([layer(x[:,:,i]) for i,layer in enumerate(
             (self.pitch,self.interval,self.duration,self.gap,self.velocity))],dim=-1)
         if self.use_beat:
@@ -44,4 +44,4 @@ class TemporalNoteModel(IntervalNoteModel):
         pitch=x[torch.arange(len(x),device=x.device),lengths-1,0:1]
         actual=pitch+torch.arange(255,device=x.device)[None,:]-127
         outputs[0]=outputs[0].masked_fill((actual<0)|(actual>127),-1e9)
-        return outputs
+        return (outputs,hidden[-1]) if return_hidden else outputs
