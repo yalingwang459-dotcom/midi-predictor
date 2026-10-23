@@ -1,0 +1,372 @@
+{
+  "dataset": {
+    "version": 1,
+    "dataset_version": 4,
+    "dataset": "score-conditioned-single-note",
+    "license": "CC0-1.0",
+    "repository": "https://github.com/OpenScore/StringQuartets",
+    "commit": "9be3df2ace482130fe031b9e8a647cdf112ed243",
+    "source_manifest_sha256": "0fa03061ba2a48c9b0f3c241f6e8050276cc071cee43ace660c6b2a5f414ab0f",
+    "max_length": 100,
+    "smoke_only": false,
+    "song_counts": {
+      "validation": 1,
+      "test": 1,
+      "train": 9
+    },
+    "sample_counts": {
+      "train": 20144,
+      "validation": 1237,
+      "test": 1256
+    },
+    "files": {
+      "train.jsonl": "cdf6904fef1bd3ffe1baaf8943ff07d7d3d1ce410db7413d239f95d03f9963c3",
+      "validation.jsonl": "ee3f7677597b50fa200ce2be9433247ade96278ebee5612db91d8a1eb20801e4",
+      "test.jsonl": "b26f3fda01c18d63ae64af52ebd849b139822fb1450b8631504954150d85761e"
+    },
+    "style_labels": [
+      "Western classical string quartet; independent monophonic runs, not pop/R&B"
+    ],
+    "conditioning": "last 1\u201316 notes; fixed neutral metadata, no future notes",
+    "works": {
+      "Haydn,_Joseph/String_Quartet_in_E-flat_major,_Hob.III9,_Op.2_No.3": "validation",
+      "Haydn,_Joseph/String_Quartet_in_B-flat_major,_Hob.III12,_Op.2_No.6": "test",
+      "Borodin,_Alexander/String_Quartet_No.2": "train",
+      "Haydn,_Joseph/String_Quartet_in_E-flat_major,_Hob.III64,_Op.64_No.6": "train",
+      "Schubert,_Franz/String_Quartet_in_E_major,_D.353,_No.11": "train",
+      "Mozart,_Wolfgang_Amadeus/String_Quartet_No.7_in_E-flat_major,_K.160159a": "train",
+      "Haydn,_Joseph/String_Quartet_in_G_major,_Hob.III21,_Op.9_No.3": "train",
+      "Gounod,_Charles/String_Quartet_No.3_in_A_minor": "train",
+      "Bridge,_Frank/String_Quartet_No.2,_H.115": "train",
+      "Mozart,_Wolfgang_Amadeus/String_Quartet_No.5_in_F_major,_K.158": "train",
+      "Ravel,_Maurice/String_Quartet_in_F_major": "train"
+    },
+    "quantization": "round onset and end relative to same origin, then subtract; no independently rounded duration",
+    "staff_selection": "violin1",
+    "role_scope": "violin I staff is a melody candidate, not a verified solo melody",
+    "sample_policy": "drop whole overlapping components; reset at declared navigation/tempo/meter boundaries or rest >2 beats; no top-note extraction",
+    "score_condition_schema": [
+      "key signature 1..15, unknown0",
+      "explicit mode major1/minor2/unknown0",
+      "meter1..64/unknown0",
+      "observed onset phase 1/24beat, unknown385",
+      "fermata absent0/present1/unknown2",
+      "observed other-staff pitch-class bitmask0..4095/unknown4096"
+    ],
+    "condition_coverage": {
+      "explicit_key_marks": 74,
+      "notes": 24749,
+      "known_signature_notes": 24749,
+      "known_mode_notes": 0,
+      "known_meter_notes": 24749,
+      "explicit_fermata_onsets": 43,
+      "explicit_chord_symbols": 0,
+      "slurs_not_used_as_phrase_labels": 5168
+    },
+    "sources": [
+      {
+        "work": "Haydn,_Joseph/String_Quartet_in_E-flat_major,_Hob.III9,_Op.2_No.3",
+        "sha256": "211b19ae93f7e69be2539e92e26e7cdfddfa6a73bfdac03ecf575c1c2f831ea8",
+        "coverage": {
+          "explicit_key_marks": 5,
+          "notes": 1335,
+          "known_signature_notes": 1335,
+          "known_mode_notes": 0,
+          "known_meter_notes": 1335,
+          "explicit_fermata_onsets": 0,
+          "explicit_chord_symbols": 0,
+          "slurs_not_used_as_phrase_labels": 345
+        }
+      },
+      {
+        "work": "Haydn,_Joseph/String_Quartet_in_B-flat_major,_Hob.III12,_Op.2_No.6",
+        "sha256": "04c2a140ac5daf5fdbbd0b7e43d979c038ab6c36e8943589ee84bc357ce581c0",
+        "coverage": {
+          "explicit_key_marks": 3,
+          "notes": 1391,
+          "known_signature_notes": 1391,
+          "known_mode_notes": 0,
+          "known_meter_notes": 1391,
+          "explicit_fermata_onsets": 0,
+          "explicit_chord_symbols": 0,
+          "slurs_not_used_as_phrase_labels": 260
+        }
+      },
+      {
+        "work": "Borodin,_Alexander/String_Quartet_No.2",
+        "sha256": "4e4ed43ab0989842e62a372dd113dd5488e59f49535bb1e3a8455b790adc6826",
+        "coverage": {
+          "explicit_key_marks": 8,
+          "notes": 3678,
+          "known_signature_notes": 3678,
+          "known_mode_notes": 0,
+          "known_meter_notes": 3678,
+          "explicit_fermata_onsets": 16,
+          "explicit_chord_symbols": 0,
+          "slurs_not_used_as_phrase_labels": 912
+        }
+      },
+      {
+        "work": "Haydn,_Joseph/String_Quartet_in_E-flat_major,_Hob.III64,_Op.64_No.6",
+        "sha256": "100470e1d0ae26cb235aa892468e5d1e0403f6ddb6d5d93ce3d13d72bdd6e664",
+        "coverage": {
+          "explicit_key_marks": 5,
+          "notes": 2206,
+          "known_signature_notes": 2206,
+          "known_mode_notes": 0,
+          "known_meter_notes": 2206,
+          "explicit_fermata_onsets": 0,
+          "explicit_chord_symbols": 0,
+          "slurs_not_used_as_phrase_labels": 444
+        }
+      },
+      {
+        "work": "Schubert,_Franz/String_Quartet_in_E_major,_D.353,_No.11",
+        "sha256": "6c6b15275db21fdf56d83f6cd1c9f3fc9bcfc616cfa0a63de8b5a75945e40253",
+        "coverage": {
+          "explicit_key_marks": 9,
+          "notes": 3455,
+          "known_signature_notes": 3455,
+          "known_mode_notes": 0,
+          "known_meter_notes": 3455,
+          "explicit_fermata_onsets": 6,
+          "explicit_chord_symbols": 0,
+          "slurs_not_used_as_phrase_labels": 634
+        }
+      },
+      {
+        "work": "Mozart,_Wolfgang_Amadeus/String_Quartet_No.7_in_E-flat_major,_K.160159a",
+        "sha256": "a4baf00bc70cd02494697ee0b0e04518e24088ec1caec8c20aa3d78a22dc2da3",
+        "coverage": {
+          "explicit_key_marks": 3,
+          "notes": 1491,
+          "known_signature_notes": 1491,
+          "known_mode_notes": 0,
+          "known_meter_notes": 1491,
+          "explicit_fermata_onsets": 0,
+          "explicit_chord_symbols": 0,
+          "slurs_not_used_as_phrase_labels": 224
+        }
+      },
+      {
+        "work": "Haydn,_Joseph/String_Quartet_in_G_major,_Hob.III21,_Op.9_No.3",
+        "sha256": "08884360bc844cea88f2e0c9fcf33ba2901ec395e6dca4034c52960fe76f69c4",
+        "coverage": {
+          "explicit_key_marks": 5,
+          "notes": 1792,
+          "known_signature_notes": 1792,
+          "known_mode_notes": 0,
+          "known_meter_notes": 1792,
+          "explicit_fermata_onsets": 5,
+          "explicit_chord_symbols": 0,
+          "slurs_not_used_as_phrase_labels": 317
+        }
+      },
+      {
+        "work": "Gounod,_Charles/String_Quartet_No.3_in_A_minor",
+        "sha256": "5824b2d218b77ff37be0310a0eae18376d2efa0b08d563fd2bfabc97ce34304c",
+        "coverage": {
+          "explicit_key_marks": 7,
+          "notes": 2101,
+          "known_signature_notes": 2101,
+          "known_mode_notes": 0,
+          "known_meter_notes": 2101,
+          "explicit_fermata_onsets": 1,
+          "explicit_chord_symbols": 0,
+          "slurs_not_used_as_phrase_labels": 491
+        }
+      },
+      {
+        "work": "Bridge,_Frank/String_Quartet_No.2,_H.115",
+        "sha256": "2c9d46f33d4029e56a8bc54883f0d83b8df801811650a56783123932a9dcb505",
+        "coverage": {
+          "explicit_key_marks": 11,
+          "notes": 3091,
+          "known_signature_notes": 3091,
+          "known_mode_notes": 0,
+          "known_meter_notes": 3091,
+          "explicit_fermata_onsets": 8,
+          "explicit_chord_symbols": 0,
+          "slurs_not_used_as_phrase_labels": 591
+        }
+      },
+      {
+        "work": "Mozart,_Wolfgang_Amadeus/String_Quartet_No.5_in_F_major,_K.158",
+        "sha256": "8c0357046a415a2f4e9c8507499fe14d18f19041ebf0d71a8c8d5255c348189d",
+        "coverage": {
+          "explicit_key_marks": 4,
+          "notes": 928,
+          "known_signature_notes": 928,
+          "known_mode_notes": 0,
+          "known_meter_notes": 928,
+          "explicit_fermata_onsets": 0,
+          "explicit_chord_symbols": 0,
+          "slurs_not_used_as_phrase_labels": 223
+        }
+      },
+      {
+        "work": "Ravel,_Maurice/String_Quartet_in_F_major",
+        "sha256": "3bffd57550f92adb8049971ab1a6b92a14f24c984a92f3f2ddbc32c7aa79f72e",
+        "coverage": {
+          "explicit_key_marks": 14,
+          "notes": 3281,
+          "known_signature_notes": 3281,
+          "known_mode_notes": 0,
+          "known_meter_notes": 3281,
+          "explicit_fermata_onsets": 7,
+          "explicit_chord_symbols": 0,
+          "slurs_not_used_as_phrase_labels": 727
+        }
+      }
+    ],
+    "phrase_position_labels": "unavailable; not fabricated from slurs or bar counts",
+    "functional_harmony_labels": "unavailable; sounding pitches are observations, not Roman-numeral labels",
+    "causality": "conditions only at observed context-note onsets, never actual target onset or target annotations"
+  },
+  "parameters": 531673,
+  "selected_epoch": 6,
+  "selected_steps": 948,
+  "logs": [
+    {
+      "epoch": 1,
+      "steps": 158,
+      "validation_single_line_pitch_nll": 2.861473237687576,
+      "seconds": 4.321947508986341
+    },
+    {
+      "epoch": 2,
+      "steps": 316,
+      "validation_single_line_pitch_nll": 2.814990106087687,
+      "seconds": 9.707348529977025
+    },
+    {
+      "epoch": 3,
+      "steps": 474,
+      "validation_single_line_pitch_nll": 2.6803454658921533,
+      "seconds": 13.926660224999068
+    },
+    {
+      "epoch": 4,
+      "steps": 632,
+      "validation_single_line_pitch_nll": 2.6186042853488782,
+      "seconds": 18.158774484996684
+    },
+    {
+      "epoch": 5,
+      "steps": 790,
+      "validation_single_line_pitch_nll": 2.574535471639425,
+      "seconds": 23.15727524799877
+    },
+    {
+      "epoch": 6,
+      "steps": 948,
+      "validation_single_line_pitch_nll": 2.5412409172582358,
+      "seconds": 27.37909968898748
+    },
+    {
+      "epoch": 7,
+      "steps": 1106,
+      "validation_single_line_pitch_nll": 2.5467767121816896,
+      "seconds": 31.663494182983413
+    },
+    {
+      "epoch": 8,
+      "steps": 1264,
+      "validation_single_line_pitch_nll": 2.5472943021485954,
+      "seconds": 36.1719749859767
+    },
+    {
+      "epoch": 9,
+      "steps": 1422,
+      "validation_single_line_pitch_nll": 2.5771092111869693,
+      "seconds": 40.376416626997525
+    },
+    {
+      "epoch": 10,
+      "steps": 1580,
+      "validation_single_line_pitch_nll": 2.6024631756202,
+      "seconds": 45.205894025973976
+    },
+    {
+      "epoch": 11,
+      "steps": 1738,
+      "validation_single_line_pitch_nll": 2.6309350151734288,
+      "seconds": 49.39867208097712
+    },
+    {
+      "epoch": 12,
+      "steps": 1896,
+      "validation_single_line_pitch_nll": 2.654684055979057,
+      "seconds": 53.57407470297767
+    }
+  ],
+  "test_single_line_unknown_harmony": {
+    "all": {
+      "examples": 1256,
+      "pitch_accuracy": 0.2866241931915283,
+      "repeat_accuracy": 0.13773885369300842,
+      "linear_accuracy": 0.15445859730243683
+    },
+    "turns": {
+      "examples": 457,
+      "pitch_accuracy": 0.20568928122520447,
+      "repeat_accuracy": 0.0,
+      "linear_accuracy": 0.0
+    },
+    "leaps": {
+      "examples": 298,
+      "pitch_accuracy": 0.0,
+      "repeat_accuracy": 0.0,
+      "linear_accuracy": 0.00671140942722559
+    }
+  },
+  "test_with_observed_other_staves": {
+    "all": {
+      "examples": 1256,
+      "pitch_accuracy": 0.279458612203598,
+      "repeat_accuracy": 0.13773885369300842,
+      "linear_accuracy": 0.15445859730243683
+    },
+    "turns": {
+      "examples": 457,
+      "pitch_accuracy": 0.20350109040737152,
+      "repeat_accuracy": 0.0,
+      "linear_accuracy": 0.0
+    },
+    "leaps": {
+      "examples": 298,
+      "pitch_accuracy": 0.0,
+      "repeat_accuracy": 0.0,
+      "linear_accuracy": 0.00671140942722559
+    }
+  },
+  "clean_unconditioned_baseline_same_examples": {
+    "all": {
+      "examples": 1256,
+      "pitch_accuracy": 0.2842356562614441,
+      "repeat_accuracy": 0.13773885369300842,
+      "linear_accuracy": 0.15445859730243683
+    },
+    "turns": {
+      "examples": 457,
+      "pitch_accuracy": 0.19912472367286682,
+      "repeat_accuracy": 0.0,
+      "linear_accuracy": 0.0
+    },
+    "leaps": {
+      "examples": 298,
+      "pitch_accuracy": 0.0,
+      "repeat_accuracy": 0.0,
+      "linear_accuracy": 0.00671140942722559
+    }
+  },
+  "conditions": "past-note signatures/meter/beat, optionally known past fermata/sounding other voices; no future target fields",
+  "limitations": [
+    "No explicit major/minor labels in this corpus",
+    "No true phrase-position or functional-harmony supervision",
+    "Existing held-out work was previously inspected, not an untouched independent benchmark",
+    "Per-note accuracy cannot certify free-running music"
+  ],
+  "installed_in_desktop": false,
+  "music_quality_verified": false
+}

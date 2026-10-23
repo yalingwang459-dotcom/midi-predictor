@@ -52,7 +52,7 @@ def samples(notes, song_id, program=40, context_notes=16, *, boundaries=(), max_
                 tokens=prefix(record,'CONTINUE')+encode_events(prior)+[tid('TARGET')]
                 yield dict(tokens=tokens+encode_events([target])+[tid('EOS')],target_start=len(tokens),task='NEXT_NOTE',song_id=song_id,
                            previous_pitch=context[-1]['pitch'],target_pitch=note['pitch'],context_notes=len(context),
-                           source_context_start=origin,source_target_start=note['start_beat'])
+                           source_context_start=origin,source_context_onsets=[n['start_beat'] for n in context],source_target_start=note['start_beat'])
 
 
 def prepare(source,output,*,staff="violin1"):
