@@ -1,0 +1,2475 @@
+{
+  "repository": "https://github.com/MarkGotham/When-in-Rome",
+  "revision": "1c61fe41b8c2910296d7d2bcbf6476c7c1f2fe35",
+  "evidence_file_hashes": {
+    "syntax.md": "2a3d4cd50b2a1df595f288f7cab0cb3e8c5b94a1ab57203ed7937a076bd51f96",
+    "Code/converters_local.py": "fe637a2811103e143c5f996305dfe6fa3a7bc357d397e45d37a2ec401245671b"
+  },
+  "counts": {
+    "aligned_scores": 49,
+    "raw_double_bar_candidates": 61,
+    "key_follows_double_bar": 6,
+    "explicit_phrase_forms": 0,
+    "explicit_cadence_fields": 0,
+    "converted_phrase_segments": 115
+  },
+  "evidence": [
+    "syntax.md: || is also used for pivot chords",
+    "Code/converters_local.py retrieve_phrase: derives Phrase from || tokens",
+    "deduce_durations/fill_empty_initial can expand or synthesize segments; not extra human judgements"
+  ],
+  "approved_phrase_targets": 0,
+  "approved_cadence_type_targets": 0,
+  "decision": "Do not train phrase or cadence heads from converted labels until semantic review and time alignment",
+  "limitations": [
+    "No explicit cadence field does not prove analysts never describe a cadence in free text",
+    "A key after || is a pivot-use candidate, not proof no phrase boundary coincides",
+    "Explicit Form:Phrase is a candidate needing location review, not automatic interval supervision"
+  ],
+  "trained": false,
+  "installed_in_desktop": false,
+  "works": [
+    {
+      "work": "Bonis,_Mel/_/Allons_prier!",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 25,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 28,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 31,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 33,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 38,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 51,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 52,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Brahms,_Johannes/6_Songs,_Op.3/3_Liebe_und_Frühling_II",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Brahms,_Johannes/7_Lieder,_Op.48/3_Liebesklage_des_Mädchens",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 19,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Brahms,_Johannes/Marienlieder,_Op.22/1_Der_englische_Gruss",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 17,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 21,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 37,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 42,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Brahms,_Johannes/Marienlieder,_Op.22/2_Marias_Kirchgang",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 10,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 13,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 23,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Brahms,_Johannes/Marienlieder,_Op.22/3_Marias_Wallfahrt",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 37,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Brahms,_Johannes/Marienlieder,_Op.22/4_Der_Jäger",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Brahms,_Johannes/Marienlieder,_Op.22/5_Ruf_zur_Maria",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Brahms,_Johannes/Marienlieder,_Op.22/6_Magdalena",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 13,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Brahms,_Johannes/Marienlieder,_Op.22/7_Marias_Lob",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Burleigh,_Harry_Thacker/5_Songs_of_Laurence_Hope/2_The_Jungle_Flower",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "9dcdd8fb553a2da56b65194751f9172ee9a9da2293202c137c63f738d18791b2",
+      "converted_type_counts": {
+        "Harmony": 104,
+        "Tonality": 7,
+        "Form": 7
+      }
+    },
+    {
+      "work": "Burleigh,_Harry_Thacker/5_Songs_of_Laurence_Hope/5_Till_I_Wake",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Chaminade,_Cécile/_/Amoroso",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 30,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Chaminade,_Cécile/_/Berceuse",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 22,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 38,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 44,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Chaminade,_Cécile/_/Sur_la_plage",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Chausson,_Ernest/7_Mélodies,_Op.2/7_Le_Colibri",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Coleridge-Taylor,_Samuel/6_Sorrow_Songs,_Op.57/1_Oh_what_comes_over_the_Sea",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Coleridge-Taylor,_Samuel/6_Sorrow_Songs,_Op.57/2_When_I_am_dead,_my_dearest",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Coleridge-Taylor,_Samuel/6_Sorrow_Songs,_Op.57/3_Oh,_Roses_for_the_flush_of_youth",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 42,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Coleridge-Taylor,_Samuel/6_Sorrow_Songs,_Op.57/4_She_sat_and_sang_alway",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Coleridge-Taylor,_Samuel/6_Sorrow_Songs,_Op.57/5_Unmindful_of_the_Roses",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Coleridge-Taylor,_Samuel/6_Sorrow_Songs,_Op.57/6_Too_late_for_love",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Coleridge-Taylor,_Samuel/_/Oh,_the_Summer",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 9,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 18,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 28,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 38,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 46,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 59,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [
+        {
+          "line": 11,
+          "text": "Form: Verse 1, Phrase 1"
+        },
+        {
+          "line": 20,
+          "text": "Form: Verse 1, Phrase 2"
+        },
+        {
+          "line": 30,
+          "text": "Form: Verse 1, Phrase 3"
+        },
+        {
+          "line": 40,
+          "text": "Form: Verse 1, Phrase 4"
+        }
+      ],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Franz,_Robert/6_Gesänge,_Op.14/5_Liebesfrühling",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/3_Lieder/1_Sehnsucht",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/3_Lieder/2_Verlust",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 16,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 28,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/3_Lieder/3_Die_Nonne",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [
+        {
+          "line": 32,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "d6e27e325cb8467d529703e4e52309c485e98eaead4495ebead4355f2a7c7218",
+      "converted_type_counts": {
+        "Harmony": 54,
+        "Tonality": 4,
+        "Phrase": 3,
+        "Form": 4
+      }
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/5_Lieder,_Op.10/1_Nach_Süden",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "62763eea8eb293269f1976a87af59742c6db571863de56e3a57d17863f6e5e06",
+      "converted_type_counts": {
+        "Harmony": 128,
+        "Tonality": 7
+      }
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/5_Lieder,_Op.10/2_Vorwurf",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/5_Lieder,_Op.10/3_Abendbild",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "56c33a72ca9a91060d5f382e48434b0ced2cdd23a14222d0f9d8edc2e2cbfe0c",
+      "converted_type_counts": {
+        "Harmony": 57,
+        "Tonality": 4
+      }
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/5_Lieder,_Op.10/4_Im_Herbste",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "cf251c43223a1a590eec837b088e1e47da7aab4f31150d83880309053423d7dc",
+      "converted_type_counts": {
+        "Harmony": 75,
+        "Tonality": 5
+      }
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/5_Lieder,_Op.10/5_Bergeslust",
+      "alignment_status": "quarantined",
+      "double_bar_candidates": [
+        {
+          "line": 15,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 58,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.1/1_Schwanenlied",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [
+        {
+          "line": 8,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 22,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 34,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 39,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "1d4f22c7089b8fcc43c9f435cb9b215b773c8f786ca1c8a65b02029a33fb37e6",
+      "converted_type_counts": {
+        "Harmony": 97,
+        "Tonality": 1,
+        "Phrase": 8,
+        "Form": 6
+      }
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.1/2_Wanderlied",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "8fcb8f04b0218235539c7ece8a2877b76eebfe0d71eb2ac00327452b4453fa49",
+      "converted_type_counts": {
+        "Harmony": 55,
+        "Tonality": 1
+      }
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.1/3_Warum_sind_denn_die_Rosen_so_blass",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [
+        {
+          "line": 11,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 31,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "9775e0c5daa1b86ec4b349a78e02867155cd4ec71cdaea989083c0489c8935e7",
+      "converted_type_counts": {
+        "Harmony": 78,
+        "Tonality": 9,
+        "Phrase": 4,
+        "Form": 3
+      }
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.1/4_Mayenlied",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [
+        {
+          "line": 29,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "6475b85d59810b4c4ae3bf6d6a287bcabb845475c24b5c0bd2979f186d1e9456",
+      "converted_type_counts": {
+        "Harmony": 71,
+        "Tonality": 5,
+        "Phrase": 3,
+        "Form": 3
+      }
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.1/5_Morgenständchen",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "3508cc66e75e2a8a54e3e39764975d70fa2b96deb45445d0b946f9436c85d1a6",
+      "converted_type_counts": {
+        "Harmony": 77,
+        "Tonality": 8,
+        "Form": 3
+      }
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.1/6_Gondellied",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [
+        {
+          "line": 20,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 29,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "0323e68c934f4ae7875b9840f670efc89d892ebc9b9c36aa5505b9af31808779",
+      "converted_type_counts": {
+        "Harmony": 51,
+        "Tonality": 8,
+        "Phrase": 4,
+        "Form": 3
+      }
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.9/1_Die_Ersehnte",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "55ace13e30844c0cd5622ea21a38f2df39c2cac77f63699241e38b91f4883994",
+      "converted_type_counts": {
+        "Harmony": 24,
+        "Tonality": 1
+      }
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.9/2_Ferne",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "379c9c14db4b9a55c4b6ff922960273ae1c1ebca5198174a15babcb49b94adda",
+      "converted_type_counts": {
+        "Harmony": 25,
+        "Tonality": 1
+      }
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.9/3_Der_Rosenkranz",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [
+        {
+          "line": 23,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 41,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "86d98122e7b606af93de8222f1cf2ae079b52f89ae0c923adddda9935e844eba",
+      "converted_type_counts": {
+        "Harmony": 94,
+        "Tonality": 3,
+        "Phrase": 3,
+        "Form": 4
+      }
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.9/4_Die_frühen_Gräber",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "2049abce9294e248a107f32949b014a0130c8f47255a0c74eae1092c676a559b",
+      "converted_type_counts": {
+        "Harmony": 35,
+        "Tonality": 3
+      }
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.9/5_Der_Maiabend",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "9e45424c88d1664b7030e71741184ae10663c634aa1475816191086dfb8bbf0a",
+      "converted_type_counts": {
+        "Harmony": 32,
+        "Tonality": 3
+      }
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.9/6_Die_Mainacht",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "7e7d143646dd974b5714271af86df751eeb2820caba6510ddadafc9686bac617",
+      "converted_type_counts": {
+        "Harmony": 33,
+        "Tonality": 7
+      }
+    },
+    {
+      "work": "Holmès,_Augusta_Mary_Anne/Contes_divins/3_Le_chemin_du_ciel",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 17,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 19,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Holmès,_Augusta_Mary_Anne/Les_Heures/4_L’Heure_d’Azur",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [
+        {
+          "line": 28,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 45,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 65,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "a41531b028c75b28fc0c4a7a86229228162aa8f923f1c7f571057738ecff1850",
+      "converted_type_counts": {
+        "Harmony": 162,
+        "Tonality": 22,
+        "Phrase": 4,
+        "Form": 4
+      }
+    },
+    {
+      "work": "Jaëll,_Marie/4_Mélodies/1_À_toi",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [
+        {
+          "line": 28,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "cbdd23f049cfbe736344559999973a991a57f45486de117b55c67103a9ef0918",
+      "converted_type_counts": {
+        "Harmony": 52,
+        "Tonality": 1,
+        "Phrase": 2,
+        "Form": 3
+      }
+    },
+    {
+      "work": "Jaëll,_Marie/4_Mélodies/2_Éternel_amour",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 15,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Kinkel,_Johanna/6_Lieder,_Op.10/1_Nachgefühl",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Kinkel,_Johanna/6_Lieder,_Op.15/2_Du_nah’st!",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 14,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 17,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Kralik,_Mathilde/Blumenlieder/1_Maiglöckchen",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Lang,_Josephine/3_Lieder,_Op.8/1_Schmetterling",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Lang,_Josephine/6_Lieder,_Op.10/6_Abschied",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 40,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Lang,_Josephine/6_Lieder,_Op.12/3_Abermals_am_See",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 57,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Lang,_Josephine/6_Lieder,_Op.13/3_Aus_der_Ferne",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 16,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 29,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Lang,_Josephine/6_Lieder,_Op.25/4_Lied_(Immer_sich_rein_kindlich_erfreu’n)",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 37,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Lang,_Josephine/6_Lieder,_Op.26/1_Wiegenlied",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 53,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 67,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Mahler,_Gustav/Kindertotenlieder/2_Nun_seh’_ich_wohl,_warum_so_dunkle_Flammen",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "f106095a711c760f01cae8e8b4484267009a83d2ca14ef6ee7c800d56da8433a",
+      "converted_type_counts": {
+        "Harmony": 98,
+        "Tonality": 17
+      }
+    },
+    {
+      "work": "Mahler,_Gustav/Kindertotenlieder/4_Oft_denk’_ich,_sie_sind_nur_ausgegangen",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "1d914b5e5d0cbe3f48a76aee19fa853efb98e4e6aab7e4760e1c939ad4e56e9f",
+      "converted_type_counts": {
+        "Harmony": 176,
+        "Tonality": 12
+      }
+    },
+    {
+      "work": "Mayer,_Emilie/3_Lieder,_Op.7/1_Du_bist_wie_eine_Blume",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Mayer,_Emilie/3_Lieder,_Op.7/2_O_lass_mich_dein_gedenken",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Mayer,_Emilie/3_Lieder,_Op.7/3_Wenn_der_Abendstern_die_Rosen",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Paradis,_Maria_Theresia_von/12_Lieder,_1786/05_Die_Tanne_(Sieh_Doris,_wie_vom_Mond_bestrahlt_)",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Reichardt,_Louise/Sechs_Lieder_von_Novalis,_Op.4/1_Sehnsucht_nach_dem_Vaterlande",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Reichardt,_Louise/Sechs_Lieder_von_Novalis,_Op.4/5_Noch_ein_Bergmannslied",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Reichardt,_Louise/Sechs_Lieder_von_Novalis,_Op.4/6_Er_besucht_den_Klostergarten_und_den_Kirchoff,_über_den_letztern_findet_sich_folgendes_Gedicht",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 14,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 22,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Reichardt,_Louise/Zwölf_Deutsche_und_Italiänische_Romantische_Gesänge/01_Frühlingslied",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Reichardt,_Louise/Zwölf_Deutsche_und_Italiänische_Romantische_Gesänge/02_Wenn_ich_ihn_nur_habe",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Reichardt,_Louise/Zwölf_Deutsche_und_Italiänische_Romantische_Gesänge/03_Durch_die_bunten_Rosenhecken",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Reichardt,_Louise/Zwölf_Deutsche_und_Italiänische_Romantische_Gesänge/10_Ida_(aus_Ariels_Offenbarungen)",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Reichardt,_Louise/Zwölf_Deutsche_und_Italiänische_Romantische_Gesänge/12_Heymdal_(aus_Ariels_Offenbarungen)",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Reichardt,_Louise/Zwölf_Gesänge/01_Erinnrung_zum_Bach",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Reichardt,_Louise/Zwölf_Gesänge/02_Der_Sänger_geht",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Reichardt,_Louise/Zwölf_Gesänge/03_Nach_Sevilla",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Reichardt,_Louise/Zwölf_Gesänge/04_Vaters_Klage",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Reichardt,_Louise/Zwölf_Gesänge/05_Für_die_Laute_componirt",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Reichardt,_Louise/Zwölf_Gesänge/06_Unruhiger_Schlaf",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Reichardt,_Louise/Zwölf_Gesänge/07_Volkslied",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Reichardt,_Louise/Zwölf_Gesänge/08_Ein_recht_Gemüth",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Reichardt,_Louise/Zwölf_Gesänge/09_Der_Spinnerin_Nachtlied",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Reichardt,_Louise/Zwölf_Gesänge/10_Die_Veilchen",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Reichardt,_Louise/Zwölf_Gesänge/11_Daphne_am_Bach",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Reichardt,_Louise/Zwölf_Gesänge,_Op.3/01_Frühlingsblumen",
+      "alignment_status": "quarantined",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Reichardt,_Louise/Zwölf_Gesänge,_Op.3/02_Der_traurige_Wanderer",
+      "alignment_status": "quarantined",
+      "double_bar_candidates": [
+        {
+          "line": 19,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Reichardt,_Louise/Zwölf_Gesänge,_Op.3/03_Die_Blume_der_Blumen",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "e3856f4dfe2bc9c97c4c5cd19e38e88efb84913d0c106061d0b6b86a22f5a432",
+      "converted_type_counts": {
+        "Harmony": 31,
+        "Tonality": 1
+      }
+    },
+    {
+      "work": "Reichardt,_Louise/Zwölf_Gesänge,_Op.3/04_Wachtelwacht",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "28aedf910cede0460dee3f1321080aed9a422cd3eb77789bf5f73db4132ae1ba",
+      "converted_type_counts": {
+        "Harmony": 35,
+        "Tonality": 4
+      }
+    },
+    {
+      "work": "Reichardt,_Louise/Zwölf_Gesänge,_Op.3/05_Betteley_der_Vögel",
+      "alignment_status": "quarantined",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Reichardt,_Louise/Zwölf_Gesänge,_Op.3/06_Kriegslied_des_Mays",
+      "alignment_status": "quarantined",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Reichardt,_Louise/Zwölf_Gesänge,_Op.3/07_Die_Wiese",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "e26cf0b52f9112f9ad7ceb4959184c48b4fdc6bc18378e2c1c8f73f4aedb424f",
+      "converted_type_counts": {
+        "Harmony": 30,
+        "Tonality": 3
+      }
+    },
+    {
+      "work": "Reichardt,_Louise/Zwölf_Gesänge,_Op.3/08_Kaeuzlein",
+      "alignment_status": "quarantined",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Reichardt,_Louise/Zwölf_Gesänge,_Op.3/09_Hier_liegt_ein_Spielmann_begraben",
+      "alignment_status": "quarantined",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Reichardt,_Louise/Zwölf_Gesänge,_Op.3/10_Der_Mond",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Reichardt,_Louise/Zwölf_Gesänge,_Op.3/11_An_Maria_(aus_Novalis_geistlichen_Liedern)",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Reichardt,_Louise/Zwölf_Gesänge,_Op.3/12_Duettino",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/4_Lieder,_Op.96/1_Die_Sterne,_D.939",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 42,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Die_schöne_Müllerin,_D.795/01_Das_Wandern",
+      "alignment_status": "quarantined",
+      "double_bar_candidates": [
+        {
+          "line": 32,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Die_schöne_Müllerin,_D.795/02_Wohin",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [
+        {
+          "line": 33,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 46,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 62,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "e164d2ee5e7c7aa3a5cf661fe113452789e3cc44cc3f25d23b90f6848e1b7f69",
+      "converted_type_counts": {
+        "Harmony": 106,
+        "Tonality": 5,
+        "Phrase": 4,
+        "Form": 6
+      }
+    },
+    {
+      "work": "Schubert,_Franz/Die_schöne_Müllerin,_D.795/12_Pause",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Die_schöne_Müllerin,_D.795/18_Trockne_Blumen",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Op.52/6_Ellens_Gesang_III,_D.839_(Ave_Maria)",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Op.59/3_Du_bist_die_Ruh",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 15,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 35,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 42,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Schwanengesang,_D.957/01_Liebesbotschaft",
+      "alignment_status": "quarantined",
+      "double_bar_candidates": [
+        {
+          "line": 58,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Schwanengesang,_D.957/02_Kriegers_Ahnung",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Schwanengesang,_D.957/03_Frühlingssehnsucht",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "1123719bf84f2877ace85bae9bee707c07584694453e9069e4457feec3e6f998",
+      "converted_type_counts": {
+        "Harmony": 159,
+        "Tonality": 15
+      }
+    },
+    {
+      "work": "Schubert,_Franz/Schwanengesang,_D.957/04_Ständchen",
+      "alignment_status": "quarantined",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Schwanengesang,_D.957/05_Aufenthalt",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Schwanengesang,_D.957/06_In_der_Ferne",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Schwanengesang,_D.957/07_Abschied",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 16,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 69,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Schwanengesang,_D.957/08_Der_Atlas",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "80edfd1106dad68e5358139d1679a88d6e2d51103b25f45eefd16d37779707ba",
+      "converted_type_counts": {
+        "Harmony": 74,
+        "Tonality": 5
+      }
+    },
+    {
+      "work": "Schubert,_Franz/Schwanengesang,_D.957/09_Ihr_Bild",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [
+        {
+          "line": 32,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "d7eccc08b0c5014d651d577e508d763f57d0d3f884de21cc929e293ef29963ea",
+      "converted_type_counts": {
+        "Harmony": 67,
+        "Tonality": 5,
+        "Phrase": 2,
+        "Form": 3
+      }
+    },
+    {
+      "work": "Schubert,_Franz/Schwanengesang,_D.957/10_Das_Fischermädchen",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 16,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 34,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 41,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 65,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 69,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Schwanengesang,_D.957/11_Die_Stadt",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [
+        {
+          "line": 12,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 23,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "6c4ad03915e1412f4df4fc57b6adc14adb1eee9c779d8659775ba5a1c41ebfa7",
+      "converted_type_counts": {
+        "Harmony": 52,
+        "Tonality": 5,
+        "Phrase": 6,
+        "Form": 6
+      }
+    },
+    {
+      "work": "Schubert,_Franz/Schwanengesang,_D.957/12_Am_Meer",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 9,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 34,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Schwanengesang,_D.957/13_Der_Doppelgänger",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 11,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 19,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 29,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 36,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 52,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [
+        {
+          "line": 13,
+          "text": "Form: Phrase 1"
+        },
+        {
+          "line": 21,
+          "text": "Form: Phrase 2"
+        },
+        {
+          "line": 25,
+          "text": "Form: Phrase 3"
+        },
+        {
+          "line": 31,
+          "text": "Form: Phrase 4"
+        },
+        {
+          "line": 38,
+          "text": "Form: Phrase 5"
+        }
+      ],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Schwanengesang,_D.957/14_Die_Taubenpost",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 13,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 61,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 94,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Winterreise,_D.911/01_Gute_Nacht",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Winterreise,_D.911/02_Die_Wetterfahne",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Winterreise,_D.911/03_Gefror’ne_Thränen",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Winterreise,_D.911/04_Erstarrung",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 16,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 74,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 81,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Winterreise,_D.911/05_Der_Lindenbaum",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 17,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 36,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 43,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 59,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 79,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 97,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Winterreise,_D.911/06_Wasserfluth",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Winterreise,_D.911/07_Auf_dem_Flusse",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Winterreise,_D.911/08_Rückblick",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Winterreise,_D.911/09_Irrlicht",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 11,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 24,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Winterreise,_D.911/10_Rast_(Spätere_Fassung)",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 35,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Winterreise,_D.911/11_Frühlingstraum",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 41,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 60,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Winterreise,_D.911/12_Einsamkeit_(Urspruengliche_Fassung)",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Winterreise,_D.911/13_Die_Post",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 25,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 45,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Winterreise,_D.911/14_Der_greise_Kopf",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Winterreise,_D.911/15_Die_Kraehe",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Winterreise,_D.911/16_Letzte_Hoffnung",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Winterreise,_D.911/17_Im_Dorfe",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Winterreise,_D.911/18_Der_stuermische_Morgen",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Winterreise,_D.911/19_Täuschung",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Winterreise,_D.911/20_Der_Wegweiser",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Winterreise,_D.911/21_Das_Wirthshaus",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Winterreise,_D.911/22_Muth",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Winterreise,_D.911/23_Die_Nebensonnen",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/Winterreise,_D.911/24_Der_Leiermann_(Spätere_Fassung)",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schubert,_Franz/_/Das_Rosenband,_D.280",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schumann,_Clara/6_Lieder,_Op.13/1_Ich_stand_in_dunklen_Träumen",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "7ad186d8b8c316a787176859e8d614cc8a5d86c609b089efe00a5b87d5454f91",
+      "converted_type_counts": {
+        "Harmony": 88,
+        "Tonality": 5
+      }
+    },
+    {
+      "work": "Schumann,_Clara/6_Lieder,_Op.13/2_Sie_liebten_sich_beide",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [
+        {
+          "line": 24,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "452ca69e1686b992e0124cecacfc73b5b71d343ae1b420f8a2d41106bf70ee4f",
+      "converted_type_counts": {
+        "Harmony": 79,
+        "Tonality": 3,
+        "Phrase": 3,
+        "Form": 4
+      }
+    },
+    {
+      "work": "Schumann,_Clara/6_Lieder,_Op.13/3_Liebeszauber",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [
+        {
+          "line": 20,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 21,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 34,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 55,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 67,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "60e937240a80d4a7836ff07547befb8a0a58f321679b3c609281fa12b72c3a3b",
+      "converted_type_counts": {
+        "Harmony": 136,
+        "Tonality": 7,
+        "Phrase": 6,
+        "Form": 6
+      }
+    },
+    {
+      "work": "Schumann,_Clara/6_Lieder,_Op.13/4_Der_Mond_kommt_still_gegangen",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schumann,_Clara/6_Lieder,_Op.13/6_Die_stille_Lotosblume",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schumann,_Clara/6_Lieder,_Op.23/4_Auf_einem_grünen_Hügel",
+      "alignment_status": "quarantined",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schumann,_Clara/Lieder,_Op.12/04_Liebst_du_um_Schönheit",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [
+        {
+          "line": 22,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 26,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 31,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "a6de3a261500e1139dcea8e2202476c7c6b4e72ddf53394504e63986ca159b16",
+      "converted_type_counts": {
+        "Harmony": 111,
+        "Tonality": 9,
+        "Phrase": 6,
+        "Form": 5
+      }
+    },
+    {
+      "work": "Schumann,_Clara/_/Die_gute_Nacht",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [
+        {
+          "line": 38,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "4184ee9364bd7b3150df6c4f198df650cec8968eea4a5693d889683120031372",
+      "converted_type_counts": {
+        "Harmony": 72,
+        "Tonality": 4,
+        "Phrase": 2
+      }
+    },
+    {
+      "work": "Schumann,_Robert/5_Lieder_und_Gesänge,_Op.127/2_Dein_Angesicht",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [
+        {
+          "line": 15,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 18,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "865eee2730c10f43cdb5e95d4afd2729e307f99fb2ddf935d8eb6033afa2c9f5",
+      "converted_type_counts": {
+        "Harmony": 71,
+        "Tonality": 5,
+        "Phrase": 4,
+        "Form": 3
+      }
+    },
+    {
+      "work": "Schumann,_Robert/Dichterliebe,_Op.48/01_Im_wunderschönen_Monat_Mai",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [
+        {
+          "line": 15,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 27,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 33,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "744f15e0e8e50ffd4f34b876175e796f61dbf8d3113043b0b55f65d7f4ce43fe",
+      "converted_type_counts": {
+        "Harmony": 35,
+        "Tonality": 5,
+        "Phrase": 6,
+        "Form": 5
+      }
+    },
+    {
+      "work": "Schumann,_Robert/Dichterliebe,_Op.48/02_Aus_meinen_Tränen_sprießen",
+      "alignment_status": "quarantined",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schumann,_Robert/Dichterliebe,_Op.48/03_Die_Rose,_die_Lilie",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [
+        {
+          "line": 14,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 25,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "3bc0d42c85db6fb639f70a47bdd57e4f96d75176c9439596177944376d7853da",
+      "converted_type_counts": {
+        "Harmony": 79,
+        "Tonality": 3,
+        "Phrase": 4,
+        "Form": 2
+      }
+    },
+    {
+      "work": "Schumann,_Robert/Dichterliebe,_Op.48/04_Wenn_ich_in_deine_Augen_seh’",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [
+        {
+          "line": 23,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "8c286015853a6ca392145857dad3a53295698f8edf673157d6edd9a321fe5577",
+      "converted_type_counts": {
+        "Harmony": 45,
+        "Tonality": 5,
+        "Phrase": 2,
+        "Form": 2
+      }
+    },
+    {
+      "work": "Schumann,_Robert/Dichterliebe,_Op.48/05_Ich_will_meine_Seele_tauchen",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [
+        {
+          "line": 20,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 25,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "355927e069a9bb503cb65efd36b52b0cd65893ef7f44ada8a0fe578efa74c536",
+      "converted_type_counts": {
+        "Harmony": 57,
+        "Tonality": 1,
+        "Phrase": 3,
+        "Form": 4
+      }
+    },
+    {
+      "work": "Schumann,_Robert/Dichterliebe,_Op.48/06_Im_Rhein,_im_heiligen_Strome",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schumann,_Robert/Dichterliebe,_Op.48/07_Ich_grolle_nicht",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 27,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schumann,_Robert/Dichterliebe,_Op.48/08_Und_wüssten’s_die_Blumen",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [
+        {
+          "line": 22,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 31,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "45cc11a0d93dec1c2bf481ffde2524f49016b6387cab3b3a989587159596a871",
+      "converted_type_counts": {
+        "Harmony": 109,
+        "Tonality": 10,
+        "Phrase": 4,
+        "Form": 5
+      }
+    },
+    {
+      "work": "Schumann,_Robert/Dichterliebe,_Op.48/09_Das_ist_ein_Flöten_und_Geigen",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 45,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schumann,_Robert/Dichterliebe,_Op.48/10_Hör’_ich_das_Liedchen_klingen",
+      "alignment_status": "quarantined",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schumann,_Robert/Dichterliebe,_Op.48/11_Ein_Jüngling_liebt_ein_Mädchen",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [
+        {
+          "line": 40,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "b2de2b782e785fd5821fa4a67e691e1522f1d14b908e76bd793c808af62d3d89",
+      "converted_type_counts": {
+        "Harmony": 67,
+        "Tonality": 5,
+        "Phrase": 2,
+        "Form": 2
+      }
+    },
+    {
+      "work": "Schumann,_Robert/Dichterliebe,_Op.48/12_Am_leuchtenden_Sommermorgen",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "046ea2a247321432057d49a11117b44782a60133ed07a66776eb6d7548e1b2c1",
+      "converted_type_counts": {
+        "Harmony": 53,
+        "Tonality": 5
+      }
+    },
+    {
+      "work": "Schumann,_Robert/Dichterliebe,_Op.48/13_Ich_hab’_im_Traum_geweinet",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [
+        {
+          "line": 23,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "12c82f84b0c48e13dd0fe58b69ff26be40cd87bdc55c756c2a7d0ac4ee4318c7",
+      "converted_type_counts": {
+        "Harmony": 76,
+        "Tonality": 8,
+        "Phrase": 2,
+        "Form": 3
+      }
+    },
+    {
+      "work": "Schumann,_Robert/Dichterliebe,_Op.48/14_Allnächtlich_im_Traume",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 30,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schumann,_Robert/Dichterliebe,_Op.48/15_Aus_alten_Märchen_winkt_es",
+      "alignment_status": "quarantined",
+      "double_bar_candidates": [
+        {
+          "line": 16,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 51,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schumann,_Robert/Dichterliebe,_Op.48/16_Die_alten,_bösen_Lieder",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "3f8eff42b4099d85e19411790812339b1751ee1d9721699a46da360e38af49bb",
+      "converted_type_counts": {
+        "Harmony": 135,
+        "Tonality": 13
+      }
+    },
+    {
+      "work": "Schumann,_Robert/Frauenliebe_und_Leben,_Op.42/1_Seit_ich_ihn_gesehen",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 25,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schumann,_Robert/Frauenliebe_und_Leben,_Op.42/3_Ich_kann’s_nicht_fassen",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Schumann,_Robert/Myrthen,_Op.25/16_Rätsel",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [
+        {
+          "line": 16,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 21,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 29,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 33,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 37,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "a7f02d2e17b242407480f5f539ef59ad2d9ab5abcc4e19f8b242d298ef89a92b",
+      "converted_type_counts": {
+        "Harmony": 150,
+        "Tonality": 16,
+        "Phrase": 14,
+        "Form": 4
+      }
+    },
+    {
+      "work": "Viardot,_Pauline/6_Mélodies,_VWV_1133-11371176/4_Sérénade_à_Rosine,_VWV_1137",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "White,_Maude_Valérie/3_Little_Songs/1_When_the_Swallows_Homeward_Fly",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "White,_Maude_Valérie/3_Little_Songs/2_A_Memory",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Wolf,_Hugo/Eichendorff-Lieder/04_Das_Ständchen",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "f4d2520eeedbdd10ad77c297ff5844780f9afc1cdb278d4983f4c04ee45077ff",
+      "converted_type_counts": {
+        "Harmony": 103,
+        "Tonality": 5
+      }
+    },
+    {
+      "work": "Wolf,_Hugo/Eichendorff-Lieder/08_Nachtzauber",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [
+        {
+          "line": 13,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 41,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 47,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "7166de605375d8f043075eaba62aea706e098165140ada503ce3a580ef634ac2",
+      "converted_type_counts": {
+        "Harmony": 119,
+        "Tonality": 7,
+        "Phrase": 5,
+        "Form": 6
+      }
+    },
+    {
+      "work": "Wolf,_Hugo/Eichendorff-Lieder/13_Der_Scholar",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 13,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 43,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Wolf,_Hugo/Eichendorff-Lieder/14_Der_verzweifelte_Liebhaber",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Wolf,_Hugo/Eichendorff-Lieder/15_Unfall",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    },
+    {
+      "work": "Wolf,_Hugo/Eichendorff-Lieder/19_Die_Nacht",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [
+        {
+          "line": 12,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 25,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "5a6bebb7c79d518cae36f3990376d02196cd3db9282d75bbb540077bd4fab549",
+      "converted_type_counts": {
+        "Harmony": 55,
+        "Tonality": 4,
+        "Phrase": 3,
+        "Form": 3
+      }
+    },
+    {
+      "work": "Wolf,_Hugo/Eichendorff-Lieder/20_Waldmädchen",
+      "alignment_status": "aligned",
+      "double_bar_candidates": [
+        {
+          "line": 13,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 37,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 55,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 89,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        },
+        {
+          "line": 96,
+          "pivot_key_follows": false,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": [],
+      "converted_sha256": "b9e6d555e94acd949cbf0b8da946f2a7815bf9c712687ba1f5ce2ca58b2d280d",
+      "converted_type_counts": {
+        "Harmony": 221,
+        "Tonality": 21,
+        "Phrase": 6,
+        "Form": 6
+      }
+    },
+    {
+      "work": "Zumsteeg,_Emilie/6_Lieder,_Op.4/1_Die_Kapelle",
+      "alignment_status": "excluded",
+      "double_bar_candidates": [
+        {
+          "line": 15,
+          "pivot_key_follows": true,
+          "status": "unresolved; not training truth"
+        }
+      ],
+      "explicit_phrase_forms": [],
+      "explicit_cadence_fields": []
+    }
+  ]
+}
