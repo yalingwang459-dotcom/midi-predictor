@@ -1,0 +1,17 @@
+{
+  "dataset_manifest_sha256": "c93fb83de77daf22d687037f9b000eea0fbf2f55f262f1f6311f7a2adac5b490",
+  "counts": {
+    "samples": 37260,
+    "source_polyphony_contaminated_windows": 0,
+    "quantized_overlap_windows": 0
+  },
+  "affected_movements": {},
+  "examples": [],
+  "source_voice_note_events": 52851,
+  "scope": "Detect leakage of original selected-voice overlapping components and quantization overlap; not independent melody-role review",
+  "limitations": [
+    "Staff1voice1 remains a candidate, not verified melody",
+    "Passing these checks does not certify musicality or interpret arpeggios as defects"
+  ],
+  "trained": false
+}

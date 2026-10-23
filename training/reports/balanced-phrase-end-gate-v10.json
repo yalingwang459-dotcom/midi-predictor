@@ -1,0 +1,75 @@
+{
+  "data_hash": "c93fb83de77daf22d687037f9b000eea0fbf2f55f262f1f6311f7a2adac5b490",
+  "license": "CC-BY-NC-SA-4.0",
+  "protocol": "For each fixed seed choose raw end-score threshold on validation only: precision>=0.5,at least10predictions,max true-positive coverage;never select by test; ties cannot split",
+  "score_is_calibrated_probability": false,
+  "scope": "Known accepted phrase spans only; not arbitrary/unknown regions",
+  "exploratory_note": "Gate design follows prior inspected failure; reused test is not untouched confirmation",
+  "results": [
+    {
+      "seed": 42,
+      "threshold": null,
+      "validation": {
+        "examples": 4754,
+        "actual_endings": 67,
+        "predicted_endings": 0,
+        "true_positives": 0,
+        "precision": null,
+        "recall": 0.0
+      },
+      "test": {
+        "examples": 6678,
+        "actual_endings": 127,
+        "predicted_endings": 0,
+        "true_positives": 0,
+        "precision": null,
+        "recall": 0.0
+      },
+      "decision": "abstain: no qualifying validation score threshold"
+    },
+    {
+      "seed": 43,
+      "threshold": null,
+      "validation": {
+        "examples": 4754,
+        "actual_endings": 67,
+        "predicted_endings": 0,
+        "true_positives": 0,
+        "precision": null,
+        "recall": 0.0
+      },
+      "test": {
+        "examples": 6678,
+        "actual_endings": 127,
+        "predicted_endings": 0,
+        "true_positives": 0,
+        "precision": null,
+        "recall": 0.0
+      },
+      "decision": "abstain: no qualifying validation score threshold"
+    },
+    {
+      "seed": 44,
+      "threshold": null,
+      "validation": {
+        "examples": 4754,
+        "actual_endings": 67,
+        "predicted_endings": 0,
+        "true_positives": 0,
+        "precision": null,
+        "recall": 0.0
+      },
+      "test": {
+        "examples": 6678,
+        "actual_endings": 127,
+        "predicted_endings": 0,
+        "true_positives": 0,
+        "precision": null,
+        "recall": 0.0
+      },
+      "decision": "abstain: no qualifying validation score threshold"
+    }
+  ],
+  "installed_in_desktop": false,
+  "music_quality_verified": false
+}

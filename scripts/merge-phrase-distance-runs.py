@@ -9,6 +9,14 @@ from training.temporal_note_model import dataset
 from training.phrase_distance_model import PhraseDistanceModel
 
 
+def confusion_metrics(confusion):
+    recalls=[None if int(row.sum())==0 else float(row[i]/row.sum()) for i,row in enumerate(confusion)]
+    precisions=[0. if int(confusion[:,i].sum())==0 else float(confusion[i,i]/confusion[:,i].sum()) for i in range(4)]
+    f1=[0. if recall is None or recall+precision==0 else 2*recall*precision/(recall+precision) for recall,precision in zip(recalls,precisions)]
+    return dict(recall_by_class=recalls,precision_by_class=precisions,f1_by_class=f1,
+                macro_recall=statistics.mean(r for r in recalls if r is not None))
+
+
 def distance_diagnostics(model,x,y):
     predicted=[];model.eval()
     with torch.inference_mode():
@@ -16,10 +24,10 @@ def distance_diagnostics(model,x,y):
             _,heads=model(x[i:i+256],return_labels=True);predicted.extend(heads[0].argmax(-1).tolist())
     pred=torch.tensor(predicted);valid=y>=0;confusion=torch.zeros((4,4),dtype=torch.long)
     for actual,guess in zip(y[valid].tolist(),pred[valid].tolist()):confusion[actual,guess]+=1
-    recalls=[None if int(row.sum())==0 else float(row[i]/row.sum()) for i,row in enumerate(confusion)]
+    metrics=confusion_metrics(confusion)
     return dict(scope='Only known paired-span targets; not unknown regions or general boundary detection',
                 examples=int(valid.sum()),confusion_actual_rows_predicted_columns=confusion.tolist(),
-                recall_by_class=recalls,macro_recall=statistics.mean(r for r in recalls if r is not None),
+                **metrics,
                 majority_baseline=float(confusion.sum(1).max()/confusion.sum()))
 
 
