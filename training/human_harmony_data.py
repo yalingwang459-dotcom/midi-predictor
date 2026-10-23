@@ -21,7 +21,7 @@ def label_at(events, onset, measure_end):
     return local[-1] if local else None
 
 
-def extract(score, events, work, *, all_meters=False):
+def extract(score, events, work, *, all_meters=False, context_notes=16):
     part = score.parts[0]
     if not any(s in (part.partName or '').lower() for s in ('voice','singstimme','gesang')):
         raise ValueError('First staff is not explicitly named as a vocal melody')
@@ -64,7 +64,7 @@ def extract(score, events, work, *, all_meters=False):
     by_measure={}
     for e in events:by_measure.setdefault(e['measure'],[]).append(e)
     rows=[]
-    for row in samples(notes,work,program=0,boundaries=boundaries):
+    for row in samples(notes,work,program=0,boundaries=boundaries,context_notes=context_notes,trim_context=True):
         prior,target=unpack(row)
         if target[3]>96 or any(n[3]>96 for n in prior):
             continue # quarter tick grid24; desktop duration<=4 beats
@@ -77,12 +77,20 @@ def extract(score, events, work, *, all_meters=False):
         # Never place analysis annotations in tokens, context features or runtime inputs.
         row['source_measure']=number
         row['source_meter']=list(signatures[number])
+        timing=[]
+        for observed in row['source_context_onsets']:
+            a0,b0,num0=next((a0,b0,num0) for a0,b0,num0 in allowed if a0<=observed<b0)
+            n0,d0=signatures[num0]
+            meter_id=(n0-1)*4+(2,4,8,16).index(d0)+1
+            phase=round((observed-a0+float(numbers[num0].paddingLeft))*24)
+            timing.append([meter_id,min(767,max(0,phase))])
+        row['observed_timing']=timing
         n,d=signatures[number];row['tokens'][4]=tid(f'METER_{n}_{d}')
         rows.append(row)
     return rows,dict(dropped)
 
 
-def prepare(repository,inventory,output,*,all_meters=False):
+def prepare(repository,inventory,output,*,all_meters=False, context_notes=16):
     repository=Path(repository);inventory=Path(inventory);output=Path(output)
     if output.exists() and any(output.iterdir()):raise ValueError('Output directory must be empty')
     info=json.loads(inventory.read_text());rows={s:[] for s in ('train','validation','test')};works=[]
@@ -93,7 +101,7 @@ def prepare(repository,inventory,output,*,all_meters=False):
         with warnings.catch_warnings():
             warnings.simplefilter('ignore');score=converter.parse(str(path))
         try:
-            result,dropped=extract(score,entry['events'],entry['work'],all_meters=all_meters)
+            result,dropped=extract(score,entry['events'],entry['work'],all_meters=all_meters,context_notes=context_notes)
             rows[entry['split']].extend(result)
             works.append(dict(work=entry['work'],split=entry['split'],samples=len(result),dropped=dropped))
         except ValueError as exc:
@@ -103,13 +111,13 @@ def prepare(repository,inventory,output,*,all_meters=False):
     for split,items in rows.items():
         path=output/(split+'.jsonl');path.write_text(''.join(json.dumps(r,separators=(',',':'))+'\n' for r in items))
         files[path.name]=digest(path)
-    report=dict(dataset='human-harmony-vocal-next-note-multimeter-v2' if all_meters else 'human-harmony-vocal-next-note-v1',all_meters=all_meters,source_revision=info['revision'],
+    report=dict(context_notes=context_notes,dataset='temporal-note-v3' if context_notes==64 else ('human-harmony-vocal-next-note-multimeter-v2' if all_meters else 'human-harmony-vocal-next-note-v1'),all_meters=all_meters,source_revision=info['revision'],
                 inventory_sha256=digest(inventory),license='Adapted analysis CC-BY-SA-4.0; source scores CC0',
                 attribution='training/reports/HUMAN-HARMONY-ATTRIBUTION.md',
                 sample_counts={s:len(r) for s,r in rows.items()},
                 labelled_counts={s:sum(r['auxiliary_target'] is not None for r in items) for s,items in rows.items()},
                 files=files,works=works,
-                input='Only preceding performed melody notes, up to16; no analysis or target fields',
+                input=f'Only preceding performed melody notes, up to{context_notes}, plus observed onset meter and phase; no analysis or target fields',
                 auxiliary='Human key and Roman numeral at target onset are output supervision only',
                 limitations=['Vocal parts only; no phrase-position labels; note-only GRU does not consume explicit meter',
                              'Cross-bar tied notes conservatively excluded; navigation/tempo resets',
@@ -124,5 +132,5 @@ def prepare(repository,inventory,output,*,all_meters=False):
 if __name__=='__main__':
     import argparse
     p=argparse.ArgumentParser();p.add_argument('repository');p.add_argument('inventory');p.add_argument('output')
-    p.add_argument('--all-meters',action='store_true')
-    a=p.parse_args();print(json.dumps(prepare(a.repository,a.inventory,a.output,all_meters=a.all_meters),ensure_ascii=False,indent=2))
+    p.add_argument('--all-meters',action='store_true');p.add_argument('--context-notes',type=int,choices=(16,64),default=16)
+    a=p.parse_args();print(json.dumps(prepare(a.repository,a.inventory,a.output,all_meters=a.all_meters,context_notes=a.context_notes),ensure_ascii=False,indent=2))

@@ -63,3 +63,13 @@ class HumanHarmonyDataTests(unittest.TestCase):
         later=[r for r in rows if r['source_measure']==2]
         self.assertEqual(len(later),2)
         self.assertTrue(all(r['source_context_start']>=4 for r in later))
+    def test_pickup_phase_uses_actual_padding_not_target_onset(self):
+        s=stream.Score();p=stream.Part();p.partName='Voice'
+        pickup=stream.Measure(number=0);pickup.append(meter.TimeSignature('4/4'))
+        pickup.append(note.Note(60,quarterLength=1));pickup.paddingLeft=3
+        p.append(pickup)
+        bar=stream.Measure(number=1)
+        for pitch in (62,64,65,67):bar.append(note.Note(pitch,quarterLength=1))
+        p.append(bar);s.append(p)
+        rows,_=extract(s,self.labels(),'work',all_meters=True,context_notes=64)
+        self.assertEqual(rows[0]['observed_timing'][0],[14,72])

@@ -37,10 +37,13 @@ def monophonic_segments(notes, boundaries=(), max_rest_beats=2):
     if segment:yield segment
 
 
-def samples(notes, song_id, program=40, context_notes=16, *, boundaries=(), max_rest_beats=2):
+def samples(notes, song_id, program=40, context_notes=16, *, boundaries=(), max_rest_beats=2, trim_context=False):
     for segment in monophonic_segments(notes,boundaries,max_rest_beats):
         for index,note in enumerate(segment[1:],1):
             context=segment[max(0,index-context_notes):index]
+            if trim_context:
+                while len(context)>1 and round((context[-1]['start_beat']+context[-1]['duration_beats']-context[0]['start_beat'])*TPB)>MAX_TICKS-6*TPB:
+                    context=context[1:]
             origin=context[0]['start_beat']
             def event(n):
                 start=round((n['start_beat']-origin)*TPB)
