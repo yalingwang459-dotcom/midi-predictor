@@ -56,3 +56,21 @@ leave them unknown. Future phrase endings likewise cannot be supplied as oracle 
 Evaluate self-fed continuations, recurrence, chromatic runs, rhythm and phrase behavior,
 plus held-out listening comparisons; single-step accuracy alone is insufficient.
 Minimum-Mac warmed P95<500ms remains unverified. Do not ship this failed candidate.
+
+## Expansion completed
+
+`prepare-human-harmony.py` now inventories the pinned OpenScore-Lieder subset.
+179 manual-analysis filenames were inspected; a strict author/source-header filter
+left63 pairs to audit. Of these49 pass timing/meter checks (3,993 harmonic events),
+and14 are quarantined for pickup/offset/meter/duplicate-measure issues.116 entries
+remain outside this reviewed subset. Automatic-analysis files are never selected.
+The49 aligned compositions split deterministically into38 training,6 validation,
+and5 test works; score hashes were checked for duplicates (none among aligned pairs).
+No note-level training dataset or new model has yet been generated. Existing
+released model weights are unchanged. Do not equate49 aligned scores with demonstrated
+musical quality or treat this as a composer-held-out benchmark.
+
+Full inventory: `reports/human-harmony-inventory.json`. Adapted harmonic analysis
+records retain attribution and CC BY-SA4.0 terms documented in
+`reports/HUMAN-HARMONY-ATTRIBUTION.md`. Alignment tests cover meter mismatch even
+when first onset matches, missing measures and unlabelled tails.

@@ -4,7 +4,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
-from music21 import converter, roman, stream
+from music21 import converter, roman, stream, meter
 
 
 def audit(score_path, analysis_path):
@@ -12,12 +12,18 @@ def audit(score_path, analysis_path):
     analysis = converter.parse(str(analysis_path), format='romanText')
     measures = {m.number: m for m in score.parts[0].getElementsByClass(stream.Measure)}
     events, errors = [], []
+    if len(measures) != len(list(score.parts[0].getElementsByClass(stream.Measure))):
+        errors.append("ambiguous duplicate score measure numbers")
     for rn in analysis.recurse().getElementsByClass(roman.RomanNumeral):
         measure = measures.get(rn.measureNumber)
         if measure is None:
             errors.append(f'missing score measure {rn.measureNumber}')
             continue
         am = rn.getContextByClass(stream.Measure)
+        score_meter = measure.timeSignature or measure.getContextByClass(meter.TimeSignature)
+        analysis_meter = am.timeSignature or am.getContextByClass(meter.TimeSignature)
+        if score_meter is None or analysis_meter is None or score_meter.ratioString != analysis_meter.ratioString:
+            errors.append(f"meter mismatch at measure {rn.measureNumber}")
         local = float(rn.getOffsetInHierarchy(am))
         if local < 0 or local >= float(measure.duration.quarterLength):
             errors.append(f'out-of-range event at measure {rn.measureNumber}')
