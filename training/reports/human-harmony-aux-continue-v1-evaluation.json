@@ -1,0 +1,5359 @@
+{
+  "dataset": {
+    "dataset": "human-harmony-vocal-next-note-v1",
+    "source_revision": "1c61fe41b8c2910296d7d2bcbf6476c7c1f2fe35",
+    "inventory_sha256": "170e65afa81aebd61b1369488e2ee263e6d3ba74ae16a158e9955ef09e2b8e75",
+    "license": "Adapted analysis CC-BY-SA-4.0; source scores CC0",
+    "attribution": "training/reports/HUMAN-HARMONY-ATTRIBUTION.md",
+    "sample_counts": {
+      "train": 1023,
+      "validation": 84,
+      "test": 147
+    },
+    "labelled_counts": {
+      "train": 1023,
+      "validation": 84,
+      "test": 147
+    },
+    "files": {
+      "train.jsonl": "0d92f85f28ab4935763f14f719e1b47b82c3019c10f4d04170f5717746a7586c",
+      "validation.jsonl": "45c3c59b1f7b99a413e2be15b122575f8dd544c7780a3ccccbe4d093e935a86c",
+      "test.jsonl": "ee9dfcce4ad59f2236e82afe7a318bac7555621856a9966f1f7dccd6dddf6788"
+    },
+    "works": [
+      {
+        "work": "Burleigh,_Harry_Thacker/5_Songs_of_Laurence_Hope/2_The_Jungle_Flower",
+        "split": "train",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 119,
+          "duration_over_four_beats": 1
+        }
+      },
+      {
+        "work": "Hensel,_Fanny_(Mendelssohn)/3_Lieder/3_Die_Nonne",
+        "split": "train",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 37
+        }
+      },
+      {
+        "work": "Hensel,_Fanny_(Mendelssohn)/5_Lieder,_Op.10/1_Nach_Süden",
+        "split": "train",
+        "samples": 26,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 139,
+          "duration_over_four_beats": 5
+        }
+      },
+      {
+        "work": "Hensel,_Fanny_(Mendelssohn)/5_Lieder,_Op.10/3_Abendbild",
+        "split": "test",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 139
+        }
+      },
+      {
+        "work": "Hensel,_Fanny_(Mendelssohn)/5_Lieder,_Op.10/4_Im_Herbste",
+        "split": "test",
+        "samples": 147,
+        "dropped": {}
+      },
+      {
+        "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.1/1_Schwanenlied",
+        "split": "train",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 175
+        }
+      },
+      {
+        "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.1/2_Wanderlied",
+        "split": "train",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 97
+        }
+      },
+      {
+        "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.1/3_Warum_sind_denn_die_Rosen_so_blass",
+        "split": "validation",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 142
+        }
+      },
+      {
+        "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.1/4_Mayenlied",
+        "split": "test",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 150,
+          "grace_or_zero_duration": 4
+        }
+      },
+      {
+        "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.1/5_Morgenständchen",
+        "split": "train",
+        "samples": 177,
+        "dropped": {
+          "grace_or_zero_duration": 2
+        }
+      },
+      {
+        "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.1/6_Gondellied",
+        "split": "train",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 131
+        }
+      },
+      {
+        "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.9/1_Die_Ersehnte",
+        "split": "train",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 48
+        }
+      },
+      {
+        "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.9/2_Ferne",
+        "split": "test",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 37,
+          "duration_over_four_beats": 1
+        }
+      },
+      {
+        "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.9/3_Der_Rosenkranz",
+        "split": "validation",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 163
+        }
+      },
+      {
+        "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.9/4_Die_frühen_Gräber",
+        "split": "train",
+        "samples": 41,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 1
+        }
+      },
+      {
+        "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.9/5_Der_Maiabend",
+        "split": "train",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 52
+        }
+      },
+      {
+        "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.9/6_Die_Mainacht",
+        "split": "train",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 63
+        }
+      },
+      {
+        "work": "Holmès,_Augusta_Mary_Anne/Les_Heures/4_L’Heure_d’Azur",
+        "split": "train",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 175
+        }
+      },
+      {
+        "work": "Jaëll,_Marie/4_Mélodies/1_À_toi",
+        "split": "train",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 110
+        }
+      },
+      {
+        "work": "Mahler,_Gustav/Kindertotenlieder/2_Nun_seh’_ich_wohl,_warum_so_dunkle_Flammen",
+        "split": "train",
+        "samples": 148,
+        "dropped": {}
+      },
+      {
+        "work": "Mahler,_Gustav/Kindertotenlieder/4_Oft_denk’_ich,_sie_sind_nur_ausgegangen",
+        "split": "train",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 159
+        }
+      },
+      {
+        "work": "Reichardt,_Louise/Zwölf_Gesänge,_Op.3/03_Die_Blume_der_Blumen",
+        "split": "train",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 80,
+          "grace_or_zero_duration": 2
+        }
+      },
+      {
+        "work": "Reichardt,_Louise/Zwölf_Gesänge,_Op.3/04_Wachtelwacht",
+        "split": "train",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 73
+        }
+      },
+      {
+        "work": "Reichardt,_Louise/Zwölf_Gesänge,_Op.3/07_Die_Wiese",
+        "split": "test",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 51,
+          "grace_or_zero_duration": 1
+        }
+      },
+      {
+        "work": "Schubert,_Franz/Die_schöne_Müllerin,_D.795/02_Wohin",
+        "split": "validation",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 327,
+          "grace_or_zero_duration": 7
+        }
+      },
+      {
+        "work": "Schubert,_Franz/Schwanengesang,_D.957/03_Frühlingssehnsucht",
+        "split": "train",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 175,
+          "duration_over_four_beats": 1
+        }
+      },
+      {
+        "work": "Schubert,_Franz/Schwanengesang,_D.957/08_Der_Atlas",
+        "split": "train",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 144
+        }
+      },
+      {
+        "work": "Schubert,_Franz/Schwanengesang,_D.957/09_Ihr_Bild",
+        "split": "train",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 88
+        }
+      },
+      {
+        "work": "Schubert,_Franz/Schwanengesang,_D.957/11_Die_Stadt",
+        "split": "train",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 85,
+          "grace_or_zero_duration": 1
+        }
+      },
+      {
+        "work": "Schumann,_Clara/6_Lieder,_Op.13/1_Ich_stand_in_dunklen_Träumen",
+        "split": "train",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 86
+        }
+      },
+      {
+        "work": "Schumann,_Clara/6_Lieder,_Op.13/2_Sie_liebten_sich_beide",
+        "split": "train",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 63,
+          "duration_over_four_beats": 2
+        }
+      },
+      {
+        "work": "Schumann,_Clara/6_Lieder,_Op.13/3_Liebeszauber",
+        "split": "train",
+        "samples": 152,
+        "dropped": {}
+      },
+      {
+        "work": "Schumann,_Clara/Lieder,_Op.12/04_Liebst_du_um_Schönheit",
+        "split": "validation",
+        "samples": 84,
+        "dropped": {}
+      },
+      {
+        "work": "Schumann,_Clara/_/Die_gute_Nacht",
+        "split": "train",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 49,
+          "duration_over_four_beats": 4
+        }
+      },
+      {
+        "work": "Schumann,_Robert/5_Lieder_und_Gesänge,_Op.127/2_Dein_Angesicht",
+        "split": "train",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 101
+        }
+      },
+      {
+        "work": "Schumann,_Robert/Dichterliebe,_Op.48/01_Im_wunderschönen_Monat_Mai",
+        "split": "train",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 62
+        }
+      },
+      {
+        "work": "Schumann,_Robert/Dichterliebe,_Op.48/03_Die_Rose,_die_Lilie",
+        "split": "train",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 96
+        }
+      },
+      {
+        "work": "Schumann,_Robert/Dichterliebe,_Op.48/04_Wenn_ich_in_deine_Augen_seh’",
+        "split": "train",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 68
+        }
+      },
+      {
+        "work": "Schumann,_Robert/Dichterliebe,_Op.48/05_Ich_will_meine_Seele_tauchen",
+        "split": "train",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 64
+        }
+      },
+      {
+        "work": "Schumann,_Robert/Dichterliebe,_Op.48/08_Und_wüssten’s_die_Blumen",
+        "split": "train",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 114
+        }
+      },
+      {
+        "work": "Schumann,_Robert/Dichterliebe,_Op.48/11_Ein_Jüngling_liebt_ein_Mädchen",
+        "split": "validation",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 87
+        }
+      },
+      {
+        "work": "Schumann,_Robert/Dichterliebe,_Op.48/12_Am_leuchtenden_Sommermorgen",
+        "split": "train",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 61
+        }
+      },
+      {
+        "work": "Schumann,_Robert/Dichterliebe,_Op.48/13_Ich_hab’_im_Traum_geweinet",
+        "split": "train",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 89
+        }
+      },
+      {
+        "work": "Schumann,_Robert/Dichterliebe,_Op.48/16_Die_alten,_bösen_Lieder",
+        "split": "train",
+        "samples": 165,
+        "dropped": {
+          "grace_or_zero_duration": 1
+        }
+      },
+      {
+        "work": "Schumann,_Robert/Myrthen,_Op.25/16_Rätsel",
+        "split": "train",
+        "samples": 220,
+        "dropped": {}
+      },
+      {
+        "work": "Wolf,_Hugo/Eichendorff-Lieder/04_Das_Ständchen",
+        "split": "validation",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 131,
+          "duration_over_four_beats": 1
+        }
+      },
+      {
+        "work": "Wolf,_Hugo/Eichendorff-Lieder/08_Nachtzauber",
+        "split": "train",
+        "samples": 0,
+        "excluded": "First staff is not explicitly named as a vocal melody"
+      },
+      {
+        "work": "Wolf,_Hugo/Eichendorff-Lieder/19_Die_Nacht",
+        "split": "train",
+        "samples": 94,
+        "dropped": {}
+      },
+      {
+        "work": "Wolf,_Hugo/Eichendorff-Lieder/20_Waldmädchen",
+        "split": "train",
+        "samples": 0,
+        "dropped": {
+          "non_4_4_or_cross_bar_note": 207,
+          "duration_over_four_beats": 1
+        }
+      }
+    ],
+    "input": "Only preceding performed melody notes, up to16; no analysis or target fields",
+    "auxiliary": "Human key and Roman numeral at target onset are output supervision only",
+    "limitations": [
+      "Only4/4 vocal parts; no phrase-position labels",
+      "Cross-bar tied notes conservatively excluded; navigation/tempo resets",
+      "Velocity fixed80; no expressive dynamics supervision",
+      "Vocal melody corpus is not comprehensive classical or pop composition training",
+      "Same composer may occur across splits; no quality certification"
+    ],
+    "installed_in_desktop": false
+  },
+  "data_hash": "32d79ee9cc0a0622b98459e5c43ea2d044de9d0795571825b2821fe0cbc40c75",
+  "epochs": 12,
+  "learning_rate": 0.0003,
+  "initial_checkpoint_sha256": "b400fc56936aa2c0cf1211fdfd27f47933cdb6cee985d190e8d8629ebc37a866",
+  "experiments": [
+    {
+      "seed": 42,
+      "auxiliary_weight": 0.0,
+      "selected_epoch": 12,
+      "steps": 192,
+      "parameters": 444848,
+      "test": {
+        "pitch_nll": 2.3728675842285156,
+        "gap_accuracy": 0.9455782175064087,
+        "duration_accuracy": 0.6394557952880859,
+        "all": {
+          "examples": 147,
+          "pitch_accuracy": 0.2448979616165161
+        },
+        "turns": {
+          "examples": 41,
+          "pitch_accuracy": 0.0731707289814949
+        },
+        "leaps": {
+          "examples": 19,
+          "pitch_accuracy": 0.0
+        },
+        "repeat_baseline": 0.20408163964748383
+      },
+      "auxiliary_test": {
+        "key_tonic": 0.17687074840068817,
+        "key_mode": 0.07482992857694626,
+        "chord_root": 0.07482992857694626,
+        "chord_quality": 0.1972789168357849
+      },
+      "rollouts": [
+        {
+          "prompt": "chromatic-down",
+          "pitches": [
+            72,
+            71,
+            70,
+            71,
+            70,
+            71,
+            73,
+            75,
+            76,
+            78,
+            80,
+            81,
+            83,
+            85,
+            83,
+            81,
+            80,
+            78,
+            76,
+            75,
+            73,
+            71,
+            70,
+            68,
+            66,
+            64,
+            63
+          ],
+          "events": [
+            [
+              0,
+              0,
+              72,
+              12,
+              80
+            ],
+            [
+              12,
+              0,
+              71,
+              12,
+              80
+            ],
+            [
+              24,
+              0,
+              70,
+              12,
+              80
+            ],
+            [
+              36,
+              0,
+              71,
+              12,
+              76
+            ],
+            [
+              48,
+              0,
+              70,
+              12,
+              76
+            ],
+            [
+              60,
+              0,
+              71,
+              12,
+              76
+            ],
+            [
+              72,
+              0,
+              73,
+              12,
+              76
+            ],
+            [
+              84,
+              0,
+              75,
+              12,
+              76
+            ],
+            [
+              96,
+              0,
+              76,
+              12,
+              76
+            ],
+            [
+              108,
+              0,
+              78,
+              12,
+              76
+            ],
+            [
+              120,
+              0,
+              80,
+              12,
+              76
+            ],
+            [
+              132,
+              0,
+              81,
+              12,
+              76
+            ],
+            [
+              144,
+              0,
+              83,
+              12,
+              76
+            ],
+            [
+              156,
+              0,
+              85,
+              12,
+              76
+            ],
+            [
+              168,
+              0,
+              83,
+              12,
+              76
+            ],
+            [
+              180,
+              0,
+              81,
+              12,
+              76
+            ],
+            [
+              192,
+              0,
+              80,
+              12,
+              76
+            ],
+            [
+              204,
+              0,
+              78,
+              12,
+              76
+            ],
+            [
+              216,
+              0,
+              76,
+              12,
+              76
+            ],
+            [
+              228,
+              0,
+              75,
+              12,
+              76
+            ],
+            [
+              240,
+              0,
+              73,
+              12,
+              76
+            ],
+            [
+              252,
+              0,
+              71,
+              12,
+              76
+            ],
+            [
+              264,
+              0,
+              70,
+              12,
+              76
+            ],
+            [
+              276,
+              0,
+              68,
+              12,
+              76
+            ],
+            [
+              288,
+              0,
+              66,
+              12,
+              76
+            ],
+            [
+              300,
+              0,
+              64,
+              12,
+              76
+            ],
+            [
+              312,
+              0,
+              63,
+              12,
+              76
+            ]
+          ],
+          "stats": {
+            "window_notes": 27,
+            "transitions": 26,
+            "same_pitch_rate": 0.0,
+            "semitone_rate": 0.4230769230769231,
+            "longest_same_pitch_run": 1,
+            "repeated_three_interval_patterns": 11,
+            "repeated_three_interval_pattern_rate": 0.4583333333333333
+          }
+        },
+        {
+          "prompt": "motif",
+          "pitches": [
+            60,
+            64,
+            67,
+            64,
+            60,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67
+          ],
+          "events": [
+            [
+              0,
+              0,
+              60,
+              12,
+              80
+            ],
+            [
+              12,
+              0,
+              64,
+              12,
+              80
+            ],
+            [
+              24,
+              0,
+              67,
+              12,
+              80
+            ],
+            [
+              36,
+              0,
+              64,
+              12,
+              80
+            ],
+            [
+              48,
+              0,
+              60,
+              12,
+              80
+            ],
+            [
+              60,
+              0,
+              64,
+              12,
+              80
+            ],
+            [
+              72,
+              0,
+              67,
+              12,
+              80
+            ],
+            [
+              84,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              96,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              108,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              120,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              132,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              144,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              156,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              168,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              180,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              192,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              204,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              216,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              228,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              240,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              252,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              264,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              276,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              288,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              300,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              312,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              324,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              336,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              348,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              360,
+              0,
+              67,
+              12,
+              84
+            ]
+          ],
+          "stats": {
+            "window_notes": 31,
+            "transitions": 30,
+            "same_pitch_rate": 0.0,
+            "semitone_rate": 0.0,
+            "longest_same_pitch_run": 1,
+            "repeated_three_interval_patterns": 22,
+            "repeated_three_interval_pattern_rate": 0.7857142857142857
+          }
+        },
+        {
+          "prompt": "same",
+          "pitches": [
+            79,
+            79,
+            81,
+            83,
+            81,
+            79,
+            78,
+            76,
+            74,
+            73,
+            71,
+            69,
+            68,
+            66,
+            64,
+            63,
+            61,
+            59,
+            58,
+            56,
+            54,
+            53,
+            51,
+            49,
+            48,
+            46
+          ],
+          "events": [
+            [
+              0,
+              0,
+              79,
+              12,
+              80
+            ],
+            [
+              12,
+              0,
+              79,
+              12,
+              80
+            ],
+            [
+              24,
+              0,
+              81,
+              12,
+              76
+            ],
+            [
+              36,
+              0,
+              83,
+              12,
+              76
+            ],
+            [
+              48,
+              0,
+              81,
+              12,
+              76
+            ],
+            [
+              60,
+              0,
+              79,
+              12,
+              76
+            ],
+            [
+              72,
+              0,
+              78,
+              12,
+              76
+            ],
+            [
+              84,
+              0,
+              76,
+              12,
+              76
+            ],
+            [
+              96,
+              0,
+              74,
+              12,
+              76
+            ],
+            [
+              108,
+              0,
+              73,
+              12,
+              76
+            ],
+            [
+              120,
+              0,
+              71,
+              12,
+              76
+            ],
+            [
+              132,
+              0,
+              69,
+              12,
+              76
+            ],
+            [
+              144,
+              0,
+              68,
+              12,
+              76
+            ],
+            [
+              156,
+              0,
+              66,
+              12,
+              76
+            ],
+            [
+              168,
+              0,
+              64,
+              12,
+              76
+            ],
+            [
+              180,
+              0,
+              63,
+              12,
+              76
+            ],
+            [
+              192,
+              0,
+              61,
+              12,
+              76
+            ],
+            [
+              204,
+              0,
+              59,
+              12,
+              76
+            ],
+            [
+              216,
+              0,
+              58,
+              12,
+              76
+            ],
+            [
+              228,
+              0,
+              56,
+              12,
+              76
+            ],
+            [
+              240,
+              0,
+              54,
+              12,
+              76
+            ],
+            [
+              252,
+              0,
+              53,
+              12,
+              76
+            ],
+            [
+              264,
+              0,
+              51,
+              12,
+              76
+            ],
+            [
+              276,
+              0,
+              49,
+              12,
+              76
+            ],
+            [
+              288,
+              0,
+              48,
+              12,
+              76
+            ],
+            [
+              300,
+              0,
+              46,
+              12,
+              76
+            ]
+          ],
+          "stats": {
+            "window_notes": 26,
+            "transitions": 25,
+            "same_pitch_rate": 0.04,
+            "semitone_rate": 0.28,
+            "longest_same_pitch_run": 2,
+            "repeated_three_interval_patterns": 17,
+            "repeated_three_interval_pattern_rate": 0.7391304347826086
+          }
+        }
+      ],
+      "logs": [
+        {
+          "epoch": 1,
+          "step": 16,
+          "validation_pitch_nll": 1.9985170364379883
+        },
+        {
+          "epoch": 2,
+          "step": 32,
+          "validation_pitch_nll": 1.8451857566833496
+        },
+        {
+          "epoch": 3,
+          "step": 48,
+          "validation_pitch_nll": 1.8246814012527466
+        },
+        {
+          "epoch": 4,
+          "step": 64,
+          "validation_pitch_nll": 1.8475285768508911
+        },
+        {
+          "epoch": 5,
+          "step": 80,
+          "validation_pitch_nll": 1.8382558822631836
+        },
+        {
+          "epoch": 6,
+          "step": 96,
+          "validation_pitch_nll": 1.8358538150787354
+        },
+        {
+          "epoch": 7,
+          "step": 112,
+          "validation_pitch_nll": 1.8545987606048584
+        },
+        {
+          "epoch": 8,
+          "step": 128,
+          "validation_pitch_nll": 1.8338501453399658
+        },
+        {
+          "epoch": 9,
+          "step": 144,
+          "validation_pitch_nll": 1.806094765663147
+        },
+        {
+          "epoch": 10,
+          "step": 160,
+          "validation_pitch_nll": 1.7960606813430786
+        },
+        {
+          "epoch": 11,
+          "step": 176,
+          "validation_pitch_nll": 1.8120135068893433
+        },
+        {
+          "epoch": 12,
+          "step": 192,
+          "validation_pitch_nll": 1.7874290943145752
+        }
+      ],
+      "seconds": 4.135244776000036
+    },
+    {
+      "seed": 42,
+      "auxiliary_weight": 0.2,
+      "selected_epoch": 12,
+      "steps": 192,
+      "parameters": 444848,
+      "test": {
+        "pitch_nll": 2.3755974769592285,
+        "gap_accuracy": 0.9455782175064087,
+        "duration_accuracy": 0.6326530575752258,
+        "all": {
+          "examples": 147,
+          "pitch_accuracy": 0.2380952388048172
+        },
+        "turns": {
+          "examples": 41,
+          "pitch_accuracy": 0.04878048598766327
+        },
+        "leaps": {
+          "examples": 19,
+          "pitch_accuracy": 0.0
+        },
+        "repeat_baseline": 0.20408163964748383
+      },
+      "auxiliary_test": {
+        "key_tonic": 0.08163265138864517,
+        "key_mode": 0.10884353518486023,
+        "chord_root": 0.07482992857694626,
+        "chord_quality": 0.4217686951160431
+      },
+      "rollouts": [
+        {
+          "prompt": "chromatic-down",
+          "pitches": [
+            72,
+            71,
+            70,
+            71,
+            70,
+            71,
+            73,
+            75,
+            76,
+            78,
+            80,
+            81,
+            83,
+            85,
+            83,
+            81,
+            80,
+            78,
+            76,
+            75,
+            73,
+            71,
+            70,
+            68,
+            66,
+            64,
+            63
+          ],
+          "events": [
+            [
+              0,
+              0,
+              72,
+              12,
+              80
+            ],
+            [
+              12,
+              0,
+              71,
+              12,
+              80
+            ],
+            [
+              24,
+              0,
+              70,
+              12,
+              80
+            ],
+            [
+              36,
+              0,
+              71,
+              12,
+              76
+            ],
+            [
+              48,
+              0,
+              70,
+              12,
+              76
+            ],
+            [
+              60,
+              0,
+              71,
+              12,
+              76
+            ],
+            [
+              72,
+              0,
+              73,
+              12,
+              76
+            ],
+            [
+              84,
+              0,
+              75,
+              12,
+              76
+            ],
+            [
+              96,
+              0,
+              76,
+              12,
+              76
+            ],
+            [
+              108,
+              0,
+              78,
+              12,
+              76
+            ],
+            [
+              120,
+              0,
+              80,
+              12,
+              76
+            ],
+            [
+              132,
+              0,
+              81,
+              12,
+              76
+            ],
+            [
+              144,
+              0,
+              83,
+              12,
+              76
+            ],
+            [
+              156,
+              0,
+              85,
+              12,
+              76
+            ],
+            [
+              168,
+              0,
+              83,
+              12,
+              76
+            ],
+            [
+              180,
+              0,
+              81,
+              12,
+              76
+            ],
+            [
+              192,
+              0,
+              80,
+              12,
+              76
+            ],
+            [
+              204,
+              0,
+              78,
+              12,
+              76
+            ],
+            [
+              216,
+              0,
+              76,
+              12,
+              76
+            ],
+            [
+              228,
+              0,
+              75,
+              12,
+              76
+            ],
+            [
+              240,
+              0,
+              73,
+              12,
+              76
+            ],
+            [
+              252,
+              0,
+              71,
+              12,
+              76
+            ],
+            [
+              264,
+              0,
+              70,
+              12,
+              76
+            ],
+            [
+              276,
+              0,
+              68,
+              12,
+              76
+            ],
+            [
+              288,
+              0,
+              66,
+              12,
+              76
+            ],
+            [
+              300,
+              0,
+              64,
+              12,
+              76
+            ],
+            [
+              312,
+              0,
+              63,
+              12,
+              76
+            ]
+          ],
+          "stats": {
+            "window_notes": 27,
+            "transitions": 26,
+            "same_pitch_rate": 0.0,
+            "semitone_rate": 0.4230769230769231,
+            "longest_same_pitch_run": 1,
+            "repeated_three_interval_patterns": 11,
+            "repeated_three_interval_pattern_rate": 0.4583333333333333
+          }
+        },
+        {
+          "prompt": "motif",
+          "pitches": [
+            60,
+            64,
+            67,
+            64,
+            60,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67
+          ],
+          "events": [
+            [
+              0,
+              0,
+              60,
+              12,
+              80
+            ],
+            [
+              12,
+              0,
+              64,
+              12,
+              80
+            ],
+            [
+              24,
+              0,
+              67,
+              12,
+              80
+            ],
+            [
+              36,
+              0,
+              64,
+              12,
+              80
+            ],
+            [
+              48,
+              0,
+              60,
+              12,
+              80
+            ],
+            [
+              60,
+              0,
+              64,
+              12,
+              80
+            ],
+            [
+              72,
+              0,
+              67,
+              12,
+              80
+            ],
+            [
+              84,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              96,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              108,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              120,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              132,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              144,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              156,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              168,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              180,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              192,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              204,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              216,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              228,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              240,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              252,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              264,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              276,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              288,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              300,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              312,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              324,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              336,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              348,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              360,
+              0,
+              67,
+              12,
+              84
+            ]
+          ],
+          "stats": {
+            "window_notes": 31,
+            "transitions": 30,
+            "same_pitch_rate": 0.0,
+            "semitone_rate": 0.0,
+            "longest_same_pitch_run": 1,
+            "repeated_three_interval_patterns": 22,
+            "repeated_three_interval_pattern_rate": 0.7857142857142857
+          }
+        },
+        {
+          "prompt": "same",
+          "pitches": [
+            79,
+            79,
+            81,
+            83,
+            81,
+            79,
+            78,
+            76,
+            74,
+            73,
+            71,
+            69,
+            68,
+            66,
+            64,
+            62,
+            61,
+            59,
+            57,
+            56,
+            54,
+            52,
+            50,
+            49,
+            47,
+            45
+          ],
+          "events": [
+            [
+              0,
+              0,
+              79,
+              12,
+              80
+            ],
+            [
+              12,
+              0,
+              79,
+              12,
+              80
+            ],
+            [
+              24,
+              0,
+              81,
+              12,
+              76
+            ],
+            [
+              36,
+              0,
+              83,
+              12,
+              76
+            ],
+            [
+              48,
+              0,
+              81,
+              12,
+              76
+            ],
+            [
+              60,
+              0,
+              79,
+              12,
+              76
+            ],
+            [
+              72,
+              0,
+              78,
+              12,
+              76
+            ],
+            [
+              84,
+              0,
+              76,
+              12,
+              76
+            ],
+            [
+              96,
+              0,
+              74,
+              12,
+              76
+            ],
+            [
+              108,
+              0,
+              73,
+              12,
+              76
+            ],
+            [
+              120,
+              0,
+              71,
+              12,
+              76
+            ],
+            [
+              132,
+              0,
+              69,
+              12,
+              76
+            ],
+            [
+              144,
+              0,
+              68,
+              12,
+              76
+            ],
+            [
+              156,
+              0,
+              66,
+              12,
+              76
+            ],
+            [
+              168,
+              0,
+              64,
+              12,
+              76
+            ],
+            [
+              180,
+              0,
+              62,
+              12,
+              76
+            ],
+            [
+              192,
+              0,
+              61,
+              12,
+              76
+            ],
+            [
+              204,
+              0,
+              59,
+              12,
+              76
+            ],
+            [
+              216,
+              0,
+              57,
+              12,
+              76
+            ],
+            [
+              228,
+              0,
+              56,
+              12,
+              76
+            ],
+            [
+              240,
+              0,
+              54,
+              12,
+              76
+            ],
+            [
+              252,
+              0,
+              52,
+              12,
+              76
+            ],
+            [
+              264,
+              0,
+              50,
+              12,
+              76
+            ],
+            [
+              276,
+              0,
+              49,
+              12,
+              76
+            ],
+            [
+              288,
+              0,
+              47,
+              12,
+              76
+            ],
+            [
+              300,
+              0,
+              45,
+              12,
+              76
+            ]
+          ],
+          "stats": {
+            "window_notes": 26,
+            "transitions": 25,
+            "same_pitch_rate": 0.04,
+            "semitone_rate": 0.24,
+            "longest_same_pitch_run": 2,
+            "repeated_three_interval_patterns": 16,
+            "repeated_three_interval_pattern_rate": 0.6956521739130435
+          }
+        }
+      ],
+      "logs": [
+        {
+          "epoch": 1,
+          "step": 16,
+          "validation_pitch_nll": 1.9961506128311157
+        },
+        {
+          "epoch": 2,
+          "step": 32,
+          "validation_pitch_nll": 1.843383550643921
+        },
+        {
+          "epoch": 3,
+          "step": 48,
+          "validation_pitch_nll": 1.8234148025512695
+        },
+        {
+          "epoch": 4,
+          "step": 64,
+          "validation_pitch_nll": 1.8440816402435303
+        },
+        {
+          "epoch": 5,
+          "step": 80,
+          "validation_pitch_nll": 1.8350874185562134
+        },
+        {
+          "epoch": 6,
+          "step": 96,
+          "validation_pitch_nll": 1.831416130065918
+        },
+        {
+          "epoch": 7,
+          "step": 112,
+          "validation_pitch_nll": 1.850772500038147
+        },
+        {
+          "epoch": 8,
+          "step": 128,
+          "validation_pitch_nll": 1.8310972452163696
+        },
+        {
+          "epoch": 9,
+          "step": 144,
+          "validation_pitch_nll": 1.8023231029510498
+        },
+        {
+          "epoch": 10,
+          "step": 160,
+          "validation_pitch_nll": 1.7935264110565186
+        },
+        {
+          "epoch": 11,
+          "step": 176,
+          "validation_pitch_nll": 1.8116109371185303
+        },
+        {
+          "epoch": 12,
+          "step": 192,
+          "validation_pitch_nll": 1.7857377529144287
+        }
+      ],
+      "seconds": 3.4007971769897267
+    },
+    {
+      "seed": 43,
+      "auxiliary_weight": 0.0,
+      "selected_epoch": 12,
+      "steps": 192,
+      "parameters": 444848,
+      "test": {
+        "pitch_nll": 2.3569343090057373,
+        "gap_accuracy": 0.9455782175064087,
+        "duration_accuracy": 0.646258533000946,
+        "all": {
+          "examples": 147,
+          "pitch_accuracy": 0.26530611515045166
+        },
+        "turns": {
+          "examples": 41,
+          "pitch_accuracy": 0.0731707289814949
+        },
+        "leaps": {
+          "examples": 19,
+          "pitch_accuracy": 0.0
+        },
+        "repeat_baseline": 0.20408163964748383
+      },
+      "auxiliary_test": {
+        "key_tonic": 0.06802721321582794,
+        "key_mode": 0.8707482814788818,
+        "chord_root": 0.12925170361995697,
+        "chord_quality": 0.4693877696990967
+      },
+      "rollouts": [
+        {
+          "prompt": "chromatic-down",
+          "pitches": [
+            72,
+            71,
+            70,
+            71,
+            70,
+            68,
+            66,
+            64,
+            63,
+            61,
+            59,
+            58,
+            56,
+            54,
+            53,
+            51,
+            49,
+            47,
+            46,
+            44,
+            42,
+            40,
+            39,
+            37,
+            35,
+            34,
+            32
+          ],
+          "events": [
+            [
+              0,
+              0,
+              72,
+              12,
+              80
+            ],
+            [
+              12,
+              0,
+              71,
+              12,
+              80
+            ],
+            [
+              24,
+              0,
+              70,
+              12,
+              80
+            ],
+            [
+              36,
+              0,
+              71,
+              12,
+              76
+            ],
+            [
+              48,
+              0,
+              70,
+              12,
+              76
+            ],
+            [
+              60,
+              0,
+              68,
+              12,
+              76
+            ],
+            [
+              72,
+              0,
+              66,
+              12,
+              76
+            ],
+            [
+              84,
+              0,
+              64,
+              12,
+              76
+            ],
+            [
+              96,
+              0,
+              63,
+              12,
+              76
+            ],
+            [
+              108,
+              0,
+              61,
+              12,
+              76
+            ],
+            [
+              120,
+              0,
+              59,
+              12,
+              76
+            ],
+            [
+              132,
+              0,
+              58,
+              12,
+              76
+            ],
+            [
+              144,
+              0,
+              56,
+              12,
+              76
+            ],
+            [
+              156,
+              0,
+              54,
+              12,
+              76
+            ],
+            [
+              168,
+              0,
+              53,
+              12,
+              76
+            ],
+            [
+              180,
+              0,
+              51,
+              12,
+              76
+            ],
+            [
+              192,
+              0,
+              49,
+              12,
+              76
+            ],
+            [
+              204,
+              0,
+              47,
+              12,
+              76
+            ],
+            [
+              216,
+              0,
+              46,
+              12,
+              76
+            ],
+            [
+              228,
+              0,
+              44,
+              12,
+              76
+            ],
+            [
+              240,
+              0,
+              42,
+              12,
+              76
+            ],
+            [
+              252,
+              0,
+              40,
+              12,
+              76
+            ],
+            [
+              264,
+              0,
+              39,
+              12,
+              76
+            ],
+            [
+              276,
+              0,
+              37,
+              12,
+              76
+            ],
+            [
+              288,
+              0,
+              35,
+              12,
+              76
+            ],
+            [
+              300,
+              0,
+              34,
+              12,
+              76
+            ],
+            [
+              312,
+              0,
+              32,
+              12,
+              76
+            ]
+          ],
+          "stats": {
+            "window_notes": 27,
+            "transitions": 26,
+            "same_pitch_rate": 0.0,
+            "semitone_rate": 0.38461538461538464,
+            "longest_same_pitch_run": 1,
+            "repeated_three_interval_patterns": 17,
+            "repeated_three_interval_pattern_rate": 0.7083333333333334
+          }
+        },
+        {
+          "prompt": "motif",
+          "pitches": [
+            60,
+            64,
+            67,
+            64,
+            60,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67
+          ],
+          "events": [
+            [
+              0,
+              0,
+              60,
+              12,
+              80
+            ],
+            [
+              12,
+              0,
+              64,
+              12,
+              80
+            ],
+            [
+              24,
+              0,
+              67,
+              12,
+              80
+            ],
+            [
+              36,
+              0,
+              64,
+              12,
+              80
+            ],
+            [
+              48,
+              0,
+              60,
+              12,
+              80
+            ],
+            [
+              60,
+              0,
+              64,
+              12,
+              80
+            ],
+            [
+              72,
+              0,
+              67,
+              12,
+              80
+            ],
+            [
+              84,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              96,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              108,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              120,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              132,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              144,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              156,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              168,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              180,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              192,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              204,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              216,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              228,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              240,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              252,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              264,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              276,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              288,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              300,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              312,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              324,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              336,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              348,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              360,
+              0,
+              67,
+              12,
+              84
+            ]
+          ],
+          "stats": {
+            "window_notes": 31,
+            "transitions": 30,
+            "same_pitch_rate": 0.0,
+            "semitone_rate": 0.0,
+            "longest_same_pitch_run": 1,
+            "repeated_three_interval_patterns": 22,
+            "repeated_three_interval_pattern_rate": 0.7857142857142857
+          }
+        },
+        {
+          "prompt": "same",
+          "pitches": [
+            79,
+            79,
+            81,
+            83,
+            81,
+            79,
+            78,
+            76,
+            74,
+            73,
+            71,
+            69,
+            68,
+            66,
+            64,
+            62,
+            61,
+            59,
+            57,
+            56,
+            54,
+            52,
+            50,
+            49,
+            47,
+            45
+          ],
+          "events": [
+            [
+              0,
+              0,
+              79,
+              12,
+              80
+            ],
+            [
+              12,
+              0,
+              79,
+              12,
+              80
+            ],
+            [
+              24,
+              0,
+              81,
+              12,
+              76
+            ],
+            [
+              36,
+              0,
+              83,
+              12,
+              76
+            ],
+            [
+              48,
+              0,
+              81,
+              12,
+              76
+            ],
+            [
+              60,
+              0,
+              79,
+              12,
+              76
+            ],
+            [
+              72,
+              0,
+              78,
+              12,
+              76
+            ],
+            [
+              84,
+              0,
+              76,
+              12,
+              76
+            ],
+            [
+              96,
+              0,
+              74,
+              12,
+              76
+            ],
+            [
+              108,
+              0,
+              73,
+              12,
+              76
+            ],
+            [
+              120,
+              0,
+              71,
+              12,
+              76
+            ],
+            [
+              132,
+              0,
+              69,
+              12,
+              76
+            ],
+            [
+              144,
+              0,
+              68,
+              12,
+              76
+            ],
+            [
+              156,
+              0,
+              66,
+              12,
+              76
+            ],
+            [
+              168,
+              0,
+              64,
+              12,
+              76
+            ],
+            [
+              180,
+              0,
+              62,
+              12,
+              76
+            ],
+            [
+              192,
+              0,
+              61,
+              12,
+              76
+            ],
+            [
+              204,
+              0,
+              59,
+              12,
+              76
+            ],
+            [
+              216,
+              0,
+              57,
+              12,
+              76
+            ],
+            [
+              228,
+              0,
+              56,
+              12,
+              76
+            ],
+            [
+              240,
+              0,
+              54,
+              12,
+              76
+            ],
+            [
+              252,
+              0,
+              52,
+              12,
+              76
+            ],
+            [
+              264,
+              0,
+              50,
+              12,
+              76
+            ],
+            [
+              276,
+              0,
+              49,
+              12,
+              76
+            ],
+            [
+              288,
+              0,
+              47,
+              12,
+              76
+            ],
+            [
+              300,
+              0,
+              45,
+              12,
+              76
+            ]
+          ],
+          "stats": {
+            "window_notes": 26,
+            "transitions": 25,
+            "same_pitch_rate": 0.04,
+            "semitone_rate": 0.24,
+            "longest_same_pitch_run": 2,
+            "repeated_three_interval_patterns": 16,
+            "repeated_three_interval_pattern_rate": 0.6956521739130435
+          }
+        }
+      ],
+      "logs": [
+        {
+          "epoch": 1,
+          "step": 16,
+          "validation_pitch_nll": 1.9947659969329834
+        },
+        {
+          "epoch": 2,
+          "step": 32,
+          "validation_pitch_nll": 1.8552485704421997
+        },
+        {
+          "epoch": 3,
+          "step": 48,
+          "validation_pitch_nll": 1.8501211404800415
+        },
+        {
+          "epoch": 4,
+          "step": 64,
+          "validation_pitch_nll": 1.839506983757019
+        },
+        {
+          "epoch": 5,
+          "step": 80,
+          "validation_pitch_nll": 1.8313672542572021
+        },
+        {
+          "epoch": 6,
+          "step": 96,
+          "validation_pitch_nll": 1.8192018270492554
+        },
+        {
+          "epoch": 7,
+          "step": 112,
+          "validation_pitch_nll": 1.8497973680496216
+        },
+        {
+          "epoch": 8,
+          "step": 128,
+          "validation_pitch_nll": 1.8085057735443115
+        },
+        {
+          "epoch": 9,
+          "step": 144,
+          "validation_pitch_nll": 1.8057438135147095
+        },
+        {
+          "epoch": 10,
+          "step": 160,
+          "validation_pitch_nll": 1.8094104528427124
+        },
+        {
+          "epoch": 11,
+          "step": 176,
+          "validation_pitch_nll": 1.8180018663406372
+        },
+        {
+          "epoch": 12,
+          "step": 192,
+          "validation_pitch_nll": 1.777601718902588
+        }
+      ],
+      "seconds": 4.015963779005688
+    },
+    {
+      "seed": 43,
+      "auxiliary_weight": 0.2,
+      "selected_epoch": 12,
+      "steps": 192,
+      "parameters": 444848,
+      "test": {
+        "pitch_nll": 2.3579893112182617,
+        "gap_accuracy": 0.9455782175064087,
+        "duration_accuracy": 0.646258533000946,
+        "all": {
+          "examples": 147,
+          "pitch_accuracy": 0.25850340723991394
+        },
+        "turns": {
+          "examples": 41,
+          "pitch_accuracy": 0.0731707289814949
+        },
+        "leaps": {
+          "examples": 19,
+          "pitch_accuracy": 0.0
+        },
+        "repeat_baseline": 0.20408163964748383
+      },
+      "auxiliary_test": {
+        "key_tonic": 0.08843537420034409,
+        "key_mode": 0.040816325694322586,
+        "chord_root": 0.08843537420034409,
+        "chord_quality": 0.4217686951160431
+      },
+      "rollouts": [
+        {
+          "prompt": "chromatic-down",
+          "pitches": [
+            72,
+            71,
+            70,
+            71,
+            70,
+            68,
+            66,
+            64,
+            63,
+            61,
+            59,
+            57,
+            56,
+            54,
+            52,
+            50,
+            49,
+            47,
+            45,
+            43,
+            42,
+            40,
+            38,
+            37,
+            35,
+            33,
+            32
+          ],
+          "events": [
+            [
+              0,
+              0,
+              72,
+              12,
+              80
+            ],
+            [
+              12,
+              0,
+              71,
+              12,
+              80
+            ],
+            [
+              24,
+              0,
+              70,
+              12,
+              80
+            ],
+            [
+              36,
+              0,
+              71,
+              12,
+              76
+            ],
+            [
+              48,
+              0,
+              70,
+              12,
+              76
+            ],
+            [
+              60,
+              0,
+              68,
+              12,
+              76
+            ],
+            [
+              72,
+              0,
+              66,
+              12,
+              76
+            ],
+            [
+              84,
+              0,
+              64,
+              12,
+              76
+            ],
+            [
+              96,
+              0,
+              63,
+              12,
+              76
+            ],
+            [
+              108,
+              0,
+              61,
+              12,
+              76
+            ],
+            [
+              120,
+              0,
+              59,
+              12,
+              76
+            ],
+            [
+              132,
+              0,
+              57,
+              12,
+              76
+            ],
+            [
+              144,
+              0,
+              56,
+              12,
+              76
+            ],
+            [
+              156,
+              0,
+              54,
+              12,
+              76
+            ],
+            [
+              168,
+              0,
+              52,
+              12,
+              76
+            ],
+            [
+              180,
+              0,
+              50,
+              12,
+              76
+            ],
+            [
+              192,
+              0,
+              49,
+              12,
+              76
+            ],
+            [
+              204,
+              0,
+              47,
+              12,
+              76
+            ],
+            [
+              216,
+              0,
+              45,
+              12,
+              76
+            ],
+            [
+              228,
+              0,
+              43,
+              12,
+              76
+            ],
+            [
+              240,
+              0,
+              42,
+              12,
+              76
+            ],
+            [
+              252,
+              0,
+              40,
+              12,
+              76
+            ],
+            [
+              264,
+              0,
+              38,
+              12,
+              76
+            ],
+            [
+              276,
+              0,
+              37,
+              12,
+              76
+            ],
+            [
+              288,
+              0,
+              35,
+              12,
+              76
+            ],
+            [
+              300,
+              0,
+              33,
+              12,
+              76
+            ],
+            [
+              312,
+              0,
+              32,
+              12,
+              76
+            ]
+          ],
+          "stats": {
+            "window_notes": 27,
+            "transitions": 26,
+            "same_pitch_rate": 0.0,
+            "semitone_rate": 0.38461538461538464,
+            "longest_same_pitch_run": 1,
+            "repeated_three_interval_patterns": 17,
+            "repeated_three_interval_pattern_rate": 0.7083333333333334
+          }
+        },
+        {
+          "prompt": "motif",
+          "pitches": [
+            60,
+            64,
+            67,
+            64,
+            60,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67
+          ],
+          "events": [
+            [
+              0,
+              0,
+              60,
+              12,
+              80
+            ],
+            [
+              12,
+              0,
+              64,
+              12,
+              80
+            ],
+            [
+              24,
+              0,
+              67,
+              12,
+              80
+            ],
+            [
+              36,
+              0,
+              64,
+              12,
+              80
+            ],
+            [
+              48,
+              0,
+              60,
+              12,
+              80
+            ],
+            [
+              60,
+              0,
+              64,
+              12,
+              80
+            ],
+            [
+              72,
+              0,
+              67,
+              12,
+              80
+            ],
+            [
+              84,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              96,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              108,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              120,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              132,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              144,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              156,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              168,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              180,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              192,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              204,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              216,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              228,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              240,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              252,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              264,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              276,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              288,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              300,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              312,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              324,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              336,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              348,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              360,
+              0,
+              67,
+              12,
+              84
+            ]
+          ],
+          "stats": {
+            "window_notes": 31,
+            "transitions": 30,
+            "same_pitch_rate": 0.0,
+            "semitone_rate": 0.0,
+            "longest_same_pitch_run": 1,
+            "repeated_three_interval_patterns": 22,
+            "repeated_three_interval_pattern_rate": 0.7857142857142857
+          }
+        },
+        {
+          "prompt": "same",
+          "pitches": [
+            79,
+            79,
+            81,
+            83,
+            81,
+            79,
+            78,
+            76,
+            74,
+            73,
+            71,
+            69,
+            68,
+            66,
+            64,
+            62,
+            61,
+            59,
+            57,
+            56,
+            54,
+            52,
+            50,
+            49,
+            47,
+            45
+          ],
+          "events": [
+            [
+              0,
+              0,
+              79,
+              12,
+              80
+            ],
+            [
+              12,
+              0,
+              79,
+              12,
+              80
+            ],
+            [
+              24,
+              0,
+              81,
+              12,
+              76
+            ],
+            [
+              36,
+              0,
+              83,
+              12,
+              76
+            ],
+            [
+              48,
+              0,
+              81,
+              12,
+              76
+            ],
+            [
+              60,
+              0,
+              79,
+              12,
+              76
+            ],
+            [
+              72,
+              0,
+              78,
+              12,
+              76
+            ],
+            [
+              84,
+              0,
+              76,
+              12,
+              76
+            ],
+            [
+              96,
+              0,
+              74,
+              12,
+              76
+            ],
+            [
+              108,
+              0,
+              73,
+              12,
+              76
+            ],
+            [
+              120,
+              0,
+              71,
+              12,
+              76
+            ],
+            [
+              132,
+              0,
+              69,
+              12,
+              76
+            ],
+            [
+              144,
+              0,
+              68,
+              12,
+              76
+            ],
+            [
+              156,
+              0,
+              66,
+              12,
+              76
+            ],
+            [
+              168,
+              0,
+              64,
+              12,
+              76
+            ],
+            [
+              180,
+              0,
+              62,
+              12,
+              76
+            ],
+            [
+              192,
+              0,
+              61,
+              12,
+              76
+            ],
+            [
+              204,
+              0,
+              59,
+              12,
+              76
+            ],
+            [
+              216,
+              0,
+              57,
+              12,
+              76
+            ],
+            [
+              228,
+              0,
+              56,
+              12,
+              76
+            ],
+            [
+              240,
+              0,
+              54,
+              12,
+              76
+            ],
+            [
+              252,
+              0,
+              52,
+              12,
+              76
+            ],
+            [
+              264,
+              0,
+              50,
+              12,
+              76
+            ],
+            [
+              276,
+              0,
+              49,
+              12,
+              76
+            ],
+            [
+              288,
+              0,
+              47,
+              12,
+              76
+            ],
+            [
+              300,
+              0,
+              45,
+              12,
+              76
+            ]
+          ],
+          "stats": {
+            "window_notes": 26,
+            "transitions": 25,
+            "same_pitch_rate": 0.04,
+            "semitone_rate": 0.24,
+            "longest_same_pitch_run": 2,
+            "repeated_three_interval_patterns": 16,
+            "repeated_three_interval_pattern_rate": 0.6956521739130435
+          }
+        }
+      ],
+      "logs": [
+        {
+          "epoch": 1,
+          "step": 16,
+          "validation_pitch_nll": 1.9960730075836182
+        },
+        {
+          "epoch": 2,
+          "step": 32,
+          "validation_pitch_nll": 1.8564720153808594
+        },
+        {
+          "epoch": 3,
+          "step": 48,
+          "validation_pitch_nll": 1.8530513048171997
+        },
+        {
+          "epoch": 4,
+          "step": 64,
+          "validation_pitch_nll": 1.8435031175613403
+        },
+        {
+          "epoch": 5,
+          "step": 80,
+          "validation_pitch_nll": 1.8354825973510742
+        },
+        {
+          "epoch": 6,
+          "step": 96,
+          "validation_pitch_nll": 1.823588252067566
+        },
+        {
+          "epoch": 7,
+          "step": 112,
+          "validation_pitch_nll": 1.8538190126419067
+        },
+        {
+          "epoch": 8,
+          "step": 128,
+          "validation_pitch_nll": 1.8132833242416382
+        },
+        {
+          "epoch": 9,
+          "step": 144,
+          "validation_pitch_nll": 1.8100866079330444
+        },
+        {
+          "epoch": 10,
+          "step": 160,
+          "validation_pitch_nll": 1.816200852394104
+        },
+        {
+          "epoch": 11,
+          "step": 176,
+          "validation_pitch_nll": 1.8234971761703491
+        },
+        {
+          "epoch": 12,
+          "step": 192,
+          "validation_pitch_nll": 1.781130075454712
+        }
+      ],
+      "seconds": 4.106045628024731
+    },
+    {
+      "seed": 44,
+      "auxiliary_weight": 0.0,
+      "selected_epoch": 11,
+      "steps": 192,
+      "parameters": 444848,
+      "test": {
+        "pitch_nll": 2.3258116245269775,
+        "gap_accuracy": 0.9455782175064087,
+        "duration_accuracy": 0.6394557952880859,
+        "all": {
+          "examples": 147,
+          "pitch_accuracy": 0.25850340723991394
+        },
+        "turns": {
+          "examples": 41,
+          "pitch_accuracy": 0.0731707289814949
+        },
+        "leaps": {
+          "examples": 19,
+          "pitch_accuracy": 0.0
+        },
+        "repeat_baseline": 0.20408163964748383
+      },
+      "auxiliary_test": {
+        "key_tonic": 0.006802720949053764,
+        "key_mode": 0.06122449040412903,
+        "chord_root": 0.13605442643165588,
+        "chord_quality": 0.06122449040412903
+      },
+      "rollouts": [
+        {
+          "prompt": "chromatic-down",
+          "pitches": [
+            72,
+            71,
+            70,
+            71,
+            70,
+            71,
+            73,
+            75,
+            76,
+            78,
+            80,
+            81,
+            83,
+            85,
+            83,
+            81,
+            80,
+            78,
+            76,
+            75,
+            73,
+            71,
+            70,
+            68,
+            66,
+            65,
+            63
+          ],
+          "events": [
+            [
+              0,
+              0,
+              72,
+              12,
+              80
+            ],
+            [
+              12,
+              0,
+              71,
+              12,
+              80
+            ],
+            [
+              24,
+              0,
+              70,
+              12,
+              80
+            ],
+            [
+              36,
+              0,
+              71,
+              12,
+              76
+            ],
+            [
+              48,
+              0,
+              70,
+              12,
+              76
+            ],
+            [
+              60,
+              0,
+              71,
+              12,
+              76
+            ],
+            [
+              72,
+              0,
+              73,
+              12,
+              76
+            ],
+            [
+              84,
+              0,
+              75,
+              12,
+              76
+            ],
+            [
+              96,
+              0,
+              76,
+              12,
+              76
+            ],
+            [
+              108,
+              0,
+              78,
+              12,
+              76
+            ],
+            [
+              120,
+              0,
+              80,
+              12,
+              76
+            ],
+            [
+              132,
+              0,
+              81,
+              12,
+              76
+            ],
+            [
+              144,
+              0,
+              83,
+              12,
+              76
+            ],
+            [
+              156,
+              0,
+              85,
+              12,
+              76
+            ],
+            [
+              168,
+              0,
+              83,
+              12,
+              76
+            ],
+            [
+              180,
+              0,
+              81,
+              12,
+              76
+            ],
+            [
+              192,
+              0,
+              80,
+              12,
+              76
+            ],
+            [
+              204,
+              0,
+              78,
+              12,
+              76
+            ],
+            [
+              216,
+              0,
+              76,
+              12,
+              76
+            ],
+            [
+              228,
+              0,
+              75,
+              12,
+              76
+            ],
+            [
+              240,
+              0,
+              73,
+              12,
+              76
+            ],
+            [
+              252,
+              0,
+              71,
+              12,
+              76
+            ],
+            [
+              264,
+              0,
+              70,
+              12,
+              76
+            ],
+            [
+              276,
+              0,
+              68,
+              12,
+              76
+            ],
+            [
+              288,
+              0,
+              66,
+              12,
+              76
+            ],
+            [
+              300,
+              0,
+              65,
+              12,
+              76
+            ],
+            [
+              312,
+              0,
+              63,
+              12,
+              76
+            ]
+          ],
+          "stats": {
+            "window_notes": 27,
+            "transitions": 26,
+            "same_pitch_rate": 0.0,
+            "semitone_rate": 0.4230769230769231,
+            "longest_same_pitch_run": 1,
+            "repeated_three_interval_patterns": 12,
+            "repeated_three_interval_pattern_rate": 0.5
+          }
+        },
+        {
+          "prompt": "motif",
+          "pitches": [
+            60,
+            64,
+            67,
+            64,
+            60,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67
+          ],
+          "events": [
+            [
+              0,
+              0,
+              60,
+              12,
+              80
+            ],
+            [
+              12,
+              0,
+              64,
+              12,
+              80
+            ],
+            [
+              24,
+              0,
+              67,
+              12,
+              80
+            ],
+            [
+              36,
+              0,
+              64,
+              12,
+              80
+            ],
+            [
+              48,
+              0,
+              60,
+              12,
+              80
+            ],
+            [
+              60,
+              0,
+              64,
+              12,
+              80
+            ],
+            [
+              72,
+              0,
+              67,
+              12,
+              80
+            ],
+            [
+              84,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              96,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              108,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              120,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              132,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              144,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              156,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              168,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              180,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              192,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              204,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              216,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              228,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              240,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              252,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              264,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              276,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              288,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              300,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              312,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              324,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              336,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              348,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              360,
+              0,
+              67,
+              12,
+              84
+            ]
+          ],
+          "stats": {
+            "window_notes": 31,
+            "transitions": 30,
+            "same_pitch_rate": 0.0,
+            "semitone_rate": 0.0,
+            "longest_same_pitch_run": 1,
+            "repeated_three_interval_patterns": 22,
+            "repeated_three_interval_pattern_rate": 0.7857142857142857
+          }
+        },
+        {
+          "prompt": "same",
+          "pitches": [
+            79,
+            79,
+            81,
+            83,
+            81,
+            79,
+            78,
+            76,
+            74,
+            73,
+            71,
+            69,
+            68,
+            66,
+            64,
+            63,
+            61,
+            59,
+            58,
+            56,
+            54,
+            53,
+            51,
+            49,
+            48,
+            46
+          ],
+          "events": [
+            [
+              0,
+              0,
+              79,
+              12,
+              80
+            ],
+            [
+              12,
+              0,
+              79,
+              12,
+              80
+            ],
+            [
+              24,
+              0,
+              81,
+              12,
+              76
+            ],
+            [
+              36,
+              0,
+              83,
+              12,
+              76
+            ],
+            [
+              48,
+              0,
+              81,
+              12,
+              76
+            ],
+            [
+              60,
+              0,
+              79,
+              12,
+              76
+            ],
+            [
+              72,
+              0,
+              78,
+              12,
+              76
+            ],
+            [
+              84,
+              0,
+              76,
+              12,
+              76
+            ],
+            [
+              96,
+              0,
+              74,
+              12,
+              76
+            ],
+            [
+              108,
+              0,
+              73,
+              12,
+              76
+            ],
+            [
+              120,
+              0,
+              71,
+              12,
+              76
+            ],
+            [
+              132,
+              0,
+              69,
+              12,
+              76
+            ],
+            [
+              144,
+              0,
+              68,
+              12,
+              76
+            ],
+            [
+              156,
+              0,
+              66,
+              12,
+              76
+            ],
+            [
+              168,
+              0,
+              64,
+              12,
+              76
+            ],
+            [
+              180,
+              0,
+              63,
+              12,
+              76
+            ],
+            [
+              192,
+              0,
+              61,
+              12,
+              76
+            ],
+            [
+              204,
+              0,
+              59,
+              12,
+              76
+            ],
+            [
+              216,
+              0,
+              58,
+              12,
+              76
+            ],
+            [
+              228,
+              0,
+              56,
+              12,
+              76
+            ],
+            [
+              240,
+              0,
+              54,
+              12,
+              76
+            ],
+            [
+              252,
+              0,
+              53,
+              12,
+              76
+            ],
+            [
+              264,
+              0,
+              51,
+              12,
+              76
+            ],
+            [
+              276,
+              0,
+              49,
+              12,
+              76
+            ],
+            [
+              288,
+              0,
+              48,
+              12,
+              76
+            ],
+            [
+              300,
+              0,
+              46,
+              12,
+              76
+            ]
+          ],
+          "stats": {
+            "window_notes": 26,
+            "transitions": 25,
+            "same_pitch_rate": 0.04,
+            "semitone_rate": 0.28,
+            "longest_same_pitch_run": 2,
+            "repeated_three_interval_patterns": 17,
+            "repeated_three_interval_pattern_rate": 0.7391304347826086
+          }
+        }
+      ],
+      "logs": [
+        {
+          "epoch": 1,
+          "step": 16,
+          "validation_pitch_nll": 2.001584768295288
+        },
+        {
+          "epoch": 2,
+          "step": 32,
+          "validation_pitch_nll": 1.853156328201294
+        },
+        {
+          "epoch": 3,
+          "step": 48,
+          "validation_pitch_nll": 1.8382117748260498
+        },
+        {
+          "epoch": 4,
+          "step": 64,
+          "validation_pitch_nll": 1.8495112657546997
+        },
+        {
+          "epoch": 5,
+          "step": 80,
+          "validation_pitch_nll": 1.8413710594177246
+        },
+        {
+          "epoch": 6,
+          "step": 96,
+          "validation_pitch_nll": 1.838667392730713
+        },
+        {
+          "epoch": 7,
+          "step": 112,
+          "validation_pitch_nll": 1.8524541854858398
+        },
+        {
+          "epoch": 8,
+          "step": 128,
+          "validation_pitch_nll": 1.8282016515731812
+        },
+        {
+          "epoch": 9,
+          "step": 144,
+          "validation_pitch_nll": 1.8283700942993164
+        },
+        {
+          "epoch": 10,
+          "step": 160,
+          "validation_pitch_nll": 1.827150821685791
+        },
+        {
+          "epoch": 11,
+          "step": 176,
+          "validation_pitch_nll": 1.8036062717437744
+        },
+        {
+          "epoch": 12,
+          "step": 192,
+          "validation_pitch_nll": 1.8107813596725464
+        }
+      ],
+      "seconds": 5.073345973010873
+    },
+    {
+      "seed": 44,
+      "auxiliary_weight": 0.2,
+      "selected_epoch": 11,
+      "steps": 192,
+      "parameters": 444848,
+      "test": {
+        "pitch_nll": 2.3227267265319824,
+        "gap_accuracy": 0.9455782175064087,
+        "duration_accuracy": 0.646258533000946,
+        "all": {
+          "examples": 147,
+          "pitch_accuracy": 0.26530611515045166
+        },
+        "turns": {
+          "examples": 41,
+          "pitch_accuracy": 0.0731707289814949
+        },
+        "leaps": {
+          "examples": 19,
+          "pitch_accuracy": 0.0
+        },
+        "repeat_baseline": 0.20408163964748383
+      },
+      "auxiliary_test": {
+        "key_tonic": 0.0,
+        "key_mode": 0.040816325694322586,
+        "chord_root": 0.07482992857694626,
+        "chord_quality": 0.4217686951160431
+      },
+      "rollouts": [
+        {
+          "prompt": "chromatic-down",
+          "pitches": [
+            72,
+            71,
+            70,
+            71,
+            70,
+            71,
+            73,
+            75,
+            76,
+            78,
+            80,
+            81,
+            83,
+            85,
+            83,
+            81,
+            80,
+            78,
+            76,
+            75,
+            73,
+            71,
+            70,
+            68,
+            66,
+            65,
+            63
+          ],
+          "events": [
+            [
+              0,
+              0,
+              72,
+              12,
+              80
+            ],
+            [
+              12,
+              0,
+              71,
+              12,
+              80
+            ],
+            [
+              24,
+              0,
+              70,
+              12,
+              80
+            ],
+            [
+              36,
+              0,
+              71,
+              12,
+              76
+            ],
+            [
+              48,
+              0,
+              70,
+              12,
+              76
+            ],
+            [
+              60,
+              0,
+              71,
+              12,
+              76
+            ],
+            [
+              72,
+              0,
+              73,
+              12,
+              76
+            ],
+            [
+              84,
+              0,
+              75,
+              12,
+              76
+            ],
+            [
+              96,
+              0,
+              76,
+              12,
+              76
+            ],
+            [
+              108,
+              0,
+              78,
+              12,
+              76
+            ],
+            [
+              120,
+              0,
+              80,
+              12,
+              76
+            ],
+            [
+              132,
+              0,
+              81,
+              12,
+              76
+            ],
+            [
+              144,
+              0,
+              83,
+              12,
+              76
+            ],
+            [
+              156,
+              0,
+              85,
+              12,
+              76
+            ],
+            [
+              168,
+              0,
+              83,
+              12,
+              76
+            ],
+            [
+              180,
+              0,
+              81,
+              12,
+              76
+            ],
+            [
+              192,
+              0,
+              80,
+              12,
+              76
+            ],
+            [
+              204,
+              0,
+              78,
+              12,
+              76
+            ],
+            [
+              216,
+              0,
+              76,
+              12,
+              76
+            ],
+            [
+              228,
+              0,
+              75,
+              12,
+              76
+            ],
+            [
+              240,
+              0,
+              73,
+              12,
+              76
+            ],
+            [
+              252,
+              0,
+              71,
+              12,
+              76
+            ],
+            [
+              264,
+              0,
+              70,
+              12,
+              76
+            ],
+            [
+              276,
+              0,
+              68,
+              12,
+              76
+            ],
+            [
+              288,
+              0,
+              66,
+              12,
+              76
+            ],
+            [
+              300,
+              0,
+              65,
+              12,
+              76
+            ],
+            [
+              312,
+              0,
+              63,
+              12,
+              76
+            ]
+          ],
+          "stats": {
+            "window_notes": 27,
+            "transitions": 26,
+            "same_pitch_rate": 0.0,
+            "semitone_rate": 0.4230769230769231,
+            "longest_same_pitch_run": 1,
+            "repeated_three_interval_patterns": 12,
+            "repeated_three_interval_pattern_rate": 0.5
+          }
+        },
+        {
+          "prompt": "motif",
+          "pitches": [
+            60,
+            64,
+            67,
+            64,
+            60,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67,
+            64,
+            67
+          ],
+          "events": [
+            [
+              0,
+              0,
+              60,
+              12,
+              80
+            ],
+            [
+              12,
+              0,
+              64,
+              12,
+              80
+            ],
+            [
+              24,
+              0,
+              67,
+              12,
+              80
+            ],
+            [
+              36,
+              0,
+              64,
+              12,
+              80
+            ],
+            [
+              48,
+              0,
+              60,
+              12,
+              80
+            ],
+            [
+              60,
+              0,
+              64,
+              12,
+              80
+            ],
+            [
+              72,
+              0,
+              67,
+              12,
+              80
+            ],
+            [
+              84,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              96,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              108,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              120,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              132,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              144,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              156,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              168,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              180,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              192,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              204,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              216,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              228,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              240,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              252,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              264,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              276,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              288,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              300,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              312,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              324,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              336,
+              0,
+              67,
+              12,
+              84
+            ],
+            [
+              348,
+              0,
+              64,
+              12,
+              84
+            ],
+            [
+              360,
+              0,
+              67,
+              12,
+              84
+            ]
+          ],
+          "stats": {
+            "window_notes": 31,
+            "transitions": 30,
+            "same_pitch_rate": 0.0,
+            "semitone_rate": 0.0,
+            "longest_same_pitch_run": 1,
+            "repeated_three_interval_patterns": 22,
+            "repeated_three_interval_pattern_rate": 0.7857142857142857
+          }
+        },
+        {
+          "prompt": "same",
+          "pitches": [
+            79,
+            79,
+            81,
+            83,
+            81,
+            79,
+            78,
+            76,
+            74,
+            73,
+            71,
+            69,
+            68,
+            66,
+            64,
+            63,
+            61,
+            59,
+            58,
+            56,
+            54,
+            53,
+            51,
+            49,
+            48,
+            46
+          ],
+          "events": [
+            [
+              0,
+              0,
+              79,
+              12,
+              80
+            ],
+            [
+              12,
+              0,
+              79,
+              12,
+              80
+            ],
+            [
+              24,
+              0,
+              81,
+              12,
+              76
+            ],
+            [
+              36,
+              0,
+              83,
+              12,
+              76
+            ],
+            [
+              48,
+              0,
+              81,
+              12,
+              76
+            ],
+            [
+              60,
+              0,
+              79,
+              12,
+              76
+            ],
+            [
+              72,
+              0,
+              78,
+              12,
+              76
+            ],
+            [
+              84,
+              0,
+              76,
+              12,
+              76
+            ],
+            [
+              96,
+              0,
+              74,
+              12,
+              76
+            ],
+            [
+              108,
+              0,
+              73,
+              12,
+              76
+            ],
+            [
+              120,
+              0,
+              71,
+              12,
+              76
+            ],
+            [
+              132,
+              0,
+              69,
+              12,
+              76
+            ],
+            [
+              144,
+              0,
+              68,
+              12,
+              76
+            ],
+            [
+              156,
+              0,
+              66,
+              12,
+              76
+            ],
+            [
+              168,
+              0,
+              64,
+              12,
+              76
+            ],
+            [
+              180,
+              0,
+              63,
+              12,
+              76
+            ],
+            [
+              192,
+              0,
+              61,
+              12,
+              76
+            ],
+            [
+              204,
+              0,
+              59,
+              12,
+              76
+            ],
+            [
+              216,
+              0,
+              58,
+              12,
+              76
+            ],
+            [
+              228,
+              0,
+              56,
+              12,
+              76
+            ],
+            [
+              240,
+              0,
+              54,
+              12,
+              76
+            ],
+            [
+              252,
+              0,
+              53,
+              12,
+              76
+            ],
+            [
+              264,
+              0,
+              51,
+              12,
+              76
+            ],
+            [
+              276,
+              0,
+              49,
+              12,
+              76
+            ],
+            [
+              288,
+              0,
+              48,
+              12,
+              76
+            ],
+            [
+              300,
+              0,
+              46,
+              12,
+              76
+            ]
+          ],
+          "stats": {
+            "window_notes": 26,
+            "transitions": 25,
+            "same_pitch_rate": 0.04,
+            "semitone_rate": 0.28,
+            "longest_same_pitch_run": 2,
+            "repeated_three_interval_patterns": 17,
+            "repeated_three_interval_pattern_rate": 0.7391304347826086
+          }
+        }
+      ],
+      "logs": [
+        {
+          "epoch": 1,
+          "step": 16,
+          "validation_pitch_nll": 2.0018343925476074
+        },
+        {
+          "epoch": 2,
+          "step": 32,
+          "validation_pitch_nll": 1.8536741733551025
+        },
+        {
+          "epoch": 3,
+          "step": 48,
+          "validation_pitch_nll": 1.8380810022354126
+        },
+        {
+          "epoch": 4,
+          "step": 64,
+          "validation_pitch_nll": 1.8513333797454834
+        },
+        {
+          "epoch": 5,
+          "step": 80,
+          "validation_pitch_nll": 1.8424512147903442
+        },
+        {
+          "epoch": 6,
+          "step": 96,
+          "validation_pitch_nll": 1.8404333591461182
+        },
+        {
+          "epoch": 7,
+          "step": 112,
+          "validation_pitch_nll": 1.8564058542251587
+        },
+        {
+          "epoch": 8,
+          "step": 128,
+          "validation_pitch_nll": 1.8326706886291504
+        },
+        {
+          "epoch": 9,
+          "step": 144,
+          "validation_pitch_nll": 1.832908272743225
+        },
+        {
+          "epoch": 10,
+          "step": 160,
+          "validation_pitch_nll": 1.8333938121795654
+        },
+        {
+          "epoch": 11,
+          "step": 176,
+          "validation_pitch_nll": 1.804813027381897
+        },
+        {
+          "epoch": 12,
+          "step": 192,
+          "validation_pitch_nll": 1.8143788576126099
+        }
+      ],
+      "seconds": 3.318256468977779
+    }
+  ],
+  "protocol": "Three fixed seeds, identical initialization/data/budget, aux weight0 versus0.2; validation pitch NLL selects checkpoint; test never selects model",
+  "input": "Past notes only; no human harmony/key labels supplied as input",
+  "auxiliary_targets": "Next-note onset key tonic/mode, chord root and quality; analysis labels from full score as supervision only",
+  "limitations": [
+    "Only8 train/1 validation/1 test works, too small to establish generalization",
+    "Exploratory comparison; test previously inspected in related runs, not untouched confirmatory evidence",
+    "Single-step accuracy and three diagnostic rollouts cannot certify musical quality",
+    "Velocity fixed80 in source data",
+    "No Mac latency or listening certification"
+  ],
+  "installed_in_desktop": false,
+  "music_quality_verified": false,
+  "pretrained_reference_same_targets": {
+    "pitch_nll": 2.519497871398926,
+    "gap_accuracy": 0.9455782175064087,
+    "duration_accuracy": 0.5918367505073547,
+    "all": {
+      "examples": 147,
+      "pitch_accuracy": 0.1972789168357849
+    },
+    "turns": {
+      "examples": 41,
+      "pitch_accuracy": 0.2195121943950653
+    },
+    "leaps": {
+      "examples": 19,
+      "pitch_accuracy": 0.0
+    },
+    "repeat_baseline": 0.20408163964748383
+  }
+}
