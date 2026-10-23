@@ -1,0 +1,125 @@
+{
+  "repository": "https://github.com/MarkGotham/When-in-Rome",
+  "revision": "1c61fe41b8c2910296d7d2bcbf6476c7c1f2fe35",
+  "works": [
+    {
+      "work": "Schubert,_Franz/Schwanengesang,_D.957/13_Der_Doppelgänger",
+      "score_sha256": "8caecde446aa20853d57fdcc9ce21d9f8f3796e6d3a4177bd2fe8e3732f86125",
+      "analysis_sha256": "79dd54704f6ebed585f2118d71ae7f8dbb63a22b8b737e06792e0d0a00aa3592",
+      "analyst": "Analyst: Mark Gotham, manually, through judicious automation, and in collaboration with colleagues and students.",
+      "score_rights": [
+        "OpenScore (CC0)"
+      ],
+      "parts": [
+        "Voice",
+        "Piano",
+        "Piano"
+      ],
+      "explicit_phrase_starts": [
+        {
+          "heading_line": 13,
+          "heading": "Form: Phrase 1",
+          "measure": 5,
+          "quarter_offset": 12.0,
+          "meaning": "Explicit phrase heading anchored to next source measure start, not a phrase end"
+        },
+        {
+          "heading_line": 21,
+          "heading": "Form: Phrase 2",
+          "measure": 15,
+          "quarter_offset": 42.0,
+          "meaning": "Explicit phrase heading anchored to next source measure start, not a phrase end"
+        },
+        {
+          "heading_line": 25,
+          "heading": "Form: Phrase 3",
+          "measure": 25,
+          "quarter_offset": 72.0,
+          "meaning": "Explicit phrase heading anchored to next source measure start, not a phrase end"
+        },
+        {
+          "heading_line": 31,
+          "heading": "Form: Phrase 4",
+          "measure": 34,
+          "quarter_offset": 99.0,
+          "meaning": "Explicit phrase heading anchored to next source measure start, not a phrase end"
+        },
+        {
+          "heading_line": 38,
+          "heading": "Form: Phrase 5",
+          "measure": 43,
+          "quarter_offset": 126.0,
+          "meaning": "Explicit phrase heading anchored to next source measure start, not a phrase end"
+        }
+      ],
+      "harmony_alignment_errors": [],
+      "melody_role": "single named vocal part",
+      "approved_for_model_training": false,
+      "phrase_ends_known": false,
+      "cadence_types_known": false
+    },
+    {
+      "work": "Coleridge-Taylor,_Samuel/_/Oh,_the_Summer",
+      "score_sha256": "9783dca22e5e92698042ca516d0f9f63952a85e4d63a5af90607c46dbc8069d2",
+      "analysis_sha256": "9860f9e7105c93b123b1299dd9f7aa5eef1762f483b6f763b81f38d765461f26",
+      "analyst": "Analyst: Mark Gotham",
+      "score_rights": [
+        "OpenScore (CC0)"
+      ],
+      "parts": [
+        "Soprano",
+        "Contralto",
+        "Piano",
+        "Piano"
+      ],
+      "explicit_phrase_starts": [
+        {
+          "heading_line": 11,
+          "heading": "Form: Verse 1, Phrase 1",
+          "measure": 3,
+          "quarter_offset": 3.0,
+          "meaning": "Explicit phrase heading anchored to next source measure start, not a phrase end"
+        },
+        {
+          "heading_line": 20,
+          "heading": "Form: Verse 1, Phrase 2",
+          "measure": 11,
+          "quarter_offset": 15.0,
+          "meaning": "Explicit phrase heading anchored to next source measure start, not a phrase end"
+        },
+        {
+          "heading_line": 30,
+          "heading": "Form: Verse 1, Phrase 3",
+          "measure": 19,
+          "quarter_offset": 27.0,
+          "meaning": "Explicit phrase heading anchored to next source measure start, not a phrase end"
+        },
+        {
+          "heading_line": 40,
+          "heading": "Form: Verse 1, Phrase 4",
+          "measure": 27,
+          "quarter_offset": 39.0,
+          "meaning": "Explicit phrase heading anchored to next source measure start, not a phrase end"
+        }
+      ],
+      "harmony_alignment_errors": [],
+      "melody_role": "multiple vocal parts; no automatic melody choice",
+      "approved_for_model_training": false,
+      "phrase_ends_known": false,
+      "cadence_types_known": false
+    }
+  ],
+  "explicit_start_count": 9,
+  "analysis_license": "CC-BY-SA-4.0 original Mark Gotham analyses; preserve source attribution",
+  "score_license": "CC0 per MusicXML copyright metadata: OpenScore (CC0)",
+  "source_gap_resolved": "Score attribution present in MusicXML even though analysis headers lacked it",
+  "limitations": [
+    "Only2works/9explicit phrase-start headings, not a complete training corpus",
+    "Musicological correctness and every unlabelled boundary not independently adjudicated",
+    "Phrase headings do not give typed cadence, phrase end or non-boundary negatives",
+    "One work has two vocal parts; do not silently choose a melody",
+    "Future phrase start may only be an output label, not a live oracle input"
+  ],
+  "trained": false,
+  "installed_in_desktop": false
+}
