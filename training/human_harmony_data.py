@@ -7,6 +7,7 @@ from pathlib import Path
 from music21 import bar, chord, converter, meter, note, repeat, tempo
 from .single_note_training import samples
 from .interval_note_model import unpack
+from .tokenizer import tid
 
 
 def digest(path):
@@ -20,7 +21,7 @@ def label_at(events, onset, measure_end):
     return local[-1] if local else None
 
 
-def extract(score, events, work):
+def extract(score, events, work, *, all_meters=False):
     part = score.parts[0]
     if not any(s in (part.partName or '').lower() for s in ('voice','singstimme','gesang')):
         raise ValueError('First staff is not explicitly named as a vocal melody')
@@ -28,13 +29,16 @@ def extract(score, events, work):
     numbers = {m.number:m for m in bars}
     if len(numbers) != len(bars):
         raise ValueError('Ambiguous measure numbering')
-    boundaries=set(); allowed=[]
+    boundaries=set(); allowed=[]; signatures={};previous_signature=None
     for m in bars:
         start=float(m.offset);end=start+float(m.duration.quarterLength)
         ts=m.timeSignature or m.getContextByClass(meter.TimeSignature)
-        if ts is None or ts.ratioString != '4/4':
+        signature=None if ts is None else (ts.numerator,ts.denominator)
+        if signature != previous_signature:
+            boundaries.add(start);previous_signature=signature
+        if ts is None or not 1<=ts.numerator<=16 or ts.denominator not in (2,4,8,16) or (not all_meters and ts.ratioString != '4/4'):
             boundaries.update((start,end));continue
-        allowed.append((start,end,m.number))
+        allowed.append((start,end,m.number));signatures[m.number]=signature
         for obj in m.recurse():
             if isinstance(obj,(bar.Repeat,repeat.RepeatExpression,tempo.MetronomeMark)):
                 boundaries.update((start,end))
@@ -72,11 +76,13 @@ def extract(score, events, work):
         row['auxiliary_target']=None if label is None else dict(key=label['key'],roman=label['figure'])
         # Never place analysis annotations in tokens, context features or runtime inputs.
         row['source_measure']=number
+        row['source_meter']=list(signatures[number])
+        n,d=signatures[number];row['tokens'][4]=tid(f'METER_{n}_{d}')
         rows.append(row)
     return rows,dict(dropped)
 
 
-def prepare(repository,inventory,output):
+def prepare(repository,inventory,output,*,all_meters=False):
     repository=Path(repository);inventory=Path(inventory);output=Path(output)
     if output.exists() and any(output.iterdir()):raise ValueError('Output directory must be empty')
     info=json.loads(inventory.read_text());rows={s:[] for s in ('train','validation','test')};works=[]
@@ -87,7 +93,7 @@ def prepare(repository,inventory,output):
         with warnings.catch_warnings():
             warnings.simplefilter('ignore');score=converter.parse(str(path))
         try:
-            result,dropped=extract(score,entry['events'],entry['work'])
+            result,dropped=extract(score,entry['events'],entry['work'],all_meters=all_meters)
             rows[entry['split']].extend(result)
             works.append(dict(work=entry['work'],split=entry['split'],samples=len(result),dropped=dropped))
         except ValueError as exc:
@@ -97,7 +103,7 @@ def prepare(repository,inventory,output):
     for split,items in rows.items():
         path=output/(split+'.jsonl');path.write_text(''.join(json.dumps(r,separators=(',',':'))+'\n' for r in items))
         files[path.name]=digest(path)
-    report=dict(dataset='human-harmony-vocal-next-note-v1',source_revision=info['revision'],
+    report=dict(dataset='human-harmony-vocal-next-note-multimeter-v2' if all_meters else 'human-harmony-vocal-next-note-v1',all_meters=all_meters,source_revision=info['revision'],
                 inventory_sha256=digest(inventory),license='Adapted analysis CC-BY-SA-4.0; source scores CC0',
                 attribution='training/reports/HUMAN-HARMONY-ATTRIBUTION.md',
                 sample_counts={s:len(r) for s,r in rows.items()},
@@ -105,7 +111,7 @@ def prepare(repository,inventory,output):
                 files=files,works=works,
                 input='Only preceding performed melody notes, up to16; no analysis or target fields',
                 auxiliary='Human key and Roman numeral at target onset are output supervision only',
-                limitations=['Only4/4 vocal parts; no phrase-position labels',
+                limitations=['Vocal parts only; no phrase-position labels; note-only GRU does not consume explicit meter',
                              'Cross-bar tied notes conservatively excluded; navigation/tempo resets',
                              'Velocity fixed80; no expressive dynamics supervision',
                              'Vocal melody corpus is not comprehensive classical or pop composition training',
@@ -118,4 +124,5 @@ def prepare(repository,inventory,output):
 if __name__=='__main__':
     import argparse
     p=argparse.ArgumentParser();p.add_argument('repository');p.add_argument('inventory');p.add_argument('output')
-    a=p.parse_args();print(json.dumps(prepare(a.repository,a.inventory,a.output),ensure_ascii=False,indent=2))
+    p.add_argument('--all-meters',action='store_true')
+    a=p.parse_args();print(json.dumps(prepare(a.repository,a.inventory,a.output,all_meters=a.all_meters),ensure_ascii=False,indent=2))

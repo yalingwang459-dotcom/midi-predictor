@@ -41,3 +41,25 @@ class HumanHarmonyDataTests(unittest.TestCase):
     def test_non_four_four_not_silently_relabelled(self):
         s=self.score();s.parts[0].measure(1).timeSignature=meter.TimeSignature('3/4')
         rows,_=extract(s,self.labels(),'work');self.assertEqual(rows,[])
+    def test_compound_meter_keeps_quarter_note_units(self):
+        s=stream.Score();p=stream.Part();p.partName='Voice'
+        m=stream.Measure(number=1);m.append(meter.TimeSignature('6/8'))
+        for pitch in (60,62,64):m.append(note.Note(pitch,quarterLength=1))
+        p.append(m);s.append(p)
+        rows,_=extract(s,self.labels(),'work',all_meters=True)
+        self.assertEqual(len(rows),2)
+        self.assertEqual(rows[0]['source_meter'],[6,8])
+        from training.interval_note_model import unpack
+        from training.tokenizer import TOKENS
+        prior,target=unpack(rows[0])
+        self.assertEqual(prior[0][3],24)
+        self.assertEqual(target[0],24)
+        self.assertEqual(TOKENS[rows[0]['tokens'][4]],'METER_6_8')
+    def test_meter_change_breaks_observed_context(self):
+        s=self.score();m=stream.Measure(number=2);m.append(meter.TimeSignature('3/4'))
+        for pitch in (62,65,69):m.append(note.Note(pitch,quarterLength=1))
+        s.parts[0].append(m)
+        rows,_=extract(s,self.labels(),'work',all_meters=True)
+        later=[r for r in rows if r['source_measure']==2]
+        self.assertEqual(len(later),2)
+        self.assertTrue(all(r['source_context_start']>=4 for r in later))

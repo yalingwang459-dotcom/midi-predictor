@@ -12,7 +12,7 @@ from training.melody_policy import horizontal_stats
 
 
 def metrics(model,data):
-    x,y,last,previous,_=data
+    x,y,last,previous,ids=data
     model.eval()
     with torch.inference_mode():
         output=model(x);pred=output[0].argmax(-1)-127;actual=y[:,0]-127
@@ -23,6 +23,11 @@ def metrics(model,data):
         for name,mask in masks.items():
             if mask.any():result[name]={'examples':int(mask.sum()),'pitch_accuracy':float((pred[mask]==actual[mask]).float().mean())}
         result['repeat_baseline']=float((actual==0).float().mean())
+        result['by_work']={}
+        for work in sorted(set(ids)):
+            mask=torch.tensor([i==work for i in ids])
+            result['by_work'][work]=dict(examples=int(mask.sum()),pitch_accuracy=float((pred[mask]==actual[mask]).float().mean()))
+        result['work_macro_pitch_accuracy']=sum(v['pitch_accuracy'] for v in result['by_work'].values())/len(result['by_work'])
     return result
 
 
@@ -95,7 +100,7 @@ def train(data_dir,out,epochs=30,initial_checkpoint=None,lr=.001):
         protocol='Three fixed seeds, identical initialization/data/budget, aux weight0 versus0.2; validation pitch NLL selects checkpoint; test never selects model',
         input='Past notes only; no human harmony/key labels supplied as input',
         auxiliary_targets='Next-note onset key tonic/mode, chord root and quality; analysis labels from full score as supervision only',
-        limitations=['Only8 train/1 validation/1 test works, too small to establish generalization',
+        limitations=['Small work-separated vocal corpus, insufficient for broad composition claims',
                      'Exploratory comparison; test previously inspected in related runs, not untouched confirmatory evidence',
                      'Single-step accuracy and three diagnostic rollouts cannot certify musical quality',
                      'Velocity fixed80 in source data','No Mac latency or listening certification'],

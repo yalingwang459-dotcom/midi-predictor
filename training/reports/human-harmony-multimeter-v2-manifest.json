@@ -1,0 +1,377 @@
+{
+  "dataset": "human-harmony-vocal-next-note-multimeter-v2",
+  "all_meters": true,
+  "source_revision": "1c61fe41b8c2910296d7d2bcbf6476c7c1f2fe35",
+  "inventory_sha256": "170e65afa81aebd61b1369488e2ee263e6d3ba74ae16a158e9955ef09e2b8e75",
+  "license": "Adapted analysis CC-BY-SA-4.0; source scores CC0",
+  "attribution": "training/reports/HUMAN-HARMONY-ATTRIBUTION.md",
+  "sample_counts": {
+    "train": 3726,
+    "validation": 855,
+    "test": 513
+  },
+  "labelled_counts": {
+    "train": 3720,
+    "validation": 855,
+    "test": 513
+  },
+  "files": {
+    "train.jsonl": "32db3e2226576a469a002dd945d528f69651471b7118d1206f04317b40585e65",
+    "validation.jsonl": "c42d8b928493c189d46f177c73dbf66881f8b4b16c8cb4a47d3baff327ac7efa",
+    "test.jsonl": "25d6d7665d6636d1544adcab6deccf68fc7b47898b5603f9bbce8fe48797147c"
+  },
+  "works": [
+    {
+      "work": "Burleigh,_Harry_Thacker/5_Songs_of_Laurence_Hope/2_The_Jungle_Flower",
+      "split": "train",
+      "samples": 115,
+      "dropped": {
+        "duration_over_four_beats": 1
+      }
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/3_Lieder/3_Die_Nonne",
+      "split": "train",
+      "samples": 31,
+      "dropped": {}
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/5_Lieder,_Op.10/1_Nach_Süden",
+      "split": "train",
+      "samples": 141,
+      "dropped": {
+        "duration_over_four_beats": 5
+      }
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/5_Lieder,_Op.10/3_Abendbild",
+      "split": "test",
+      "samples": 137,
+      "dropped": {}
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/5_Lieder,_Op.10/4_Im_Herbste",
+      "split": "test",
+      "samples": 147,
+      "dropped": {}
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.1/1_Schwanenlied",
+      "split": "train",
+      "samples": 156,
+      "dropped": {
+        "non_4_4_or_cross_bar_note": 5
+      }
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.1/2_Wanderlied",
+      "split": "train",
+      "samples": 91,
+      "dropped": {}
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.1/3_Warum_sind_denn_die_Rosen_so_blass",
+      "split": "validation",
+      "samples": 139,
+      "dropped": {}
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.1/4_Mayenlied",
+      "split": "test",
+      "samples": 148,
+      "dropped": {
+        "grace_or_zero_duration": 4
+      }
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.1/5_Morgenständchen",
+      "split": "train",
+      "samples": 177,
+      "dropped": {
+        "grace_or_zero_duration": 2
+      }
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.1/6_Gondellied",
+      "split": "train",
+      "samples": 121,
+      "dropped": {}
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.9/1_Die_Ersehnte",
+      "split": "train",
+      "samples": 45,
+      "dropped": {}
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.9/2_Ferne",
+      "split": "test",
+      "samples": 34,
+      "dropped": {
+        "duration_over_four_beats": 1
+      }
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.9/3_Der_Rosenkranz",
+      "split": "validation",
+      "samples": 127,
+      "dropped": {
+        "non_4_4_or_cross_bar_note": 5
+      }
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.9/4_Die_frühen_Gräber",
+      "split": "train",
+      "samples": 41,
+      "dropped": {
+        "non_4_4_or_cross_bar_note": 1
+      }
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.9/5_Der_Maiabend",
+      "split": "train",
+      "samples": 49,
+      "dropped": {}
+    },
+    {
+      "work": "Hensel,_Fanny_(Mendelssohn)/6_Lieder,_Op.9/6_Die_Mainacht",
+      "split": "train",
+      "samples": 59,
+      "dropped": {}
+    },
+    {
+      "work": "Holmès,_Augusta_Mary_Anne/Les_Heures/4_L’Heure_d’Azur",
+      "split": "train",
+      "samples": 163,
+      "dropped": {}
+    },
+    {
+      "work": "Jaëll,_Marie/4_Mélodies/1_À_toi",
+      "split": "train",
+      "samples": 109,
+      "dropped": {}
+    },
+    {
+      "work": "Mahler,_Gustav/Kindertotenlieder/2_Nun_seh’_ich_wohl,_warum_so_dunkle_Flammen",
+      "split": "train",
+      "samples": 148,
+      "dropped": {}
+    },
+    {
+      "work": "Mahler,_Gustav/Kindertotenlieder/4_Oft_denk’_ich,_sie_sind_nur_ausgegangen",
+      "split": "train",
+      "samples": 142,
+      "dropped": {
+        "non_4_4_or_cross_bar_note": 1
+      }
+    },
+    {
+      "work": "Reichardt,_Louise/Zwölf_Gesänge,_Op.3/03_Die_Blume_der_Blumen",
+      "split": "train",
+      "samples": 73,
+      "dropped": {
+        "grace_or_zero_duration": 2
+      }
+    },
+    {
+      "work": "Reichardt,_Louise/Zwölf_Gesänge,_Op.3/04_Wachtelwacht",
+      "split": "train",
+      "samples": 69,
+      "dropped": {
+        "non_4_4_or_cross_bar_note": 1
+      }
+    },
+    {
+      "work": "Reichardt,_Louise/Zwölf_Gesänge,_Op.3/07_Die_Wiese",
+      "split": "test",
+      "samples": 47,
+      "dropped": {
+        "grace_or_zero_duration": 1
+      }
+    },
+    {
+      "work": "Schubert,_Franz/Die_schöne_Müllerin,_D.795/02_Wohin",
+      "split": "validation",
+      "samples": 324,
+      "dropped": {
+        "grace_or_zero_duration": 7,
+        "non_4_4_or_cross_bar_note": 1
+      }
+    },
+    {
+      "work": "Schubert,_Franz/Schwanengesang,_D.957/03_Frühlingssehnsucht",
+      "split": "train",
+      "samples": 144,
+      "dropped": {
+        "non_4_4_or_cross_bar_note": 2,
+        "duration_over_four_beats": 1
+      }
+    },
+    {
+      "work": "Schubert,_Franz/Schwanengesang,_D.957/08_Der_Atlas",
+      "split": "train",
+      "samples": 134,
+      "dropped": {}
+    },
+    {
+      "work": "Schubert,_Franz/Schwanengesang,_D.957/09_Ihr_Bild",
+      "split": "train",
+      "samples": 83,
+      "dropped": {}
+    },
+    {
+      "work": "Schubert,_Franz/Schwanengesang,_D.957/11_Die_Stadt",
+      "split": "train",
+      "samples": 75,
+      "dropped": {
+        "grace_or_zero_duration": 1
+      }
+    },
+    {
+      "work": "Schumann,_Clara/6_Lieder,_Op.13/1_Ich_stand_in_dunklen_Träumen",
+      "split": "train",
+      "samples": 76,
+      "dropped": {}
+    },
+    {
+      "work": "Schumann,_Clara/6_Lieder,_Op.13/2_Sie_liebten_sich_beide",
+      "split": "train",
+      "samples": 55,
+      "dropped": {
+        "duration_over_four_beats": 2,
+        "non_4_4_or_cross_bar_note": 1
+      }
+    },
+    {
+      "work": "Schumann,_Clara/6_Lieder,_Op.13/3_Liebeszauber",
+      "split": "train",
+      "samples": 152,
+      "dropped": {}
+    },
+    {
+      "work": "Schumann,_Clara/Lieder,_Op.12/04_Liebst_du_um_Schönheit",
+      "split": "validation",
+      "samples": 84,
+      "dropped": {}
+    },
+    {
+      "work": "Schumann,_Clara/_/Die_gute_Nacht",
+      "split": "train",
+      "samples": 40,
+      "dropped": {
+        "duration_over_four_beats": 4,
+        "non_4_4_or_cross_bar_note": 1
+      }
+    },
+    {
+      "work": "Schumann,_Robert/5_Lieder_und_Gesänge,_Op.127/2_Dein_Angesicht",
+      "split": "train",
+      "samples": 93,
+      "dropped": {
+        "non_4_4_or_cross_bar_note": 2
+      }
+    },
+    {
+      "work": "Schumann,_Robert/Dichterliebe,_Op.48/01_Im_wunderschönen_Monat_Mai",
+      "split": "train",
+      "samples": 60,
+      "dropped": {}
+    },
+    {
+      "work": "Schumann,_Robert/Dichterliebe,_Op.48/03_Die_Rose,_die_Lilie",
+      "split": "train",
+      "samples": 88,
+      "dropped": {}
+    },
+    {
+      "work": "Schumann,_Robert/Dichterliebe,_Op.48/04_Wenn_ich_in_deine_Augen_seh’",
+      "split": "train",
+      "samples": 58,
+      "dropped": {}
+    },
+    {
+      "work": "Schumann,_Robert/Dichterliebe,_Op.48/05_Ich_will_meine_Seele_tauchen",
+      "split": "train",
+      "samples": 62,
+      "dropped": {}
+    },
+    {
+      "work": "Schumann,_Robert/Dichterliebe,_Op.48/08_Und_wüssten’s_die_Blumen",
+      "split": "train",
+      "samples": 110,
+      "dropped": {}
+    },
+    {
+      "work": "Schumann,_Robert/Dichterliebe,_Op.48/11_Ein_Jüngling_liebt_ein_Mädchen",
+      "split": "validation",
+      "samples": 77,
+      "dropped": {}
+    },
+    {
+      "work": "Schumann,_Robert/Dichterliebe,_Op.48/12_Am_leuchtenden_Sommermorgen",
+      "split": "train",
+      "samples": 54,
+      "dropped": {}
+    },
+    {
+      "work": "Schumann,_Robert/Dichterliebe,_Op.48/13_Ich_hab’_im_Traum_geweinet",
+      "split": "train",
+      "samples": 75,
+      "dropped": {}
+    },
+    {
+      "work": "Schumann,_Robert/Dichterliebe,_Op.48/16_Die_alten,_bösen_Lieder",
+      "split": "train",
+      "samples": 165,
+      "dropped": {
+        "grace_or_zero_duration": 1
+      }
+    },
+    {
+      "work": "Schumann,_Robert/Myrthen,_Op.25/16_Rätsel",
+      "split": "train",
+      "samples": 220,
+      "dropped": {}
+    },
+    {
+      "work": "Wolf,_Hugo/Eichendorff-Lieder/04_Das_Ständchen",
+      "split": "validation",
+      "samples": 104,
+      "dropped": {
+        "non_4_4_or_cross_bar_note": 10,
+        "duration_over_four_beats": 1
+      }
+    },
+    {
+      "work": "Wolf,_Hugo/Eichendorff-Lieder/08_Nachtzauber",
+      "split": "train",
+      "samples": 0,
+      "excluded": "First staff is not explicitly named as a vocal melody"
+    },
+    {
+      "work": "Wolf,_Hugo/Eichendorff-Lieder/19_Die_Nacht",
+      "split": "train",
+      "samples": 94,
+      "dropped": {}
+    },
+    {
+      "work": "Wolf,_Hugo/Eichendorff-Lieder/20_Waldmädchen",
+      "split": "train",
+      "samples": 158,
+      "dropped": {
+        "non_4_4_or_cross_bar_note": 12,
+        "duration_over_four_beats": 1
+      }
+    }
+  ],
+  "input": "Only preceding performed melody notes, up to16; no analysis or target fields",
+  "auxiliary": "Human key and Roman numeral at target onset are output supervision only",
+  "limitations": [
+    "Vocal parts only; no phrase-position labels; note-only GRU does not consume explicit meter",
+    "Cross-bar tied notes conservatively excluded; navigation/tempo resets",
+    "Velocity fixed80; no expressive dynamics supervision",
+    "Vocal melody corpus is not comprehensive classical or pop composition training",
+    "Same composer may occur across splits; no quality certification"
+  ],
+  "installed_in_desktop": false
+}
