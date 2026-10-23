@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.22)
 # JUCE adds C sources to targets owned by this directory. Enabling C only in
 # JUCE's subdirectory leaves this scope without CMAKE_C_COMPILE_OBJECT.
-project(MidiStudioDesktop VERSION 0.4.5 LANGUAGES C CXX)
+project(MidiStudioDesktop VERSION 0.5.0 LANGUAGES C CXX)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 add_library(studio_core INTERFACE)
@@ -101,6 +101,10 @@ if(STUDIO_BUILD_HEADLESS_AUDIO_TESTS AND NOT APPLE)
     "${JUCE_PATH}/modules/juce_events/juce_events.cpp")
   target_link_libraries(studio_ai_client_tests PRIVATE studio_audio_core)
   target_compile_definitions(studio_ai_client_tests PRIVATE JUCE_MODAL_LOOPS_PERMITTED=1)
+  add_executable(studio_next_note_client tests/NextNoteClient.cpp
+    "${JUCE_PATH}/modules/juce_events/juce_events.cpp")
+  target_link_libraries(studio_next_note_client PRIVATE studio_audio_core)
+  target_compile_definitions(studio_next_note_client PRIVATE JUCE_MODAL_LOOPS_PERMITTED=1)
   add_test(NAME studio_native_ai_protocol COMMAND "${Python3_EXECUTABLE}"
     "${CMAKE_CURRENT_SOURCE_DIR}/tests/client_fixture.py" "$<TARGET_FILE:studio_ai_client_tests>")
   set_tests_properties(studio_native_ai_protocol PROPERTIES

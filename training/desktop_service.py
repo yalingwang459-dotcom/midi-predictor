@@ -252,9 +252,10 @@ def main():
     args = parser.parse_args()
     try:
         if args.backend == 'note':
-            from .multitrack_backend import MultitrackEngine, download_model
-            config_path,weight_path=download_model(Path(args.cache).parent/'multitrack-cache')
-            engine=MultitrackEngine(config_path,weight_path,args.device)
+            import torch
+            torch.set_num_threads(2)
+            from .interval_note_backend import NoteEngines
+            engine=NoteEngines(Path(args.cache).parent/'multitrack-cache',args.device)
         elif args.backend in ('aria','studio'):
             import platform
             if platform.system() != 'Darwin' or platform.machine() != 'arm64':

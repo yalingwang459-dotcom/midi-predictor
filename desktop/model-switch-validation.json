@@ -1,0 +1,56 @@
+{
+  "scope": "Linux CPU2 threads; real verified models -> real loopback HTTP -> actual C++ AIClient/validation/accept/save/undo/redo. Not Mac GUI or MPS verification",
+  "checks": [
+    {
+      "choice": "interval",
+      "native_client": true,
+      "accept_save_undo_redo": true,
+      "original_unchanged": true,
+      "note": {
+        "pitch": 67,
+        "start_beat": 2.0,
+        "duration_beats": 0.5,
+        "velocity": 60
+      },
+      "wall_ms": 13.1510230130516
+    },
+    {
+      "choice": "legacy",
+      "native_client": true,
+      "accept_save_undo_redo": true,
+      "original_unchanged": true,
+      "note": {
+        "pitch": 60,
+        "start_beat": 2.0,
+        "duration_beats": 0.5,
+        "velocity": 80
+      },
+      "wall_ms": 3124.4368019979447
+    },
+    {
+      "choice": "interval",
+      "native_client": true,
+      "accept_save_undo_redo": true,
+      "original_unchanged": true,
+      "note": {
+        "pitch": 67,
+        "start_beat": 2.0,
+        "duration_beats": 0.5,
+        "velocity": 60
+      },
+      "wall_ms": 28.89416497782804
+    }
+  ],
+  "compact_http_latency_ms": {
+    "samples": 25,
+    "median": 2.517531014746055,
+    "p95": 25.535916996886954
+  },
+  "compact_64_source_notes": {
+    "context_notes": 16,
+    "http_ms": 2.8366530023049563
+  },
+  "unknown_choice_rejected": true,
+  "performance_certified_on_m1": false,
+  "music_quality_verified": false
+}

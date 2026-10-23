@@ -20,7 +20,11 @@ public:
         setSize(1200, 800);
         setWantsKeyboardFocus(true);
         addAndMakeVisible(noteCompletion);
-        addAndMakeVisible(reduceRepetition); reduceRepetition.setToggleState(true,juce::dontSendNotification);
+        addAndMakeVisible(noteModel);
+        noteModel.addItem(uiText("新训练模型（轻量）"),1); noteModel.addItem(uiText("原模型（SkyTNT）"),2);
+        noteModel.setSelectedId(1,juce::dontSendNotification);
+        noteModel.onChange=[this] { stopPlayback(); invalidateNote(); scheduleNote(); };
+        addAndMakeVisible(reduceRepetition); reduceRepetition.setToggleState(false,juce::dontSendNotification);
         reduceRepetition.onClick=[this] { invalidateNote(); scheduleNote(); };
         addAndMakeVisible(predictionEvidence);
         predictionEvidence.setMultiLine(true); predictionEvidence.setReadOnly(true); predictionEvidence.setScrollbarsShown(true);
@@ -31,7 +35,7 @@ public:
         for(auto* toggle:{&useGuitar,&useBass,&useStrings,&useDrums, &guideHarmony, &roomSound, &showAdvanced}) addAndMakeVisible(toggle);
         for (auto* label : {&status, &title, &clock, &model, &timelineTitle, &rollTitle, &tempoTitle, &volumeTitle, &panTitle, &autoHint}) addAndMakeVisible(label);
         for (auto* control : std::initializer_list<juce::Component*>{&instrument, &trackChoice, &tempo, &volume, &pan, &arrangeStart, &arrangeLength, &arrangeLabel, &chordEditor, &harmonyReport, &soundLabel}) addAndMakeVisible(control);
-        title.setText(uiText("Midi Studio · 原生桌面开发版 0.4.5 · 单音符补全（实验版）"), juce::dontSendNotification);
+        title.setText(uiText("Midi Studio · 原生桌面开发版 0.5.0 · 单音符补全（实验版）"), juce::dontSendNotification);
         arrangeLabel.setText(uiText("编配乐器 / 从小节"),juce::dontSendNotification);
         for(auto* toggle:{&useGuitar,&useBass,&useStrings}) toggle->setToggleState(true,juce::dontSendNotification);
         arrangeStart.setRange(1,64,1); arrangeStart.setValue(1); arrangeStart.setTextBoxStyle(juce::Slider::TextBoxLeft,false,45,24);
@@ -136,7 +140,7 @@ public:
         trackChoice.setBounds(row.removeFromLeft(180).reduced(2)); instrument.setBounds(row.removeFromLeft(135).reduced(2));
         mute.setBounds(row.removeFromLeft(70).reduced(2)); solo.setBounds(row.removeFromLeft(70).reduced(2));
         volumeTitle.setBounds(row.removeFromLeft(42)); volume.setBounds(row.removeFromLeft(155)); panTitle.setBounds(row.removeFromLeft(42)); pan.setBounds(row.removeFromLeft(155));
-        row=bounds.removeFromTop(32); noteCompletion.setBounds(row.removeFromLeft(700)); reduceRepetition.setBounds(row);
+        row=bounds.removeFromTop(32); noteCompletion.setBounds(row.removeFromLeft(430)); reduceRepetition.setBounds(row.removeFromLeft(170)); noteModel.setBounds(row.removeFromLeft(260));
         autoArrange.setVisible(showAdvanced.getToggleState()); autoHint.setVisible(showAdvanced.getToggleState());
         if(showAdvanced.getToggleState()) { row=bounds.removeFromTop(38); autoArrange.setBounds(row.removeFromLeft(220).reduced(2)); autoHint.setBounds(row); }
         row = bounds.removeFromTop(40);
@@ -322,13 +326,13 @@ private:
                 }
                 const auto info=health ? response : response["model"];
                 if(!info.isObject() || !static_cast<bool>(info["ready"]) || info["sha256"].toString().length()!=64 ||
-                   (info["model"].toString()!="aria-medium-gen" && info["model"].toString()!="midi-model-tv2o-medium" && (info["model"].toString()!="music-event-transformer" || static_cast<int>(info["trained_steps"])<=0)))
+                   (info["model"].toString()!="interval-note-gru-v2" && info["model"].toString()!="aria-medium-gen" && info["model"].toString()!="midi-model-tv2o-medium" && (info["model"].toString()!="music-event-transformer" || static_cast<int>(info["trained_steps"])<=0)))
                     throw std::runtime_error("服务没有提供有效音乐权重标识，未接受生成结果");
                 safe->model.setText(info["model"].toString()+uiText(" · 权重 ")+info["sha256"].toString().substring(0,8),juce::dontSendNotification);
                 const auto multi=response["multitrack"];
                 const bool multiReady=multi.isObject() && static_cast<bool>(multi["ready"]) && multi["model"].toString()=="midi-model-tv2o-medium" && multi["sha256"].toString().length()==64;
                 if(health && multiReady) safe->model.setText(uiText("Aria + MIDI-Model · ")+multi["device"].toString()+uiText(" · ")+multi["sha256"].toString().substring(0,8),juce::dontSendNotification);
-                if(health) { safe->status.setText(static_cast<int>(response["next_note_protocol"])==1 ? uiText("单音预测服务已连接；双击写音符，Tab或按钮接受，Esc取消。") : uiText("当前服务未声明单音预测协议；请重启更新后的“启动音符补全AI.command”。"),juce::dontSendNotification); safe->scheduleNote(); }
+                if(health) { safe->status.setText(static_cast<int>(response["next_note_protocol"])>=2 ? uiText("单音预测服务已连接；双击写音符，Tab或按钮接受，Esc取消。") : uiText("当前服务未声明单音预测协议；请重启更新后的“启动音符补全AI.command”。"),juce::dontSendNotification); safe->scheduleNote(); }
                 else {
                     if(automatic && response["arrangement_mode"].toString()!="selected_melody_full_band") throw std::runtime_error("音乐服务版本不符，请关闭旧AI终端并重新启动多乐器AI");
                     safe->suggestion=accompany ? studio::applyAccompaniment(source,id,response,arrangeFrom,arrangeTo,requested) : studio::applySuggestion(source,id,response);
@@ -389,7 +393,7 @@ private:
         status.setText(uiText("已接受一个预测音符，可撤销；正在预测下一个。"),juce::dontSendNotification);
         grabKeyboardFocus();
     }); }
-    void invalidateNote() { ++noteSerial; ghostValid=false; ghostTrack.clear(); noteDue=0; updateSuggestionButtons();
+    void invalidateNote() { ++noteSerial; noteRequestSerial=-1; noteClient.cancel(); noteBusy=false; ghostValid=false; ghostTrack.clear(); noteDue=0; updateSuggestionButtons();
         predictionEvidence.setText(uiText("预测依据：当前无有效预测；写入音符后更新。"),false);
     }
     void scheduleNote() {
@@ -403,6 +407,10 @@ private:
         if(track.notes.empty() || track.instrument=="drums") return;
         auto* object=new juce::DynamicObject();
         object->setProperty("task","next_note");
+        const bool learned=noteModel.getSelectedId()==1;
+        const std::string expectedModel=learned ? "interval-note-gru-v2" : "midi-model-tv2o-medium";
+        object->setProperty("note_model",learned ? "interval" : "legacy");
+        if(!learned) status.setText(uiText("原模型正在预测；首次选择需载入缓存权重…"),juce::dontSendNotification);
         object->setProperty("reduce_repetition",reduceRepetition.getToggleState());
         object->setProperty("project",studio::projectJson(history.score()));
         object->setProperty("selected_track_id",juce::String(track.id));
@@ -410,15 +418,16 @@ private:
         const auto sourceSnapshot=juce::JSON::toString(studio::projectJson(history.score()));
         const double sent=juce::Time::getMillisecondCounterHiRes(), edited=noteEditStarted;
         juce::Component::SafePointer<Studio> safe(this);
-        noteBusy=true; updateSuggestionButtons();
-        if(!noteClient.request(juce::var(object),false,[safe,serial,trackId,sent,edited,sourceSnapshot](juce::var result,juce::String error) {
-            if(!safe) return;
+        noteBusy=true; noteRequestSerial=serial; updateSuggestionButtons();
+        if(!noteClient.request(juce::var(object),false,[safe,serial,trackId,sent,edited,sourceSnapshot,expectedModel](juce::var result,juce::String error) {
+            if(!safe || safe->noteRequestSerial!=serial) return;
             safe->noteBusy=false; safe->updateSuggestionButtons();
             if(serial!=safe->noteSerial || safe->history.score().tracks[static_cast<size_t>(safe->selected)].id!=trackId || juce::JSON::toString(studio::projectJson(safe->history.score()))!=sourceSnapshot) return;
             if(error.isNotEmpty()) { safe->status.setText(uiText("单音符补全：")+error,juce::dontSendNotification); return; }
             studio::Note candidate;
-            try { candidate=studio::readNextNote(safe->history.score(),trackId,result); }
+            try { candidate=studio::readNextNote(safe->history.score(),trackId,result,expectedModel); }
             catch(const std::exception& e) { safe->status.setText(uiText("预测未接受：")+juce::String::fromUTF8(e.what()),juce::dontSendNotification); return; }
+            safe->model.setText((expectedModel=="interval-note-gru-v2" ? uiText("新训练模型 · ") : uiText("原模型 · "))+result["model"]["sha256"].toString().substring(0,8),juce::dontSendNotification);
             safe->ghost=candidate; safe->ghostTrack=trackId; safe->ghostValid=true; safe->refresh();
             const auto explanation=result["explanation"];
             if(explanation.isObject()) {
@@ -426,7 +435,7 @@ private:
                 juce::String text=uiText("依据：当前轨道最近 ")+result["context_notes"].toString()+uiText(" 个音；末尾音符：");
                 if(auto* pitches=explanation["context_pitches"].getArray())
                     for(int i=juce::jmax(0,pitches->size()-8);i<pitches->size();++i) text+=pitchName(static_cast<int>((*pitches)[i]))+" ";
-                text+=uiText("\n音高候选（已选定起始时间等条件下的模型概率）：");
+                text+=static_cast<bool>(explanation["pitch_context_only"]) ? uiText("\n音高候选（依据前文音符计算的模型概率）：") : uiText("\n音高候选（已选定起始时间等条件下的模型概率）：");
                 if(auto* candidates=explanation["pitch_candidates"].getArray()) for(const auto& item:*candidates)
                     text+=pitchName(static_cast<int>(item["pitch"]))+" "+juce::String(static_cast<double>(item["probability"])*100,1)+"%   ";
                 const auto repeat=explanation["repetition"];
@@ -499,10 +508,10 @@ private:
     studio::History history;
     studio::AIClient ai, noteClient;
     juce::ToggleButton reduceRepetition {uiText("减少连续同音")};
-    juce::ToggleButton noteCompletion {uiText("单音符自动补全 · Tab接受 / Esc取消（实验版，延迟未认证）")};
+    juce::ToggleButton noteCompletion {uiText("自动补全 · Tab接受 / Esc取消（实验版）")};
     studio::Note ghost;
     bool ghostValid=false, noteBusy=false;
-    int noteSerial=0;
+    int noteSerial=0, noteRequestSerial=-1;
     double noteDue=0, noteEditStarted=0;
     std::string ghostTrack;
     studio::Score suggestion;
@@ -519,7 +528,7 @@ private:
     juce::TextButton play {uiText("播放")}, stop {uiText("停止")}, add {uiText("添加声部")}, open {uiText("打开工程")}, save {uiText("保存工程")}, importMidi {uiText("导入 MIDI")}, exportMidi {uiText("导出 MIDI")}, undo {uiText("撤销")}, redo {uiText("重做")}, mute {uiText("静音")}, solo {uiText("独奏")};
     juce::TextButton checkAI {uiText("检查音乐模型")}, continueAI {uiText("AI续写1小节")}, arrangeAI {uiText("多乐器编配")}, previewAI {uiText("试听建议")}, acceptAI {uiText("接受建议")}, cancelAI {uiText("取消AI建议")};
     juce::ToggleButton useGuitar {uiText("吉他")}, useBass {uiText("低音")}, useStrings {uiText("弦乐")}, useDrums {uiText("鼓")};
-    juce::ComboBox instrument, trackChoice, arrangeLength;
+    juce::ComboBox instrument, trackChoice, arrangeLength, noteModel;
     juce::Slider tempo, volume, pan, arrangeStart;
     juce::TextButton autoArrange {uiText("按这条旋律自动配器")};
     juce::Label autoHint;
@@ -545,7 +554,7 @@ public:
 class Application final : public juce::JUCEApplication {
 public:
     const juce::String getApplicationName() override { return "Midi Studio"; }
-    const juce::String getApplicationVersion() override { return "0.4.5"; }
+    const juce::String getApplicationVersion() override { return "0.5.0"; }
     void initialise(const juce::String&) override { window=std::make_unique<Window>(); }
     void shutdown() override { window.reset(); }
 private: std::unique_ptr<Window> window;

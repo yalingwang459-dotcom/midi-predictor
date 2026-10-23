@@ -12,13 +12,16 @@ inline Score withNextNote(const Score& source, const std::string& trackId, const
         throw std::runtime_error("预测音符超出单音补全范围");
     track->notes.push_back(note);validate(score);return score;
 }
-inline Note readNextNote(const Score& source, const std::string& id, const juce::var& result) {
+inline Note readNextNote(const Score& source, const std::string& id, const juce::var& result, const std::string& expectedModel = {}) {
     const auto* notes=result["notes"].getArray();
     if(result["kind"].toString()!="next_note" || result["track_id"].toString()!=juce::String(id) || !notes || notes->size()!=1)
         throw std::runtime_error("单音符预测格式或轨道不符");
     const auto model=result["model"];
-    if(!static_cast<bool>(model["ready"]) || model["model"].toString()!="midi-model-tv2o-medium" || model["sha256"].toString()!="82ac8b2217f8f66f79737e444fe60c686d3cbfee54b0c8ef717f701213bbbb83")
-        throw std::runtime_error("单音预测没有提供已验证的模型标识");
+    const auto name=model["model"].toString(),hash=model["sha256"].toString();
+    const bool original=name=="midi-model-tv2o-medium" && hash=="82ac8b2217f8f66f79737e444fe60c686d3cbfee54b0c8ef717f701213bbbb83";
+    const bool learned=name=="interval-note-gru-v2" && hash=="e7206395b721e41594ed03d0c51a4b50f4974ac68ecff32d515f4e35b35de1d7" && static_cast<int>(model["trained_steps"])==2220;
+    if(!static_cast<bool>(model["ready"]) || (!original && !learned) || (!expectedModel.empty() && name!=juce::String(expectedModel)))
+        throw std::runtime_error("预测模型与所选模型不符或权重未验证，请重启本次更新的音符补全AI服务");
     const auto n=(*notes)[0];
     for(const auto* field:{"pitch","start_beat","duration_beats","velocity"}) {
         const auto v=n[field];

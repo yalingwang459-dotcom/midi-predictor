@@ -83,7 +83,7 @@ files = ['desktop/CMakeLists.txt',
  'training/vendor/skytnt/LICENSE',
  'training/vendor/skytnt/NOTICE',
  'training/melody_arranger.py',
- 'desktop/AUTO-ARRANGE.md', 'training/next_note.py', '启动音符补全AI.command', 'desktop/NEXT-NOTE.md','desktop/src/NextNoteSuggestion.h']
+ 'desktop/AUTO-ARRANGE.md', 'training/next_note.py', '启动音符补全AI.command', 'desktop/NEXT-NOTE.md','desktop/src/NextNoteSuggestion.h','training/interval_note_model.py','training/interval_note_backend.py','training/weights/interval-note-v2.safetensors','training/weights/interval-note-v2.json','training/weights/CC0-SOURCE-LICENSE.txt','desktop/tests/NextNoteClient.cpp','desktop/MODEL-SWITCH.md']
 if source.resolve() != target.resolve():
     for name in files:
         if not (source/name).is_file(): raise SystemExit('更新包不完整，未更新：'+name)

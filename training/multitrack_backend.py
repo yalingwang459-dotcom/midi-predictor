@@ -25,12 +25,12 @@ def checksum(path):
     return h.hexdigest()
 
 
-def download_model(cache):
+def download_model(cache, *, local_only=False):
     from huggingface_hub import hf_hub_download
     root=Path(cache);root.mkdir(parents=True,exist_ok=True)
     files=[]
     for name,digest,size in [('config.json',CONFIG_SHA,None),('model.safetensors',WEIGHT_SHA,WEIGHT_BYTES)]:
-        path=Path(hf_hub_download(REPOSITORY,name,revision=REVISION,cache_dir=str(root)))
+        path=Path(hf_hub_download(REPOSITORY,name,revision=REVISION,cache_dir=str(root),local_files_only=local_only))
         if (size and path.stat().st_size!=size) or checksum(path)!=digest:
             raise ValueError('多乐器模型文件校验失败，未加载随机参数')
         files.append(path)

@@ -10,12 +10,12 @@ current=Path(sys.argv[1])
 downloads=Path.home()/'Downloads'
 preferred=downloads/'midi-predictor-453800848dbe6fbf94adbb5c1330a0d42f7eefee'
 def installed(path):
-    return (path/'desktop/.deps/JUCE/.git').exists() and (path/'training/multitrack_backend.py').is_file() and (path/'training/melody_arranger.py').is_file()
+    return (path/'desktop/.deps/JUCE/.git').exists() and (path/'training/multitrack_backend.py').is_file() and (path/'training/interval_note_backend.py').is_file()
 if installed(current): selected=current
 elif installed(preferred): selected=preferred
 else:
     matches=[path for path in downloads.glob('midi-predictor*') if installed(path)]
-    if len(matches)!=1: raise SystemExit('请先完成0.4.0桌面更新，再从原项目文件夹启动音符补全AI；未另建模型缓存。')
+    if len(matches)!=1: raise SystemExit('请先完成0.5.0桌面更新，再从原项目文件夹启动音符补全AI；未另建模型缓存。')
     selected=matches[0]
 print(selected)
 PY
@@ -29,6 +29,6 @@ done
 if [[ -z "$ai_python" ]]; then echo '需要 Python 3.11–3.13；请安装后重新打开本文件。'; exit 1; fi
 if [[ ! -x .venv-aria/bin/python ]]; then "$ai_python" -m venv .venv-aria; fi
 .venv-aria/bin/python -m pip install -r training/multitrack-inference-requirements.txt
-echo '单音符补全实验服务：只加载468MB MIDI模型，不加载Aria，不训练。'
+echo '单音符补全0.5.0：默认加载随包附带约1.8MB新模型；原模型选中后才加载缓存，不加载Aria，不训练。'
 echo '保持此窗口打开；最低配Mac性能尚未认证。'
 HF_HUB_DISABLE_XET=1 .venv-aria/bin/python -u -m training.desktop_service --backend note --replace-existing
