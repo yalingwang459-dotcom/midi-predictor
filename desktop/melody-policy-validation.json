@@ -1,0 +1,214 @@
+{
+  "scope": "Linux CPU2, real weights/HTTP/native validator; not Mac GUI or music quality certification",
+  "checks": [
+    {
+      "model": "interval",
+      "raw_note": {
+        "pitch": 66,
+        "start_beat": 3.0,
+        "duration_beats": 0.5,
+        "velocity": 60
+      },
+      "adjusted_note": {
+        "pitch": 72,
+        "start_beat": 3.0,
+        "duration_beats": 0.5,
+        "velocity": 60
+      },
+      "explanation": {
+        "enabled": true,
+        "settings": {
+          "low": 60,
+          "high": 72,
+          "tonic": 0,
+          "mode": "major",
+          "horizontal": true,
+          "closing": false
+        },
+        "stats": {
+          "window_notes": 6,
+          "transitions": 5,
+          "same_pitch_rate": 0.0,
+          "semitone_rate": 1.0,
+          "longest_same_pitch_run": 1,
+          "repeated_three_interval_patterns": 2,
+          "repeated_three_interval_pattern_rate": 0.6666666666666666
+        },
+        "chosen_reasons": [],
+        "selected_pitch": 72,
+        "original_best_pitch": 66,
+        "original_best_reasons": [
+          {
+            "reason": "不在指定调式音集中（软偏好，非禁用变化音）",
+            "logit_delta": -1.2
+          },
+          {
+            "reason": "第三次及以上连续小二度（软降权）",
+            "logit_delta": -1.5
+          },
+          {
+            "reason": "连续同方向级进较长（软降权，并非禁止音阶）",
+            "logit_delta": -0.7
+          },
+          {
+            "reason": "同一三音程模式此前已多次出现（轻度降权）",
+            "logit_delta": -0.8
+          }
+        ],
+        "changed_from_raw": true,
+        "scope": "Hard register and optional heuristic preferences, not learned rules or a verdict on classical correctness. No harmony supplied/checked."
+      },
+      "native_accept_save_undo_verified": true
+    },
+    {
+      "model": "legacy",
+      "raw_note": {
+        "pitch": 66,
+        "start_beat": 3.0,
+        "duration_beats": 0.5,
+        "velocity": 80
+      },
+      "adjusted_note": {
+        "pitch": 65,
+        "start_beat": 3.0,
+        "duration_beats": 0.5,
+        "velocity": 80
+      },
+      "explanation": {
+        "enabled": true,
+        "settings": {
+          "low": 60,
+          "high": 72,
+          "tonic": 0,
+          "mode": "major",
+          "horizontal": true,
+          "closing": false
+        },
+        "stats": {
+          "window_notes": 6,
+          "transitions": 5,
+          "same_pitch_rate": 0.0,
+          "semitone_rate": 1.0,
+          "longest_same_pitch_run": 1,
+          "repeated_three_interval_patterns": 2,
+          "repeated_three_interval_pattern_rate": 0.6666666666666666
+        },
+        "chosen_reasons": [
+          {
+            "reason": "连续同方向级进较长（软降权，并非禁止音阶）",
+            "logit_delta": -0.7
+          }
+        ],
+        "selected_pitch": 65,
+        "original_best_pitch": 66,
+        "original_best_reasons": [
+          {
+            "reason": "不在指定调式音集中（软偏好，非禁用变化音）",
+            "logit_delta": -1.2
+          },
+          {
+            "reason": "第三次及以上连续小二度（软降权）",
+            "logit_delta": -1.5
+          },
+          {
+            "reason": "连续同方向级进较长（软降权，并非禁止音阶）",
+            "logit_delta": -0.7
+          },
+          {
+            "reason": "同一三音程模式此前已多次出现（轻度降权）",
+            "logit_delta": -0.8
+          }
+        ],
+        "changed_from_raw": true,
+        "scope": "Hard register and optional heuristic preferences, not learned rules or a verdict on classical correctness. No harmony supplied/checked."
+      },
+      "native_accept_save_undo_verified": true
+    }
+  ],
+  "invalid_policy_rejected": true,
+  "rollouts": [
+    {
+      "policy_enabled": false,
+      "pitches": [
+        72,
+        71,
+        70,
+        69,
+        68,
+        67,
+        66,
+        65,
+        64,
+        63,
+        62,
+        61,
+        60,
+        59,
+        58,
+        57,
+        56,
+        55,
+        54,
+        53,
+        52,
+        51,
+        50,
+        49,
+        48,
+        47,
+        46
+      ],
+      "stats": {
+        "window_notes": 27,
+        "transitions": 26,
+        "same_pitch_rate": 0.0,
+        "semitone_rate": 1.0,
+        "longest_same_pitch_run": 1,
+        "repeated_three_interval_patterns": 23,
+        "repeated_three_interval_pattern_rate": 0.9583333333333334
+      }
+    },
+    {
+      "policy_enabled": true,
+      "pitches": [
+        72,
+        71,
+        70,
+        69,
+        68,
+        67,
+        71,
+        69,
+        67,
+        66,
+        64,
+        62,
+        61,
+        62,
+        64,
+        62,
+        61,
+        62,
+        64,
+        62,
+        61,
+        62,
+        64,
+        62,
+        64,
+        62,
+        64
+      ],
+      "stats": {
+        "window_notes": 27,
+        "transitions": 26,
+        "same_pitch_rate": 0.0,
+        "semitone_rate": 0.46153846153846156,
+        "longest_same_pitch_run": 1,
+        "repeated_three_interval_patterns": 11,
+        "repeated_three_interval_pattern_rate": 0.4583333333333333
+      }
+    }
+  ],
+  "music_quality_verified": false
+}

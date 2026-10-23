@@ -46,6 +46,10 @@ def generate(engine, value):
     started=time.perf_counter()
     project,track,events,origin,quarter,start,limit=prepare(value)
     last_pitch,repeat_count,penalty=repetition_adjustment([e[5] for e in events[3:]],value.get("reduce_repetition",False))
+    from .melody_policy import validate_policy,apply_policy,evidence
+    policy=validate_policy(value.get("melody_policy"))
+    policy_pitches=[e[5] for e in events[3:]]
+    reasons=None
     tok=engine.tokenizer
     context=[[tok.bos_id]+[tok.pad_id]*(tok.max_token_seq-1)]
     for event in events:
@@ -82,10 +86,10 @@ def generate(engine, value):
                 top=torch.topk(probabilities,5)
                 pitch_candidates=[dict(pitch=allowed[index]-tok.parameter_ids['pitch'][0],probability=prob)
                                   for index,prob in zip(top.indices.cpu().tolist(),top.values.cpu().tolist())]
-                scores=scores.clone()
+                scores,reasons=apply_policy(scores,policy_pitches,policy)
                 if penalty:scores[last_pitch]-=penalty
                 adjusted=torch.softmax(scores,dim=-1)
-                top=torch.topk(adjusted,5)
+                top=torch.topk(adjusted,min(5,int(torch.isfinite(adjusted).sum().item())))
                 ranked_candidates=[dict(pitch=allowed[index]-tok.parameter_ids['pitch'][0],weight=weight,
                                         raw_probability=float(probabilities[index].item()))
                                    for index,weight in zip(top.indices.cpu().tolist(),top.values.cpu().tolist())]
@@ -96,6 +100,7 @@ def generate(engine, value):
               duration_beats=attributes['duration']/16,velocity=attributes['velocity'])
     return dict(kind='next_note',track_id=track['id'],notes=[note],model={**engine.info,'capabilities':['next_note'],'conditioning':'last 64 events of selected track; one-event greedy decoding'},
                 explanation=dict(context_pitches=[e[5] for e in events[3:]],pitch_candidates=pitch_candidates,
+                    melody_policy=evidence(policy_pitches,policy,reasons,attributes["pitch"],pitch_candidates[0]["pitch"]),
                     pitch_conditioning='given context and already chosen next onset, track and channel',
                     selection='greedy with optional repetition penalty',ranked_candidates=ranked_candidates,
                     repetition=dict(enabled=value.get('reduce_repetition',False),run_length=repeat_count,penalty_logits=penalty),constraints=dict(max_rest_beats=2,max_duration_beats=4,allow_repeated_pitch=True)),

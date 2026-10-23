@@ -20,6 +20,25 @@ public:
         setSize(1200, 800);
         setWantsKeyboardFocus(true);
         addAndMakeVisible(noteCompletion);
+        for(auto* control:std::initializer_list<juce::Component*>{&policyEnabled,&policyKey,&policyLow,&policyHigh,&policyHorizontal,&policyClosing}) addAndMakeVisible(control);
+        policyEnabled.setToggleState(true,juce::dontSendNotification); policyHorizontal.setToggleState(true,juce::dontSendNotification);
+        policyKey.addItem(uiText("调性未指定"),1);
+        const char* keyNames[]={"C","C#","D","D#","E","F","F#","G","G#","A","A#","B"};
+        for(int i=0;i<12;++i) { policyKey.addItem(juce::String(keyNames[i])+uiText("大调"),i*2+2); policyKey.addItem(juce::String(keyNames[i])+uiText("小调"),i*2+3); }
+        policyKey.setSelectedId(1,juce::dontSendNotification);
+        for(int i=0;i<128;++i) { const auto name=juce::String(keyNames[i%12])+juce::String(i/12-1); policyLow.addItem(uiText("最低 ")+name,i+1); policyHigh.addItem(uiText("最高 ")+name,i+1); }
+        policyLow.setSelectedId(49,juce::dontSendNotification);policyHigh.setSelectedId(85,juce::dontSendNotification);
+        auto policyChanged=[this] {
+            const bool enabled=policyEnabled.getToggleState();
+            policyKey.setEnabled(enabled);policyLow.setEnabled(enabled);policyHigh.setEnabled(enabled);policyHorizontal.setEnabled(enabled);
+            policyClosing.setEnabled(enabled && policyKey.getSelectedId()>1);
+            if(policyKey.getSelectedId()==1)policyClosing.setToggleState(false,juce::dontSendNotification);
+            stopPlayback();invalidateNote();scheduleNote();
+        };
+        policyEnabled.onClick=policyHorizontal.onClick=policyClosing.onClick=policyChanged;
+        policyKey.onChange=policyLow.onChange=policyHigh.onChange=policyChanged;
+        policyClosing.setEnabled(false);
+
         addAndMakeVisible(noteModel);
         noteModel.addItem(uiText("新训练模型（轻量）"),1); noteModel.addItem(uiText("原模型（SkyTNT）"),2);
         noteModel.setSelectedId(1,juce::dontSendNotification);
@@ -35,7 +54,7 @@ public:
         for(auto* toggle:{&useGuitar,&useBass,&useStrings,&useDrums, &guideHarmony, &roomSound, &showAdvanced}) addAndMakeVisible(toggle);
         for (auto* label : {&status, &title, &clock, &model, &timelineTitle, &rollTitle, &tempoTitle, &volumeTitle, &panTitle, &autoHint}) addAndMakeVisible(label);
         for (auto* control : std::initializer_list<juce::Component*>{&instrument, &trackChoice, &tempo, &volume, &pan, &arrangeStart, &arrangeLength, &arrangeLabel, &chordEditor, &harmonyReport, &soundLabel}) addAndMakeVisible(control);
-        title.setText(uiText("Midi Studio · 原生桌面开发版 0.5.0 · 单音符补全（实验版）"), juce::dontSendNotification);
+        title.setText(uiText("Midi Studio · 原生桌面开发版 0.6.0 · 单音符补全（实验版）"), juce::dontSendNotification);
         arrangeLabel.setText(uiText("编配乐器 / 从小节"),juce::dontSendNotification);
         for(auto* toggle:{&useGuitar,&useBass,&useStrings}) toggle->setToggleState(true,juce::dontSendNotification);
         arrangeStart.setRange(1,64,1); arrangeStart.setValue(1); arrangeStart.setTextBoxStyle(juce::Slider::TextBoxLeft,false,45,24);
@@ -141,6 +160,7 @@ public:
         mute.setBounds(row.removeFromLeft(70).reduced(2)); solo.setBounds(row.removeFromLeft(70).reduced(2));
         volumeTitle.setBounds(row.removeFromLeft(42)); volume.setBounds(row.removeFromLeft(155)); panTitle.setBounds(row.removeFromLeft(42)); pan.setBounds(row.removeFromLeft(155));
         row=bounds.removeFromTop(32); noteCompletion.setBounds(row.removeFromLeft(430)); reduceRepetition.setBounds(row.removeFromLeft(170)); noteModel.setBounds(row.removeFromLeft(260));
+        row=bounds.removeFromTop(32);policyEnabled.setBounds(row.removeFromLeft(140));policyKey.setBounds(row.removeFromLeft(190).reduced(2));policyLow.setBounds(row.removeFromLeft(125).reduced(2));policyHigh.setBounds(row.removeFromLeft(125).reduced(2));policyHorizontal.setBounds(row.removeFromLeft(155));policyClosing.setBounds(row.removeFromLeft(130));
         autoArrange.setVisible(showAdvanced.getToggleState()); autoHint.setVisible(showAdvanced.getToggleState());
         if(showAdvanced.getToggleState()) { row=bounds.removeFromTop(38); autoArrange.setBounds(row.removeFromLeft(220).reduced(2)); autoHint.setBounds(row); }
         row = bounds.removeFromTop(40);
@@ -159,7 +179,7 @@ public:
         }
         row=bounds.removeFromTop(34); loadFont.setBounds(row.removeFromLeft(110).reduced(2)); compareFont.setBounds(row.removeFromLeft(125).reduced(2)); roomSound.setBounds(row.removeFromLeft(95)); soundLabel.setBounds(row);
         status.setBounds(bounds.removeFromBottom(45));
-        predictionEvidence.setBounds(bounds.removeFromBottom(bounds.getHeight()<200 ? 50 : 90).reduced(0,3));
+        predictionEvidence.setBounds(bounds.removeFromBottom(bounds.getHeight()<230 ? 65 : 120).reduced(0,3));
         timelineTitle.setBounds(bounds.removeFromTop(26));
         timeline = bounds.removeFromTop(juce::jmin(220,juce::jmax(0,(bounds.getHeight()-100)/3))).reduced(0,8);
         rollTitle.setBounds(bounds.removeFromTop(26));
@@ -412,6 +432,12 @@ private:
         object->setProperty("note_model",learned ? "interval" : "legacy");
         if(!learned) status.setText(uiText("原模型正在预测；首次选择需载入缓存权重…"),juce::dontSendNotification);
         object->setProperty("reduce_repetition",reduceRepetition.getToggleState());
+        auto* policy=new juce::DynamicObject();
+        policy->setProperty("enabled",policyEnabled.getToggleState());policy->setProperty("low",policyLow.getSelectedId()-1);policy->setProperty("high",policyHigh.getSelectedId()-1);
+        const int key=policyKey.getSelectedId()-2;
+        policy->setProperty("tonic",key<0 ? juce::var() : juce::var(key/2));policy->setProperty("mode",key>=0 && key%2 ? "minor" : "major");
+        policy->setProperty("horizontal",policyHorizontal.getToggleState());policy->setProperty("closing",policyClosing.getToggleState());
+        object->setProperty("melody_policy",juce::var(policy));
         object->setProperty("project",studio::projectJson(history.score()));
         object->setProperty("selected_track_id",juce::String(track.id));
         const auto serial=noteSerial; const auto trackId=track.id;
@@ -424,6 +450,9 @@ private:
             safe->noteBusy=false; safe->updateSuggestionButtons();
             if(serial!=safe->noteSerial || safe->history.score().tracks[static_cast<size_t>(safe->selected)].id!=trackId || juce::JSON::toString(studio::projectJson(safe->history.score()))!=sourceSnapshot) return;
             if(error.isNotEmpty()) { safe->status.setText(uiText("单音符补全：")+error,juce::dontSendNotification); return; }
+            if(safe->policyEnabled.getToggleState() && !static_cast<bool>(result["explanation"]["melody_policy"]["enabled"])) {
+                safe->status.setText(uiText("服务未确认旋律条件生效，预测已拒绝；需重启本次更新后的AI服务。"),juce::dontSendNotification);return;
+            }
             studio::Note candidate;
             try { candidate=studio::readNextNote(safe->history.score(),trackId,result,expectedModel); }
             catch(const std::exception& e) { safe->status.setText(uiText("预测未接受：")+juce::String::fromUTF8(e.what()),juce::dontSendNotification); return; }
@@ -443,6 +472,21 @@ private:
                 if(auto* candidates=explanation["ranked_candidates"].getArray()) for(const auto& item:*candidates)
                     text+=pitchName(static_cast<int>(item["pitch"]))+" "+juce::String(static_cast<double>(item["weight"])*100,1)+"%   ";
                 text+=uiText("\n选择排序最高者，非硬禁同音；休止≤2拍，时长≤4拍。原始概率与调整权重均非审美分或准确率。");
+                const auto policy=explanation["melody_policy"];
+                if(policy.isObject()) {
+                    const auto stats=policy["stats"];
+                    text+=uiText("\n横向统计（末尾最多64音，非审美分）：同音 ")+(stats["same_pitch_rate"].isVoid() ? juce::String("—") : juce::String(static_cast<double>(stats["same_pitch_rate"])*100,1)+"%")+uiText("；小二度 ")+(stats["semitone_rate"].isVoid() ? juce::String("—") : juce::String(static_cast<double>(stats["semitone_rate"])*100,1)+"%")+uiText("；最长同音 ")+stats["longest_same_pitch_run"].toString()+uiText("；重复三音程模式计数 ")+stats["repeated_three_interval_patterns"].toString();
+                    text+=static_cast<bool>(policy["enabled"]) ? uiText("\n当前规则影响：") : uiText("\n旋律条件已关闭。");
+                    if(auto* reasons=policy["chosen_reasons"].getArray()) {
+                        if(reasons->isEmpty() && static_cast<bool>(policy["enabled"]))text+=uiText("所选音在指定音域内，无额外软加减分。");
+                        for(const auto& reason:*reasons)text+=reason["reason"].toString()+" ("+reason["logit_delta"].toString()+")；";
+                    }
+                    if(static_cast<bool>(policy["changed_from_raw"])) {
+                        text+=uiText("\n原始首选 ")+pitchName(static_cast<int>(policy["original_best_pitch"]))+uiText(" 受到：");
+                        if(auto* reasons=policy["original_best_reasons"].getArray())for(const auto& reason:*reasons)text+=reason["reason"].toString()+uiText("；");
+                    }
+                    text+=uiText("未提供和声，未作和声合法性判断。");
+                } else if(safe->policyEnabled.getToggleState()) text+=uiText("\n服务未返回旋律条件，请重启更新后的服务；当前规则未确认生效。");
                 safe->predictionEvidence.setText(text,false);
             } else safe->predictionEvidence.setText(uiText("服务未返回预测依据，请重启更新后的“启动音符补全AI.command”。"),false);
             safe->status.setText(uiText("下一个音符 · Tab接受 / Esc取消 · 编辑至建议就绪 ")+juce::String(juce::Time::getMillisecondCounterHiRes()-edited,0)+uiText(" ms（含100ms等待；屏幕呈现另需一帧）· 请求 ")+juce::String(juce::Time::getMillisecondCounterHiRes()-sent,0)+" ms",juce::dontSendNotification);
@@ -507,6 +551,8 @@ private:
     }
     studio::History history;
     studio::AIClient ai, noteClient;
+    juce::ToggleButton policyEnabled {uiText("使用旋律条件")},policyHorizontal {uiText("横向发展偏好")},policyClosing {uiText("乐句收束偏好")};
+    juce::ComboBox policyKey,policyLow,policyHigh;
     juce::ToggleButton reduceRepetition {uiText("减少连续同音")};
     juce::ToggleButton noteCompletion {uiText("自动补全 · Tab接受 / Esc取消（实验版）")};
     studio::Note ghost;
@@ -554,7 +600,7 @@ public:
 class Application final : public juce::JUCEApplication {
 public:
     const juce::String getApplicationName() override { return "Midi Studio"; }
-    const juce::String getApplicationVersion() override { return "0.5.0"; }
+    const juce::String getApplicationVersion() override { return "0.6.0"; }
     void initialise(const juce::String&) override { window=std::make_unique<Window>(); }
     void shutdown() override { window.reset(); }
 private: std::unique_ptr<Window> window;

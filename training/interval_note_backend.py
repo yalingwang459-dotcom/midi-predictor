@@ -50,7 +50,10 @@ class IntervalNoteEngine:
         from .interval_note_model import features
         from .next_note import repetition_adjustment
         started=time.perf_counter();track,events,end,remaining=prepare_interval(value)
+        from .melody_policy import validate_policy,apply_policy,evidence
+        policy=validate_policy(value.get('melody_policy'))
         last=events[-1][2];pitches=[e[2] for e in events]
+        policy_pitches=[n['pitch'] for n in sorted(track['notes'],key=lambda n:(n['start_beat'],n['pitch']))][-64:]
         _,run,penalty=repetition_adjustment(pitches,value.get('reduce_repetition',False))
         if not self.lock.acquire(blocking=False):raise RuntimeError('新模型忙，请稍候')
         try:
@@ -59,7 +62,7 @@ class IntervalNoteEngine:
                 # Collapse offset logits onto 128 legal absolute MIDI pitches.
                 offsets=torch.arange(128)-last+127
                 scores=pitch_logits[0,offsets].float();raw=torch.softmax(scores,dim=-1)
-                adjusted=scores.clone()
+                adjusted,reasons=apply_policy(scores,policy_pitches,policy)
                 if penalty:adjusted[last]-=penalty
                 weights=torch.softmax(adjusted,dim=-1)
                 chosen=int(adjusted.argmax().item())
@@ -69,12 +72,13 @@ class IntervalNoteEngine:
                 max_duration=min(96,math.floor((256-start)*24+1e-6))
                 duration=1+int(duration_logits[0,1:max_duration+1].argmax().item())
                 velocity=min(127,int(velocity_logits[0].argmax().item())*8+4)
-                top=raw.topk(5);ranked=weights.topk(5)
+                top=raw.topk(5);ranked=weights.topk(min(5,int(torch.isfinite(adjusted).sum().item())))
                 candidates=[dict(pitch=i,probability=p) for i,p in zip(top.indices.tolist(),top.values.tolist())]
                 ranks=[dict(pitch=i,weight=p,raw_probability=float(raw[i].item())) for i,p in zip(ranked.indices.tolist(),ranked.values.tolist())]
             return dict(kind='next_note',track_id=track['id'],notes=[dict(pitch=chosen,start_beat=start,duration_beats=duration/24,velocity=velocity)],
                 model=self.info,context_notes=len(events),
                 explanation=dict(context_pitches=pitches,pitch_candidates=candidates,ranked_candidates=ranks,
+                    melody_policy=evidence(policy_pitches,policy,reasons,chosen,int(raw.argmax().item())),
                     pitch_context_only=True,pitch_conditioning='previous actual notes only; independent next-event heads',
                     selection='greedy learned interval, optional visible repetition penalty',
                     repetition=dict(enabled=value.get('reduce_repetition',False),run_length=run,penalty_logits=penalty),

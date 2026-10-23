@@ -3,7 +3,7 @@
 #include <iostream>
 int main(int argc,char** argv) {
     try {
-        if(argc!=4) throw std::runtime_error("source.json accepted.json interval|legacy");
+        if(argc!=4 && argc!=5) throw std::runtime_error("source.json accepted.json interval|legacy");
         juce::ScopedJuceInitialiser_GUI init;
         const auto source=studio::readProject(juce::File(juce::String::fromUTF8(argv[1])));
         const auto id=source.tracks.front().id;
@@ -13,11 +13,13 @@ int main(int argc,char** argv) {
         payload.getDynamicObject()->setProperty("project",studio::projectJson(source));
         payload.getDynamicObject()->setProperty("selected_track_id",juce::String(id));
         payload.getDynamicObject()->setProperty("reduce_repetition",false);
+        if(argc==5)payload.getDynamicObject()->setProperty("melody_policy",juce::JSON::parse(juce::File(juce::String::fromUTF8(argv[4]))));
         bool done=false;juce::var result;juce::String failure;studio::AIClient client;
         if(!client.request(payload,false,[&](juce::var r,juce::String error){result=r;failure=error;done=true;})) throw std::runtime_error("Client busy");
         const auto end=juce::Time::getMillisecondCounterHiRes()+35000;
         while(!done && juce::Time::getMillisecondCounterHiRes()<end)juce::MessageManager::getInstance()->runDispatchLoopUntil(10);
         if(!done || failure.isNotEmpty()) throw std::runtime_error(failure.toStdString());
+        if(argc==5 && !static_cast<bool>(result["explanation"]["melody_policy"]["enabled"])) throw std::runtime_error("Policy not applied");
         const auto note=studio::readNextNote(source,id,result,expected);
         const auto preview=studio::withNextNote(source,id,note);
         if(source.tracks.front().notes.size()+1!=preview.tracks.front().notes.size()) throw std::runtime_error("Not exactly one accepted note");
