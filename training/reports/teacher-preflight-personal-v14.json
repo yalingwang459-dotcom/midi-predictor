@@ -1,0 +1,54 @@
+{
+  "data_hash": "12c75a61b64f3f3b12a396209ab67a3b278ef05f6428529317dd6a35e5d062c0",
+  "teacher": {
+    "ready": true,
+    "model": "midi-model-tv2o-medium",
+    "sha256": "82ac8b2217f8f66f79737e444fe60c686d3cbfee54b0c8ef717f701213bbbb83",
+    "repository": "skytnt/midi-model-tv2o-medium",
+    "revision": "0f8f265d4330f4e46527ac2313200254c5757f5f",
+    "device": "cpu",
+    "capabilities": [
+      "constrained_multitrack_accompaniment",
+      "next_note"
+    ],
+    "next_note_protocol": 1,
+    "prediction_evidence": true,
+    "repetition_control": true,
+    "conditioning": "optional whole-region heuristic harmony guides logits; melody events injected chronologically; per-bar part coverage/duration constraints; other original tracks preserved, not model conditions",
+    "music_quality_verified": false
+  },
+  "student_sha256": "5790f7d682da40500c2ee44f60275c1bfa6d28ba6c483578b4f06bba60635e69",
+  "validation": {
+    "classical": {
+      "examples": 64,
+      "teacher_accuracy": 0.46875,
+      "student_accuracy": 0.234375
+    },
+    "pop_song": {
+      "examples": 64,
+      "teacher_accuracy": 0.390625,
+      "student_accuracy": 0.140625
+    },
+    "traditional_tune": {
+      "examples": 64,
+      "teacher_accuracy": 0.546875,
+      "student_accuracy": 0.40625
+    }
+  },
+  "teacher_macro": 0.46875,
+  "student_macro": 0.2604166666666667,
+  "distillation_preflight_passed": true,
+  "gate": "Teacher higher validation macro accuracy and no style below the student on paired64/style pilot; no claim of music-quality superiority",
+  "mean_offline_amortized_ms": 71.79064644212,
+  "timing_scope": "CPUteacher grouped batches,offline only; not per-request or Mac latency",
+  "caveats": [
+    "Teacher pretraining source overlap with evaluation music unknown",
+    "Teacher chooses its own next onset before pitch; actual next onset never given",
+    "Small paired validation preflight,not untouched test or listening certification"
+  ],
+  "installed_in_desktop": false,
+  "cached_train_targets": 1152,
+  "train_cache_sha256": "4be6dd2e4726183853cae6f5e278d65cfdf01c1b3c3961c9f01ad239b29bc5f3",
+  "validation_cache_sha256": "a57b595ccd1118353f93bd66446dc8d33c829d57fc55303db7313959aa5f808b",
+  "teacher_prediction_protocol": "Observed notes, known meter, fixed120BPM/piano; own greedy next onset constrained by past end+max2quarter rest; no repetition/harmony policy, no actual future note/timing inputs"
+}
