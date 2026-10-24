@@ -39,7 +39,7 @@ class IntervalNoteEngine:
         self.model=IntervalNoteModel();self.model.load_state_dict(load_file(str(path)),strict=True);self.model.eval()
         self.lock=threading.Lock()
         self.info=dict(ready=True,model=MODEL_ID,sha256=WEIGHT_SHA,parameters=440849,trained_steps=2220,
-            device='cpu',capabilities=['next_note'],next_note_protocol=2,prediction_evidence=True,repetition_control=True,
+            device='cpu',capabilities=['next_note'],next_note_protocol=2,prediction_evidence=True,repetition_control=True,loop_guard_protocol=1,
             conditioning='last 16 actual notes; learned interval/rhythm GRU; no future input',
             training_scope='CC0 classical string quartet staff excerpts',music_quality_verified=False)
         # Prime the real model; no synthetic material is used for training.
@@ -49,6 +49,7 @@ class IntervalNoteEngine:
         import torch
         from .interval_note_model import features
         from .next_note import repetition_adjustment
+        from .note_loop_guard import apply_loop_guard
         started=time.perf_counter();track,events,end,remaining=prepare_interval(value)
         from .melody_policy import validate_policy,apply_policy,evidence
         policy=validate_policy(value.get('melody_policy'))
@@ -64,6 +65,7 @@ class IntervalNoteEngine:
                 scores=pitch_logits[0,offsets].float();raw=torch.softmax(scores,dim=-1)
                 adjusted,reasons=apply_policy(scores,policy_pitches,policy)
                 if penalty:adjusted[last]-=penalty
+                adjusted,loop_guard=apply_loop_guard(adjusted,policy_pitches,value.get('loop_guard',True))
                 weights=torch.softmax(adjusted,dim=-1)
                 chosen=int(adjusted.argmax().item())
                 max_gap=min(48,math.floor((remaining-1/24)*24+1e-6))
@@ -80,9 +82,9 @@ class IntervalNoteEngine:
                 explanation=dict(context_pitches=pitches,pitch_candidates=candidates,ranked_candidates=ranks,
                     melody_policy=evidence(policy_pitches,policy,reasons,chosen,int(raw.argmax().item())),
                     pitch_context_only=True,pitch_conditioning='previous actual notes only; independent next-event heads',
-                    selection='greedy learned interval, optional visible repetition penalty',
+                    selection='highest legal model score after visible preferences and opt-out same-pitch loop guard',loop_guard=loop_guard,
                     repetition=dict(enabled=value.get('reduce_repetition',False),run_length=run,penalty_logits=penalty),
-                    constraints=dict(max_rest_beats=2,max_duration_beats=4,allow_repeated_pitch=True)),
+                    constraints=dict(max_rest_beats=2,max_duration_beats=4,allow_repeated_pitch=True,max_consecutive_same_pitch=4 if loop_guard['enabled'] else None)),
                 request_ms=(time.perf_counter()-started)*1000,performance_certified=False,
                 decoding='one learned forward pass -> exactly one note; 1/24 beat; valid time/duration masks',music_quality_verified=False)
         finally:self.lock.release()

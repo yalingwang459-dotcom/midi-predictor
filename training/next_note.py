@@ -46,6 +46,7 @@ def generate(engine, value):
     started=time.perf_counter()
     project,track,events,origin,quarter,start,limit=prepare(value)
     last_pitch,repeat_count,penalty=repetition_adjustment([e[5] for e in events[3:]],value.get("reduce_repetition",False))
+    from .note_loop_guard import apply_loop_guard
     from .melody_policy import validate_policy,apply_policy,evidence
     policy=validate_policy(value.get("melody_policy"))
     policy_pitches=[e[5] for e in events[3:]]
@@ -88,6 +89,7 @@ def generate(engine, value):
                                   for index,prob in zip(top.indices.cpu().tolist(),top.values.cpu().tolist())]
                 scores,reasons=apply_policy(scores,policy_pitches,policy)
                 if penalty:scores[last_pitch]-=penalty
+                scores,loop_guard=apply_loop_guard(scores,policy_pitches,value.get('loop_guard',True))
                 adjusted=torch.softmax(scores,dim=-1)
                 top=torch.topk(adjusted,min(5,int(torch.isfinite(adjusted).sum().item())))
                 ranked_candidates=[dict(pitch=allowed[index]-tok.parameter_ids['pitch'][0],weight=weight,
@@ -102,7 +104,7 @@ def generate(engine, value):
                 explanation=dict(context_pitches=[e[5] for e in events[3:]],pitch_candidates=pitch_candidates,
                     melody_policy=evidence(policy_pitches,policy,reasons,attributes["pitch"],pitch_candidates[0]["pitch"]),
                     pitch_conditioning='given context and already chosen next onset, track and channel',
-                    selection='greedy with optional repetition penalty',ranked_candidates=ranked_candidates,
-                    repetition=dict(enabled=value.get('reduce_repetition',False),run_length=repeat_count,penalty_logits=penalty),constraints=dict(max_rest_beats=2,max_duration_beats=4,allow_repeated_pitch=True)),
+                    selection='highest legal model score with visible preferences and opt-out loop guard',loop_guard=loop_guard,ranked_candidates=ranked_candidates,
+                    repetition=dict(enabled=value.get('reduce_repetition',False),run_length=repeat_count,penalty_logits=penalty),constraints=dict(max_rest_beats=2,max_duration_beats=4,allow_repeated_pitch=True,max_consecutive_same_pitch=4 if loop_guard['enabled'] else None)),
                 context_notes=len(events)-3,request_ms=(time.perf_counter()-started)*1000,
                 performance_certified=False,decoding='one note event; greedy constrained token decoding')

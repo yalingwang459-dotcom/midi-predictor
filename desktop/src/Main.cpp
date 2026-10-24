@@ -43,8 +43,8 @@ public:
         noteModel.addItem(uiText("新训练模型（轻量）"),1); noteModel.addItem(uiText("原模型（SkyTNT）"),2);
         noteModel.setSelectedId(1,juce::dontSendNotification);
         noteModel.onChange=[this] { stopPlayback(); invalidateNote(); scheduleNote(); };
-        addAndMakeVisible(reduceRepetition); reduceRepetition.setToggleState(false,juce::dontSendNotification);
-        reduceRepetition.onClick=[this] { invalidateNote(); scheduleNote(); };
+        addAndMakeVisible(loopGuard); loopGuard.setToggleState(true,juce::dontSendNotification);
+        loopGuard.onClick=[this] { invalidateNote(); scheduleNote(); };
         addAndMakeVisible(predictionEvidence);
         predictionEvidence.setMultiLine(true); predictionEvidence.setReadOnly(true); predictionEvidence.setScrollbarsShown(true);
         predictionEvidence.setText(uiText("预测依据：写入音符后，显示真实音高候选排名。分数不是好听程度，也不是准确率。"));
@@ -159,7 +159,7 @@ public:
         trackChoice.setBounds(row.removeFromLeft(180).reduced(2)); instrument.setBounds(row.removeFromLeft(135).reduced(2));
         mute.setBounds(row.removeFromLeft(70).reduced(2)); solo.setBounds(row.removeFromLeft(70).reduced(2));
         volumeTitle.setBounds(row.removeFromLeft(42)); volume.setBounds(row.removeFromLeft(155)); panTitle.setBounds(row.removeFromLeft(42)); pan.setBounds(row.removeFromLeft(155));
-        row=bounds.removeFromTop(32); noteCompletion.setBounds(row.removeFromLeft(430)); reduceRepetition.setBounds(row.removeFromLeft(170)); noteModel.setBounds(row.removeFromLeft(260));
+        row=bounds.removeFromTop(32); noteCompletion.setBounds(row.removeFromLeft(430)); loopGuard.setBounds(row.removeFromLeft(210)); noteModel.setBounds(row.removeFromLeft(260));
         row=bounds.removeFromTop(32);policyEnabled.setBounds(row.removeFromLeft(140));policyKey.setBounds(row.removeFromLeft(190).reduced(2));policyLow.setBounds(row.removeFromLeft(125).reduced(2));policyHigh.setBounds(row.removeFromLeft(125).reduced(2));policyHorizontal.setBounds(row.removeFromLeft(155));policyClosing.setBounds(row.removeFromLeft(130));
         autoArrange.setVisible(showAdvanced.getToggleState()); autoHint.setVisible(showAdvanced.getToggleState());
         if(showAdvanced.getToggleState()) { row=bounds.removeFromTop(38); autoArrange.setBounds(row.removeFromLeft(220).reduced(2)); autoHint.setBounds(row); }
@@ -431,7 +431,7 @@ private:
         const std::string expectedModel=learned ? "interval-note-gru-v2" : "midi-model-tv2o-medium";
         object->setProperty("note_model",learned ? "interval" : "legacy");
         if(!learned) status.setText(uiText("原模型正在预测；首次选择需载入缓存权重…"),juce::dontSendNotification);
-        object->setProperty("reduce_repetition",reduceRepetition.getToggleState());
+        object->setProperty("loop_guard",loopGuard.getToggleState());
         auto* policy=new juce::DynamicObject();
         policy->setProperty("enabled",policyEnabled.getToggleState());policy->setProperty("low",policyLow.getSelectedId()-1);policy->setProperty("high",policyHigh.getSelectedId()-1);
         const int key=policyKey.getSelectedId()-2;
@@ -457,6 +457,9 @@ private:
             try { candidate=studio::readNextNote(safe->history.score(),trackId,result,expectedModel); }
             catch(const std::exception& e) { safe->status.setText(uiText("预测未接受：")+juce::String::fromUTF8(e.what()),juce::dontSendNotification); return; }
             safe->model.setText((expectedModel=="interval-note-gru-v2" ? uiText("新训练模型 · ") : uiText("原模型 · "))+result["model"]["sha256"].toString().substring(0,8),juce::dontSendNotification);
+            if(safe->loopGuard.getToggleState() && !static_cast<bool>(result["explanation"]["loop_guard"]["enabled"])) {
+                safe->status.setText(uiText("当前服务不支持同音保护，请重启更新后的音符补全服务。"),juce::dontSendNotification); return;
+            }
             safe->ghost=candidate; safe->ghostTrack=trackId; safe->ghostValid=true; safe->refresh();
             const auto explanation=result["explanation"];
             if(explanation.isObject()) {
@@ -471,7 +474,11 @@ private:
                 text+=static_cast<double>(repeat["penalty_logits"])>0 ? uiText("\n连续同音已达2次，同音排序分减3（程序规则）；调整后权重：") : uiText("\n未触发连续同音降权；排序权重：");
                 if(auto* candidates=explanation["ranked_candidates"].getArray()) for(const auto& item:*candidates)
                     text+=pitchName(static_cast<int>(item["pitch"]))+" "+juce::String(static_cast<double>(item["weight"])*100,1)+"%   ";
-                text+=uiText("\n选择排序最高者，非硬禁同音；休止≤2拍，时长≤4拍。原始概率与调整权重均非审美分或准确率。");
+                const auto guard=explanation["loop_guard"];
+                if(static_cast<bool>(guard["enabled"]))
+                    text+=static_cast<bool>(guard["triggered"]) ? uiText("\n同音保护已触发：连续同音达到4次，改选其余合法候选（程序规则，可关闭）。") : uiText("\n同音保护已开启：允许最多4个连续同音，达到上限后改选其他合法候选。");
+                else text+=uiText("\n同音保护已关闭，允许不限次数重复。");
+                text+=uiText("\n休止≤2拍，时长≤4拍。原始模型概率保持不变；排序权重不是审美分或准确率。");
                 const auto policy=explanation["melody_policy"];
                 if(policy.isObject()) {
                     const auto stats=policy["stats"];
@@ -553,7 +560,7 @@ private:
     studio::AIClient ai, noteClient;
     juce::ToggleButton policyEnabled {uiText("使用旋律条件")},policyHorizontal {uiText("横向发展偏好")},policyClosing {uiText("乐句收束偏好")};
     juce::ComboBox policyKey,policyLow,policyHigh;
-    juce::ToggleButton reduceRepetition {uiText("减少连续同音")};
+    juce::ToggleButton loopGuard {uiText("同音保护（最多4次）")};
     juce::ToggleButton noteCompletion {uiText("自动补全 · Tab接受 / Esc取消（实验版）")};
     studio::Note ghost;
     bool ghostValid=false, noteBusy=false;
