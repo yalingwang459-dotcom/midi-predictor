@@ -1,0 +1,51 @@
+{
+  "data_hash": "1c838f9265c0c0b89dbbc8ec75addcc13e2d1631ecf39631e6d5d8822bd87e24",
+  "student_sha256": "690d4633504213244632127bfe3f450ec264410ccf843aab4996eec941c9d373",
+  "validation": {
+    "classical": {
+      "examples": 64,
+      "teacher_accuracy": 0.46875,
+      "student_accuracy": 0.234375
+    },
+    "pop_song": {
+      "examples": 64,
+      "teacher_accuracy": 0.390625,
+      "student_accuracy": 0.140625
+    },
+    "traditional_tune": {
+      "examples": 64,
+      "teacher_accuracy": 0.546875,
+      "student_accuracy": 0.421875
+    }
+  },
+  "preflight_passed": true,
+  "caveat": "Teacher superiority checked only on unchanged source validation,not quality certification for altered contexts; pretraining overlap unknown",
+  "teacher": {
+    "ready": true,
+    "model": "midi-model-tv2o-medium",
+    "sha256": "82ac8b2217f8f66f79737e444fe60c686d3cbfee54b0c8ef717f701213bbbb83",
+    "repository": "skytnt/midi-model-tv2o-medium",
+    "revision": "0f8f265d4330f4e46527ac2313200254c5757f5f",
+    "device": "cpu",
+    "capabilities": [
+      "constrained_multitrack_accompaniment",
+      "next_note"
+    ],
+    "next_note_protocol": 1,
+    "prediction_evidence": true,
+    "repetition_control": true,
+    "conditioning": "optional whole-region heuristic harmony guides logits; melody events injected chronologically; per-bar part coverage/duration constraints; other original tracks preserved, not model conditions",
+    "music_quality_verified": false
+  },
+  "cache_sha256": "21d2df8fe5275ad89316522c94fc2757a5fd93bcd1673ce8e8369b8665f88eed",
+  "cached_train_contexts": 288,
+  "counts": {
+    "histories": 288,
+    "generated_notes": 864,
+    "changed_notes": 646,
+    "changed_last_notes": 241
+  },
+  "teacher_student_top1_agreement": 0.5381944179534912,
+  "seconds": 20.04526343900943,
+  "scope": "Offline labels of changed TRAINcontexts only; source next note not treated as target; no inference loop guard applied; pitch-only history with source rhythm retained"
+}

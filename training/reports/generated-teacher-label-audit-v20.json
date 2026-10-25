@@ -1,0 +1,20 @@
+{
+  "scope": "Train-only label diagnostic,not musical quality or future ground-truth correctness",
+  "by_style": {
+    "classical": {
+      "generated_repeated_contexts": 10,
+      "student_top1_repeat": 10,
+      "teacher_top1_repeat": 7
+    },
+    "pop_song": {
+      "generated_repeated_contexts": 54,
+      "student_top1_repeat": 53,
+      "teacher_top1_repeat": 32
+    },
+    "traditional_tune": {
+      "generated_repeated_contexts": 26,
+      "student_top1_repeat": 24,
+      "teacher_top1_repeat": 14
+    }
+  }
+}
