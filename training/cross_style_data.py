@@ -34,7 +34,7 @@ def chord_members(notes):
         group.append(n);end=max(end,n['start_beat']+n['duration_beats'])
     flush();return bad
 
-def make_rows(notes,timing,boundaries,ident):
+def make_rows(notes,timing,boundaries,ident,maximum=128):
     bad=chord_members(notes);clean=[];dropped=Counter();boundaries=set(boundaries)
     for n in notes:
         if (n['start_beat'],n['pitch']) in bad or not 0<n['duration_beats']<=4:
@@ -48,7 +48,7 @@ def make_rows(notes,timing,boundaries,ident):
         meter_id=conditions[-1][0];n=(meter_id-1)//4+1;d=(2,4,8,16)[(meter_id-1)%4]
         r['tokens'][4]=tid(f'METER_{n}_{d}')
         rows.append(r)
-    return cap(rows),dict(dropped)
+    return (rows if maximum is None else cap(rows,maximum)),dict(dropped)
 
 def score_material(score,part_index=0):
     part=score.parts[part_index];bars=[];boundaries=set()
