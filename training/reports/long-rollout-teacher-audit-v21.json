@@ -1,0 +1,1151 @@
+{
+  "roster": {
+    "data_hash": "1c838f9265c0c0b89dbbc8ec75addcc13e2d1631ecf39631e6d5d8822bd87e24",
+    "student_sha256": "1d6819283a33e803e7935cc4be88cf95ccc33b5c583e5f9e20d6d6482f439918",
+    "train_indices": [
+      9387,
+      7170,
+      9021,
+      6686,
+      7827,
+      7327,
+      9690,
+      9889,
+      8835,
+      5991,
+      9436,
+      5347,
+      66,
+      173,
+      380,
+      504,
+      624,
+      726,
+      826,
+      977,
+      1108,
+      1166,
+      1391,
+      1471,
+      17532,
+      17610,
+      17686,
+      17757,
+      17803,
+      17865,
+      17952,
+      18014,
+      18127,
+      18155,
+      18253,
+      18337
+    ],
+    "selection": "Before teacher inference,12TRAINcomposition groups/style by SHA256 order; prefer>=20observed notes else>=8; horizons8/16/24; full generated pitch/gap/duration/velocity/phase,causal26quarter/64note crop; no loop guard"
+  },
+  "teacher": {
+    "ready": true,
+    "model": "midi-model-tv2o-medium",
+    "sha256": "82ac8b2217f8f66f79737e444fe60c686d3cbfee54b0c8ef717f701213bbbb83",
+    "repository": "skytnt/midi-model-tv2o-medium",
+    "revision": "0f8f265d4330f4e46527ac2313200254c5757f5f",
+    "device": "cpu",
+    "capabilities": [
+      "constrained_multitrack_accompaniment",
+      "next_note"
+    ],
+    "next_note_protocol": 1,
+    "prediction_evidence": true,
+    "repetition_control": true,
+    "conditioning": "optional whole-region heuristic harmony guides logits; melody events injected chronologically; per-bar part coverage/duration constraints; other original tracks preserved, not model conditions",
+    "music_quality_verified": false
+  },
+  "attempted_states": 108,
+  "eligible_states": 100,
+  "rejected": [
+    {
+      "source_index": 66,
+      "step": 8,
+      "style": "pop_song",
+      "same_pitch_run": 1,
+      "reason": "Teacher16tick quantization overlaps observed notes"
+    },
+    {
+      "source_index": 66,
+      "step": 16,
+      "style": "pop_song",
+      "same_pitch_run": 1,
+      "reason": "Teacher16tick quantization overlaps observed notes"
+    },
+    {
+      "source_index": 66,
+      "step": 24,
+      "style": "pop_song",
+      "same_pitch_run": 1,
+      "reason": "Teacher16tick quantization overlaps observed notes"
+    },
+    {
+      "source_index": 1166,
+      "step": 16,
+      "style": "pop_song",
+      "same_pitch_run": 1,
+      "reason": "Teacher16tick quantization overlaps observed notes"
+    },
+    {
+      "source_index": 1166,
+      "step": 24,
+      "style": "pop_song",
+      "same_pitch_run": 1,
+      "reason": "Teacher16tick quantization overlaps observed notes"
+    },
+    {
+      "source_index": 18155,
+      "step": 8,
+      "style": "traditional_tune",
+      "same_pitch_run": 1,
+      "reason": "Teacher16tick quantization overlaps observed notes"
+    },
+    {
+      "source_index": 18155,
+      "step": 16,
+      "style": "traditional_tune",
+      "same_pitch_run": 1,
+      "reason": "Teacher16tick quantization overlaps observed notes"
+    },
+    {
+      "source_index": 18155,
+      "step": 24,
+      "style": "traditional_tune",
+      "same_pitch_run": 1,
+      "reason": "Teacher16tick quantization overlaps observed notes"
+    }
+  ],
+  "audit": [
+    {
+      "source_index": 9387,
+      "style": "classical",
+      "composition_id": "quartet:Haydn,_Joseph/String_Quartet_in_G_major,_Hob.III21,_Op.9_No.3",
+      "step": 8,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.03487067669630051
+    },
+    {
+      "source_index": 9387,
+      "style": "classical",
+      "composition_id": "quartet:Haydn,_Joseph/String_Quartet_in_G_major,_Hob.III21,_Op.9_No.3",
+      "step": 16,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.016885720193386078
+    },
+    {
+      "source_index": 9387,
+      "style": "classical",
+      "composition_id": "quartet:Haydn,_Joseph/String_Quartet_in_G_major,_Hob.III21,_Op.9_No.3",
+      "step": 24,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.008607814088463783
+    },
+    {
+      "source_index": 7170,
+      "style": "classical",
+      "composition_id": "mozart:K332",
+      "step": 8,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.002353352727368474
+    },
+    {
+      "source_index": 7170,
+      "style": "classical",
+      "composition_id": "mozart:K332",
+      "step": 16,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.006193558685481548
+    },
+    {
+      "source_index": 7170,
+      "style": "classical",
+      "composition_id": "mozart:K332",
+      "step": 24,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.03400326147675514
+    },
+    {
+      "source_index": 9021,
+      "style": "classical",
+      "composition_id": "quartet:Schubert,_Franz/String_Quartet_in_E_major,_D.353,_No.11",
+      "step": 8,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.019058628007769585
+    },
+    {
+      "source_index": 9021,
+      "style": "classical",
+      "composition_id": "quartet:Schubert,_Franz/String_Quartet_in_E_major,_D.353,_No.11",
+      "step": 16,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.008877736516296864
+    },
+    {
+      "source_index": 9021,
+      "style": "classical",
+      "composition_id": "quartet:Schubert,_Franz/String_Quartet_in_E_major,_D.353,_No.11",
+      "step": 24,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.0020155655220150948
+    },
+    {
+      "source_index": 6686,
+      "style": "classical",
+      "composition_id": "mozart:K331",
+      "step": 8,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.010233303532004356
+    },
+    {
+      "source_index": 6686,
+      "style": "classical",
+      "composition_id": "mozart:K331",
+      "step": 16,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.0030653777066618204
+    },
+    {
+      "source_index": 6686,
+      "style": "classical",
+      "composition_id": "mozart:K331",
+      "step": 24,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.0009701813105493784
+    },
+    {
+      "source_index": 7827,
+      "style": "classical",
+      "composition_id": "mozart:K545",
+      "step": 8,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.002029106253758073
+    },
+    {
+      "source_index": 7827,
+      "style": "classical",
+      "composition_id": "mozart:K545",
+      "step": 16,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.0007692917715758085
+    },
+    {
+      "source_index": 7827,
+      "style": "classical",
+      "composition_id": "mozart:K545",
+      "step": 24,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.0003526059736032039
+    },
+    {
+      "source_index": 7327,
+      "style": "classical",
+      "composition_id": "mozart:K533",
+      "step": 8,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.0030778320506215096
+    },
+    {
+      "source_index": 7327,
+      "style": "classical",
+      "composition_id": "mozart:K533",
+      "step": 16,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.07680340111255646
+    },
+    {
+      "source_index": 7327,
+      "style": "classical",
+      "composition_id": "mozart:K533",
+      "step": 24,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.011672957800328732
+    },
+    {
+      "source_index": 9690,
+      "style": "classical",
+      "composition_id": "quartet:Mozart,_Wolfgang_Amadeus/String_Quartet_No.5_in_F_major,_K.158",
+      "step": 8,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.017182353883981705
+    },
+    {
+      "source_index": 9690,
+      "style": "classical",
+      "composition_id": "quartet:Mozart,_Wolfgang_Amadeus/String_Quartet_No.5_in_F_major,_K.158",
+      "step": 16,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.015847083181142807
+    },
+    {
+      "source_index": 9690,
+      "style": "classical",
+      "composition_id": "quartet:Mozart,_Wolfgang_Amadeus/String_Quartet_No.5_in_F_major,_K.158",
+      "step": 24,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.010443879291415215
+    },
+    {
+      "source_index": 9889,
+      "style": "classical",
+      "composition_id": "quartet:Ravel,_Maurice/String_Quartet_in_F_major",
+      "step": 8,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.008537257090210915
+    },
+    {
+      "source_index": 9889,
+      "style": "classical",
+      "composition_id": "quartet:Ravel,_Maurice/String_Quartet_in_F_major",
+      "step": 16,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.02067703753709793
+    },
+    {
+      "source_index": 9889,
+      "style": "classical",
+      "composition_id": "quartet:Ravel,_Maurice/String_Quartet_in_F_major",
+      "step": 24,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.021199576556682587
+    },
+    {
+      "source_index": 8835,
+      "style": "classical",
+      "composition_id": "quartet:Borodin,_Alexander/String_Quartet_No.2",
+      "step": 8,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.00448577431961894
+    },
+    {
+      "source_index": 8835,
+      "style": "classical",
+      "composition_id": "quartet:Borodin,_Alexander/String_Quartet_No.2",
+      "step": 16,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.007769760675728321
+    },
+    {
+      "source_index": 8835,
+      "style": "classical",
+      "composition_id": "quartet:Borodin,_Alexander/String_Quartet_No.2",
+      "step": 24,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.012484624981880188
+    },
+    {
+      "source_index": 5991,
+      "style": "classical",
+      "composition_id": "mozart:K311",
+      "step": 8,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.003738574218004942
+    },
+    {
+      "source_index": 5991,
+      "style": "classical",
+      "composition_id": "mozart:K311",
+      "step": 16,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.014746981672942638
+    },
+    {
+      "source_index": 5991,
+      "style": "classical",
+      "composition_id": "mozart:K311",
+      "step": 24,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.026099422946572304
+    },
+    {
+      "source_index": 9436,
+      "style": "classical",
+      "composition_id": "quartet:Gounod,_Charles/String_Quartet_No.3_in_A_minor",
+      "step": 8,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.018134649842977524
+    },
+    {
+      "source_index": 9436,
+      "style": "classical",
+      "composition_id": "quartet:Gounod,_Charles/String_Quartet_No.3_in_A_minor",
+      "step": 16,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.013264285400509834
+    },
+    {
+      "source_index": 9436,
+      "style": "classical",
+      "composition_id": "quartet:Gounod,_Charles/String_Quartet_No.3_in_A_minor",
+      "step": 24,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.009622106328606606
+    },
+    {
+      "source_index": 5347,
+      "style": "classical",
+      "composition_id": "mozart:K284",
+      "step": 8,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.006791883148252964
+    },
+    {
+      "source_index": 5347,
+      "style": "classical",
+      "composition_id": "mozart:K284",
+      "step": 16,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.0033424263820052147
+    },
+    {
+      "source_index": 5347,
+      "style": "classical",
+      "composition_id": "mozart:K284",
+      "step": 24,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.00045392222818918526
+    },
+    {
+      "source_index": 173,
+      "style": "pop_song",
+      "composition_id": "pop:流浪歌",
+      "step": 8,
+      "same_pitch_run": 9,
+      "student_repeats": true,
+      "teacher_repeats": true,
+      "teacher_repeat_probability": 0.8063470125198364
+    },
+    {
+      "source_index": 173,
+      "style": "pop_song",
+      "composition_id": "pop:流浪歌",
+      "step": 16,
+      "same_pitch_run": 17,
+      "student_repeats": true,
+      "teacher_repeats": true,
+      "teacher_repeat_probability": 0.9059785008430481
+    },
+    {
+      "source_index": 173,
+      "style": "pop_song",
+      "composition_id": "pop:流浪歌",
+      "step": 24,
+      "same_pitch_run": 25,
+      "student_repeats": true,
+      "teacher_repeats": true,
+      "teacher_repeat_probability": 0.9352710843086243
+    },
+    {
+      "source_index": 380,
+      "style": "pop_song",
+      "composition_id": "pop:记事本",
+      "step": 8,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.04678155109286308
+    },
+    {
+      "source_index": 380,
+      "style": "pop_song",
+      "composition_id": "pop:记事本",
+      "step": 16,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.011951322667300701
+    },
+    {
+      "source_index": 380,
+      "style": "pop_song",
+      "composition_id": "pop:记事本",
+      "step": 24,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.003744289977476001
+    },
+    {
+      "source_index": 504,
+      "style": "pop_song",
+      "composition_id": "pop:珊瑚颂",
+      "step": 8,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.0019667786546051502
+    },
+    {
+      "source_index": 504,
+      "style": "pop_song",
+      "composition_id": "pop:珊瑚颂",
+      "step": 16,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.003342308569699526
+    },
+    {
+      "source_index": 504,
+      "style": "pop_song",
+      "composition_id": "pop:珊瑚颂",
+      "step": 24,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.0017395575996488333
+    },
+    {
+      "source_index": 624,
+      "style": "pop_song",
+      "composition_id": "pop:虹之间",
+      "step": 8,
+      "same_pitch_run": 8,
+      "student_repeats": true,
+      "teacher_repeats": true,
+      "teacher_repeat_probability": 0.6224232316017151
+    },
+    {
+      "source_index": 624,
+      "style": "pop_song",
+      "composition_id": "pop:虹之间",
+      "step": 16,
+      "same_pitch_run": 16,
+      "student_repeats": true,
+      "teacher_repeats": true,
+      "teacher_repeat_probability": 0.5843892693519592
+    },
+    {
+      "source_index": 624,
+      "style": "pop_song",
+      "composition_id": "pop:虹之间",
+      "step": 24,
+      "same_pitch_run": 24,
+      "student_repeats": true,
+      "teacher_repeats": true,
+      "teacher_repeat_probability": 0.9146324992179871
+    },
+    {
+      "source_index": 726,
+      "style": "pop_song",
+      "composition_id": "pop:月牙湾",
+      "step": 8,
+      "same_pitch_run": 8,
+      "student_repeats": true,
+      "teacher_repeats": true,
+      "teacher_repeat_probability": 0.7607071995735168
+    },
+    {
+      "source_index": 726,
+      "style": "pop_song",
+      "composition_id": "pop:月牙湾",
+      "step": 16,
+      "same_pitch_run": 16,
+      "student_repeats": true,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.19697585701942444
+    },
+    {
+      "source_index": 726,
+      "style": "pop_song",
+      "composition_id": "pop:月牙湾",
+      "step": 24,
+      "same_pitch_run": 24,
+      "student_repeats": true,
+      "teacher_repeats": true,
+      "teacher_repeat_probability": 0.9276873469352722
+    },
+    {
+      "source_index": 826,
+      "style": "pop_song",
+      "composition_id": "pop:康美之恋",
+      "step": 8,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.025235237553715706
+    },
+    {
+      "source_index": 826,
+      "style": "pop_song",
+      "composition_id": "pop:康美之恋",
+      "step": 16,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.0244694035500288
+    },
+    {
+      "source_index": 826,
+      "style": "pop_song",
+      "composition_id": "pop:康美之恋",
+      "step": 24,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.011286032386124134
+    },
+    {
+      "source_index": 977,
+      "style": "pop_song",
+      "composition_id": "pop:香烟爱上火柴",
+      "step": 8,
+      "same_pitch_run": 10,
+      "student_repeats": true,
+      "teacher_repeats": true,
+      "teacher_repeat_probability": 0.7730672359466553
+    },
+    {
+      "source_index": 977,
+      "style": "pop_song",
+      "composition_id": "pop:香烟爱上火柴",
+      "step": 16,
+      "same_pitch_run": 18,
+      "student_repeats": true,
+      "teacher_repeats": true,
+      "teacher_repeat_probability": 0.8252309560775757
+    },
+    {
+      "source_index": 977,
+      "style": "pop_song",
+      "composition_id": "pop:香烟爱上火柴",
+      "step": 24,
+      "same_pitch_run": 26,
+      "student_repeats": true,
+      "teacher_repeats": true,
+      "teacher_repeat_probability": 0.9601854085922241
+    },
+    {
+      "source_index": 1108,
+      "style": "pop_song",
+      "composition_id": "pop:父亲写的散文诗",
+      "step": 8,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.01579218916594982
+    },
+    {
+      "source_index": 1108,
+      "style": "pop_song",
+      "composition_id": "pop:父亲写的散文诗",
+      "step": 16,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.008928938768804073
+    },
+    {
+      "source_index": 1108,
+      "style": "pop_song",
+      "composition_id": "pop:父亲写的散文诗",
+      "step": 24,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.004012640565633774
+    },
+    {
+      "source_index": 1166,
+      "style": "pop_song",
+      "composition_id": "pop:暖暖",
+      "step": 8,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.006949410308152437
+    },
+    {
+      "source_index": 1391,
+      "style": "pop_song",
+      "composition_id": "pop:遗憾",
+      "step": 8,
+      "same_pitch_run": 11,
+      "student_repeats": true,
+      "teacher_repeats": true,
+      "teacher_repeat_probability": 0.7121214270591736
+    },
+    {
+      "source_index": 1391,
+      "style": "pop_song",
+      "composition_id": "pop:遗憾",
+      "step": 16,
+      "same_pitch_run": 19,
+      "student_repeats": true,
+      "teacher_repeats": true,
+      "teacher_repeat_probability": 0.6847848296165466
+    },
+    {
+      "source_index": 1391,
+      "style": "pop_song",
+      "composition_id": "pop:遗憾",
+      "step": 24,
+      "same_pitch_run": 27,
+      "student_repeats": true,
+      "teacher_repeats": true,
+      "teacher_repeat_probability": 0.9129030704498291
+    },
+    {
+      "source_index": 1471,
+      "style": "pop_song",
+      "composition_id": "pop:不要在我的伤口撒盐",
+      "step": 8,
+      "same_pitch_run": 9,
+      "student_repeats": true,
+      "teacher_repeats": true,
+      "teacher_repeat_probability": 0.8823949694633484
+    },
+    {
+      "source_index": 1471,
+      "style": "pop_song",
+      "composition_id": "pop:不要在我的伤口撒盐",
+      "step": 16,
+      "same_pitch_run": 17,
+      "student_repeats": true,
+      "teacher_repeats": true,
+      "teacher_repeat_probability": 0.8087074160575867
+    },
+    {
+      "source_index": 1471,
+      "style": "pop_song",
+      "composition_id": "pop:不要在我的伤口撒盐",
+      "step": 24,
+      "same_pitch_run": 25,
+      "student_repeats": true,
+      "teacher_repeats": true,
+      "teacher_repeat_probability": 0.9558324217796326
+    },
+    {
+      "source_index": 17532,
+      "style": "traditional_tune",
+      "composition_id": "folk:theboysinthegap",
+      "step": 8,
+      "same_pitch_run": 10,
+      "student_repeats": true,
+      "teacher_repeats": true,
+      "teacher_repeat_probability": 0.592248797416687
+    },
+    {
+      "source_index": 17532,
+      "style": "traditional_tune",
+      "composition_id": "folk:theboysinthegap",
+      "step": 16,
+      "same_pitch_run": 18,
+      "student_repeats": true,
+      "teacher_repeats": true,
+      "teacher_repeat_probability": 0.8609931468963623
+    },
+    {
+      "source_index": 17532,
+      "style": "traditional_tune",
+      "composition_id": "folk:theboysinthegap",
+      "step": 24,
+      "same_pitch_run": 26,
+      "student_repeats": true,
+      "teacher_repeats": true,
+      "teacher_repeat_probability": 0.8973792791366577
+    },
+    {
+      "source_index": 17610,
+      "style": "traditional_tune",
+      "composition_id": "folk:doyourememberthatnight",
+      "step": 8,
+      "same_pitch_run": 10,
+      "student_repeats": true,
+      "teacher_repeats": true,
+      "teacher_repeat_probability": 0.7683955430984497
+    },
+    {
+      "source_index": 17610,
+      "style": "traditional_tune",
+      "composition_id": "folk:doyourememberthatnight",
+      "step": 16,
+      "same_pitch_run": 18,
+      "student_repeats": true,
+      "teacher_repeats": true,
+      "teacher_repeat_probability": 0.8383194804191589
+    },
+    {
+      "source_index": 17610,
+      "style": "traditional_tune",
+      "composition_id": "folk:doyourememberthatnight",
+      "step": 24,
+      "same_pitch_run": 26,
+      "student_repeats": true,
+      "teacher_repeats": true,
+      "teacher_repeat_probability": 0.9710897207260132
+    },
+    {
+      "source_index": 17686,
+      "style": "traditional_tune",
+      "composition_id": "folk:nedofthehill",
+      "step": 8,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.017858335748314857
+    },
+    {
+      "source_index": 17686,
+      "style": "traditional_tune",
+      "composition_id": "folk:nedofthehill",
+      "step": 16,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.00540781719610095
+    },
+    {
+      "source_index": 17686,
+      "style": "traditional_tune",
+      "composition_id": "folk:nedofthehill",
+      "step": 24,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.006245054770261049
+    },
+    {
+      "source_index": 17757,
+      "style": "traditional_tune",
+      "composition_id": "folk:themorningair",
+      "step": 8,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.015191419050097466
+    },
+    {
+      "source_index": 17757,
+      "style": "traditional_tune",
+      "composition_id": "folk:themorningair",
+      "step": 16,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.0073717073537409306
+    },
+    {
+      "source_index": 17757,
+      "style": "traditional_tune",
+      "composition_id": "folk:themorningair",
+      "step": 24,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.004225537646561861
+    },
+    {
+      "source_index": 17803,
+      "style": "traditional_tune",
+      "composition_id": "folk:sheisfarfromtheland",
+      "step": 8,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.05065598711371422
+    },
+    {
+      "source_index": 17803,
+      "style": "traditional_tune",
+      "composition_id": "folk:sheisfarfromtheland",
+      "step": 16,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.005895109381526709
+    },
+    {
+      "source_index": 17803,
+      "style": "traditional_tune",
+      "composition_id": "folk:sheisfarfromtheland",
+      "step": 24,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.005415403749793768
+    },
+    {
+      "source_index": 17865,
+      "style": "traditional_tune",
+      "composition_id": "folk:therisingofthemoon",
+      "step": 8,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.06442996859550476
+    },
+    {
+      "source_index": 17865,
+      "style": "traditional_tune",
+      "composition_id": "folk:therisingofthemoon",
+      "step": 16,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.020874321460723877
+    },
+    {
+      "source_index": 17865,
+      "style": "traditional_tune",
+      "composition_id": "folk:therisingofthemoon",
+      "step": 24,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.005123422015458345
+    },
+    {
+      "source_index": 17952,
+      "style": "traditional_tune",
+      "composition_id": "folk:osweetadare",
+      "step": 8,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.017590820789337158
+    },
+    {
+      "source_index": 17952,
+      "style": "traditional_tune",
+      "composition_id": "folk:osweetadare",
+      "step": 16,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.01054426096379757
+    },
+    {
+      "source_index": 17952,
+      "style": "traditional_tune",
+      "composition_id": "folk:osweetadare",
+      "step": 24,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.038346067070961
+    },
+    {
+      "source_index": 18014,
+      "style": "traditional_tune",
+      "composition_id": "folk:myprettymary",
+      "step": 8,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.04076221212744713
+    },
+    {
+      "source_index": 18014,
+      "style": "traditional_tune",
+      "composition_id": "folk:myprettymary",
+      "step": 16,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.030360838398337364
+    },
+    {
+      "source_index": 18014,
+      "style": "traditional_tune",
+      "composition_id": "folk:myprettymary",
+      "step": 24,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.0091682905331254
+    },
+    {
+      "source_index": 18127,
+      "style": "traditional_tune",
+      "composition_id": "folk:kittyquinn",
+      "step": 8,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.006854531820863485
+    },
+    {
+      "source_index": 18127,
+      "style": "traditional_tune",
+      "composition_id": "folk:kittyquinn",
+      "step": 16,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.00728213507682085
+    },
+    {
+      "source_index": 18127,
+      "style": "traditional_tune",
+      "composition_id": "folk:kittyquinn",
+      "step": 24,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.012069419026374817
+    },
+    {
+      "source_index": 18253,
+      "style": "traditional_tune",
+      "composition_id": "folk:thefourleavedshamrock",
+      "step": 8,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.013528650626540184
+    },
+    {
+      "source_index": 18253,
+      "style": "traditional_tune",
+      "composition_id": "folk:thefourleavedshamrock",
+      "step": 16,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.08606935292482376
+    },
+    {
+      "source_index": 18253,
+      "style": "traditional_tune",
+      "composition_id": "folk:thefourleavedshamrock",
+      "step": 24,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.02878725528717041
+    },
+    {
+      "source_index": 18337,
+      "style": "traditional_tune",
+      "composition_id": "folk:themaidsofaraglen",
+      "step": 8,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.006293599959462881
+    },
+    {
+      "source_index": 18337,
+      "style": "traditional_tune",
+      "composition_id": "folk:themaidsofaraglen",
+      "step": 16,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.013353134505450726
+    },
+    {
+      "source_index": 18337,
+      "style": "traditional_tune",
+      "composition_id": "folk:themaidsofaraglen",
+      "step": 24,
+      "same_pitch_run": 1,
+      "student_repeats": false,
+      "teacher_repeats": false,
+      "teacher_repeat_probability": 0.01375533640384674
+    }
+  ],
+  "summary": {
+    "classical": {
+      "long_run_states": 0,
+      "student_repeats": 0,
+      "teacher_repeats": 0
+    },
+    "pop_song": {
+      "long_run_states": 18,
+      "student_repeats": 18,
+      "teacher_repeats": 17
+    },
+    "traditional_tune": {
+      "long_run_states": 6,
+      "student_repeats": 6,
+      "teacher_repeats": 6
+    },
+    "all": {
+      "long_run_states": 24,
+      "student_repeats": 24,
+      "teacher_repeats": 23
+    }
+  },
+  "cache_sha256": "61877aae5786bc5a89cef30b1153bc81d2b95992b43e66b92592278173430cf5",
+  "scope": "TRAINONLYteacher audit,not new student training; nonrepeat teacher choices are not automatically musically correct; rejected timing conversions not clipped; no installers",
+  "installed_in_desktop": false,
+  "music_quality_verified": false,
+  "commercially_cleared": false
+}
