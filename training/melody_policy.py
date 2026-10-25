@@ -20,7 +20,17 @@ def validate_policy(value):
     return dict(low=low,high=high,tonic=tonic,mode=mode,horizontal=horizontal,closing=closing)
 
 
-def horizontal_stats(pitches):
+def horizontal_stats(pitches,events=None):
+    if events is not None:
+        from .note_repetition import contiguous_groups
+        if [n[2] for n in events]!=list(pitches):raise ValueError('统计音高与时序不一致')
+        blocks=[[n[2] for n in group] for group in contiguous_groups(events[-64:])]
+        parts=[horizontal_stats(block) for block in blocks];intervals=[b-a for block in blocks for a,b in zip(block,block[1:])]
+        patterns=Counter(tuple(block[i+j+1]-block[i+j] for j in range(3)) for block in blocks for i in range(max(0,len(block)-3)))
+        windows=sum(max(0,len(block)-3) for block in blocks);repeated=sum(c-1 for c in patterns.values() if c>1)
+        return dict(window_notes=sum(len(b) for b in blocks),transitions=len(intervals),same_pitch_rate=sum(v==0 for v in intervals)/len(intervals) if intervals else None,
+                    semitone_rate=sum(abs(v)==1 for v in intervals)/len(intervals) if intervals else None,longest_same_pitch_run=max((p['longest_same_pitch_run'] for p in parts),default=0),
+                    repeated_three_interval_patterns=repeated,repeated_three_interval_pattern_rate=repeated/windows if windows else None,time_contiguity_checked=True)
     pitches=pitches[-64:];intervals=[b-a for a,b in zip(pitches,pitches[1:])]
     maximum=run=1 if pitches else 0
     for a,b in zip(pitches,pitches[1:]):
@@ -75,8 +85,8 @@ def apply_policy(scores,pitches,policy):
     return adjusted,reasons
 
 
-def evidence(pitches,policy,reasons,chosen,raw_best=None):
-    return dict(enabled=policy is not None,settings=policy,stats=horizontal_stats(pitches),
+def evidence(pitches,policy,reasons,chosen,raw_best=None,events=None):
+    return dict(enabled=policy is not None,settings=policy,stats=horizontal_stats(pitches,events),
                 chosen_reasons=reasons[chosen] if reasons else [],selected_pitch=chosen,
                 original_best_pitch=raw_best,original_best_reasons=reasons[raw_best] if reasons and raw_best is not None else [],
                 changed_from_raw=raw_best is not None and raw_best!=chosen,

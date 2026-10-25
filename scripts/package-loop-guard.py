@@ -4,7 +4,7 @@ import hashlib,json,sys,time
 from pathlib import Path
 from zipfile import ZipFile,ZipInfo,ZIP_DEFLATED
 root=Path(__file__).resolve().parent.parent
-runtime=['__init__.py','desktop_service.py','aria_backend.py','harmony.py','multitrack_backend.py','predict.py','model.py','tokenizer.py','train.py','melody_arranger.py','next_note.py','interval_note_model.py','interval_note_backend.py','melody_policy.py','note_loop_guard.py']
+runtime=['__init__.py','desktop_service.py','aria_backend.py','harmony.py','multitrack_backend.py','predict.py','model.py','tokenizer.py','train.py','melody_arranger.py','next_note.py','interval_note_model.py','interval_note_backend.py','melody_policy.py','note_loop_guard.py','note_repetition.py']
 files={str(p.relative_to(root)):p.read_bytes() for p in sorted((root/'desktop/src').glob('*')) if p.is_file()}
 files.update({'training/'+n:(root/'training'/n).read_bytes() for n in runtime})
 files.update({str(p.relative_to(root)):p.read_bytes() for p in (root/'training/vendor').rglob('*') if p.is_file() and p.suffix=='.py'})

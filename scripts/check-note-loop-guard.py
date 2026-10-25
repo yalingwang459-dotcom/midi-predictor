@@ -16,7 +16,12 @@ class Guarded(torch.nn.Module):
   z=self.base(x);pitch=z[0].clone();lengths=(x[:,:,2]>0).sum(-1)
   for i,n in enumerate(lengths.tolist()):
    observed=x[i,:n,0].tolist();indices=torch.arange(128)-observed[-1]+127
-   adjusted,proof=apply_loop_guard(pitch[i,indices],observed)
+   events=[]
+   for j,p in enumerate(observed):
+    onset=0 if not events else events[-1][0]+events[-1][3]+int(x[i,j,3])
+    events.append((onset,0,p,int(x[i,j,2]),80))
+   next_start=events[-1][0]+events[-1][3]+int(z[1][i,:49].argmax())
+   adjusted,proof=apply_loop_guard(pitch[i,indices],observed,notes=events,next_start=next_start)
    if proof['triggered']:self.triggered+=1;pitch[i,indices]=adjusted
   return [pitch,*z[1:]]
 

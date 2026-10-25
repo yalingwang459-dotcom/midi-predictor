@@ -55,7 +55,9 @@ class IntervalNoteEngine:
         policy=validate_policy(value.get('melody_policy'))
         last=events[-1][2];pitches=[e[2] for e in events]
         policy_pitches=[n['pitch'] for n in sorted(track['notes'],key=lambda n:(n['start_beat'],n['pitch']))][-64:]
-        _,run,penalty=repetition_adjustment(pitches,value.get('reduce_repetition',False))
+        from .note_repetition import project_note_events,connected_pitches,touching
+        policy_events=project_note_events(track['notes'])
+        _,run,penalty=repetition_adjustment(policy_pitches,value.get('reduce_repetition',False),notes=policy_events)
         if not self.lock.acquire(blocking=False):raise RuntimeError('新模型忙，请稍候')
         try:
             with torch.inference_mode():
@@ -63,14 +65,15 @@ class IntervalNoteEngine:
                 # Collapse offset logits onto 128 legal absolute MIDI pitches.
                 offsets=torch.arange(128)-last+127
                 scores=pitch_logits[0,offsets].float();raw=torch.softmax(scores,dim=-1)
-                adjusted,reasons=apply_policy(scores,policy_pitches,policy)
+                max_gap=min(48,math.floor((remaining-1/24)*24+1e-6))
+                gap=int(gap_logits[0,:max_gap+1].argmax().item());start=end+gap/24
+                _,run,penalty=repetition_adjustment(policy_pitches,value.get('reduce_repetition',False),notes=policy_events,next_start=start*24)
+                connected=connected_pitches(policy_events) if touching(policy_events[-1],(start*24,0,last,1,1)) else []
+                adjusted,reasons=apply_policy(scores,connected,policy)
                 if penalty:adjusted[last]-=penalty
-                adjusted,loop_guard=apply_loop_guard(adjusted,policy_pitches,value.get('loop_guard',True))
+                adjusted,loop_guard=apply_loop_guard(adjusted,policy_pitches,value.get('loop_guard',True),notes=policy_events,next_start=start*24)
                 weights=torch.softmax(adjusted,dim=-1)
                 chosen=int(adjusted.argmax().item())
-                max_gap=min(48,math.floor((remaining-1/24)*24+1e-6))
-                gap=int(gap_logits[0,:max_gap+1].argmax().item())
-                start=end+gap/24
                 max_duration=min(96,math.floor((256-start)*24+1e-6))
                 duration=1+int(duration_logits[0,1:max_duration+1].argmax().item())
                 velocity=min(127,int(velocity_logits[0].argmax().item())*8+4)
@@ -80,7 +83,7 @@ class IntervalNoteEngine:
             return dict(kind='next_note',track_id=track['id'],notes=[dict(pitch=chosen,start_beat=start,duration_beats=duration/24,velocity=velocity)],
                 model=self.info,context_notes=len(events),
                 explanation=dict(context_pitches=pitches,pitch_candidates=candidates,ranked_candidates=ranks,
-                    melody_policy=evidence(policy_pitches,policy,reasons,chosen,int(raw.argmax().item())),
+                    melody_policy=evidence(policy_pitches,policy,reasons,chosen,int(raw.argmax().item()),events=policy_events),
                     pitch_context_only=True,pitch_conditioning='previous actual notes only; independent next-event heads',
                     selection='highest legal model score after visible preferences and opt-out same-pitch loop guard',loop_guard=loop_guard,
                     repetition=dict(enabled=value.get('reduce_repetition',False),run_length=run,penalty_logits=penalty),

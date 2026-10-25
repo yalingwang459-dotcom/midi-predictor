@@ -30,13 +30,11 @@ def prepare(value):
     if start>=limit:raise ValueError('已到工程末尾')
     return project, track, events, origin, quarter, start, limit
 
-def repetition_adjustment(pitches, enabled):
+def repetition_adjustment(pitches, enabled,notes=None,next_start=None):
     if type(enabled) is not bool:raise ValueError('减少连续同音须为布尔值')
     if not pitches:return None,0,0.0
-    last=pitches[-1];run=0
-    for pitch in reversed(pitches):
-        if pitch!=last:break
-        run+=1
+    from .note_repetition import checked_run
+    last=pitches[-1];run=checked_run(pitches,notes,next_start)
     return last,run,3.0 if enabled and run>=2 else 0.0
 
 
@@ -45,7 +43,9 @@ def generate(engine, value):
     from transformers import DynamicCache
     started=time.perf_counter()
     project,track,events,origin,quarter,start,limit=prepare(value)
-    last_pitch,repeat_count,penalty=repetition_adjustment([e[5] for e in events[3:]],value.get("reduce_repetition",False))
+    from .note_repetition import project_note_events,connected_pitches,touching
+    policy_events=project_note_events(track["notes"])
+    last_pitch,repeat_count,penalty=repetition_adjustment([e[2] for e in policy_events],value.get("reduce_repetition",False),notes=policy_events)
     from .note_loop_guard import apply_loop_guard
     from .melody_policy import validate_policy,apply_policy,evidence
     policy=validate_policy(value.get("melody_policy"))
@@ -87,9 +87,12 @@ def generate(engine, value):
                 top=torch.topk(probabilities,5)
                 pitch_candidates=[dict(pitch=allowed[index]-tok.parameter_ids['pitch'][0],probability=prob)
                                   for index,prob in zip(top.indices.cpu().tolist(),top.values.cpu().tolist())]
-                scores,reasons=apply_policy(scores,policy_pitches,policy)
+                next_start=(origin+quarter+attributes['time1']+attributes['time2']/16)*24
+                last_pitch,repeat_count,penalty=repetition_adjustment(policy_pitches,value.get('reduce_repetition',False),notes=policy_events,next_start=next_start)
+                connected=connected_pitches(policy_events) if touching(policy_events[-1],(next_start,0,last_pitch,1,1)) else []
+                scores,reasons=apply_policy(scores,connected,policy)
                 if penalty:scores[last_pitch]-=penalty
-                scores,loop_guard=apply_loop_guard(scores,policy_pitches,value.get('loop_guard',True))
+                scores,loop_guard=apply_loop_guard(scores,policy_pitches,value.get('loop_guard',True),notes=policy_events,next_start=next_start)
                 adjusted=torch.softmax(scores,dim=-1)
                 top=torch.topk(adjusted,min(5,int(torch.isfinite(adjusted).sum().item())))
                 ranked_candidates=[dict(pitch=allowed[index]-tok.parameter_ids['pitch'][0],weight=weight,
@@ -102,7 +105,7 @@ def generate(engine, value):
               duration_beats=attributes['duration']/16,velocity=attributes['velocity'])
     return dict(kind='next_note',track_id=track['id'],notes=[note],model={**engine.info,'capabilities':['next_note'],'conditioning':'last 64 events of selected track; one-event greedy decoding'},
                 explanation=dict(context_pitches=[e[5] for e in events[3:]],pitch_candidates=pitch_candidates,
-                    melody_policy=evidence(policy_pitches,policy,reasons,attributes["pitch"],pitch_candidates[0]["pitch"]),
+                    melody_policy=evidence(policy_pitches,policy,reasons,attributes["pitch"],pitch_candidates[0]["pitch"],events=policy_events),
                     pitch_conditioning='given context and already chosen next onset, track and channel',
                     selection='highest legal model score with visible preferences and opt-out loop guard',loop_guard=loop_guard,ranked_candidates=ranked_candidates,
                     repetition=dict(enabled=value.get('reduce_repetition',False),run_length=repeat_count,penalty_logits=penalty),constraints=dict(max_rest_beats=2,max_duration_beats=4,allow_repeated_pitch=True,max_consecutive_same_pitch=4 if loop_guard['enabled'] else None)),
