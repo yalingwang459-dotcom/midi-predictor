@@ -37,7 +37,7 @@ def monophonic_segments(notes, boundaries=(), max_rest_beats=2):
     if segment:yield segment
 
 
-def samples(notes, song_id, program=40, context_notes=16, *, boundaries=(), max_rest_beats=2, trim_context=False):
+def samples(notes, song_id, program=40, context_notes=16, *, boundaries=(), max_rest_beats=2, trim_context=False, reject_quantized_overlap=True):
     for segment in monophonic_segments(notes,boundaries,max_rest_beats):
         for index,note in enumerate(segment[1:],1):
             context=segment[max(0,index-context_notes):index]
@@ -50,6 +50,10 @@ def samples(notes, song_id, program=40, context_notes=16, *, boundaries=(), max_
                 end=round((n['start_beat']+n['duration_beats']-origin)*TPB)
                 return (start,0,n['pitch'],max(1,end-start),n['velocity'])
             prior=[event(n) for n in context];target=event(note)
+            # Sub-grid attacks may round onto one tick. Never train them as
+            # simultaneous notes or silently move/merge separate source attacks.
+            if reject_quantized_overlap and any(b[0]<a[0]+a[3] for a,b in zip(prior+[target],(prior+[target])[1:])):
+                continue
             if all(0<=e[0]<MAX_TICKS and 1<=e[3]<=MAX_TICKS and e[0]+e[3]<=MAX_TICKS for e in prior+[target]):
                 record=dict(length_ticks=MAX_TICKS,tempo=120,meter=[4,4],tracks=[dict(program=program,role='melody')])
                 tokens=prefix(record,'CONTINUE')+encode_events(prior)+[tid('TARGET')]

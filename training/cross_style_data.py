@@ -34,14 +34,14 @@ def chord_members(notes):
         group.append(n);end=max(end,n['start_beat']+n['duration_beats'])
     flush();return bad
 
-def make_rows(notes,timing,boundaries,ident,maximum=128):
+def make_rows(notes,timing,boundaries,ident,maximum=128,*,reject_quantized_overlap=True):
     bad=chord_members(notes);clean=[];dropped=Counter();boundaries=set(boundaries)
     for n in notes:
         if (n['start_beat'],n['pitch']) in bad or not 0<n['duration_beats']<=4:
             boundaries.update((n['start_beat'],n['start_beat']+n['duration_beats']));dropped['polyphony_or_duration']+=1
         else:clean.append(n)
     rows=[]
-    for r in samples(clean,ident,program=0,context_notes=64,boundaries=boundaries,trim_context=True):
+    for r in samples(clean,ident,program=0,context_notes=64,boundaries=boundaries,trim_context=True,reject_quantized_overlap=reject_quantized_overlap):
         conditions=[timing(t) for t in r['source_context_onsets']]
         if any(c is None for c in conditions):dropped['unknown_observed_meter']+=1;continue
         r['observed_timing']=conditions
@@ -50,12 +50,17 @@ def make_rows(notes,timing,boundaries,ident,maximum=128):
         rows.append(r)
     return (rows if maximum is None else cap(rows,maximum)),dict(dropped)
 
-def score_material(score,part_index=0):
+def score_material(score,part_index=0,*,strict_metric_bars=True):
     part=score.parts[part_index];bars=[];boundaries=set()
     for m in part.getElementsByClass(stream.Measure):
         ts=m.timeSignature or m.getContextByClass(meter.TimeSignature)
         a=float(m.offset);b=a+float(m.duration.quarterLength)
         if ts is None or ts.numerator>16 or ts.denominator not in (2,4,8,16):
+            boundaries.update((a,b));continue
+        # ABC split/irregular bars can have neither a complete bar span nor
+        # explicit pickup/end padding. Their phase is not established.
+        accounted=float(m.duration.quarterLength)+float(m.paddingLeft)+float(m.paddingRight)
+        if strict_metric_bars and abs(accounted-float(ts.barDuration.quarterLength))>1e-6:
             boundaries.update((a,b));continue
         bars.append((a,b,ts.numerator,ts.denominator,float(m.paddingLeft)))
         if m.timeSignature is not None:boundaries.add(a)

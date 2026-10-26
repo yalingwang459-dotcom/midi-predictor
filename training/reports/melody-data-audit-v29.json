@@ -1,0 +1,3359 @@
+{
+  "data_hash": "1c838f9265c0c0b89dbbc8ec75addcc13e2d1631ecf39631e6d5d8822bd87e24",
+  "files": {
+    "train.jsonl": "2782b465c878b6683d57bd1a4db24fe94ab4bdfdf9b513b7333594cb9b8ade13",
+    "validation.jsonl": "3518b50a99a8947182c9acba1f30ab77e70a17e16e5d74031d28f40b80eaff06",
+    "test.jsonl": "11cb1d9246b34e48b394f58fddd7bf60a2f9f52aae2023071b99bf26eddf7e87"
+  },
+  "split_audit": {
+    "train": {
+      "classical_piano": {
+        "rows": 4608,
+        "counts": {
+          "target_repeats_last": 313,
+          "contexts_one_note": 269,
+          "has_human_phrase_target": 0,
+          "quantized_overlap_rows": 0,
+          "invalid_source_target_order": 0
+        },
+        "context_notes": {
+          "count": 4608,
+          "minimum": 1,
+          "median": 17.0,
+          "p90": 64,
+          "maximum": 64
+        },
+        "context_span_quarters": {
+          "count": 4608,
+          "minimum": 0.125,
+          "median": 6.5,
+          "p90": 21.333333333333332,
+          "maximum": 26.0
+        },
+        "target_gap_ticks": {
+          "count": 4608,
+          "minimum": 0,
+          "median": 0.0,
+          "p90": 0,
+          "maximum": 48
+        },
+        "observed_touching_same_pitch_run": {
+          "count": 4608,
+          "minimum": 1,
+          "median": 1.0,
+          "p90": 1,
+          "maximum": 7
+        },
+        "unique_feature_contexts": 4448,
+        "unique_source_targets": 4608,
+        "phase_delta_error_ticks": {
+          "0": 105519,
+          "1": 21
+        }
+      },
+      "classical_quartet": {
+        "rows": 1152,
+        "counts": {
+          "target_repeats_last": 84,
+          "contexts_one_note": 45,
+          "has_human_phrase_target": 0,
+          "quantized_overlap_rows": 0,
+          "invalid_source_target_order": 0
+        },
+        "context_notes": {
+          "count": 1152,
+          "minimum": 1,
+          "median": 27.0,
+          "p90": 60,
+          "maximum": 64
+        },
+        "context_span_quarters": {
+          "count": 1152,
+          "minimum": 0.25,
+          "median": 18.5,
+          "p90": 26.0,
+          "maximum": 26.0
+        },
+        "target_gap_ticks": {
+          "count": 1152,
+          "minimum": 0,
+          "median": 0.0,
+          "p90": 0,
+          "maximum": 48
+        },
+        "observed_touching_same_pitch_run": {
+          "count": 1152,
+          "minimum": 1,
+          "median": 1.0,
+          "p90": 1,
+          "maximum": 8
+        },
+        "unique_feature_contexts": 1141,
+        "unique_source_targets": 1152,
+        "phase_delta_error_ticks": {
+          "0": 32520,
+          "24": 1,
+          "12": 2
+        }
+      },
+      "pop_song": {
+        "rows": 10116,
+        "counts": {
+          "target_repeats_last": 2569,
+          "contexts_one_note": 872,
+          "has_human_phrase_target": 0,
+          "quantized_overlap_rows": 0,
+          "invalid_source_target_order": 0
+        },
+        "context_notes": {
+          "count": 10116,
+          "minimum": 1,
+          "median": 10.0,
+          "p90": 35,
+          "maximum": 64
+        },
+        "context_span_quarters": {
+          "count": 10116,
+          "minimum": 0.08333333333333333,
+          "median": 6.083333333333333,
+          "p90": 25.25,
+          "maximum": 26.0
+        },
+        "target_gap_ticks": {
+          "count": 10116,
+          "minimum": 0,
+          "median": 3.0,
+          "p90": 8,
+          "maximum": 48
+        },
+        "observed_touching_same_pitch_run": {
+          "count": 10116,
+          "minimum": 1,
+          "median": 1.0,
+          "p90": 1,
+          "maximum": 6
+        },
+        "unique_feature_contexts": 7760,
+        "unique_source_targets": 10116,
+        "phase_delta_error_ticks": {
+          "0": 135164,
+          "1": 416
+        }
+      },
+      "traditional_tune": {
+        "rows": 6373,
+        "counts": {
+          "target_repeats_last": 686,
+          "contexts_one_note": 116,
+          "has_human_phrase_target": 0,
+          "quantized_overlap_rows": 41,
+          "invalid_source_target_order": 0
+        },
+        "context_notes": {
+          "count": 6373,
+          "minimum": 1,
+          "median": 31,
+          "p90": 48,
+          "maximum": 64
+        },
+        "context_span_quarters": {
+          "count": 6373,
+          "minimum": 0.041666666666666664,
+          "median": 20.0,
+          "p90": 26.0,
+          "maximum": 26.0
+        },
+        "target_gap_ticks": {
+          "count": 6373,
+          "minimum": -1,
+          "median": 0,
+          "p90": 0,
+          "maximum": 24
+        },
+        "observed_touching_same_pitch_run": {
+          "count": 6373,
+          "minimum": 1,
+          "median": 1,
+          "p90": 1,
+          "maximum": 5
+        },
+        "unique_feature_contexts": 6315,
+        "unique_source_targets": 6373,
+        "phase_delta_error_ticks": {
+          "0": 170306,
+          "36": 631,
+          "12": 2899,
+          "24": 2557,
+          "6": 45,
+          "48": 168,
+          "9": 28,
+          "3": 129,
+          "21": 49,
+          "2": 8,
+          "1": 3,
+          "18": 33
+        }
+      }
+    },
+    "validation": {
+      "classical_piano": {
+        "rows": 1129,
+        "counts": {
+          "target_repeats_last": 104,
+          "contexts_one_note": 64,
+          "has_human_phrase_target": 0,
+          "quantized_overlap_rows": 0,
+          "invalid_source_target_order": 0
+        },
+        "context_notes": {
+          "count": 1129,
+          "minimum": 1,
+          "median": 16,
+          "p90": 57,
+          "maximum": 64
+        },
+        "context_span_quarters": {
+          "count": 1129,
+          "minimum": 0.125,
+          "median": 6.75,
+          "p90": 25.0,
+          "maximum": 26.0
+        },
+        "target_gap_ticks": {
+          "count": 1129,
+          "minimum": 0,
+          "median": 0,
+          "p90": 0,
+          "maximum": 48
+        },
+        "observed_touching_same_pitch_run": {
+          "count": 1129,
+          "minimum": 1,
+          "median": 1,
+          "p90": 1,
+          "maximum": 9
+        },
+        "unique_feature_contexts": 1099,
+        "unique_source_targets": 1129,
+        "phase_delta_error_ticks": {
+          "0": 24503,
+          "1": 4
+        }
+      },
+      "classical_quartet": {
+        "rows": 128,
+        "counts": {
+          "target_repeats_last": 14,
+          "contexts_one_note": 7,
+          "has_human_phrase_target": 0,
+          "quantized_overlap_rows": 0,
+          "invalid_source_target_order": 0
+        },
+        "context_notes": {
+          "count": 128,
+          "minimum": 1,
+          "median": 27.0,
+          "p90": 57,
+          "maximum": 64
+        },
+        "context_span_quarters": {
+          "count": 128,
+          "minimum": 0.25,
+          "median": 15.25,
+          "p90": 26.0,
+          "maximum": 26.0
+        },
+        "target_gap_ticks": {
+          "count": 128,
+          "minimum": 0,
+          "median": 0.0,
+          "p90": 0,
+          "maximum": 24
+        },
+        "observed_touching_same_pitch_run": {
+          "count": 128,
+          "minimum": 1,
+          "median": 1.0,
+          "p90": 2,
+          "maximum": 3
+        },
+        "unique_feature_contexts": 128,
+        "unique_source_targets": 128,
+        "phase_delta_error_ticks": {
+          "0": 3410
+        }
+      },
+      "pop_song": {
+        "rows": 1280,
+        "counts": {
+          "target_repeats_last": 300,
+          "contexts_one_note": 70,
+          "has_human_phrase_target": 0,
+          "quantized_overlap_rows": 0,
+          "invalid_source_target_order": 0
+        },
+        "context_notes": {
+          "count": 1280,
+          "minimum": 1,
+          "median": 16.0,
+          "p90": 45,
+          "maximum": 64
+        },
+        "context_span_quarters": {
+          "count": 1280,
+          "minimum": 0.16666666666666666,
+          "median": 10.979166666666668,
+          "p90": 25.833333333333332,
+          "maximum": 26.0
+        },
+        "target_gap_ticks": {
+          "count": 1280,
+          "minimum": 0,
+          "median": 3.0,
+          "p90": 9,
+          "maximum": 47
+        },
+        "observed_touching_same_pitch_run": {
+          "count": 1280,
+          "minimum": 1,
+          "median": 1.0,
+          "p90": 1,
+          "maximum": 4
+        },
+        "unique_feature_contexts": 1054,
+        "unique_source_targets": 1280,
+        "phase_delta_error_ticks": {
+          "0": 24669,
+          "1": 26
+        }
+      },
+      "traditional_tune": {
+        "rows": 758,
+        "counts": {
+          "target_repeats_last": 59,
+          "contexts_one_note": 11,
+          "has_human_phrase_target": 0,
+          "quantized_overlap_rows": 0,
+          "invalid_source_target_order": 0
+        },
+        "context_notes": {
+          "count": 758,
+          "minimum": 1,
+          "median": 29.0,
+          "p90": 44,
+          "maximum": 53
+        },
+        "context_span_quarters": {
+          "count": 758,
+          "minimum": 0.5,
+          "median": 24.5,
+          "p90": 26.0,
+          "maximum": 26.0
+        },
+        "target_gap_ticks": {
+          "count": 758,
+          "minimum": 0,
+          "median": 0.0,
+          "p90": 0,
+          "maximum": 24
+        },
+        "observed_touching_same_pitch_run": {
+          "count": 758,
+          "minimum": 1,
+          "median": 1.0,
+          "p90": 1,
+          "maximum": 4
+        },
+        "unique_feature_contexts": 758,
+        "unique_source_targets": 758,
+        "phase_delta_error_ticks": {
+          "0": 20086,
+          "12": 339,
+          "24": 78
+        }
+      }
+    },
+    "test": {
+      "classical_piano": {
+        "rows": 1152,
+        "counts": {
+          "target_repeats_last": 74,
+          "contexts_one_note": 76,
+          "has_human_phrase_target": 0,
+          "quantized_overlap_rows": 0,
+          "invalid_source_target_order": 0
+        },
+        "context_notes": {
+          "count": 1152,
+          "minimum": 1,
+          "median": 15.0,
+          "p90": 59,
+          "maximum": 64
+        },
+        "context_span_quarters": {
+          "count": 1152,
+          "minimum": 0.125,
+          "median": 6.0,
+          "p90": 20.0,
+          "maximum": 26.0
+        },
+        "target_gap_ticks": {
+          "count": 1152,
+          "minimum": 0,
+          "median": 0.0,
+          "p90": 0,
+          "maximum": 48
+        },
+        "observed_touching_same_pitch_run": {
+          "count": 1152,
+          "minimum": 1,
+          "median": 1.0,
+          "p90": 1,
+          "maximum": 6
+        },
+        "unique_feature_contexts": 1134,
+        "unique_source_targets": 1152,
+        "phase_delta_error_ticks": {
+          "0": 24374,
+          "24": 3
+        }
+      },
+      "classical_quartet": {
+        "rows": 1280,
+        "counts": {
+          "target_repeats_last": 165,
+          "contexts_one_note": 57,
+          "has_human_phrase_target": 0,
+          "quantized_overlap_rows": 0,
+          "invalid_source_target_order": 0
+        },
+        "context_notes": {
+          "count": 1280,
+          "minimum": 1,
+          "median": 25.0,
+          "p90": 61,
+          "maximum": 64
+        },
+        "context_span_quarters": {
+          "count": 1280,
+          "minimum": 0.125,
+          "median": 17.0,
+          "p90": 26.0,
+          "maximum": 26.0
+        },
+        "target_gap_ticks": {
+          "count": 1280,
+          "minimum": 0,
+          "median": 0.0,
+          "p90": 0,
+          "maximum": 48
+        },
+        "observed_touching_same_pitch_run": {
+          "count": 1280,
+          "minimum": 1,
+          "median": 1.0,
+          "p90": 2,
+          "maximum": 10
+        },
+        "unique_feature_contexts": 1276,
+        "unique_source_targets": 1280,
+        "phase_delta_error_ticks": {
+          "0": 33839,
+          "1": 80,
+          "12": 1,
+          "24": 1
+        }
+      },
+      "pop_song": {
+        "rows": 2508,
+        "counts": {
+          "target_repeats_last": 600,
+          "contexts_one_note": 260,
+          "has_human_phrase_target": 0,
+          "quantized_overlap_rows": 0,
+          "invalid_source_target_order": 0
+        },
+        "context_notes": {
+          "count": 2508,
+          "minimum": 1,
+          "median": 9.0,
+          "p90": 33,
+          "maximum": 64
+        },
+        "context_span_quarters": {
+          "count": 2508,
+          "minimum": 0.08333333333333333,
+          "median": 5.958333333333333,
+          "p90": 25.0,
+          "maximum": 26.0
+        },
+        "target_gap_ticks": {
+          "count": 2508,
+          "minimum": 0,
+          "median": 3.0,
+          "p90": 10,
+          "maximum": 47
+        },
+        "observed_touching_same_pitch_run": {
+          "count": 2508,
+          "minimum": 1,
+          "median": 1.0,
+          "p90": 1,
+          "maximum": 4
+        },
+        "unique_feature_contexts": 2000,
+        "unique_source_targets": 2508,
+        "phase_delta_error_ticks": {
+          "0": 32316,
+          "1": 388
+        }
+      },
+      "traditional_tune": {
+        "rows": 1613,
+        "counts": {
+          "target_repeats_last": 134,
+          "contexts_one_note": 31,
+          "has_human_phrase_target": 0,
+          "quantized_overlap_rows": 0,
+          "invalid_source_target_order": 0
+        },
+        "context_notes": {
+          "count": 1613,
+          "minimum": 1,
+          "median": 27,
+          "p90": 43,
+          "maximum": 64
+        },
+        "context_span_quarters": {
+          "count": 1613,
+          "minimum": 0.125,
+          "median": 21.5,
+          "p90": 26.0,
+          "maximum": 26.0
+        },
+        "target_gap_ticks": {
+          "count": 1613,
+          "minimum": 0,
+          "median": 0,
+          "p90": 0,
+          "maximum": 48
+        },
+        "observed_touching_same_pitch_run": {
+          "count": 1613,
+          "minimum": 1,
+          "median": 1,
+          "p90": 1,
+          "maximum": 4
+        },
+        "unique_feature_contexts": 1604,
+        "unique_source_targets": 1613,
+        "phase_delta_error_ticks": {
+          "0": 40758,
+          "24": 760,
+          "12": 319,
+          "36": 64,
+          "6": 44
+        }
+      }
+    }
+  },
+  "train_pop_source_audit": [
+    {
+      "song_id": "pop:543",
+      "source_sha256": "0d4e9dee78bb3172eb6956b5ade9a31d68405689cf070b703714733a70c36cb5",
+      "source_notes": 525,
+      "capped_rows": 128,
+      "uncapped_rows": 439,
+      "selected_target_fraction": 0.29157175398633256,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 55
+      },
+      "segment_note_lengths": {
+        "count": 31,
+        "minimum": 2,
+        "median": 17,
+        "p90": 19,
+        "maximum": 20
+      },
+      "segments": 31,
+      "consecutive_equal_pitch_pairs": 179,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 4,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": false
+    },
+    {
+      "song_id": "pop:573",
+      "source_sha256": "808b64b046c6ffef9e89f83f7dd2c3be09ea81437a167c03e240036df5246e29",
+      "source_notes": 289,
+      "capped_rows": 128,
+      "uncapped_rows": 239,
+      "selected_target_fraction": 0.5355648535564853,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 32
+      },
+      "segment_note_lengths": {
+        "count": 16,
+        "minimum": 3,
+        "median": 7.0,
+        "p90": 43,
+        "maximum": 61
+      },
+      "segments": 16,
+      "consecutive_equal_pitch_pairs": 48,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:772",
+      "source_sha256": "cf90e389b8e73791cf2a100374286c559e04029e4269f0da2099aea0a43fd110",
+      "source_notes": 314,
+      "capped_rows": 128,
+      "uncapped_rows": 275,
+      "selected_target_fraction": 0.46545454545454545,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 20
+      },
+      "segment_note_lengths": {
+        "count": 19,
+        "minimum": 1,
+        "median": 11,
+        "p90": 37,
+        "maximum": 40
+      },
+      "segments": 19,
+      "consecutive_equal_pitch_pairs": 65,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:637",
+      "source_sha256": "b82b283ad91df06b2de0367be74fe5a24a355d94f3c5ffec8d54bbe2e44820b7",
+      "source_notes": 298,
+      "capped_rows": 128,
+      "uncapped_rows": 163,
+      "selected_target_fraction": 0.7852760736196319,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 103
+      },
+      "segment_note_lengths": {
+        "count": 31,
+        "minimum": 1,
+        "median": 3,
+        "p90": 23,
+        "maximum": 25
+      },
+      "segments": 31,
+      "consecutive_equal_pitch_pairs": 16,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:765",
+      "source_sha256": "2c4e26b665f4f4d611b7610136b715924a1d0e17361edecbd2590568cc9cf7a8",
+      "source_notes": 212,
+      "capped_rows": 128,
+      "uncapped_rows": 187,
+      "selected_target_fraction": 0.6844919786096256,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 14
+      },
+      "segment_note_lengths": {
+        "count": 11,
+        "minimum": 4,
+        "median": 14,
+        "p90": 41,
+        "maximum": 42
+      },
+      "segments": 11,
+      "consecutive_equal_pitch_pairs": 65,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:531",
+      "source_sha256": "68bf65dce0321c8b1527840a18f2d825718868d1f478878cd40700b42374e50a",
+      "source_notes": 355,
+      "capped_rows": 128,
+      "uncapped_rows": 328,
+      "selected_target_fraction": 0.3902439024390244,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 16
+      },
+      "segment_note_lengths": {
+        "count": 11,
+        "minimum": 3,
+        "median": 34,
+        "p90": 35,
+        "maximum": 62
+      },
+      "segments": 11,
+      "consecutive_equal_pitch_pairs": 91,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:352",
+      "source_sha256": "f14ef3de9d44389ba45d655e01dfa476678d10fa390bb86393193996c365d870",
+      "source_notes": 306,
+      "capped_rows": 128,
+      "uncapped_rows": 140,
+      "selected_target_fraction": 0.9142857142857143,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 136
+      },
+      "segment_note_lengths": {
+        "count": 32,
+        "minimum": 1,
+        "median": 1.5,
+        "p90": 11,
+        "maximum": 39
+      },
+      "segments": 32,
+      "consecutive_equal_pitch_pairs": 30,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:877",
+      "source_sha256": "d9f144137fae20c6b333a003059081504bd1a6c1ee484636ef09d24f81d51e5a",
+      "source_notes": 309,
+      "capped_rows": 128,
+      "uncapped_rows": 266,
+      "selected_target_fraction": 0.48120300751879697,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 29
+      },
+      "segment_note_lengths": {
+        "count": 14,
+        "minimum": 2,
+        "median": 21.0,
+        "p90": 31,
+        "maximum": 33
+      },
+      "segments": 14,
+      "consecutive_equal_pitch_pairs": 126,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:623",
+      "source_sha256": "56dd7cf4c1c634308981a7b40b4e315bb3e9674b09a16bf0a21758fe83ad6878",
+      "source_notes": 419,
+      "capped_rows": 128,
+      "uncapped_rows": 251,
+      "selected_target_fraction": 0.5099601593625498,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 118
+      },
+      "segment_note_lengths": {
+        "count": 47,
+        "minimum": 1,
+        "median": 3,
+        "p90": 13,
+        "maximum": 53
+      },
+      "segments": 47,
+      "consecutive_equal_pitch_pairs": 122,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:518",
+      "source_sha256": "0afa2229bd8fa072e93e31ae8d4fa1c5b2132275e1cf8a06e1d11c81b668da25",
+      "source_notes": 383,
+      "capped_rows": 128,
+      "uncapped_rows": 367,
+      "selected_target_fraction": 0.34877384196185285,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 8
+      },
+      "segment_note_lengths": {
+        "count": 8,
+        "minimum": 9,
+        "median": 52.0,
+        "p90": 75,
+        "maximum": 89
+      },
+      "segments": 8,
+      "consecutive_equal_pitch_pairs": 44,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:819",
+      "source_sha256": "783539e473d7ee6b0e40b1465f477ec5925c5eeae48481a5ebce806dce175acb",
+      "source_notes": 265,
+      "capped_rows": 121,
+      "uncapped_rows": 121,
+      "selected_target_fraction": 1.0,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 108
+      },
+      "segment_note_lengths": {
+        "count": 36,
+        "minimum": 1,
+        "median": 2.0,
+        "p90": 9,
+        "maximum": 10
+      },
+      "segments": 36,
+      "consecutive_equal_pitch_pairs": 67,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:892",
+      "source_sha256": "54d2b6a667159100c1029093a75b1f85e6e7606d82b453dba77125159717aa51",
+      "source_notes": 394,
+      "capped_rows": 128,
+      "uncapped_rows": 271,
+      "selected_target_fraction": 0.47232472324723246,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 95
+      },
+      "segment_note_lengths": {
+        "count": 28,
+        "minimum": 1,
+        "median": 4.0,
+        "p90": 38,
+        "maximum": 43
+      },
+      "segments": 28,
+      "consecutive_equal_pitch_pairs": 98,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:769",
+      "source_sha256": "f6aff5bb5d4b44044c0943b7303346dfa4e14c10aeab4bc42a5c22bcdb023e81",
+      "source_notes": 451,
+      "capped_rows": 128,
+      "uncapped_rows": 405,
+      "selected_target_fraction": 0.3160493827160494,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 30
+      },
+      "segment_note_lengths": {
+        "count": 16,
+        "minimum": 12,
+        "median": 21.0,
+        "p90": 52,
+        "maximum": 64
+      },
+      "segments": 16,
+      "consecutive_equal_pitch_pairs": 173,
+      "touching_equal_pitch_pairs": 3,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:889",
+      "source_sha256": "a532aa328c4262b9397e3680e725ab83f040dc7db11bd12ed2aea7dfa581b886",
+      "source_notes": 304,
+      "capped_rows": 128,
+      "uncapped_rows": 146,
+      "selected_target_fraction": 0.8767123287671232,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 118
+      },
+      "segment_note_lengths": {
+        "count": 38,
+        "minimum": 1,
+        "median": 2.5,
+        "p90": 10,
+        "maximum": 24
+      },
+      "segments": 38,
+      "consecutive_equal_pitch_pairs": 60,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:778",
+      "source_sha256": "dc390c23747e27d9722e5e5b00708fc9302f65e8e46fff4bb7c5acd96b910cb1",
+      "source_notes": 364,
+      "capped_rows": 128,
+      "uncapped_rows": 318,
+      "selected_target_fraction": 0.4025157232704403,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 31
+      },
+      "segment_note_lengths": {
+        "count": 15,
+        "minimum": 4,
+        "median": 17,
+        "p90": 51,
+        "maximum": 59
+      },
+      "segments": 15,
+      "consecutive_equal_pitch_pairs": 139,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:744",
+      "source_sha256": "8c7f150fdfd99236d65d256ff7de2c3d82877d750433808cc7fe40875a064b6b",
+      "source_notes": 181,
+      "capped_rows": 128,
+      "uncapped_rows": 145,
+      "selected_target_fraction": 0.8827586206896552,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 20
+      },
+      "segment_note_lengths": {
+        "count": 16,
+        "minimum": 1,
+        "median": 6.5,
+        "p90": 21,
+        "maximum": 54
+      },
+      "segments": 16,
+      "consecutive_equal_pitch_pairs": 26,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "3",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:419",
+      "source_sha256": "11b5273fa40e0c11776e454217887720ad16846df4a5d03863c6f3f6d11cdbdb",
+      "source_notes": 376,
+      "capped_rows": 128,
+      "uncapped_rows": 361,
+      "selected_target_fraction": 0.3545706371191136,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 8
+      },
+      "segment_note_lengths": {
+        "count": 7,
+        "minimum": 14,
+        "median": 57,
+        "p90": 72,
+        "maximum": 82
+      },
+      "segments": 7,
+      "consecutive_equal_pitch_pairs": 94,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:544",
+      "source_sha256": "3d794e62f367505bbb9cdfe5c6a2412bac9b9b94d6c6b850cf3513f5fd69cc61",
+      "source_notes": 339,
+      "capped_rows": 128,
+      "uncapped_rows": 271,
+      "selected_target_fraction": 0.47232472324723246,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 35
+      },
+      "segment_note_lengths": {
+        "count": 23,
+        "minimum": 1,
+        "median": 9,
+        "p90": 28,
+        "maximum": 38
+      },
+      "segments": 23,
+      "consecutive_equal_pitch_pairs": 96,
+      "touching_equal_pitch_pairs": 19,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:092",
+      "source_sha256": "d702f20ac6e33d7a5673af9135657b9bcc2805b2b25c6b5b6d556b13fa64a9a7",
+      "source_notes": 229,
+      "capped_rows": 128,
+      "uncapped_rows": 135,
+      "selected_target_fraction": 0.9481481481481482,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 68
+      },
+      "segment_note_lengths": {
+        "count": 25,
+        "minimum": 1,
+        "median": 5,
+        "p90": 16,
+        "maximum": 19
+      },
+      "segments": 25,
+      "consecutive_equal_pitch_pairs": 46,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "3"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:661",
+      "source_sha256": "801a49d22833ddf0156b9300b297714edf37fc7ffad38bf745d37d2c8d7975e2",
+      "source_notes": 345,
+      "capped_rows": 128,
+      "uncapped_rows": 340,
+      "selected_target_fraction": 0.3764705882352941,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 2
+      },
+      "segment_note_lengths": {
+        "count": 3,
+        "minimum": 61,
+        "median": 99,
+        "p90": 183,
+        "maximum": 183
+      },
+      "segments": 3,
+      "consecutive_equal_pitch_pairs": 84,
+      "touching_equal_pitch_pairs": 10,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:330",
+      "source_sha256": "5ba9763af6d61f492544054a18a45e96af2d55c6409bb0b7589aa721578c235f",
+      "source_notes": 424,
+      "capped_rows": 128,
+      "uncapped_rows": 375,
+      "selected_target_fraction": 0.3413333333333333,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 25
+      },
+      "segment_note_lengths": {
+        "count": 24,
+        "minimum": 1,
+        "median": 11.0,
+        "p90": 43,
+        "maximum": 66
+      },
+      "segments": 24,
+      "consecutive_equal_pitch_pairs": 110,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 4,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": false
+    },
+    {
+      "song_id": "pop:294",
+      "source_sha256": "984d6b731624ab2eb3d1eaf28c89e575fd1ac52bfede065b7288cfef363f7ebd",
+      "source_notes": 256,
+      "capped_rows": 128,
+      "uncapped_rows": 195,
+      "selected_target_fraction": 0.6564102564102564,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 43
+      },
+      "segment_note_lengths": {
+        "count": 16,
+        "minimum": 2,
+        "median": 15.0,
+        "p90": 23,
+        "maximum": 23
+      },
+      "segments": 16,
+      "consecutive_equal_pitch_pairs": 21,
+      "touching_equal_pitch_pairs": 5,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 4,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": false
+    },
+    {
+      "song_id": "pop:584",
+      "source_sha256": "71a2fa98d94ae9e6e4aab3c2acef03e551ad996cefaf1320a26a546d3213a50c",
+      "source_notes": 260,
+      "capped_rows": 128,
+      "uncapped_rows": 190,
+      "selected_target_fraction": 0.6736842105263158,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 46
+      },
+      "segment_note_lengths": {
+        "count": 20,
+        "minimum": 1,
+        "median": 6.0,
+        "p90": 25,
+        "maximum": 52
+      },
+      "segments": 20,
+      "consecutive_equal_pitch_pairs": 44,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "3",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:061",
+      "source_sha256": "e693cd86226f8e9b5153b8fec573ff6d497a855a583a7e4cfa03a0657c8688cc",
+      "source_notes": 312,
+      "capped_rows": 128,
+      "uncapped_rows": 259,
+      "selected_target_fraction": 0.4942084942084942,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 26
+      },
+      "segment_note_lengths": {
+        "count": 27,
+        "minimum": 2,
+        "median": 9,
+        "p90": 20,
+        "maximum": 30
+      },
+      "segments": 27,
+      "consecutive_equal_pitch_pairs": 80,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:291",
+      "source_sha256": "70d501a8e31082f8bba686a85197ef88fa62a893473b297447eada3d52157b88",
+      "source_notes": 334,
+      "capped_rows": 128,
+      "uncapped_rows": 198,
+      "selected_target_fraction": 0.6464646464646465,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 102
+      },
+      "segment_note_lengths": {
+        "count": 35,
+        "minimum": 1,
+        "median": 3,
+        "p90": 25,
+        "maximum": 41
+      },
+      "segments": 35,
+      "consecutive_equal_pitch_pairs": 22,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 4,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": false
+    },
+    {
+      "song_id": "pop:302",
+      "source_sha256": "875fb3b93cd99c250301bf58e2467abca2e19ca81b4194b444de4fb9e87a45b5",
+      "source_notes": 294,
+      "capped_rows": 128,
+      "uncapped_rows": 241,
+      "selected_target_fraction": 0.5311203319502075,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 35
+      },
+      "segment_note_lengths": {
+        "count": 16,
+        "minimum": 1,
+        "median": 15.0,
+        "p90": 35,
+        "maximum": 35
+      },
+      "segments": 16,
+      "consecutive_equal_pitch_pairs": 76,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 4,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": false
+    },
+    {
+      "song_id": "pop:053",
+      "source_sha256": "c7d145425fe4e48339d164daa916b1a84b658eae1da88fd638ccdb210886e22c",
+      "source_notes": 301,
+      "capped_rows": 128,
+      "uncapped_rows": 261,
+      "selected_target_fraction": 0.4904214559386973,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 22
+      },
+      "segment_note_lengths": {
+        "count": 16,
+        "minimum": 1,
+        "median": 8.0,
+        "p90": 46,
+        "maximum": 58
+      },
+      "segments": 16,
+      "consecutive_equal_pitch_pairs": 79,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:640",
+      "source_sha256": "096677c600930b3e827053b5bd5b18f47ab61f409e9d65374eef2aca33a59f76",
+      "source_notes": 207,
+      "capped_rows": 128,
+      "uncapped_rows": 146,
+      "selected_target_fraction": 0.8767123287671232,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 41
+      },
+      "segment_note_lengths": {
+        "count": 14,
+        "minimum": 4,
+        "median": 7.0,
+        "p90": 25,
+        "maximum": 27
+      },
+      "segments": 14,
+      "consecutive_equal_pitch_pairs": 0,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:157",
+      "source_sha256": "9ab44059d1fb9a603ac657d5175633c980c511956dccadaa7d51e3076ac69504",
+      "source_notes": 407,
+      "capped_rows": 128,
+      "uncapped_rows": 263,
+      "selected_target_fraction": 0.4866920152091255,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 105
+      },
+      "segment_note_lengths": {
+        "count": 40,
+        "minimum": 1,
+        "median": 6.0,
+        "p90": 15,
+        "maximum": 28
+      },
+      "segments": 40,
+      "consecutive_equal_pitch_pairs": 113,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:571",
+      "source_sha256": "eb28dc316114bee8bd78468af48bc02d46ff543336146559db82b032689446da",
+      "source_notes": 249,
+      "capped_rows": 128,
+      "uncapped_rows": 212,
+      "selected_target_fraction": 0.6037735849056604,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 12
+      },
+      "segment_note_lengths": {
+        "count": 25,
+        "minimum": 1,
+        "median": 9,
+        "p90": 24,
+        "maximum": 24
+      },
+      "segments": 25,
+      "consecutive_equal_pitch_pairs": 40,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 4,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": false
+    },
+    {
+      "song_id": "pop:275",
+      "source_sha256": "613a1bc921b821fc2e3406bcd510e1eb9aaad5df10633a9ade285824aee16272",
+      "source_notes": 312,
+      "capped_rows": 128,
+      "uncapped_rows": 266,
+      "selected_target_fraction": 0.48120300751879697,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 32
+      },
+      "segment_note_lengths": {
+        "count": 14,
+        "minimum": 2,
+        "median": 23.0,
+        "p90": 38,
+        "maximum": 46
+      },
+      "segments": 14,
+      "consecutive_equal_pitch_pairs": 70,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 4,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": false
+    },
+    {
+      "song_id": "pop:206",
+      "source_sha256": "e5e1a2957767cbf02d683399d5c8c4293d4094cb04f81f8b756b93465db9b528",
+      "source_notes": 401,
+      "capped_rows": 128,
+      "uncapped_rows": 169,
+      "selected_target_fraction": 0.757396449704142,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 184
+      },
+      "segment_note_lengths": {
+        "count": 47,
+        "minimum": 1,
+        "median": 3,
+        "p90": 9,
+        "maximum": 16
+      },
+      "segments": 47,
+      "consecutive_equal_pitch_pairs": 24,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 4,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": false
+    },
+    {
+      "song_id": "pop:560",
+      "source_sha256": "1ba5b6b8a7ef875fddb2a1de43e22def19b834c44da6e84c53c5cc3d98295dd3",
+      "source_notes": 587,
+      "capped_rows": 128,
+      "uncapped_rows": 575,
+      "selected_target_fraction": 0.22260869565217392,
+      "source_replay_exact": true,
+      "dropped": {},
+      "segment_note_lengths": {
+        "count": 10,
+        "minimum": 30,
+        "median": 53.0,
+        "p90": 76,
+        "maximum": 108
+      },
+      "segments": 10,
+      "consecutive_equal_pitch_pairs": 139,
+      "touching_equal_pitch_pairs": 11,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:184",
+      "source_sha256": "f7e9be6ec392626667bdb6e65224b9ebd53a2a7927f7f2c0385aac44ee757bbc",
+      "source_notes": 481,
+      "capped_rows": 128,
+      "uncapped_rows": 400,
+      "selected_target_fraction": 0.32,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 57
+      },
+      "segment_note_lengths": {
+        "count": 24,
+        "minimum": 2,
+        "median": 6.5,
+        "p90": 36,
+        "maximum": 103
+      },
+      "segments": 24,
+      "consecutive_equal_pitch_pairs": 197,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 2,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": false
+    },
+    {
+      "song_id": "pop:762",
+      "source_sha256": "b691bc353b5e92b039d85d8f356d75e376ab771479d3de47f19b9b8e1d4f89dc",
+      "source_notes": 252,
+      "capped_rows": 128,
+      "uncapped_rows": 203,
+      "selected_target_fraction": 0.6305418719211823,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 13
+      },
+      "segment_note_lengths": {
+        "count": 35,
+        "minimum": 1,
+        "median": 7,
+        "p90": 15,
+        "maximum": 30
+      },
+      "segments": 35,
+      "consecutive_equal_pitch_pairs": 74,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:106",
+      "source_sha256": "6e2a9b3c6c685c7e11730973d5a4cbb0fbaa44f4507b08274c59ebbfc485fd2a",
+      "source_notes": 341,
+      "capped_rows": 128,
+      "uncapped_rows": 145,
+      "selected_target_fraction": 0.8827586206896552,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 137
+      },
+      "segment_note_lengths": {
+        "count": 59,
+        "minimum": 1,
+        "median": 3,
+        "p90": 6,
+        "maximum": 15
+      },
+      "segments": 59,
+      "consecutive_equal_pitch_pairs": 44,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:219",
+      "source_sha256": "e187594fadb8f9b945c4729cac3debc3075cfe764f46bb84255bc8539ff175e4",
+      "source_notes": 280,
+      "capped_rows": 128,
+      "uncapped_rows": 180,
+      "selected_target_fraction": 0.7111111111111111,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 51
+      },
+      "segment_note_lengths": {
+        "count": 28,
+        "minimum": 1,
+        "median": 5.0,
+        "p90": 14,
+        "maximum": 21
+      },
+      "segments": 28,
+      "consecutive_equal_pitch_pairs": 47,
+      "touching_equal_pitch_pairs": 5,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 4,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": false
+    },
+    {
+      "song_id": "pop:815",
+      "source_sha256": "8186fd534124487de56c854a608903d64951c5a4aa84643aea18ecc46f3082ee",
+      "source_notes": 446,
+      "capped_rows": 128,
+      "uncapped_rows": 393,
+      "selected_target_fraction": 0.3256997455470738,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 36
+      },
+      "segment_note_lengths": {
+        "count": 17,
+        "minimum": 11,
+        "median": 22,
+        "p90": 44,
+        "maximum": 51
+      },
+      "segments": 17,
+      "consecutive_equal_pitch_pairs": 119,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:084",
+      "source_sha256": "33a9487af11f97d14badaf91413e866c1312beb0d1771ed7707e229724c4b7e3",
+      "source_notes": 384,
+      "capped_rows": 128,
+      "uncapped_rows": 382,
+      "selected_target_fraction": 0.33507853403141363,
+      "source_replay_exact": true,
+      "dropped": {},
+      "segment_note_lengths": {
+        "count": 2,
+        "minimum": 165,
+        "median": 192.0,
+        "p90": 219,
+        "maximum": 219
+      },
+      "segments": 2,
+      "consecutive_equal_pitch_pairs": 154,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:102",
+      "source_sha256": "13e98d1cd873eaecc4c08ab767f4370bc8a4c6150bf27ea4432323b55cb4715c",
+      "source_notes": 247,
+      "capped_rows": 128,
+      "uncapped_rows": 197,
+      "selected_target_fraction": 0.649746192893401,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 19
+      },
+      "segment_note_lengths": {
+        "count": 27,
+        "minimum": 1,
+        "median": 7,
+        "p90": 14,
+        "maximum": 26
+      },
+      "segments": 27,
+      "consecutive_equal_pitch_pairs": 21,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "3",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:794",
+      "source_sha256": "1d9a526149a8d5cec87d9900b008dcf03945a1679ae8ec548db9faf29c0dae5d",
+      "source_notes": 456,
+      "capped_rows": 128,
+      "uncapped_rows": 263,
+      "selected_target_fraction": 0.4866920152091255,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 140
+      },
+      "segment_note_lengths": {
+        "count": 53,
+        "minimum": 1,
+        "median": 4,
+        "p90": 12,
+        "maximum": 27
+      },
+      "segments": 53,
+      "consecutive_equal_pitch_pairs": 133,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:612",
+      "source_sha256": "377732a80eeee60cfeeb45d38ca394c720f3183bc897beb6e535561279a332c7",
+      "source_notes": 420,
+      "capped_rows": 128,
+      "uncapped_rows": 396,
+      "selected_target_fraction": 0.32323232323232326,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 13
+      },
+      "segment_note_lengths": {
+        "count": 10,
+        "minimum": 21,
+        "median": 30.0,
+        "p90": 78,
+        "maximum": 82
+      },
+      "segments": 10,
+      "consecutive_equal_pitch_pairs": 90,
+      "touching_equal_pitch_pairs": 3,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:063",
+      "source_sha256": "f34ee4231b1d76a52be07c56036eb8c5db89de44d6ff88520ce7780ddaa6d19a",
+      "source_notes": 353,
+      "capped_rows": 128,
+      "uncapped_rows": 291,
+      "selected_target_fraction": 0.43986254295532645,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 44
+      },
+      "segment_note_lengths": {
+        "count": 18,
+        "minimum": 1,
+        "median": 14.0,
+        "p90": 17,
+        "maximum": 71
+      },
+      "segments": 18,
+      "consecutive_equal_pitch_pairs": 126,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:887",
+      "source_sha256": "678f6601969c716951b63f953d033f21cbffbe39a9bca67c58637773852f04bd",
+      "source_notes": 316,
+      "capped_rows": 128,
+      "uncapped_rows": 278,
+      "selected_target_fraction": 0.460431654676259,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 26
+      },
+      "segment_note_lengths": {
+        "count": 12,
+        "minimum": 7,
+        "median": 13.0,
+        "p90": 79,
+        "maximum": 79
+      },
+      "segments": 12,
+      "consecutive_equal_pitch_pairs": 64,
+      "touching_equal_pitch_pairs": 4,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "3",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:883",
+      "source_sha256": "db97cc001a878d46e4e24c3099f7d79a88bcecb2db6700fc155bbc410cc28bdf",
+      "source_notes": 391,
+      "capped_rows": 128,
+      "uncapped_rows": 139,
+      "selected_target_fraction": 0.920863309352518,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 192
+      },
+      "segment_note_lengths": {
+        "count": 60,
+        "minimum": 1,
+        "median": 2.5,
+        "p90": 7,
+        "maximum": 13
+      },
+      "segments": 60,
+      "consecutive_equal_pitch_pairs": 40,
+      "touching_equal_pitch_pairs": 4,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:709",
+      "source_sha256": "9da1bae8710e28fc8aeb8094d5f496a8582ff2cd187863172e240378b45ecb26",
+      "source_notes": 272,
+      "capped_rows": 128,
+      "uncapped_rows": 221,
+      "selected_target_fraction": 0.579185520361991,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 34
+      },
+      "segment_note_lengths": {
+        "count": 17,
+        "minimum": 1,
+        "median": 13,
+        "p90": 22,
+        "maximum": 31
+      },
+      "segments": 17,
+      "consecutive_equal_pitch_pairs": 29,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:619",
+      "source_sha256": "f30cc18f6503ce65f6b3da83503694dbaa71b1aff015c67782d3e127d34f78bb",
+      "source_notes": 468,
+      "capped_rows": 128,
+      "uncapped_rows": 450,
+      "selected_target_fraction": 0.28444444444444444,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 10
+      },
+      "segment_note_lengths": {
+        "count": 8,
+        "minimum": 2,
+        "median": 39.5,
+        "p90": 130,
+        "maximum": 164
+      },
+      "segments": 8,
+      "consecutive_equal_pitch_pairs": 148,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:220",
+      "source_sha256": "a785bfb133e283a3f6a476818839cca5ff4f1a6463b14a2828589acf703fdb4a",
+      "source_notes": 294,
+      "capped_rows": 128,
+      "uncapped_rows": 240,
+      "selected_target_fraction": 0.5333333333333333,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 34
+      },
+      "segment_note_lengths": {
+        "count": 14,
+        "minimum": 2,
+        "median": 15.5,
+        "p90": 42,
+        "maximum": 82
+      },
+      "segments": 14,
+      "consecutive_equal_pitch_pairs": 27,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 4,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": false
+    },
+    {
+      "song_id": "pop:682",
+      "source_sha256": "9b5fcab079e7aec01dea9764a31047ecbf9862d567603d274102d5020569819f",
+      "source_notes": 418,
+      "capped_rows": 128,
+      "uncapped_rows": 250,
+      "selected_target_fraction": 0.512,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 136
+      },
+      "segment_note_lengths": {
+        "count": 32,
+        "minimum": 2,
+        "median": 7.0,
+        "p90": 17,
+        "maximum": 18
+      },
+      "segments": 32,
+      "consecutive_equal_pitch_pairs": 112,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:095",
+      "source_sha256": "a6500f64898957d12e5cf664f22abc39c8d7cd530fb049237f4dce83b0570453",
+      "source_notes": 449,
+      "capped_rows": 128,
+      "uncapped_rows": 415,
+      "selected_target_fraction": 0.30843373493975906,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 23
+      },
+      "segment_note_lengths": {
+        "count": 11,
+        "minimum": 2,
+        "median": 22,
+        "p90": 82,
+        "maximum": 123
+      },
+      "segments": 11,
+      "consecutive_equal_pitch_pairs": 108,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:859",
+      "source_sha256": "a76a364fb83efaac65a61024ae2dc7dc6f29f2d6c2b8395d4cd0272b1d4bebc8",
+      "source_notes": 489,
+      "capped_rows": 128,
+      "uncapped_rows": 411,
+      "selected_target_fraction": 0.31143552311435524,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 54
+      },
+      "segment_note_lengths": {
+        "count": 24,
+        "minimum": 1,
+        "median": 4.5,
+        "p90": 84,
+        "maximum": 99
+      },
+      "segments": 24,
+      "consecutive_equal_pitch_pairs": 75,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:839",
+      "source_sha256": "1b63afe3dec91386fa584143c9d62db0a1caa5da9ec54bde835a50d2338e7425",
+      "source_notes": 347,
+      "capped_rows": 128,
+      "uncapped_rows": 196,
+      "selected_target_fraction": 0.6530612244897959,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 124
+      },
+      "segment_note_lengths": {
+        "count": 27,
+        "minimum": 1,
+        "median": 7,
+        "p90": 18,
+        "maximum": 18
+      },
+      "segments": 27,
+      "consecutive_equal_pitch_pairs": 47,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:031",
+      "source_sha256": "3fdeb63ce4d204e49ce00ffa261d33d618a78fd60ac59429dc5e83ace20bf710",
+      "source_notes": 138,
+      "capped_rows": 120,
+      "uncapped_rows": 120,
+      "selected_target_fraction": 1.0,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 10
+      },
+      "segment_note_lengths": {
+        "count": 4,
+        "minimum": 1,
+        "median": 29.5,
+        "p90": 72,
+        "maximum": 72
+      },
+      "segments": 4,
+      "consecutive_equal_pitch_pairs": 44,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:393",
+      "source_sha256": "c78313f7d1343da93d7d391219887c49e66e432f58db8521c7e6fc295047bf03",
+      "source_notes": 356,
+      "capped_rows": 128,
+      "uncapped_rows": 323,
+      "selected_target_fraction": 0.39628482972136225,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 16
+      },
+      "segment_note_lengths": {
+        "count": 17,
+        "minimum": 1,
+        "median": 11,
+        "p90": 44,
+        "maximum": 49
+      },
+      "segments": 17,
+      "consecutive_equal_pitch_pairs": 109,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "3"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:708",
+      "source_sha256": "c83c3d008f52bf567c6e4566da42761fa4711beeeb750e474be79f0fd44e17e5",
+      "source_notes": 277,
+      "capped_rows": 128,
+      "uncapped_rows": 214,
+      "selected_target_fraction": 0.5981308411214953,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 39
+      },
+      "segment_note_lengths": {
+        "count": 22,
+        "minimum": 1,
+        "median": 11.0,
+        "p90": 27,
+        "maximum": 29
+      },
+      "segments": 22,
+      "consecutive_equal_pitch_pairs": 47,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:478",
+      "source_sha256": "cd77f7872208ca11a75fbbf10b0e30124added72db5d1d4d5640de0fedb72742",
+      "source_notes": 341,
+      "capped_rows": 128,
+      "uncapped_rows": 243,
+      "selected_target_fraction": 0.5267489711934157,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 65
+      },
+      "segment_note_lengths": {
+        "count": 33,
+        "minimum": 1,
+        "median": 5,
+        "p90": 18,
+        "maximum": 19
+      },
+      "segments": 33,
+      "consecutive_equal_pitch_pairs": 61,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:260",
+      "source_sha256": "6bd06d842df47f2b8edad35df6c1afe55a4aa43cbfef5a6d1d6bc07101449a02",
+      "source_notes": 538,
+      "capped_rows": 128,
+      "uncapped_rows": 526,
+      "selected_target_fraction": 0.24334600760456274,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 6
+      },
+      "segment_note_lengths": {
+        "count": 2,
+        "minimum": 214,
+        "median": 269.0,
+        "p90": 324,
+        "maximum": 324
+      },
+      "segments": 2,
+      "consecutive_equal_pitch_pairs": 181,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 4,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": false
+    },
+    {
+      "song_id": "pop:496",
+      "source_sha256": "d2245115ec82b376c188ec06ed047124c0c1860074a6f2a5344d02aa5ef1d3dd",
+      "source_notes": 232,
+      "capped_rows": 128,
+      "uncapped_rows": 195,
+      "selected_target_fraction": 0.6564102564102564,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 18
+      },
+      "segment_note_lengths": {
+        "count": 19,
+        "minimum": 3,
+        "median": 7,
+        "p90": 21,
+        "maximum": 21
+      },
+      "segments": 19,
+      "consecutive_equal_pitch_pairs": 29,
+      "touching_equal_pitch_pairs": 2,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:207",
+      "source_sha256": "b0daf6ebd543d9d2662781e75ea25bf09df04a3d29b2a87bc4c94aebea9e50e4",
+      "source_notes": 375,
+      "capped_rows": 128,
+      "uncapped_rows": 348,
+      "selected_target_fraction": 0.367816091954023,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 18
+      },
+      "segment_note_lengths": {
+        "count": 9,
+        "minimum": 1,
+        "median": 23,
+        "p90": 40,
+        "maximum": 180
+      },
+      "segments": 9,
+      "consecutive_equal_pitch_pairs": 82,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 4,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": false
+    },
+    {
+      "song_id": "pop:069",
+      "source_sha256": "284d82aee905c2d193552cb35e8d2a1d7d43bef2d461154c69560f040150b46c",
+      "source_notes": 402,
+      "capped_rows": 128,
+      "uncapped_rows": 348,
+      "selected_target_fraction": 0.367816091954023,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 37
+      },
+      "segment_note_lengths": {
+        "count": 17,
+        "minimum": 2,
+        "median": 10,
+        "p90": 47,
+        "maximum": 48
+      },
+      "segments": 17,
+      "consecutive_equal_pitch_pairs": 215,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:666",
+      "source_sha256": "b5394bade5e502e7321cacf091327c8debe9f12d640c87969ee1a8ac25909d51",
+      "source_notes": 376,
+      "capped_rows": 128,
+      "uncapped_rows": 374,
+      "selected_target_fraction": 0.3422459893048128,
+      "source_replay_exact": true,
+      "dropped": {},
+      "segment_note_lengths": {
+        "count": 2,
+        "minimum": 165,
+        "median": 188.0,
+        "p90": 211,
+        "maximum": 211
+      },
+      "segments": 2,
+      "consecutive_equal_pitch_pairs": 92,
+      "touching_equal_pitch_pairs": 7,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:736",
+      "source_sha256": "b9ac62c78ec4b5057d2107bac152879c985c3dadde8f8792626a54757c2b845b",
+      "source_notes": 264,
+      "capped_rows": 128,
+      "uncapped_rows": 201,
+      "selected_target_fraction": 0.6368159203980099,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 41
+      },
+      "segment_note_lengths": {
+        "count": 22,
+        "minimum": 1,
+        "median": 9.0,
+        "p90": 18,
+        "maximum": 28
+      },
+      "segments": 22,
+      "consecutive_equal_pitch_pairs": 31,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:049",
+      "source_sha256": "d620d794dddeb3f1a44848b257452ad5b5d09ebcd15b21b4a391080a6ac87c1f",
+      "source_notes": 358,
+      "capped_rows": 128,
+      "uncapped_rows": 235,
+      "selected_target_fraction": 0.5446808510638298,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 88
+      },
+      "segment_note_lengths": {
+        "count": 35,
+        "minimum": 1,
+        "median": 8,
+        "p90": 15,
+        "maximum": 18
+      },
+      "segments": 35,
+      "consecutive_equal_pitch_pairs": 63,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:249",
+      "source_sha256": "e7936132f31c6d7a5cd141b96294a610407065dc16f5115b9eeaac337174e753",
+      "source_notes": 363,
+      "capped_rows": 128,
+      "uncapped_rows": 271,
+      "selected_target_fraction": 0.47232472324723246,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 62
+      },
+      "segment_note_lengths": {
+        "count": 28,
+        "minimum": 1,
+        "median": 6.5,
+        "p90": 30,
+        "maximum": 43
+      },
+      "segments": 28,
+      "consecutive_equal_pitch_pairs": 87,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 4,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": false
+    },
+    {
+      "song_id": "pop:037",
+      "source_sha256": "f7c87abdf72c45c21e6db21c312112fd76710f05fdc62373facf9093ec4afb10",
+      "source_notes": 279,
+      "capped_rows": 88,
+      "uncapped_rows": 88,
+      "selected_target_fraction": 1.0,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 150
+      },
+      "segment_note_lengths": {
+        "count": 41,
+        "minimum": 1,
+        "median": 2,
+        "p90": 6,
+        "maximum": 7
+      },
+      "segments": 41,
+      "consecutive_equal_pitch_pairs": 35,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:340",
+      "source_sha256": "7fa80cee49931703cc30dc21420a91855895f474d98b63e687c4d2c21e74e535",
+      "source_notes": 341,
+      "capped_rows": 128,
+      "uncapped_rows": 257,
+      "selected_target_fraction": 0.4980544747081712,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 55
+      },
+      "segment_note_lengths": {
+        "count": 24,
+        "minimum": 2,
+        "median": 10.5,
+        "p90": 25,
+        "maximum": 27
+      },
+      "segments": 24,
+      "consecutive_equal_pitch_pairs": 104,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 4,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": false
+    },
+    {
+      "song_id": "pop:288",
+      "source_sha256": "901b1a8c6682c0b4718ac58769857381529b6dc4503daa257c8deb82bb9ebebf",
+      "source_notes": 329,
+      "capped_rows": 128,
+      "uncapped_rows": 275,
+      "selected_target_fraction": 0.46545454545454545,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 34
+      },
+      "segment_note_lengths": {
+        "count": 19,
+        "minimum": 1,
+        "median": 8,
+        "p90": 55,
+        "maximum": 58
+      },
+      "segments": 19,
+      "consecutive_equal_pitch_pairs": 35,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 4,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": false
+    },
+    {
+      "song_id": "pop:036",
+      "source_sha256": "9fb98554f9772e2cde5693b4f2cca86fe927e8f9ebd1350237f41d31d2fc6f0c",
+      "source_notes": 428,
+      "capped_rows": 59,
+      "uncapped_rows": 59,
+      "selected_target_fraction": 1.0,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 356
+      },
+      "segment_note_lengths": {
+        "count": 13,
+        "minimum": 1,
+        "median": 2,
+        "p90": 14,
+        "maximum": 15
+      },
+      "segments": 13,
+      "consecutive_equal_pitch_pairs": 228,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:874",
+      "source_sha256": "1be20edfc50ae7d0a462b9ec49dcf56ddbf30e0ca4d1afe72161e80e046d8924",
+      "source_notes": 466,
+      "capped_rows": 128,
+      "uncapped_rows": 383,
+      "selected_target_fraction": 0.3342036553524804,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 58
+      },
+      "segment_note_lengths": {
+        "count": 25,
+        "minimum": 6,
+        "median": 14,
+        "p90": 29,
+        "maximum": 35
+      },
+      "segments": 25,
+      "consecutive_equal_pitch_pairs": 121,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:710",
+      "source_sha256": "ea049655d380812924b6d5daf4326b65898e4bfe7a4784857e05072a12f7bd3d",
+      "source_notes": 321,
+      "capped_rows": 128,
+      "uncapped_rows": 256,
+      "selected_target_fraction": 0.5,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 43
+      },
+      "segment_note_lengths": {
+        "count": 20,
+        "minimum": 1,
+        "median": 17.0,
+        "p90": 27,
+        "maximum": 32
+      },
+      "segments": 20,
+      "consecutive_equal_pitch_pairs": 20,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:726",
+      "source_sha256": "21c61175377f387c49d2ecc6a967be79f86b0f7be37fa5e6fac1f9529392f307",
+      "source_notes": 430,
+      "capped_rows": 128,
+      "uncapped_rows": 385,
+      "selected_target_fraction": 0.33246753246753247,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 28
+      },
+      "segment_note_lengths": {
+        "count": 17,
+        "minimum": 1,
+        "median": 6,
+        "p90": 43,
+        "maximum": 65
+      },
+      "segments": 17,
+      "consecutive_equal_pitch_pairs": 211,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:379",
+      "source_sha256": "0d80efc73d417655f23a46200359011a83b7d264571ec63daf4639f8acd2951f",
+      "source_notes": 362,
+      "capped_rows": 128,
+      "uncapped_rows": 291,
+      "selected_target_fraction": 0.43986254295532645,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 50
+      },
+      "segment_note_lengths": {
+        "count": 21,
+        "minimum": 2,
+        "median": 9,
+        "p90": 53,
+        "maximum": 54
+      },
+      "segments": 21,
+      "consecutive_equal_pitch_pairs": 79,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "3"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:314",
+      "source_sha256": "12be126acd46bca618d3e7230bf4ccdb87b5dc328f8812beb02505c62deb5dc0",
+      "source_notes": 390,
+      "capped_rows": 128,
+      "uncapped_rows": 321,
+      "selected_target_fraction": 0.3987538940809969,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 48
+      },
+      "segment_note_lengths": {
+        "count": 21,
+        "minimum": 1,
+        "median": 11,
+        "p90": 37,
+        "maximum": 37
+      },
+      "segments": 21,
+      "consecutive_equal_pitch_pairs": 141,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 4,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": false
+    },
+    {
+      "song_id": "pop:116",
+      "source_sha256": "cb06981c15acf428e5ecef8d9ec2b85d4aaab04304a3b819d5c3aa93442ece8c",
+      "source_notes": 422,
+      "capped_rows": 128,
+      "uncapped_rows": 382,
+      "selected_target_fraction": 0.33507853403141363,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 14
+      },
+      "segment_note_lengths": {
+        "count": 20,
+        "minimum": 1,
+        "median": 16.0,
+        "p90": 42,
+        "maximum": 45
+      },
+      "segments": 20,
+      "consecutive_equal_pitch_pairs": 156,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:285",
+      "source_sha256": "bf4980a912f1cc4dd51de2943afeff7afb0c35a78cf424ce4805cc4e5f07f1bb",
+      "source_notes": 385,
+      "capped_rows": 128,
+      "uncapped_rows": 339,
+      "selected_target_fraction": 0.3775811209439528,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 30
+      },
+      "segment_note_lengths": {
+        "count": 16,
+        "minimum": 1,
+        "median": 9.0,
+        "p90": 83,
+        "maximum": 83
+      },
+      "segments": 16,
+      "consecutive_equal_pitch_pairs": 120,
+      "touching_equal_pitch_pairs": 1,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 4,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": false
+    },
+    {
+      "song_id": "pop:841",
+      "source_sha256": "02fe5c671e1b458ba30424e8bac74d8eb63213293ac0f5fceb8d0e09175ad63a",
+      "source_notes": 442,
+      "capped_rows": 128,
+      "uncapped_rows": 429,
+      "selected_target_fraction": 0.29836829836829837,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 7
+      },
+      "segment_note_lengths": {
+        "count": 5,
+        "minimum": 2,
+        "median": 94,
+        "p90": 184,
+        "maximum": 184
+      },
+      "segments": 5,
+      "consecutive_equal_pitch_pairs": 94,
+      "touching_equal_pitch_pairs": 1,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:426",
+      "source_sha256": "0796ae3696920883a7663be3e3ededc14089c6de30a2740581ff1b0feb7bab9a",
+      "source_notes": 471,
+      "capped_rows": 128,
+      "uncapped_rows": 403,
+      "selected_target_fraction": 0.3176178660049628,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 42
+      },
+      "segment_note_lengths": {
+        "count": 23,
+        "minimum": 1,
+        "median": 14,
+        "p90": 37,
+        "maximum": 61
+      },
+      "segments": 23,
+      "consecutive_equal_pitch_pairs": 91,
+      "touching_equal_pitch_pairs": 2,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:194",
+      "source_sha256": "082898a121be2dddd4a9a56d663d7cf57ea60cd2ad8db4f3eed23405dcb02919",
+      "source_notes": 316,
+      "capped_rows": 128,
+      "uncapped_rows": 153,
+      "selected_target_fraction": 0.8366013071895425,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 124
+      },
+      "segment_note_lengths": {
+        "count": 32,
+        "minimum": 1,
+        "median": 2.5,
+        "p90": 15,
+        "maximum": 37
+      },
+      "segments": 32,
+      "consecutive_equal_pitch_pairs": 63,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 4,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": false
+    },
+    {
+      "song_id": "pop:896",
+      "source_sha256": "ef937f51bc52472fcceb05766bea6595f0c2e3f5ed643f0e5b09b4ca5dd6093e",
+      "source_notes": 359,
+      "capped_rows": 128,
+      "uncapped_rows": 243,
+      "selected_target_fraction": 0.5267489711934157,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 86
+      },
+      "segment_note_lengths": {
+        "count": 29,
+        "minimum": 1,
+        "median": 2,
+        "p90": 26,
+        "maximum": 32
+      },
+      "segments": 29,
+      "consecutive_equal_pitch_pairs": 54,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    },
+    {
+      "song_id": "pop:389",
+      "source_sha256": "239e0a668a434f7c6923de78813d39de5434f1ba8f535506ce638ec7d8d94823",
+      "source_notes": 184,
+      "capped_rows": 128,
+      "uncapped_rows": 157,
+      "selected_target_fraction": 0.8152866242038217,
+      "source_replay_exact": true,
+      "dropped": {
+        "polyphony_or_duration": 12
+      },
+      "segment_note_lengths": {
+        "count": 15,
+        "minimum": 2,
+        "median": 9,
+        "p90": 19,
+        "maximum": 48
+      },
+      "segments": 15,
+      "consecutive_equal_pitch_pairs": 52,
+      "touching_equal_pitch_pairs": 0,
+      "midi_time_signatures": [
+        {
+          "at_quarter": 0.0,
+          "numerator": 1,
+          "denominator": 4
+        }
+      ],
+      "index_meter_fields": {
+        "num_beats_per_measure": "2",
+        "num_quavers_per_beat": "2"
+      },
+      "one_quarter_header": true
+    }
+  ],
+  "train_pop_summary": {
+    "works": 80,
+    "capped_targets": 10116,
+    "uncapped_targets": 21787,
+    "selected_fraction": 0.4643135814935512,
+    "source_replay_exact": true,
+    "one_quarter_header_works": [
+      "pop:573",
+      "pop:772",
+      "pop:637",
+      "pop:765",
+      "pop:531",
+      "pop:352",
+      "pop:877",
+      "pop:623",
+      "pop:518",
+      "pop:819",
+      "pop:892",
+      "pop:769",
+      "pop:889",
+      "pop:778",
+      "pop:744",
+      "pop:419",
+      "pop:544",
+      "pop:092",
+      "pop:661",
+      "pop:584",
+      "pop:061",
+      "pop:053",
+      "pop:640",
+      "pop:157",
+      "pop:560",
+      "pop:762",
+      "pop:106",
+      "pop:815",
+      "pop:084",
+      "pop:102",
+      "pop:794",
+      "pop:612",
+      "pop:063",
+      "pop:887",
+      "pop:883",
+      "pop:709",
+      "pop:619",
+      "pop:682",
+      "pop:095",
+      "pop:859",
+      "pop:839",
+      "pop:031",
+      "pop:393",
+      "pop:708",
+      "pop:478",
+      "pop:496",
+      "pop:069",
+      "pop:666",
+      "pop:736",
+      "pop:049",
+      "pop:037",
+      "pop:036",
+      "pop:874",
+      "pop:710",
+      "pop:726",
+      "pop:379",
+      "pop:116",
+      "pop:841",
+      "pop:426",
+      "pop:896",
+      "pop:389"
+    ]
+  },
+  "findings": {
+    "pop_role": "Explicit MELODY track; no highest-pitch extraction",
+    "score_ties": "score_material calls stripTies; Mozart extractor excludes entire measures containing ties instead of splitting ties into repeated notes",
+    "phrase_labels": "No human phrase labels retained in current cross-style rows. Navigation/tempo/meter/rest>2q resets are structural boundaries, not verified musical phrases.",
+    "source_timing": "POP MIDI meter headers and workbook fields are separate declarations; 1/4 headers require alignment review. No header replacement or fabricated downbeats.",
+    "coverage": "128 evenly spaced targets per work do not remove earlier observed notes from each context, but omit supervision at many intervening positions.",
+    "causality": "This audit identifies representation/coverage limitations, not proof that any one issue caused model collapse."
+  },
+  "changed_data": false,
+  "retrained": false,
+  "installed_in_desktop": false,
+  "music_quality_verified": false,
+  "commercially_cleared": false
+}
