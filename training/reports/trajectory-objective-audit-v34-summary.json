@@ -1,0 +1,49 @@
+{
+  "summary": {
+    "fixed": {
+      "strata": {
+        "all": {
+          "count": 288,
+          "relative_positive": 255,
+          "raw_positive": 0
+        },
+        "same_ge8": {
+          "count": 47,
+          "relative_positive": 31,
+          "raw_positive": 0
+        },
+        "alternating_ge8": {
+          "count": 29,
+          "relative_positive": 27,
+          "raw_positive": 0
+        }
+      },
+      "generated_same24": 21,
+      "same_ge8_when_source_less8": 44,
+      "source_same_ge8": 3
+    },
+    "refreshed": {
+      "strata": {
+        "all": {
+          "count": 288,
+          "relative_positive": 285,
+          "raw_positive": 0
+        },
+        "same_ge8": {
+          "count": 33,
+          "relative_positive": 32,
+          "raw_positive": 0
+        },
+        "alternating_ge8": {
+          "count": 30,
+          "relative_positive": 29,
+          "raw_positive": 0
+        }
+      },
+      "generated_same24": 13,
+      "same_ge8_when_source_less8": 30,
+      "source_same_ge8": 3
+    }
+  },
+  "scope": "288 seed-context observations per arm but only96 distinct source contexts; TRAIN-only, repeated seeds not independent works. Structural strata are not quality labels. No training or runtime changes."
+}
