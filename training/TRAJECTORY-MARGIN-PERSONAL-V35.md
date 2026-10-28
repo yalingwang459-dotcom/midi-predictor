@@ -8,4 +8,22 @@ Both arms start from the same initial generated cache, not the preceding arm's f
 
 Select lowest original validation macro pitch NLL including unchanged epoch0. Keep final weights independently. Audit all eight previously inspected24-event test continuations for selected AND final checkpoints, without penalties or sampling corrections; their reuse limits generalization claims. Report source-match, touching same-pitch and two-pitch oscillation diagnostics, not just preference loss. If absolute training improves pair margins but leaves degeneration, reject it as a fix. Source probability is not musical quality and absolute preference can promote lower entropy/overfitting; this experiment is not guaranteed to help. Architecture/inference compute unchanged; Mac latency unverified. Dataset/source license constraints remain unchanged, personal noncommercial only.
 
-Status: running. Main scripts scripts/train-trajectory-margin.py and scripts/merge-trajectory-margin.py; training helper training/trajectory_margin.py. New loss tests verify numerical normalization, gradient directions, reference-versus-absolute distinction and malformed-input rejection.
+Status: completed; no promotion. Main scripts scripts/train-trajectory-margin.py and scripts/merge-trajectory-margin.py; training helper training/trajectory_margin.py. New loss tests verify numerical normalization, gradient directions, reference-versus-absolute distinction and malformed-input rejection.
+
+
+## Completed results
+
+All6runs completed4epochs x104updates=2,496updates. Both arms selectepoch4for all3seeds, so selected and final weights coincide, not unchangedepoch0selections. Independent source/cache checks verify all18refreshed caches preserve source histories/labels and indices, with per-cache SHA256recorded. Paired arms explicitly begin with the same base cache. Script and source snapshots are in git; weights/caches remain ignored research artifacts.
+
+| Arm | Macro test pitch match | Classical | Pop | Traditional | pop:428 touching same-pitch runs42/43/44 |
+|---|---:|---:|---:|---:|---|
+| Normalized reference-relative |29.7723%|23.8624%|26.3557%|39.0990%|2/1/7|
+| Normalized absolute |29.8073%|23.8624%|26.5019%|39.0577%|2/1/9|
+
+Absolute exceeds paired relative source-match by only0.0350percentage points; this is not a demonstrated robust gain. The known pop:428case worsens for seed44(7->9touching identical attacks). Both arms still produce23touching same-pitch attacks on pop:256for seed42and17for seed44. Absolute seed42quartet:7070781has11touching same-pitch attacks. Some changes help (seed42folk:30same-pitch16->1), but the latter becomes9alternating attacks and seed42folk:47alternation increases9->13. Seed43folk:30stillhas17alternating attacks in BOTHarms. Seed44quartet:8437280alternation improves24->9but cannot validate the whole model. Retain all8fixed prompts, full event timings, same-pitch and two-distinct-pitch touching-run statistics for both selected and final weights. Never count a held duration as repeated attacks or cross a rest for touching-run counts.
+
+Entropy diagnostic: validation mean pitch-distribution entropy is lower than warm start for both arms in every seed/repertoire. Absolute arm remains slightly higher entropy than relative in every stratum; there is no evidence here of an absolute-specific greater entropy collapse. Neither entropy nor next-source-note match measures musicality.
+
+Decision: reject as a loop fix. Absolute versus relative margin change alone is insufficient under these hyperparameters/source proxy; this does not prove that all preference training fails or uniquely establish a data/model-capacity cause. Do not extend epochs or promote a preferred seed based on these reused test examples. No runtime decoder changes, Studio installation, daily scheduler or installer. A subsequent architecture/corpus investigation must have its own matched control and predeclared tests rather than treating this objective switch as solved.
+
+255Python tests passed (7new tests acrossv34/v35). New loss tests verify normalization, gradient signs, reference/absolute semantics and invalid inputs; diagnostic tests cover rests, held notes and two-distinct-pitch alternation. All new scripts compile and execute end-to-end. Additional integrity/entropy script executes with strict checkpoint loading and verified data manifest. Reports: training/reports/trajectory-margin-personal-v35-evaluation.json and training/reports/trajectory-margin-personal-v35-integrity.json. Main report includes actual initial hashes, selection/last scores and complete generated events; these repeatedly used test data do not establish independent generalization, listening quality or Mac latency.
