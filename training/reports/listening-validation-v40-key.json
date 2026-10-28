@@ -1,0 +1,270 @@
+{
+  "data_hash": "d95e36c63c1e65199db7669146653eeded6c4feeb4fcadcff440fe19cd196209",
+  "checkpoint_sha256": "863b1e79d4ae4deef97efa874951252a56fa2a826c47dd9998e66e91d572f046",
+  "soundfont_sha256": "9575028c7a1f589f5770fccc8cff2734566af40cd26ed836944e9a5152688cfe",
+  "render": {
+    "bpm": 100,
+    "sample_rate": 22050,
+    "one_global_gain": 14.668769932695463,
+    "reverb": false,
+    "chorus": false
+  },
+  "scope": "TRAIN-only listening curation; source repetitions/alternations are controls, not automatic positive musicality labels. Model seed fixed42 before case selection. Source-based selection then anonymous candidate permutation; candidate origins not shown in review UI. No preference labels/training/deployment yet; unsure is unknown. Personal noncommercial research only.",
+  "cases": [
+    {
+      "id": "case-1",
+      "role": "classical",
+      "train_row": 7200,
+      "work": "mozart:K533-1",
+      "composition": "mozart:K533",
+      "style": "classical",
+      "source_target_start": 893.25,
+      "source_structure": {
+        "same_pitch": 1,
+        "alternating_pitch": 3
+      },
+      "candidates": [
+        {
+          "letter": "A",
+          "origin": "source",
+          "scores": {
+            "mean_joint_log_probability": -3.3311240673065186,
+            "mean_pitch_log_probability": -2.3430516719818115,
+            "structural_runs": {
+              "same_pitch": 1,
+              "alternating_pitch": 3
+            }
+          }
+        },
+        {
+          "letter": "B",
+          "origin": "constructed_same_pitch",
+          "scores": {
+            "mean_joint_log_probability": -2.441028594970703,
+            "mean_pitch_log_probability": -1.3843326568603516,
+            "structural_runs": {
+              "same_pitch": 12,
+              "alternating_pitch": 1
+            }
+          }
+        },
+        {
+          "letter": "C",
+          "origin": "model",
+          "scores": {
+            "mean_joint_log_probability": -1.4202183485031128,
+            "mean_pitch_log_probability": -1.1295286417007446,
+            "structural_runs": {
+              "same_pitch": 1,
+              "alternating_pitch": 9
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "case-2",
+      "role": "pop_song",
+      "train_row": 13169,
+      "work": "pop:619",
+      "composition": "pop:\u7231\u7684\u9b54\u6cd5",
+      "style": "pop_song",
+      "source_target_start": 145.15208333333334,
+      "source_structure": {
+        "same_pitch": 1,
+        "alternating_pitch": 1
+      },
+      "candidates": [
+        {
+          "letter": "A",
+          "origin": "source",
+          "scores": {
+            "mean_joint_log_probability": -6.317173004150391,
+            "mean_pitch_log_probability": -1.9039973020553589,
+            "structural_runs": {
+              "same_pitch": 1,
+              "alternating_pitch": 1
+            }
+          }
+        },
+        {
+          "letter": "B",
+          "origin": "constructed_same_pitch",
+          "scores": {
+            "mean_joint_log_probability": -7.46343994140625,
+            "mean_pitch_log_probability": -3.1090316772460938,
+            "structural_runs": {
+              "same_pitch": 1,
+              "alternating_pitch": 1
+            }
+          }
+        },
+        {
+          "letter": "C",
+          "origin": "model",
+          "scores": {
+            "mean_joint_log_probability": -2.5839948654174805,
+            "mean_pitch_log_probability": -0.9581985473632812,
+            "structural_runs": {
+              "same_pitch": 1,
+              "alternating_pitch": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "case-3",
+      "role": "traditional_tune",
+      "train_row": 2796,
+      "work": "folk:79",
+      "composition": "folk:theboldsoldierboy",
+      "style": "traditional_tune",
+      "source_target_start": 43.5,
+      "source_structure": {
+        "same_pitch": 3,
+        "alternating_pitch": 5
+      },
+      "candidates": [
+        {
+          "letter": "A",
+          "origin": "source",
+          "scores": {
+            "mean_joint_log_probability": -2.17547869682312,
+            "mean_pitch_log_probability": -1.547590732574463,
+            "structural_runs": {
+              "same_pitch": 3,
+              "alternating_pitch": 5
+            }
+          }
+        },
+        {
+          "letter": "B",
+          "origin": "constructed_alternation",
+          "scores": {
+            "mean_joint_log_probability": -2.7202930450439453,
+            "mean_pitch_log_probability": -2.035048007965088,
+            "structural_runs": {
+              "same_pitch": 1,
+              "alternating_pitch": 24
+            }
+          }
+        },
+        {
+          "letter": "C",
+          "origin": "model",
+          "scores": {
+            "mean_joint_log_probability": -1.0059951543807983,
+            "mean_pitch_log_probability": -0.8028564453125,
+            "structural_runs": {
+              "same_pitch": 1,
+              "alternating_pitch": 4
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "case-4",
+      "role": "natural_repeat",
+      "train_row": 5354,
+      "work": "mozart:K284-2",
+      "composition": "mozart:K284",
+      "style": "classical",
+      "source_target_start": 153.5,
+      "source_structure": {
+        "same_pitch": 8,
+        "alternating_pitch": 2
+      },
+      "candidates": [
+        {
+          "letter": "A",
+          "origin": "source",
+          "scores": {
+            "mean_joint_log_probability": -3.9469916820526123,
+            "mean_pitch_log_probability": -2.0860090255737305,
+            "structural_runs": {
+              "same_pitch": 8,
+              "alternating_pitch": 2
+            }
+          }
+        },
+        {
+          "letter": "B",
+          "origin": "model",
+          "scores": {
+            "mean_joint_log_probability": -1.9385682344436646,
+            "mean_pitch_log_probability": -1.1600016355514526,
+            "structural_runs": {
+              "same_pitch": 24,
+              "alternating_pitch": 1
+            }
+          }
+        },
+        {
+          "letter": "C",
+          "origin": "constructed_same_pitch",
+          "scores": {
+            "mean_joint_log_probability": -3.0568392276763916,
+            "mean_pitch_log_probability": -1.145803451538086,
+            "structural_runs": {
+              "same_pitch": 10,
+              "alternating_pitch": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "case-5",
+      "role": "natural_alternation",
+      "train_row": 5658,
+      "work": "mozart:K311-1",
+      "composition": "mozart:K311",
+      "style": "classical",
+      "source_target_start": 351.5,
+      "source_structure": {
+        "same_pitch": 1,
+        "alternating_pitch": 9
+      },
+      "candidates": [
+        {
+          "letter": "A",
+          "origin": "source",
+          "scores": {
+            "mean_joint_log_probability": -2.3067734241485596,
+            "mean_pitch_log_probability": -1.9264262914657593,
+            "structural_runs": {
+              "same_pitch": 1,
+              "alternating_pitch": 9
+            }
+          }
+        },
+        {
+          "letter": "B",
+          "origin": "model",
+          "scores": {
+            "mean_joint_log_probability": -1.4179414510726929,
+            "mean_pitch_log_probability": -1.1117199659347534,
+            "structural_runs": {
+              "same_pitch": 22,
+              "alternating_pitch": 2
+            }
+          }
+        },
+        {
+          "letter": "C",
+          "origin": "constructed_alternation",
+          "scores": {
+            "mean_joint_log_probability": -1.7915676832199097,
+            "mean_pitch_log_probability": -1.4213838577270508,
+            "structural_runs": {
+              "same_pitch": 1,
+              "alternating_pitch": 24
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
