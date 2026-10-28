@@ -1,0 +1,206 @@
+{
+  "checks": [
+    {
+      "seed": 42,
+      "full_arm_reproduction": [
+        {
+          "path": "full.pt",
+          "epoch": 0,
+          "all_parameters_bit_identical": true
+        },
+        {
+          "path": "full-last.pt",
+          "epoch": 4,
+          "all_parameters_bit_identical": true
+        }
+      ],
+      "accounting": [
+        {
+          "arm": "full",
+          "requested_context_counts": {
+            "1": 0,
+            "4": 0,
+            "16": 0,
+            "64": 39936
+          },
+          "realized_short_request_fraction": 0.0
+        },
+        {
+          "arm": "short25",
+          "requested_context_counts": {
+            "1": 3396,
+            "4": 3184,
+            "16": 3324,
+            "64": 30032
+          },
+          "realized_short_request_fraction": 0.24799679487179488
+        },
+        {
+          "arm": "short50",
+          "requested_context_counts": {
+            "1": 6725,
+            "4": 6538,
+            "16": 6677,
+            "64": 19996
+          },
+          "realized_short_request_fraction": 0.4992988782051282
+        },
+        {
+          "arm": "short75",
+          "requested_context_counts": {
+            "1": 10147,
+            "4": 9902,
+            "16": 9938,
+            "64": 9949
+          },
+          "realized_short_request_fraction": 0.7508764022435898
+        }
+      ],
+      "checkpoint_sha256": {
+        "full-last.pt": "9a6258d18666a53367469888dc4f23d7d016eb8f77a8fa0077a2676e368e114e",
+        "full.pt": "e71591c69e815ee73f9743cd8228582ea94c9f3a7a09aef570595a697127008b",
+        "short25-last.pt": "5c171c40c039980588d525cba35fe09aaa140d042e77dade0c10b59f3f22b632",
+        "short25.pt": "c0f671318ddd8fb0194bac9872f1bea6bd979a3de82701d070f532772a77873c",
+        "short50-last.pt": "993e5d68dd700a195452d3c108152cdef1a2a420c9e6c286c2e0c7a911c35d1c",
+        "short50.pt": "92afeba52cdaee9d383423a50c1667323860f468a5f3017d25d24780dad91f22",
+        "short75-last.pt": "f52fd0fece13a636e5ecef7794accf9a90393167336fe0099c7ef5107b55daa6",
+        "short75.pt": "a46cf6b31d879fcd9505a2b91c7f3b0e128486ee1eecf9a955b569aacefd62b4"
+      }
+    },
+    {
+      "seed": 43,
+      "full_arm_reproduction": [
+        {
+          "path": "full.pt",
+          "epoch": 4,
+          "all_parameters_bit_identical": true
+        },
+        {
+          "path": "full-last.pt",
+          "epoch": 4,
+          "all_parameters_bit_identical": true
+        }
+      ],
+      "accounting": [
+        {
+          "arm": "full",
+          "requested_context_counts": {
+            "1": 0,
+            "4": 0,
+            "16": 0,
+            "64": 39936
+          },
+          "realized_short_request_fraction": 0.0
+        },
+        {
+          "arm": "short25",
+          "requested_context_counts": {
+            "1": 3363,
+            "4": 3339,
+            "16": 3467,
+            "64": 29767
+          },
+          "realized_short_request_fraction": 0.25463241185897434
+        },
+        {
+          "arm": "short50",
+          "requested_context_counts": {
+            "1": 6639,
+            "4": 6776,
+            "16": 6714,
+            "64": 19807
+          },
+          "realized_short_request_fraction": 0.5040314503205128
+        },
+        {
+          "arm": "short75",
+          "requested_context_counts": {
+            "1": 9881,
+            "4": 10149,
+            "16": 10010,
+            "64": 9896
+          },
+          "realized_short_request_fraction": 0.7522035256410257
+        }
+      ],
+      "checkpoint_sha256": {
+        "full-last.pt": "62ada46d26bc2f31286084cc271cc3a89405ceeff2fb4e43200dbff04a98beac",
+        "full.pt": "b5a80a007f5cc357cf18c001dc6c7f698ae40ddfd5b30a3c712c9ec8dd0fde62",
+        "short25-last.pt": "9fa5d2696543b63fea490f0d522e820bfec69a34d6d09d3e93bad556ab1117b9",
+        "short25.pt": "69e032b4ae1738c761bf60a619a0d003bc211ee61e070b3f1c418681f9f3f1af",
+        "short50-last.pt": "92b7869d8d1d782df90feb2d4b9c6048858713bc736cca8a593bfb36fffda07d",
+        "short50.pt": "0d6edf455799468408d6a0c58239b7b9f1e67bafc3b9cd37a7a0ae3ae0bf966b",
+        "short75-last.pt": "4575b3fb1b2e600d61ba2bc011506f01eac200920355f99aa35cd2523082a111",
+        "short75.pt": "315e52618bb71508c0a65ab332484c92a7125561c28650ec1bcc54226ae8b881"
+      }
+    },
+    {
+      "seed": 44,
+      "full_arm_reproduction": [
+        {
+          "path": "full.pt",
+          "epoch": 4,
+          "all_parameters_bit_identical": true
+        },
+        {
+          "path": "full-last.pt",
+          "epoch": 4,
+          "all_parameters_bit_identical": true
+        }
+      ],
+      "accounting": [
+        {
+          "arm": "full",
+          "requested_context_counts": {
+            "1": 0,
+            "4": 0,
+            "16": 0,
+            "64": 39936
+          },
+          "realized_short_request_fraction": 0.0
+        },
+        {
+          "arm": "short25",
+          "requested_context_counts": {
+            "1": 3313,
+            "4": 3197,
+            "16": 3420,
+            "64": 30006
+          },
+          "realized_short_request_fraction": 0.24864783653846154
+        },
+        {
+          "arm": "short50",
+          "requested_context_counts": {
+            "1": 6620,
+            "4": 6578,
+            "16": 6786,
+            "64": 19952
+          },
+          "realized_short_request_fraction": 0.5004006410256411
+        },
+        {
+          "arm": "short75",
+          "requested_context_counts": {
+            "1": 9958,
+            "4": 9842,
+            "16": 10081,
+            "64": 10055
+          },
+          "realized_short_request_fraction": 0.748222155448718
+        }
+      ],
+      "checkpoint_sha256": {
+        "full-last.pt": "9fe02fa8db1b77d86fa0d92e72a65ce40651f537cb5167bdaf910f909403bfad",
+        "full.pt": "21378d5cd0b088295bb7a4f3f253cc79d4172a784644e355e0c0ac9d1278d58b",
+        "short25-last.pt": "7631f7694de0f7d90125f4b9ba59c757b1b2ba622883dd81a90a79d36e243ec7",
+        "short25.pt": "bbf9a918fcda2e95da7121f9ffd6a6def9110d043701e2e21e475bc266ff0b23",
+        "short50-last.pt": "fa1ea57047666b52f129dccd29fa2a64a22ac8692044c095cda7c93797a9554a",
+        "short50.pt": "137759375c9cd7e1057532b5b106e491d1617658374c3e61e360500be96ac44d",
+        "short75-last.pt": "c281c9fa6f8d67687e04301b3e963cc9675577aa2c170c3ebe2393de205822de",
+        "short75.pt": "6be8579f916dfffe7380cf854978620fb7b38d54a358836b026e4e4068e31ce0"
+      }
+    }
+  ],
+  "scope": "Exact full-control parameter reproduction and source request accounting. Short requests remain naturally shorter if fewer source notes exist. Integrity evidence, not musical-quality evaluation."
+}
