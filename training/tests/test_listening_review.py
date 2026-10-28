@@ -19,3 +19,37 @@ class ListeningReviewTests(unittest.TestCase):
  def test_missing_or_invalid_label_rejected(self):
   for ratings in (dict(A='natural'),dict(A='good',B='unsure',C='unsure')):
    with self.assertRaises(ValueError):preference_pairs(self.payload(ratings),['case-1'])
+
+class PitchOnlyReviewTests(unittest.TestCase):
+ def test_two_candidate_schema_keeps_unknown_and_old_schema_strict(self):
+  payload=dict(schema='midi-listening-v43',cases=[dict(id='v43-1',ratings=dict(A='natural',B='unnatural'))])
+  result=preference_pairs(payload,['v43-1'],schema='midi-listening-v43',letters='AB')
+  self.assertEqual(result['pairs'],[dict(case='v43-1',preferred='A',rejected='B')])
+  with self.assertRaises(ValueError):preference_pairs(payload,['v43-1'])
+  payload['cases'][0]['ratings']['C']='unsure'
+  with self.assertRaises(ValueError):preference_pairs(payload,['v43-1'],schema='midi-listening-v43',letters='AB')
+ def test_malformed_ids_and_top_level_rejected(self):
+  for payload in ([],dict(schema='midi-listening-v40',cases=[dict(id=[],ratings={})])):
+   with self.assertRaises(ValueError):preference_pairs(payload,['case-1'])
+
+class CohortFreezeTests(unittest.TestCase):
+ def test_incomplete_labels_can_be_refined_before_lock(self):
+  import tempfile,json
+  from pathlib import Path
+  from training.listening_review import store_feedback_cohorts
+  with tempfile.TemporaryDirectory() as folder:
+   first={'fit':{'status':'unsure'},'gate':{'status':'unsure'}}
+   second={'fit':{'status':'complete'},'gate':{'status':'complete'}}
+   self.assertFalse(store_feedback_cohorts(folder,first,False))
+   self.assertFalse(store_feedback_cohorts(folder,second,False))
+   self.assertEqual(json.loads((Path(folder)/'fit-labels.json').read_text()),second['fit'])
+ def test_locked_labels_cannot_be_silently_changed(self):
+  import tempfile,json
+  from pathlib import Path
+  from training.listening_review import store_feedback_cohorts
+  with tempfile.TemporaryDirectory() as folder:
+   original={'fit':{'A':'natural'},'gate':{'A':'unnatural'}}
+   self.assertTrue(store_feedback_cohorts(folder,original,True))
+   self.assertTrue(store_feedback_cohorts(folder,original,True))
+   with self.assertRaises(ValueError):store_feedback_cohorts(folder,{'fit':{'A':'unnatural'},'gate':original['gate']},True)
+   self.assertEqual(json.loads((Path(folder)/'fit-labels.json').read_text()),original['fit'])
