@@ -10,7 +10,7 @@ from training.interval_note_model import unpack
 from training.temporal_note_model import features
 from training.capacity_note_model import CapacityNoteModel
 from training.trajectory_contrast import build_pairs,trajectory_scores
-from training.trajectory_diagnostics import repetition_runs
+from training.trajectory_diagnostics import repetition_runs,trajectory_pattern_summary
 from training.listening_audio import RATE,render_notes
 ROOT=Path(__file__).resolve().parent.parent
 
@@ -53,7 +53,7 @@ def score(model,prefix,prefix_timing,continuation,continuation_timing):
     xx=torch.tensor([states]);yy=torch.tensor([labels])
     with torch.inference_mode():
         joint,_=trajectory_scores(model,xx,yy);z=model(xx.flatten(0,1));pitch=z[0].log_softmax(-1).gather(1,yy.flatten(0,1)[:,0:1]).mean()
-    return dict(mean_joint_log_probability=float(joint/24),mean_pitch_log_probability=float(pitch),structural_runs=repetition_runs(labels))
+    return dict(mean_joint_log_probability=float(joint/24),mean_pitch_log_probability=float(pitch),structural_runs=repetition_runs(labels),pattern_summary=trajectory_pattern_summary(labels))
 
 def html_page(cases):
     cards=[]

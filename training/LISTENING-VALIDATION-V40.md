@@ -1,6 +1,6 @@
 # Listening-first diagnostic v40 — no training
 
-Status: five-group listening artifact ready; HUMAN RATINGS PENDING. Zero optimizer updates, no new objective validated, no Studio/backend/weights/installer change. The purpose is to stop treating source-match/proxy scores as musicality before another training run.
+Status: human ratings received and analyzed; see LISTENER-FEEDBACK-PATTERNS-V41.md. Zero optimizer updates, no new objective validated, no Studio/backend/weights/installer change. The purpose is to stop treating source-match/proxy scores as musicality before another training run.
 
 ## Fixed small set
 
@@ -25,3 +25,6 @@ training/review/listening-v40.html,about1.57MB,self-contained15MP3clips; each7.2
 264Python tests passed,including5new label-parser tests: unknown is not rejected,all-positive/all-negative/unknown produce no fabricated pair,anyletter can be preferred,missing/duplicate/wrong-schema cases rejected,and invalid labels rejected. Node syntax check passed for embeddedJS (no real-browser interaction test claimed). All15MP3decoded successfully throughFFmpeg,finite nonzeroPCM,no clipping,maximum decoded peak0.84064. Exact sharedprefixevents,5composition uniqueness,15embedded audios,and raw-note omission from tracked key asserted. SHA256/audio lengths/peaks are in listening-validation-v40-status.json. Source/model files remain unchanged.
 
 Scripts make-listening-validation.py and evaluate-listening-ratings.py; helpers listening_audio.py/listening_review.py. After ratings arrive, use `python scripts/evaluate-listening-ratings.py --ratings path/to/export.json`. Until then,no human score agreement or musical-quality improvement is reported.
+
+
+Feedback update:3natural/9unnatural/3unsure. Onlycase2supplies2explicit within-context contrast pairs; no unknown label is converted to rejection. An initial report interpreted touching-only counts as no melodic repetition in case2C; this was corrected after the listener pointed out its repetition. It actually has24D4attacks separated by2tickgaps. Existing page/audio/candidate identities are unchanged; tracked key now adds attack-order/gap descriptors,not new scores or labels. Human labels remain diagnostic holdout,0training updates. Source excerpts/controls are not automatically approved examples. No new objective validated.

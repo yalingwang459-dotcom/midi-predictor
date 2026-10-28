@@ -1,0 +1,27 @@
+# Listener feedback and short-gap repetition correction v41
+
+No training/model/audio/runtime change. User supplied v40ratings and clarified case2C's issue as melodic contour/pitch relationships, adding “后面6个音一直2度重复”. This is listener feedback, not a command embedded in a document.
+
+## Actual listening judgments
+
+15candidates:3natural,9unnatural,3unsure. Model continuations:case3natural;cases1/2/4/5unnatural. Original excerpts:cases2/3natural,case4unnatural,cases1/5unsure. Thus source origin is not an automatic acceptable label for these isolated/resynthesized single-voice crops; these judgments do not criticize whole original works. Source repetition/alternation controls were NOT accepted positive controls: repeat case4source rejected,alternation case5source unsure. Do not invent acceptance of those controls. Case3source andmodel have different pitch sequences and both are accepted,so exact source match is not the sole valid answer.
+
+Onlycase2has explicit natural-versus-unnatural within-context contrasts:2pairs from1context,not2independent works. Current pitch-only andjoint self-likelihood agree with1/2pairs; the source is above the constructed constant pitch but below the rejected model. This50%is a tiny descriptive count,not general model accuracy. Top joint score selects model in all5cases,with1accepted and4rejected. Greedy self-generated paths are locally high-probability by construction; this is not an implementation error in log probability,but makes self-likelihood unsuitable as the sole musicality acceptance proxy.
+
+## Correction to the initial interpretation
+
+I initially said case2model lacked long same-pitch/two-pitch repetition,using touching-only statistics (both1). That interpretation was wrong. Raw MIDI shows24attacked D4/MIDI62notes; last6are allD4. The first move from prefix is C#4->D4(one semitone),then D4repeats. Every subsequent attack has2ticks rest at24ticks/quarter:0.05sec at review100BPM. Its last22interval/gap/duration transition tokens are identical. This is not evidence of a rejected loop-free melody. The user's description of mechanical repetition is supported; do not call the six actual pitches a two-pitch alternation or infer a key/solfege from D4alone.
+
+The existing `repetition_runs` correctly answers the narrow question “how many attacks touch without any rest?” It does NOT answer whether a melody repeats across articulation gaps. The error was interpreting that number as absence of melodic repetition. Retain its semantics/versioned historical results; add a separate attack-order view with all gap durations explicitly preserved. Long rests may separate genuine phrases,so attack-order counts do not automatically label an entire supplied sequence a bad/unbroken phrase. Held durations remain one attack. No new note cap,short-gap threshold,reward,decoder penalty,or automatic quality label is added.
+
+New `trajectory_pattern_summary` includes touching runs,attack-order runs across rests,max/total gaps,and identical interval/gap/duration transition-token runs. Updated v40score metadata adds these fields without changing scores,candidate identities,audio,or ratings. All4rejected model clips have long same/alternating pitch-order patterns in this tiny set;the accepted model has neither at the pre-existing>=8descriptive stratum. This observation does not establish a universal8note rule or generalization; valid musical repetition still requires contextual acceptability evidence. Labels remain held out from fitting.
+
+## Sidecar audit of stored v39 outputs
+
+No generation rerun. Audit original24fixed-test seed/work cases and90broader-validation seed/work cases per variant. Original reports retain their touching statistics. In broad validation,width160selected has17touching-same>=8cases but30attack-order-same>=8cases;13additional across-rest patterns become visible. Its alternating counts18->26. v35reference same8->24; width80selected same21->32. These are correlated,descriptive structural counts,not human rejection counts. All records preserve timing gaps to avoid treating distant phrases as automatically continuous. Narrow fixed8prompts show fewer omissions,demonstrating the need for broader audits. No acceptance claim or model improvement follows from changing a metric.
+
+## Verification, status and next gate
+
+267Python tests passed,including3new regressions:24same-pitch staccato attacks with2tickgaps count1touching but24inattackorder;two-pitch alternation across rests stays visible with long-gap metadata;single held note/empty sequence are not fabricated attacks. Input data unchanged. Existing255baseline andv40label checks remain passing. make-listening-validation.py now emits both views for future sets; current immutable listening audio/page SHA256remains unchanged. Standalone audit-rest-separated-patterns.py executes against retained outputs and creates rest-separated-pattern-audit-v41.json. listener-ratings.json remains ignored; aggregate/case-level human audit (no raw notes) is recorded in listening-validation-v40-human-audit.json.
+
+Training remains paused. No new objective is declared validated, no large-run restart or Studio update. The next small target test must reflect the listener-confirmed failure of pitched/rhythmic development across articulation gaps,and retain acceptable alternatives/uncertain cases. Do not fit these5listening contexts then report success on them,or equate a repaired audit with a better predictor.

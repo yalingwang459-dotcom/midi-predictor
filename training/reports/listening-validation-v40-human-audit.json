@@ -1,0 +1,616 @@
+{
+  "ratings_sha256": "f4e84be1127d5b882198321fad8d9b37ef269601a24136f0f97d0d200f497238",
+  "counts": {
+    "unsure": 3,
+    "unnatural": 9,
+    "natural": 3
+  },
+  "by_origin": {
+    "source": {
+      "unsure": 2,
+      "natural": 2,
+      "unnatural": 1
+    },
+    "constructed_same_pitch": {
+      "unnatural": 3
+    },
+    "model": {
+      "unnatural": 4,
+      "natural": 1
+    },
+    "constructed_alternation": {
+      "unsure": 1,
+      "unnatural": 1
+    }
+  },
+  "cases": [
+    {
+      "case": "case-1",
+      "role": "classical",
+      "composition": "mozart:K533",
+      "candidates": [
+        {
+          "letter": "A",
+          "origin": "source",
+          "listener_label": "unsure",
+          "scores": {
+            "mean_joint_log_probability": -3.3311240673065186,
+            "mean_pitch_log_probability": -2.3430516719818115,
+            "structural_runs": {
+              "same_pitch": 1,
+              "alternating_pitch": 3
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 1,
+                "alternating_pitch": 3
+              },
+              "attack_order": {
+                "same_pitch": 2,
+                "alternating_pitch": 3
+              },
+              "positive_gaps_between_attacks": 2,
+              "maximum_gap_ticks": 8,
+              "total_gap_ticks": 16,
+              "identical_interval_gap_duration_transition_run": 3
+            }
+          }
+        },
+        {
+          "letter": "B",
+          "origin": "constructed_same_pitch",
+          "listener_label": "unnatural",
+          "scores": {
+            "mean_joint_log_probability": -2.441028594970703,
+            "mean_pitch_log_probability": -1.3843326568603516,
+            "structural_runs": {
+              "same_pitch": 12,
+              "alternating_pitch": 1
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 12,
+                "alternating_pitch": 1
+              },
+              "attack_order": {
+                "same_pitch": 24,
+                "alternating_pitch": 1
+              },
+              "positive_gaps_between_attacks": 2,
+              "maximum_gap_ticks": 8,
+              "total_gap_ticks": 16,
+              "identical_interval_gap_duration_transition_run": 10
+            }
+          }
+        },
+        {
+          "letter": "C",
+          "origin": "model",
+          "listener_label": "unnatural",
+          "scores": {
+            "mean_joint_log_probability": -1.4202183485031128,
+            "mean_pitch_log_probability": -1.1295286417007446,
+            "structural_runs": {
+              "same_pitch": 1,
+              "alternating_pitch": 9
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 1,
+                "alternating_pitch": 9
+              },
+              "attack_order": {
+                "same_pitch": 1,
+                "alternating_pitch": 9
+              },
+              "positive_gaps_between_attacks": 0,
+              "maximum_gap_ticks": 0,
+              "total_gap_ticks": 0,
+              "identical_interval_gap_duration_transition_run": 2
+            }
+          }
+        }
+      ]
+    },
+    {
+      "case": "case-2",
+      "role": "pop_song",
+      "composition": "pop:爱的魔法",
+      "candidates": [
+        {
+          "letter": "A",
+          "origin": "source",
+          "listener_label": "natural",
+          "scores": {
+            "mean_joint_log_probability": -6.317173004150391,
+            "mean_pitch_log_probability": -1.9039973020553589,
+            "structural_runs": {
+              "same_pitch": 1,
+              "alternating_pitch": 1
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 1,
+                "alternating_pitch": 1
+              },
+              "attack_order": {
+                "same_pitch": 2,
+                "alternating_pitch": 3
+              },
+              "positive_gaps_between_attacks": 23,
+              "maximum_gap_ticks": 16,
+              "total_gap_ticks": 117,
+              "identical_interval_gap_duration_transition_run": 1
+            }
+          }
+        },
+        {
+          "letter": "B",
+          "origin": "constructed_same_pitch",
+          "listener_label": "unnatural",
+          "scores": {
+            "mean_joint_log_probability": -7.46343994140625,
+            "mean_pitch_log_probability": -3.1090316772460938,
+            "structural_runs": {
+              "same_pitch": 1,
+              "alternating_pitch": 1
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 1,
+                "alternating_pitch": 1
+              },
+              "attack_order": {
+                "same_pitch": 24,
+                "alternating_pitch": 1
+              },
+              "positive_gaps_between_attacks": 23,
+              "maximum_gap_ticks": 16,
+              "total_gap_ticks": 117,
+              "identical_interval_gap_duration_transition_run": 1
+            }
+          }
+        },
+        {
+          "letter": "C",
+          "origin": "model",
+          "listener_label": "unnatural",
+          "scores": {
+            "mean_joint_log_probability": -2.5839948654174805,
+            "mean_pitch_log_probability": -0.9581985473632812,
+            "structural_runs": {
+              "same_pitch": 1,
+              "alternating_pitch": 1
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 1,
+                "alternating_pitch": 1
+              },
+              "attack_order": {
+                "same_pitch": 24,
+                "alternating_pitch": 1
+              },
+              "positive_gaps_between_attacks": 23,
+              "maximum_gap_ticks": 2,
+              "total_gap_ticks": 46,
+              "identical_interval_gap_duration_transition_run": 22
+            }
+          }
+        }
+      ]
+    },
+    {
+      "case": "case-3",
+      "role": "traditional_tune",
+      "composition": "folk:theboldsoldierboy",
+      "candidates": [
+        {
+          "letter": "A",
+          "origin": "source",
+          "listener_label": "natural",
+          "scores": {
+            "mean_joint_log_probability": -2.17547869682312,
+            "mean_pitch_log_probability": -1.547590732574463,
+            "structural_runs": {
+              "same_pitch": 3,
+              "alternating_pitch": 5
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 3,
+                "alternating_pitch": 5
+              },
+              "attack_order": {
+                "same_pitch": 3,
+                "alternating_pitch": 5
+              },
+              "positive_gaps_between_attacks": 0,
+              "maximum_gap_ticks": 0,
+              "total_gap_ticks": 0,
+              "identical_interval_gap_duration_transition_run": 2
+            }
+          }
+        },
+        {
+          "letter": "B",
+          "origin": "constructed_alternation",
+          "listener_label": "unsure",
+          "scores": {
+            "mean_joint_log_probability": -2.7202930450439453,
+            "mean_pitch_log_probability": -2.035048007965088,
+            "structural_runs": {
+              "same_pitch": 1,
+              "alternating_pitch": 24
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 1,
+                "alternating_pitch": 24
+              },
+              "attack_order": {
+                "same_pitch": 1,
+                "alternating_pitch": 24
+              },
+              "positive_gaps_between_attacks": 0,
+              "maximum_gap_ticks": 0,
+              "total_gap_ticks": 0,
+              "identical_interval_gap_duration_transition_run": 1
+            }
+          }
+        },
+        {
+          "letter": "C",
+          "origin": "model",
+          "listener_label": "natural",
+          "scores": {
+            "mean_joint_log_probability": -1.0059951543807983,
+            "mean_pitch_log_probability": -0.8028564453125,
+            "structural_runs": {
+              "same_pitch": 1,
+              "alternating_pitch": 4
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 1,
+                "alternating_pitch": 4
+              },
+              "attack_order": {
+                "same_pitch": 1,
+                "alternating_pitch": 4
+              },
+              "positive_gaps_between_attacks": 0,
+              "maximum_gap_ticks": 0,
+              "total_gap_ticks": 0,
+              "identical_interval_gap_duration_transition_run": 2
+            }
+          }
+        }
+      ]
+    },
+    {
+      "case": "case-4",
+      "role": "natural_repeat",
+      "composition": "mozart:K284",
+      "candidates": [
+        {
+          "letter": "A",
+          "origin": "source",
+          "listener_label": "unnatural",
+          "scores": {
+            "mean_joint_log_probability": -3.9469916820526123,
+            "mean_pitch_log_probability": -2.0860090255737305,
+            "structural_runs": {
+              "same_pitch": 8,
+              "alternating_pitch": 2
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 8,
+                "alternating_pitch": 2
+              },
+              "attack_order": {
+                "same_pitch": 15,
+                "alternating_pitch": 2
+              },
+              "positive_gaps_between_attacks": 3,
+              "maximum_gap_ticks": 24,
+              "total_gap_ticks": 42,
+              "identical_interval_gap_duration_transition_run": 6
+            }
+          }
+        },
+        {
+          "letter": "B",
+          "origin": "model",
+          "listener_label": "unnatural",
+          "scores": {
+            "mean_joint_log_probability": -1.9385682344436646,
+            "mean_pitch_log_probability": -1.1600016355514526,
+            "structural_runs": {
+              "same_pitch": 24,
+              "alternating_pitch": 1
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 24,
+                "alternating_pitch": 1
+              },
+              "attack_order": {
+                "same_pitch": 24,
+                "alternating_pitch": 1
+              },
+              "positive_gaps_between_attacks": 0,
+              "maximum_gap_ticks": 0,
+              "total_gap_ticks": 0,
+              "identical_interval_gap_duration_transition_run": 23
+            }
+          }
+        },
+        {
+          "letter": "C",
+          "origin": "constructed_same_pitch",
+          "listener_label": "unnatural",
+          "scores": {
+            "mean_joint_log_probability": -3.0568392276763916,
+            "mean_pitch_log_probability": -1.145803451538086,
+            "structural_runs": {
+              "same_pitch": 10,
+              "alternating_pitch": 1
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 10,
+                "alternating_pitch": 1
+              },
+              "attack_order": {
+                "same_pitch": 24,
+                "alternating_pitch": 1
+              },
+              "positive_gaps_between_attacks": 3,
+              "maximum_gap_ticks": 24,
+              "total_gap_ticks": 42,
+              "identical_interval_gap_duration_transition_run": 6
+            }
+          }
+        }
+      ]
+    },
+    {
+      "case": "case-5",
+      "role": "natural_alternation",
+      "composition": "mozart:K311",
+      "candidates": [
+        {
+          "letter": "A",
+          "origin": "source",
+          "listener_label": "unsure",
+          "scores": {
+            "mean_joint_log_probability": -2.3067734241485596,
+            "mean_pitch_log_probability": -1.9264262914657593,
+            "structural_runs": {
+              "same_pitch": 1,
+              "alternating_pitch": 9
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 1,
+                "alternating_pitch": 9
+              },
+              "attack_order": {
+                "same_pitch": 1,
+                "alternating_pitch": 9
+              },
+              "positive_gaps_between_attacks": 0,
+              "maximum_gap_ticks": 0,
+              "total_gap_ticks": 0,
+              "identical_interval_gap_duration_transition_run": 1
+            }
+          }
+        },
+        {
+          "letter": "B",
+          "origin": "model",
+          "listener_label": "unnatural",
+          "scores": {
+            "mean_joint_log_probability": -1.4179414510726929,
+            "mean_pitch_log_probability": -1.1117199659347534,
+            "structural_runs": {
+              "same_pitch": 22,
+              "alternating_pitch": 2
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 22,
+                "alternating_pitch": 2
+              },
+              "attack_order": {
+                "same_pitch": 22,
+                "alternating_pitch": 2
+              },
+              "positive_gaps_between_attacks": 0,
+              "maximum_gap_ticks": 0,
+              "total_gap_ticks": 0,
+              "identical_interval_gap_duration_transition_run": 21
+            }
+          }
+        },
+        {
+          "letter": "C",
+          "origin": "constructed_alternation",
+          "listener_label": "unnatural",
+          "scores": {
+            "mean_joint_log_probability": -1.7915676832199097,
+            "mean_pitch_log_probability": -1.4213838577270508,
+            "structural_runs": {
+              "same_pitch": 1,
+              "alternating_pitch": 24
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 1,
+                "alternating_pitch": 24
+              },
+              "attack_order": {
+                "same_pitch": 1,
+                "alternating_pitch": 24
+              },
+              "positive_gaps_between_attacks": 0,
+              "maximum_gap_ticks": 0,
+              "total_gap_ticks": 0,
+              "identical_interval_gap_duration_transition_run": 1
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "within_context_preference": {
+    "mean_pitch_log_probability": {
+      "pairs": 2,
+      "agreement": 0.5,
+      "details": [
+        {
+          "case": "case-2",
+          "preferred": "A",
+          "rejected": "B",
+          "margin": 1.2050343751907349,
+          "agreement": 1
+        },
+        {
+          "case": "case-2",
+          "preferred": "A",
+          "rejected": "C",
+          "margin": -0.9457987546920776,
+          "agreement": 0
+        }
+      ]
+    },
+    "mean_joint_log_probability": {
+      "pairs": 2,
+      "agreement": 0.5,
+      "details": [
+        {
+          "case": "case-2",
+          "preferred": "A",
+          "rejected": "B",
+          "margin": 1.1462669372558594,
+          "agreement": 1
+        },
+        {
+          "case": "case-2",
+          "preferred": "A",
+          "rejected": "C",
+          "margin": -3.73317813873291,
+          "agreement": 0
+        }
+      ]
+    }
+  },
+  "top_candidate_judgments": {
+    "mean_pitch_log_probability": [
+      {
+        "case": "case-1",
+        "letter": "C",
+        "origin": "model",
+        "listener_label": "unnatural"
+      },
+      {
+        "case": "case-2",
+        "letter": "C",
+        "origin": "model",
+        "listener_label": "unnatural"
+      },
+      {
+        "case": "case-3",
+        "letter": "C",
+        "origin": "model",
+        "listener_label": "natural"
+      },
+      {
+        "case": "case-4",
+        "letter": "C",
+        "origin": "constructed_same_pitch",
+        "listener_label": "unnatural"
+      },
+      {
+        "case": "case-5",
+        "letter": "B",
+        "origin": "model",
+        "listener_label": "unnatural"
+      }
+    ],
+    "mean_joint_log_probability": [
+      {
+        "case": "case-1",
+        "letter": "C",
+        "origin": "model",
+        "listener_label": "unnatural"
+      },
+      {
+        "case": "case-2",
+        "letter": "C",
+        "origin": "model",
+        "listener_label": "unnatural"
+      },
+      {
+        "case": "case-3",
+        "letter": "C",
+        "origin": "model",
+        "listener_label": "natural"
+      },
+      {
+        "case": "case-4",
+        "letter": "B",
+        "origin": "model",
+        "listener_label": "unnatural"
+      },
+      {
+        "case": "case-5",
+        "letter": "B",
+        "origin": "model",
+        "listener_label": "unnatural"
+      }
+    ]
+  },
+  "findings": {
+    "accepted_model_cases": [
+      "case-3"
+    ],
+    "rejected_model_cases": [
+      "case-1",
+      "case-2",
+      "case-4",
+      "case-5"
+    ],
+    "case3_two_distinct_pitch_sequences_both_accepted": true,
+    "natural_repetition_source_control_accepted": false,
+    "natural_alternation_source_control_label": "unsure",
+    "identifiable_preference_contexts": 1,
+    "preference_pairs": 2,
+    "case2_only_touching_runs_were_small_but_attack_order_repeats24": true,
+    "case2_pitch_midi": 62,
+    "case2_last_six_pitch_names": [
+      "D4",
+      "D4",
+      "D4",
+      "D4",
+      "D4",
+      "D4"
+    ],
+    "case2_gap_between_generated_attacks_ticks": 2,
+    "case2_gap_seconds_at_review_bpm": 0.05,
+    "case2_identical_interval_gap_duration_transition_run": 22
+  },
+  "decision": "Self-likelihood fails as sole acceptability proxy on this review. Touching-only repetition diagnostics fail to detect short-gap loops; use attack order AND explicit timing/phrase context in research,not a hard output ban. No new objective validated; hold these labels out from fitting.",
+  "scope": "Five TRAIN-sourced composition-disjoint listening contexts,15correlated candidates. Listener judgments refer to these resynthesized single-voice clips,not the quality of entire original works. Only2within-context contrast pairs from1context;50%agreement is descriptive,not a population accuracy estimate. Unsure stays unknown. Notes already occurred in predictor training; this is not unseen-music generalization.",
+  "training_updates": 0,
+  "installed_in_desktop": false,
+  "music_quality_verified": false,
+  "listener_clarification": {
+    "primary_issue": "Melodic contour and pitch relationships",
+    "verbatim": "后面6个音一直2度重复",
+    "interpretation": "Verified case2C has24attacked D4notes,not two-pitch alternation. First move from prefix isC#4->D4; subsequent attacks repeatD4with2tickgaps. Do not infer solfege/key from D4 alone."
+  },
+  "correction": "Earlier statement that case2model had no long same-pitch repetition was inaccurate. Existing touching-only statistic breaks on any positive gap and was misinterpreted as no melodic repetition. Attack-order view reveals24same-pitch attacks; gap-aware statistic remains valid for literal touching only. Withdraw case2as evidence of a rejected loop-free melody. No audio,ratings,likelihoodscores,model or runtime changes."
+}
