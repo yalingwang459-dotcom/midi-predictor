@@ -1,0 +1,48 @@
+{
+  "train": {
+    "classical": {
+      "total": 5760,
+      "context1": 314,
+      "context2to4": 704,
+      "context5to16": 1636,
+      "context17plus": 3106
+    },
+    "pop_song": {
+      "total": 10116,
+      "context1": 872,
+      "context2to4": 1981,
+      "context5to16": 3963,
+      "context17plus": 3300
+    },
+    "traditional_tune": {
+      "total": 5508,
+      "context1": 226,
+      "context2to4": 647,
+      "context5to16": 2006,
+      "context17plus": 2629
+    }
+  },
+  "validation": {
+    "classical": {
+      "total": 1257,
+      "context1": 71,
+      "context2to4": 178,
+      "context5to16": 364,
+      "context17plus": 644
+    },
+    "pop_song": {
+      "total": 1280,
+      "context1": 70,
+      "context2to4": 177,
+      "context5to16": 418,
+      "context17plus": 615
+    },
+    "traditional_tune": {
+      "total": 758,
+      "context1": 11,
+      "context2to4": 33,
+      "context5to16": 130,
+      "context17plus": 584
+    }
+  }
+}
