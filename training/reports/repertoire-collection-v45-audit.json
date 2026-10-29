@@ -1,0 +1,811 @@
+{
+  "data_hash": "493fa636d1c2fb7af88f55a35c45f4e431d4b8a795c2aa925c48f2f007c66dc1",
+  "work_counts": {
+    "train": {
+      "pop_song": 637,
+      "traditional_tune": 1315,
+      "classical": 176
+    },
+    "validation": {
+      "pop_song": 79,
+      "traditional_tune": 173,
+      "classical": 23
+    },
+    "test": {
+      "pop_song": 78,
+      "traditional_tune": 156,
+      "classical": 21
+    }
+  },
+  "sample_counts": {
+    "train": 274418,
+    "validation": 35008,
+    "test": 32736
+  },
+  "source_notes": 455915,
+  "distinct_new_work_groups": 2658,
+  "quantized_overlap_violations": 0,
+  "overlapping_old_work_ids": [],
+  "cross_partition_32attack_windows": 59,
+  "quarantined_new_work_groups": [
+    "folk:fishingforeels",
+    "folk:jacksonsbottleofbrandy",
+    "folk:theboysofportaferry",
+    "folk:thehumorsofballinacarrig",
+    "folk:thepipersson",
+    "folk:thesportingboys"
+  ],
+  "collisions": [
+    {
+      "window_hash": "d34bf4e184f2b7070b077559bca67b02a0c32916958f99d0a7c3e41945aaf688",
+      "owners": [
+        [
+          "new:train",
+          "folk:jacksonsbottleofbrandy"
+        ],
+        [
+          "new:validation",
+          "folk:fishingforeels"
+        ]
+      ]
+    },
+    {
+      "window_hash": "5d0339ffb6d06800f0d4563947bf9f695ad74adc927d9a626f3725563f459595",
+      "owners": [
+        [
+          "new:train",
+          "folk:jacksonsbottleofbrandy"
+        ],
+        [
+          "new:validation",
+          "folk:fishingforeels"
+        ]
+      ]
+    },
+    {
+      "window_hash": "3a51977dd97232748897169397c89408be177517fad378e52b4842936136fbb1",
+      "owners": [
+        [
+          "new:train",
+          "folk:jacksonsbottleofbrandy"
+        ],
+        [
+          "new:validation",
+          "folk:fishingforeels"
+        ]
+      ]
+    },
+    {
+      "window_hash": "8a2081675b1efe6862a472556cce01713bc6cdf1872dd13d3713bc91403eb8da",
+      "owners": [
+        [
+          "new:train",
+          "folk:jacksonsbottleofbrandy"
+        ],
+        [
+          "new:validation",
+          "folk:fishingforeels"
+        ]
+      ]
+    },
+    {
+      "window_hash": "f3a8a70af6a49a3001291c88d71265a739c1174f8d2e5d5d224deb0945a9fdd6",
+      "owners": [
+        [
+          "new:train",
+          "folk:jacksonsbottleofbrandy"
+        ],
+        [
+          "new:validation",
+          "folk:fishingforeels"
+        ]
+      ]
+    },
+    {
+      "window_hash": "64de72cd546c1ab810feed1f76c2ca75d867bb935ee34e35d76c6e4e3182c73c",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "ffc3e726f8acb221dd568232ec18d808dff13112dd1182707939934299b1321f",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "14a6fc66093dffcb1f0d1cb7a6744a64b5961b432893ba3cfe3cb107bc49b51b",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "d1703bd185b437e3564b9ba8a3da59935bf8aace4c53e71042a58b989e79eb38",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "b72904455cf3f508065c2de30ef78a22f0d91cab68238dd1ded123edfe670e87",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "fe39264ec97c7e8af2ca223a80a137a69a8f3651e37238cfffd94977d2f59549",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "439f59650abaf0aa764b0076b37d213a91eff36904b544ae36ee101f64849d23",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "d5be78c015c9f148c08e77598c1bd08bce4eb66c026cf82d94d6a3407448ab29",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "9dc71134ea3c73637d736c09b184506331047a40ca60818b15d9892a1046fd74",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "7071fb4e1eee8dbe9ecd895c97b1c0cb7445d7894c6a5a433dd954b2a9430957",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "bdbcc50dc1a121277075213e6b3ae5d497085f8f649f8452e25fac53362b7435",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "a9d019cfe04b5b270a20da61159d8f4ee511e0a205b8a3b23316d82af0180ac5",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "e5553101d5174db8a02560a85b9aa9b964dee2e1bb723ca3f17240bfa06ba256",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "e16ade840bf0969e3da32bc38fb2fb7a3987cfc516cf3e7e0cce4723a73d360b",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "af5e9f5767c477143841436386162d22930c2ecdee422b08f16232be3a1997f0",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "abf565f0d17a98d983aa6c950c9205ac7522293302260476de019c31ec2b0d8d",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "86a7d1cb46db90489604f9d59148e81c40bb7b90acf17f972c78475cad66281c",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "cebc9414d08c3f2e5a4eaf8b454de9e3d2ac9a2fc63e35468ba9b351f088c626",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "cac8ac4f69526bf2c76132e05e5a2093a4c651709295baf86b7ad2f95da23d7a",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "7876b5da4ce17b875a7ded1d28481b70ec7e47223a37d971a3075bed13ec4385",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "808305580c34706b739c7eb3c37a3050df69fad7b8116b76ff6d6a495e8316a8",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "720f2d2ce8dcd0b47ee215d3f429e6065705bed1d67ac10403bc42ea8a713f54",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "7f5d6296b3c27d958eb45268febd21d8c6dcd09ce658e53329dae6305e6f8a51",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "fa9e6537c582eb545f908e0c29418d13841acfd5c1d6f97f1bd40fd54af2f2a6",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "3351c2101c4b085d3af7ded6a845b3d1cfae74e2d2a393abb55bb67f15e1f400",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "ada17879fc3b5dfcd9b3c410facf55154bf9107631d025d90311a6464e120f66",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "e296be2df0519055381e932f727a6546d38dcc69a1b0dc90e4e51f5b3e82b5f6",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "bec8089f2bd85dd8f2d2169d4df7fc75408b95767cb86615274f0d086c6f6cda",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "788c1f1d445396d1a2876139783f8c4ab68a450cb404d51fca4b2015d1c2fd8d",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "f9047efe80be35b4b0b6fdd5addda97faf5ff17fa43a77ae92cb04dc07f63e5f",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "a2138ca65f3f8ff214f69f47c9f391950e066e64fa8868ee42848462bd8393a8",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "a0c98382982e4cc4064f5fd1200e44ff5309f88695b482fca9af2a9c81e30d12",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "bb829fe5bb95e9e318d213fa2820a0e2c5e11369f20ec93139caaca3d84742f4",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "1a8fd3666bdc9f6bd363c434e3072d9d96288d13c37ffb497ff140a13ba7c88c",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "3aa509368a1f110bc73635b837198ebba34cdbf690fbd22c0152b4688e4fa7dd",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "e29232e305d9746ec7a68fcf4a5ee9e3d078cd84bedfd7292cb87053647d5ff1",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "6b0fd1c4a76406abfbc8625f94a0b34c59548f3e5deead979860b594a2d2ba5e",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "bd1ae81cf04b2ed3fdd3af05ca57c349ba1476f2289f160cbb61472ed4ab7528",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "3592aaa2c49cdb9b41be32a4ebad849d11486c85055b9170b1c5da7e8b446aac",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "6e32fa48b21e8503ff46240c454dd5938de29b1a68d95f4f5c4936d08fb02b04",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "628176df0099931939eb19ba860084a26e064744e7e1f2a9a2d42f918ffc868e",
+      "owners": [
+        [
+          "new:test",
+          "folk:thesportingboys"
+        ],
+        [
+          "new:train",
+          "folk:theboysofportaferry"
+        ]
+      ]
+    },
+    {
+      "window_hash": "50e4c69530d325bd5d2e175fd18fafb410e4c4c36366cf8399dbaecd922f4589",
+      "owners": [
+        [
+          "new:test",
+          "folk:thehumorsofballinacarrig"
+        ],
+        [
+          "new:train",
+          "folk:thepipersson"
+        ]
+      ]
+    },
+    {
+      "window_hash": "5a19d52a3a41c4bfa5c5175636118decfff8767f559089427f7d11265d489b77",
+      "owners": [
+        [
+          "new:test",
+          "folk:thehumorsofballinacarrig"
+        ],
+        [
+          "new:train",
+          "folk:thepipersson"
+        ]
+      ]
+    },
+    {
+      "window_hash": "12b7bba423b9379fc72713acdcab84118aa578dcfe2c8f2a838458bba84e5dfe",
+      "owners": [
+        [
+          "new:test",
+          "folk:thehumorsofballinacarrig"
+        ],
+        [
+          "new:train",
+          "folk:thepipersson"
+        ]
+      ]
+    },
+    {
+      "window_hash": "e4ca63a8f9f5db9c0c6bfca08389005ad372e75c5cd78d0e7231d87edfd99c69",
+      "owners": [
+        [
+          "new:test",
+          "folk:thehumorsofballinacarrig"
+        ],
+        [
+          "new:train",
+          "folk:thepipersson"
+        ]
+      ]
+    },
+    {
+      "window_hash": "27d22119916bbc10145c7762b2d44e1d68d60a3e2c23031e56e5a2bf71901d6e",
+      "owners": [
+        [
+          "new:test",
+          "folk:thehumorsofballinacarrig"
+        ],
+        [
+          "new:train",
+          "folk:thepipersson"
+        ]
+      ]
+    },
+    {
+      "window_hash": "db4a10c4fcdc1514875dccdee3327ef3ebb41eb23ae8572f4902bf343a240001",
+      "owners": [
+        [
+          "new:test",
+          "folk:thehumorsofballinacarrig"
+        ],
+        [
+          "new:train",
+          "folk:thepipersson"
+        ]
+      ]
+    },
+    {
+      "window_hash": "caf18cc3c8779523757e655bada756bc55a4e195b1828ef344697b8f9cb8404b",
+      "owners": [
+        [
+          "new:test",
+          "folk:thehumorsofballinacarrig"
+        ],
+        [
+          "new:train",
+          "folk:thepipersson"
+        ]
+      ]
+    },
+    {
+      "window_hash": "6a1ff692f28b5396ed104f392c6ad64397213a67102409a0ba00ebf3cb58769c",
+      "owners": [
+        [
+          "new:test",
+          "folk:thehumorsofballinacarrig"
+        ],
+        [
+          "new:train",
+          "folk:thepipersson"
+        ]
+      ]
+    },
+    {
+      "window_hash": "1bc18b55abac30c64519222bed9bde1da0307145926c65c7a1786d2ad910e7eb",
+      "owners": [
+        [
+          "new:test",
+          "folk:thehumorsofballinacarrig"
+        ],
+        [
+          "new:train",
+          "folk:thepipersson"
+        ]
+      ]
+    },
+    {
+      "window_hash": "9da6945f1f4f44e4cd74c1ecf6ca2815b579ecee0d716d1fbbc372ea7bcd8e9f",
+      "owners": [
+        [
+          "new:test",
+          "folk:thehumorsofballinacarrig"
+        ],
+        [
+          "new:train",
+          "folk:thepipersson"
+        ]
+      ]
+    },
+    {
+      "window_hash": "f5ee3643066d7f4893ef3a97891d3bda5ecb6bc6d30e34aaf459d88664f11030",
+      "owners": [
+        [
+          "new:test",
+          "folk:thehumorsofballinacarrig"
+        ],
+        [
+          "new:train",
+          "folk:thepipersson"
+        ]
+      ]
+    },
+    {
+      "window_hash": "0b92ea9b7366db3c2bff37b036dec395fc6fc7c7d911f4da8643f8d1ddbb3172",
+      "owners": [
+        [
+          "new:test",
+          "folk:thehumorsofballinacarrig"
+        ],
+        [
+          "new:train",
+          "folk:thepipersson"
+        ]
+      ]
+    },
+    {
+      "window_hash": "d316f31f1d3e9a6988a5e00fb6d5783f75a5e53f5a50c4b6660e5ca8e24f0d08",
+      "owners": [
+        [
+          "new:test",
+          "folk:thehumorsofballinacarrig"
+        ],
+        [
+          "new:train",
+          "folk:thepipersson"
+        ]
+      ]
+    }
+  ],
+  "cleared_new_works": 2652,
+  "optimizer_updates": 0,
+  "ready_for_training": false,
+  "scope": "Source inventory only. 32attack exact transposed rhythm windows flag shared material, including legitimate motifs; quarantined groups must be excluded/reviewed before fresh holdout claims. Old overlap coverage is limited to stored64note contexts. Not exhaustive near-duplicate detection or musical quality validation."
+}

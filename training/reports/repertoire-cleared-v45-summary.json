@@ -1,0 +1,58 @@
+{
+  "dataset": "repertoire-cleared-personal-v45",
+  "files": {
+    "train.jsonl": "0860fe224f8f771e2e2cd577de073e696e2f22ec1cd5bb5030b4ee2e6865ad87",
+    "validation.jsonl": "074267b26483a2b52fbc8df9137c9612310476bfa1385998a9550922c19920e4",
+    "test.jsonl": "90a3b687b23d1f54e56f7f0d26d7be7b8ee648247ab5160a2d090eee1dc48238"
+  },
+  "sample_counts": {
+    "train": 274106,
+    "validation": 34919,
+    "test": 32537
+  },
+  "collection_parent_sha256": "493fa636d1c2fb7af88f55a35c45f4e431d4b8a795c2aa925c48f2f007c66dc1",
+  "audit_sha256": "dfe54bed6049a994878ac6ed7863131fad05a80c0f62bb01b0ed468c1c37b252",
+  "excluded_groups": [
+    "folk:fishingforeels",
+    "folk:jacksonsbottleofbrandy",
+    "folk:theboysofportaferry",
+    "folk:thehumorsofballinacarrig",
+    "folk:thepipersson",
+    "folk:thesportingboys"
+  ],
+  "work_counts": {
+    "train": {
+      "pop_song": 637,
+      "traditional_tune": 1312,
+      "classical": 176
+    },
+    "validation": {
+      "pop_song": 79,
+      "traditional_tune": 172,
+      "classical": 23
+    },
+    "test": {
+      "pop_song": 78,
+      "traditional_tune": 154,
+      "classical": 21
+    }
+  },
+  "provenance": {
+    "pop_revision": "d83e6edba6872a704f5d3b8b32f5cb540088dae6",
+    "pop_readme_sha256": "f5f0ed094863ba801a10ea7e96c8f32bcdab0c75ece8fb5191c88ccaebfc242d",
+    "pop_license_sha256": "95534af5d84c6209430eb63a37ce177c3ac3c97a2d0677871773b0e04d93a4bb",
+    "music21_version": "9.7.1",
+    "music21_corpus_license_sha256": "334fce4085e8ea9d0927ad437477e23367dbe2987030e6676760eebb6b0996db"
+  },
+  "limitations": [
+    "Personal noncommercial research only; repository/software licenses do not clear all underlying compositions/encodings",
+    "Not jazz/RnB coverage; coarse source repertoires only",
+    "Title/full transposition-rhythm hash does not guarantee alias/partial quotation isolation; fresh sets need near-duplicate audit before training",
+    "Preserves natural repeated notes; no automatic aesthetic positive label or phrase-function annotation",
+    "Bach soprano extraction does not teach vertical harmony and is not human music-quality certification"
+  ],
+  "scope": "All six shared32attack-window groups quarantined, with original source-only work splits unchanged for remaining groups. Whole-source hash/title and32attack exact transposition overlap checked, not exhaustive fuzzy deduplication or aesthetic certification. Old datasets unchanged. Full source melodies retained only in ignored parent collection. Personal noncommercial research only.",
+  "optimizer_updates": 0,
+  "installed_in_desktop": false,
+  "works": 2652
+}
