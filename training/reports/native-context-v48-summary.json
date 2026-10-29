@@ -1,0 +1,440 @@
+{
+  "paired_results": [
+    {
+      "seed": 42,
+      "control": {
+        "one_note": {
+          "examples": 1898,
+          "mean_repeat_probability": 0.31683423942908034,
+          "actual_repeat_rate": 0.2386722866174921,
+          "top1_repeat_rate": 0.779768177028451,
+          "binary_repeat_brier": 0.1984524617115565,
+          "probability_bins": [
+            {
+              "lower": 0.0,
+              "count": 26,
+              "mean_probability": 0.04387069640907052,
+              "actual_repeat_rate": 0.38461538461538464
+            },
+            {
+              "lower": 0.1,
+              "count": 217,
+              "mean_probability": 0.1704624965443589,
+              "actual_repeat_rate": 0.29493087557603687
+            },
+            {
+              "lower": 0.2,
+              "count": 551,
+              "mean_probability": 0.2553772355975776,
+              "actual_repeat_rate": 0.20326678765880218
+            },
+            {
+              "lower": 0.3,
+              "count": 751,
+              "mean_probability": 0.3484964148103,
+              "actual_repeat_rate": 0.2396804260985353
+            },
+            {
+              "lower": 0.4,
+              "count": 291,
+              "mean_probability": 0.43706376487037163,
+              "actual_repeat_rate": 0.24742268041237114
+            },
+            {
+              "lower": 0.5,
+              "count": 61,
+              "mean_probability": 0.5409644343813912,
+              "actual_repeat_rate": 0.2459016393442623
+            },
+            {
+              "lower": 0.6,
+              "count": 1,
+              "mean_probability": 0.6023361682891846,
+              "actual_repeat_rate": 0
+            }
+          ]
+        },
+        "context1_pitch": {
+          "pitch_nll": 2.4948873610654796,
+          "pitch_accuracy": 0.21496311907270813,
+          "examples": 1898,
+          "top1_same_as_last_rate": 0.779768177028451
+        },
+        "new_validation_nll": 1.9431031308734454,
+        "old_validation_nll": 2.1618769041276304,
+        "new_validation_accuracy": 0.3473944344120925,
+        "same24": 3,
+        "same_ge8": 7,
+        "alternating_ge8": 4,
+        "contexts": 30
+      },
+      "native_context": {
+        "one_note": {
+          "examples": 1898,
+          "mean_repeat_probability": 0.30723514073010755,
+          "actual_repeat_rate": 0.2386722866174921,
+          "top1_repeat_rate": 0.7534246575342466,
+          "binary_repeat_brier": 0.1965443574063592,
+          "probability_bins": [
+            {
+              "lower": 0.0,
+              "count": 31,
+              "mean_probability": 0.05139451761254115,
+              "actual_repeat_rate": 0.3225806451612903
+            },
+            {
+              "lower": 0.1,
+              "count": 244,
+              "mean_probability": 0.16797925623469664,
+              "actual_repeat_rate": 0.29918032786885246
+            },
+            {
+              "lower": 0.2,
+              "count": 578,
+              "mean_probability": 0.2539941697642465,
+              "actual_repeat_rate": 0.19896193771626297
+            },
+            {
+              "lower": 0.3,
+              "count": 745,
+              "mean_probability": 0.34590448269108,
+              "actual_repeat_rate": 0.2536912751677852
+            },
+            {
+              "lower": 0.4,
+              "count": 247,
+              "mean_probability": 0.43506243656038757,
+              "actual_repeat_rate": 0.2145748987854251
+            },
+            {
+              "lower": 0.5,
+              "count": 53,
+              "mean_probability": 0.5393252260280106,
+              "actual_repeat_rate": 0.24528301886792453
+            }
+          ]
+        },
+        "context1_pitch": {
+          "pitch_nll": 2.494849620742215,
+          "pitch_accuracy": 0.22339304531085352,
+          "examples": 1898,
+          "top1_same_as_last_rate": 0.7534246575342466
+        },
+        "new_validation_nll": 1.944741730194628,
+        "old_validation_nll": 2.1644643085065116,
+        "new_validation_accuracy": 0.3479517865557724,
+        "same24": 4,
+        "same_ge8": 9,
+        "alternating_ge8": 3,
+        "contexts": 30
+      }
+    },
+    {
+      "seed": 43,
+      "control": {
+        "one_note": {
+          "examples": 1898,
+          "mean_repeat_probability": 0.32930066054456186,
+          "actual_repeat_rate": 0.2386722866174921,
+          "top1_repeat_rate": 0.779768177028451,
+          "binary_repeat_brier": 0.19939821321330553,
+          "probability_bins": [
+            {
+              "lower": 0.0,
+              "count": 30,
+              "mean_probability": 0.047920979233398005,
+              "actual_repeat_rate": 0.26666666666666666
+            },
+            {
+              "lower": 0.1,
+              "count": 159,
+              "mean_probability": 0.168330894138828,
+              "actual_repeat_rate": 0.33962264150943394
+            },
+            {
+              "lower": 0.2,
+              "count": 517,
+              "mean_probability": 0.2532469754753998,
+              "actual_repeat_rate": 0.19729206963249515
+            },
+            {
+              "lower": 0.3,
+              "count": 733,
+              "mean_probability": 0.34968119794642616,
+              "actual_repeat_rate": 0.24010914051841747
+            },
+            {
+              "lower": 0.4,
+              "count": 392,
+              "mean_probability": 0.44212206924448205,
+              "actual_repeat_rate": 0.24489795918367346
+            },
+            {
+              "lower": 0.5,
+              "count": 64,
+              "mean_probability": 0.5375518752261996,
+              "actual_repeat_rate": 0.25
+            },
+            {
+              "lower": 0.6,
+              "count": 3,
+              "mean_probability": 0.6167455315589905,
+              "actual_repeat_rate": 0.3333333333333333
+            }
+          ]
+        },
+        "context1_pitch": {
+          "pitch_nll": 2.49675578607523,
+          "pitch_accuracy": 0.22602739726027396,
+          "examples": 1898,
+          "top1_same_as_last_rate": 0.779768177028451
+        },
+        "new_validation_nll": 1.9476590554360051,
+        "old_validation_nll": 2.1671475879811344,
+        "new_validation_accuracy": 0.3502389410605008,
+        "same24": 4,
+        "same_ge8": 9,
+        "alternating_ge8": 3,
+        "contexts": 30
+      },
+      "native_context": {
+        "one_note": {
+          "examples": 1898,
+          "mean_repeat_probability": 0.3140963426884976,
+          "actual_repeat_rate": 0.2386722866174921,
+          "top1_repeat_rate": 0.7476290832455216,
+          "binary_repeat_brier": 0.19653303097639757,
+          "probability_bins": [
+            {
+              "lower": 0.0,
+              "count": 30,
+              "mean_probability": 0.045275079127562394,
+              "actual_repeat_rate": 0.26666666666666666
+            },
+            {
+              "lower": 0.1,
+              "count": 188,
+              "mean_probability": 0.1676691084941651,
+              "actual_repeat_rate": 0.28191489361702127
+            },
+            {
+              "lower": 0.2,
+              "count": 604,
+              "mean_probability": 0.2555581426482327,
+              "actual_repeat_rate": 0.20364238410596028
+            },
+            {
+              "lower": 0.3,
+              "count": 747,
+              "mean_probability": 0.3476956226978915,
+              "actual_repeat_rate": 0.2556894243641232
+            },
+            {
+              "lower": 0.4,
+              "count": 283,
+              "mean_probability": 0.4402147912726385,
+              "actual_repeat_rate": 0.2332155477031802
+            },
+            {
+              "lower": 0.5,
+              "count": 46,
+              "mean_probability": 0.5349625958048779,
+              "actual_repeat_rate": 0.2608695652173913
+            }
+          ]
+        },
+        "context1_pitch": {
+          "pitch_nll": 2.495216618379376,
+          "pitch_accuracy": 0.23498419388830347,
+          "examples": 1898,
+          "top1_same_as_last_rate": 0.7476290832455216
+        },
+        "new_validation_nll": 1.9487959248882003,
+        "old_validation_nll": 2.1681662680548364,
+        "new_validation_accuracy": 0.3509083876389475,
+        "same24": 5,
+        "same_ge8": 8,
+        "alternating_ge8": 4,
+        "contexts": 30
+      }
+    },
+    {
+      "seed": 44,
+      "control": {
+        "one_note": {
+          "examples": 1898,
+          "mean_repeat_probability": 0.3218015291656207,
+          "actual_repeat_rate": 0.2386722866174921,
+          "top1_repeat_rate": 0.7571127502634352,
+          "binary_repeat_brier": 0.19941377982077066,
+          "probability_bins": [
+            {
+              "lower": 0.0,
+              "count": 28,
+              "mean_probability": 0.0409290028720274,
+              "actual_repeat_rate": 0.35714285714285715
+            },
+            {
+              "lower": 0.1,
+              "count": 181,
+              "mean_probability": 0.16900518520102317,
+              "actual_repeat_rate": 0.24861878453038674
+            },
+            {
+              "lower": 0.2,
+              "count": 571,
+              "mean_probability": 0.2550706166884945,
+              "actual_repeat_rate": 0.23117338003502627
+            },
+            {
+              "lower": 0.3,
+              "count": 708,
+              "mean_probability": 0.3474429620187835,
+              "actual_repeat_rate": 0.23728813559322035
+            },
+            {
+              "lower": 0.4,
+              "count": 337,
+              "mean_probability": 0.43920822101106277,
+              "actual_repeat_rate": 0.22551928783382788
+            },
+            {
+              "lower": 0.5,
+              "count": 71,
+              "mean_probability": 0.5371768726429469,
+              "actual_repeat_rate": 0.30985915492957744
+            },
+            {
+              "lower": 0.6,
+              "count": 2,
+              "mean_probability": 0.6278420388698578,
+              "actual_repeat_rate": 0
+            }
+          ]
+        },
+        "context1_pitch": {
+          "pitch_nll": 2.505129127312762,
+          "pitch_accuracy": 0.2249736564805058,
+          "examples": 1898,
+          "top1_same_as_last_rate": 0.7571127502634352
+        },
+        "new_validation_nll": 1.945903409739356,
+        "old_validation_nll": 2.1585089020706194,
+        "new_validation_accuracy": 0.349919303328496,
+        "same24": 3,
+        "same_ge8": 6,
+        "alternating_ge8": 6,
+        "contexts": 30
+      },
+      "native_context": {
+        "one_note": {
+          "examples": 1898,
+          "mean_repeat_probability": 0.31113497879590035,
+          "actual_repeat_rate": 0.2386722866174921,
+          "top1_repeat_rate": 0.7349841938883035,
+          "binary_repeat_brier": 0.19671315625579813,
+          "probability_bins": [
+            {
+              "lower": 0.0,
+              "count": 30,
+              "mean_probability": 0.042669658905720095,
+              "actual_repeat_rate": 0.3333333333333333
+            },
+            {
+              "lower": 0.1,
+              "count": 210,
+              "mean_probability": 0.17010328801614896,
+              "actual_repeat_rate": 0.2761904761904762
+            },
+            {
+              "lower": 0.2,
+              "count": 643,
+              "mean_probability": 0.2575235209003392,
+              "actual_repeat_rate": 0.21461897356143078
+            },
+            {
+              "lower": 0.3,
+              "count": 692,
+              "mean_probability": 0.34851439357492964,
+              "actual_repeat_rate": 0.24855491329479767
+            },
+            {
+              "lower": 0.4,
+              "count": 263,
+              "mean_probability": 0.4372083013275277,
+              "actual_repeat_rate": 0.22813688212927757
+            },
+            {
+              "lower": 0.5,
+              "count": 59,
+              "mean_probability": 0.5284033639956329,
+              "actual_repeat_rate": 0.2542372881355932
+            },
+            {
+              "lower": 0.6,
+              "count": 1,
+              "mean_probability": 0.611243486404419,
+              "actual_repeat_rate": 0
+            }
+          ]
+        },
+        "context1_pitch": {
+          "pitch_nll": 2.4997033800603967,
+          "pitch_accuracy": 0.22760800842992623,
+          "examples": 1898,
+          "top1_same_as_last_rate": 0.7349841938883035
+        },
+        "new_validation_nll": 1.9464425521340185,
+        "old_validation_nll": 2.157470499828332,
+        "new_validation_accuracy": 0.35005603618294534,
+        "same24": 3,
+        "same_ge8": 7,
+        "alternating_ge8": 4,
+        "contexts": 30
+      }
+    }
+  ],
+  "checkpoints": [
+    {
+      "seed": 42,
+      "arm": "control",
+      "checkpoint_sha256": "80a0b40be2948c3154a2d8b115203fe82d18442eb8f26bcb1dc7435c101ee1cf",
+      "updates": 128
+    },
+    {
+      "seed": 42,
+      "arm": "native_context",
+      "checkpoint_sha256": "fd89d81f1c582263bbef9b3f3fca7a1b40529dd787e880243a16588b3ce21c54",
+      "updates": 128
+    },
+    {
+      "seed": 43,
+      "arm": "control",
+      "checkpoint_sha256": "829a5dae871485e0386586825dd90e0fc01a08a69de27f3e56ee3ba991966f2f",
+      "updates": 128
+    },
+    {
+      "seed": 43,
+      "arm": "native_context",
+      "checkpoint_sha256": "d1428bfddfa6a6dbb73da814d61fdfd890c787c2cfc12f4fec252c3f9f671470",
+      "updates": 128
+    },
+    {
+      "seed": 44,
+      "arm": "control",
+      "checkpoint_sha256": "c06a973a337905cd0e5afc240083da16bcae0a631bf926db8fe289b1d5ae1437",
+      "updates": 128
+    },
+    {
+      "seed": 44,
+      "arm": "native_context",
+      "checkpoint_sha256": "da6d17ae85a35c9338a20f4610d76e460bc7f256cb05b7fb7e741b51c186bc1c",
+      "updates": 128
+    }
+  ],
+  "optimizer_updates": 768,
+  "new_test_sealed": true,
+  "installed_in_desktop": false,
+  "music_quality_verified": false,
+  "scope": "Small128step actual-native-context coverage test. Same30reused validation prompts, not90independent works. Not a universal statement that context training can never help. Full musicality/loop fix not certified."
+}
