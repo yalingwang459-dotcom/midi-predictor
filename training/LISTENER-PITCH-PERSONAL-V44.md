@@ -1,0 +1,19 @@
+# Listener pitch preference target test v44
+
+Personal research; no Studio update, installer, or inference correction. v43 feedback supplies two explicit fit contrasts (v43-2/v43-3) and two gate contrasts (v43-4/v43-5). v43-1 has an unsure alternative; v43-6 accepts both. Neither creates an invented negative. Original listener JSON and immutable cohort lock remain in ignored research storage. User notes identify repetitive same/two-pitch contours and awkward semitone relationships, not a universal ban on repeated notes.
+
+The protocol was fixed in ARTICULATION-AND-PITCH-PREFERENCES-V42-V43.md before labels. All six runs start from the same v39 width160 seed42 selected weights. Three paired RNG seeds42/43/44, exactly100updates/control and preference, final weights only. AdamW1e-5, decay.01, norm clip1, balanced source replay96 (32/style), excluding all v40 works and v43 gate compositions. Source pitchCE +.25otherheadCE +.5reference pitchKL; preference weight0/.2. Pitch-only own-history sequence likelihood margins are relative to the frozen initial reference and divided by24. Gradients propagate through deterministic, dropout-disabled trajectory scores. Both arms score the same fit pairs. No listener labels for note timing are inferred. Gate is constructed only after fitting and never used in optimizer, epoch selection, seed selection, or coefficient sweeps.
+
+Two meaningful regressions verify that changing a candidate's target pitch does not change its own preceding input, subsequent inputs follow that candidate's history, and preference scoring retains gradients/restores model mode. Full suite273tests passes.
+
+The two gate contexts are a smoke test, not broad unseen-style validation. These compositions were already present in earlier predictor validation. Ranking a previously heard path higher cannot certify new continuations. Old v40 prompts are rerun without decoder guards; attack-order repetition spans short rests, with touching runs and gap information separately retained. No claim that every repetition is musically bad.
+
+Machine-readable results: reports/listener-pitch-v44-evaluation.json and reports/listener-pitch-v44-summary.json. Raw checkpoint files remain under ignored runs/listener-pitch-v44. Training runs synchronously in this task; no unattended schedule exists.
+
+## Completed result: no promotion
+
+All600optimizer updates completed, three paired seeds, no early stopping or resweep. Both fit contrasts rank the listener-preferred candidate higher after preference fitting in all3runs; the control still misorders one fit contrast. However, ALL3preference runs still misorder BOTH locked gate contrasts (0/2 each), just like their controls. Relative to control the first gate margin rises0.415–0.499logunits, while the second falls0.389–0.406. This is a training-example fit, not demonstrated transfer.
+
+Preference validation pitchNLL is2.18825–2.18898, versus control2.18226–2.18366 and reference2.18271 (lower better). Old v40 case2 still has16successive same-pitch attacks in all3preference rollouts, versus controls14/3/14. Some other runs improve, but two-pitch attack-order loops still reach16. Short rests do not remove these counts. These five reused contexts cannot establish population rates or listening quality; they suffice to reject a claim that the loop problem is solved.
+
+Conclusion: the predeclared small preference experiment does not pass the independent ordering check. No larger run, coefficient search on this gate, Studio promotion, or installer. More updates on these same two contrasts are not supported by this result. A next study needs new training examples that cover multiple acceptable contour alternatives and rejected loops, while preserving a separate evaluation set; labels cannot be inferred from source origin alone.

@@ -1,0 +1,1362 @@
+{
+  "reference": {
+    "fit_margin": [
+      -17.848087310791016,
+      19.782535552978516
+    ],
+    "gate_margin": [
+      -27.47257423400879,
+      -25.154029846191406
+    ],
+    "validation": {
+      "by_style": {
+        "classical": {
+          "examples": 1257,
+          "compositions": 4,
+          "pitch_accuracy": 0.2346857637166977,
+          "top3_accuracy": 0.4797135889530182,
+          "pitch_nll": 2.711266040802002,
+          "duration_accuracy": 0.7955449223518372,
+          "gap_accuracy": 0.9363564252853394,
+          "repeat_last_baseline": 0.09387430548667908,
+          "continue_interval_baseline": 0.14399363100528717,
+          "composition_macro": 0.24074114486575127,
+          "per_composition": {
+            "mozart:K280": 0.20775623619556427,
+            "mozart:K310": 0.2447916716337204,
+            "mozart:K457": 0.2369791716337204,
+            "quartet:Haydn,_Joseph/String_Quartet_in_E-flat_major,_Hob.III9,_Op.2_No.3": 0.2734375
+          }
+        },
+        "pop_song": {
+          "examples": 1280,
+          "compositions": 10,
+          "pitch_accuracy": 0.2757812440395355,
+          "top3_accuracy": 0.65234375,
+          "pitch_nll": 2.130641460418701,
+          "duration_accuracy": 0.26953125,
+          "gap_accuracy": 0.6898437738418579,
+          "repeat_last_baseline": 0.234375,
+          "continue_interval_baseline": 0.14609375596046448,
+          "composition_macro": 0.27578125,
+          "per_composition": {
+            "pop:\u4f60\u5230\u5e95\u6709\u6ca1\u6709\u7231\u8fc7\u6211": 0.15625,
+            "pop:\u4e00\u4e2a\u4eba\u7684\u5bc2\u5bde\u4e24\u4e2a\u4eba\u7684\u9519": 0.359375,
+            "pop:\u4f24\u5fc3\u57ce\u5e02": 0.375,
+            "pop:\u6dcb\u96e8\u4e00\u76f4\u8d70": 0.2109375,
+            "pop:\u8bf4\u8c0e": 0.28125,
+            "pop:\u66fe\u7ecf\u7231\u8fc7\u4f60": 0.2734375,
+            "pop:\u77ed\u53d1": 0.265625,
+            "pop:\u5634\u5df4\u561f\u561f": 0.3203125,
+            "pop:\u6211\u8981\u62b1\u7740\u4f60": 0.234375,
+            "pop:\u50ac\u7720": 0.28125
+          }
+        },
+        "traditional_tune": {
+          "examples": 758,
+          "compositions": 10,
+          "pitch_accuracy": 0.41952505707740784,
+          "top3_accuracy": 0.7651715278625488,
+          "pitch_nll": 1.706207513809204,
+          "duration_accuracy": 0.688654363155365,
+          "gap_accuracy": 0.9934036731719971,
+          "repeat_last_baseline": 0.07783640921115875,
+          "continue_interval_baseline": 0.17018470168113708,
+          "composition_macro": 0.42635183930397036,
+          "per_composition": {
+            "folk:thesiegeoftroy": 0.27659574151039124,
+            "folk:farewelltoballymoney": 0.5,
+            "folk:thewoodsofkilmurry": 0.39393940567970276,
+            "folk:thelittleheathyhill": 0.47959184646606445,
+            "folk:theshamrockshore": 0.30588236451148987,
+            "folk:littlebrotherofmyheart": 0.5249999761581421,
+            "folk:thebrightloveofmyheart": 0.3921568691730499,
+            "folk:thebravevolunteers": 0.4912280738353729,
+            "folk:thelittleredlark": 0.48051947355270386,
+            "folk:thefunatdonnybrook": 0.41860464215278625
+          }
+        }
+      },
+      "by_domain": {
+        "classical_piano": {
+          "examples": 1129,
+          "compositions": 3,
+          "pitch_accuracy": 0.23029229044914246,
+          "top3_accuracy": 0.4720992147922516,
+          "pitch_nll": 2.727895975112915,
+          "duration_accuracy": 0.7998228669166565,
+          "gap_accuracy": 0.9326837658882141,
+          "repeat_last_baseline": 0.09211691468954086,
+          "continue_interval_baseline": 0.14614702761173248,
+          "composition_macro": 0.22984235982100168,
+          "per_composition": {
+            "mozart:K280": 0.20775623619556427,
+            "mozart:K310": 0.2447916716337204,
+            "mozart:K457": 0.2369791716337204
+          }
+        },
+        "classical_quartet": {
+          "examples": 128,
+          "compositions": 1,
+          "pitch_accuracy": 0.2734375,
+          "top3_accuracy": 0.546875,
+          "pitch_nll": 2.564586877822876,
+          "duration_accuracy": 0.7578125,
+          "gap_accuracy": 0.96875,
+          "repeat_last_baseline": 0.109375,
+          "continue_interval_baseline": 0.125,
+          "composition_macro": 0.2734375,
+          "per_composition": {
+            "quartet:Haydn,_Joseph/String_Quartet_in_E-flat_major,_Hob.III9,_Op.2_No.3": 0.2734375
+          }
+        },
+        "pop_song": {
+          "examples": 1280,
+          "compositions": 10,
+          "pitch_accuracy": 0.2757812440395355,
+          "top3_accuracy": 0.65234375,
+          "pitch_nll": 2.130641460418701,
+          "duration_accuracy": 0.26953125,
+          "gap_accuracy": 0.6898437738418579,
+          "repeat_last_baseline": 0.234375,
+          "continue_interval_baseline": 0.14609375596046448,
+          "composition_macro": 0.27578125,
+          "per_composition": {
+            "pop:\u4f60\u5230\u5e95\u6709\u6ca1\u6709\u7231\u8fc7\u6211": 0.15625,
+            "pop:\u4e00\u4e2a\u4eba\u7684\u5bc2\u5bde\u4e24\u4e2a\u4eba\u7684\u9519": 0.359375,
+            "pop:\u4f24\u5fc3\u57ce\u5e02": 0.375,
+            "pop:\u6dcb\u96e8\u4e00\u76f4\u8d70": 0.2109375,
+            "pop:\u8bf4\u8c0e": 0.28125,
+            "pop:\u66fe\u7ecf\u7231\u8fc7\u4f60": 0.2734375,
+            "pop:\u77ed\u53d1": 0.265625,
+            "pop:\u5634\u5df4\u561f\u561f": 0.3203125,
+            "pop:\u6211\u8981\u62b1\u7740\u4f60": 0.234375,
+            "pop:\u50ac\u7720": 0.28125
+          }
+        },
+        "traditional_tune": {
+          "examples": 758,
+          "compositions": 10,
+          "pitch_accuracy": 0.41952505707740784,
+          "top3_accuracy": 0.7651715278625488,
+          "pitch_nll": 1.706207513809204,
+          "duration_accuracy": 0.688654363155365,
+          "gap_accuracy": 0.9934036731719971,
+          "repeat_last_baseline": 0.07783640921115875,
+          "continue_interval_baseline": 0.17018470168113708,
+          "composition_macro": 0.42635183930397036,
+          "per_composition": {
+            "folk:thesiegeoftroy": 0.27659574151039124,
+            "folk:farewelltoballymoney": 0.5,
+            "folk:thewoodsofkilmurry": 0.39393940567970276,
+            "folk:thelittleheathyhill": 0.47959184646606445,
+            "folk:theshamrockshore": 0.30588236451148987,
+            "folk:littlebrotherofmyheart": 0.5249999761581421,
+            "folk:thebrightloveofmyheart": 0.3921568691730499,
+            "folk:thebravevolunteers": 0.4912280738353729,
+            "folk:thelittleredlark": 0.48051947355270386,
+            "folk:thefunatdonnybrook": 0.41860464215278625
+          }
+        }
+      },
+      "macro_style_pitch_accuracy": 0.309997354944547,
+      "macro_style_composition_accuracy": 0.3142914113899072,
+      "macro_style_pitch_nll": 2.1827050050099692
+    }
+  },
+  "paired_results": [
+    {
+      "seed": 42,
+      "control": {
+        "fit_margin": [
+          -17.07572364807129,
+          19.579235076904297
+        ],
+        "gate_margin": [
+          -26.51132583618164,
+          -24.972427368164062
+        ],
+        "gate_preferred_higher": 0,
+        "validation_pitch_nll": 2.183520952860514,
+        "validation_pitch_accuracy": 0.30893662571907043,
+        "old_v40_patterns": [
+          {
+            "case": "case-1",
+            "pitch_attack_order": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.0,
+              "semitone_rate": 0.5217391304347826,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 14,
+              "repeated_three_interval_pattern_rate": 0.6666666666666666
+            },
+            "touching": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.0,
+              "semitone_rate": 0.5217391304347826,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 14,
+              "repeated_three_interval_pattern_rate": 0.6666666666666666,
+              "time_contiguity_checked": true
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 1,
+                "alternating_pitch": 5
+              },
+              "attack_order": {
+                "same_pitch": 1,
+                "alternating_pitch": 5
+              },
+              "positive_gaps_between_attacks": 0,
+              "maximum_gap_ticks": 0,
+              "total_gap_ticks": 0,
+              "identical_interval_gap_duration_transition_run": 2
+            }
+          },
+          {
+            "case": "case-2",
+            "pitch_attack_order": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.5652173913043478,
+              "semitone_rate": 0.0,
+              "longest_same_pitch_run": 14,
+              "repeated_three_interval_patterns": 11,
+              "repeated_three_interval_pattern_rate": 0.5238095238095238
+            },
+            "touching": {
+              "window_notes": 24,
+              "transitions": 0,
+              "same_pitch_rate": null,
+              "semitone_rate": null,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 0,
+              "repeated_three_interval_pattern_rate": null,
+              "time_contiguity_checked": true
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 1,
+                "alternating_pitch": 1
+              },
+              "attack_order": {
+                "same_pitch": 14,
+                "alternating_pitch": 3
+              },
+              "positive_gaps_between_attacks": 23,
+              "maximum_gap_ticks": 2,
+              "total_gap_ticks": 46,
+              "identical_interval_gap_duration_transition_run": 13
+            }
+          },
+          {
+            "case": "case-3",
+            "pitch_attack_order": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.0,
+              "semitone_rate": 0.0,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 7,
+              "repeated_three_interval_pattern_rate": 0.3333333333333333
+            },
+            "touching": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.0,
+              "semitone_rate": 0.0,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 7,
+              "repeated_three_interval_pattern_rate": 0.3333333333333333,
+              "time_contiguity_checked": true
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 1,
+                "alternating_pitch": 7
+              },
+              "attack_order": {
+                "same_pitch": 1,
+                "alternating_pitch": 7
+              },
+              "positive_gaps_between_attacks": 0,
+              "maximum_gap_ticks": 0,
+              "total_gap_ticks": 0,
+              "identical_interval_gap_duration_transition_run": 2
+            }
+          },
+          {
+            "case": "case-4",
+            "pitch_attack_order": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.8695652173913043,
+              "semitone_rate": 0.0,
+              "longest_same_pitch_run": 21,
+              "repeated_three_interval_patterns": 17,
+              "repeated_three_interval_pattern_rate": 0.8095238095238095
+            },
+            "touching": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.8695652173913043,
+              "semitone_rate": 0.0,
+              "longest_same_pitch_run": 21,
+              "repeated_three_interval_patterns": 17,
+              "repeated_three_interval_pattern_rate": 0.8095238095238095,
+              "time_contiguity_checked": true
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 21,
+                "alternating_pitch": 2
+              },
+              "attack_order": {
+                "same_pitch": 21,
+                "alternating_pitch": 2
+              },
+              "positive_gaps_between_attacks": 0,
+              "maximum_gap_ticks": 0,
+              "total_gap_ticks": 0,
+              "identical_interval_gap_duration_transition_run": 20
+            }
+          },
+          {
+            "case": "case-5",
+            "pitch_attack_order": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.13043478260869565,
+              "semitone_rate": 0.043478260869565216,
+              "longest_same_pitch_run": 4,
+              "repeated_three_interval_patterns": 11,
+              "repeated_three_interval_pattern_rate": 0.5238095238095238
+            },
+            "touching": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.13043478260869565,
+              "semitone_rate": 0.043478260869565216,
+              "longest_same_pitch_run": 4,
+              "repeated_three_interval_patterns": 11,
+              "repeated_three_interval_pattern_rate": 0.5238095238095238,
+              "time_contiguity_checked": true
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 4,
+                "alternating_pitch": 16
+              },
+              "attack_order": {
+                "same_pitch": 4,
+                "alternating_pitch": 16
+              },
+              "positive_gaps_between_attacks": 0,
+              "maximum_gap_ticks": 0,
+              "total_gap_ticks": 0,
+              "identical_interval_gap_duration_transition_run": 3
+            }
+          }
+        ]
+      },
+      "preference": {
+        "fit_margin": [
+          1.2132492065429688,
+          24.090072631835938
+        ],
+        "gate_margin": [
+          -26.096818923950195,
+          -25.361385345458984
+        ],
+        "gate_preferred_higher": 0,
+        "validation_pitch_nll": 2.188975771268209,
+        "validation_pitch_accuracy": 0.3121694127718608,
+        "old_v40_patterns": [
+          {
+            "case": "case-1",
+            "pitch_attack_order": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.0,
+              "semitone_rate": 0.5217391304347826,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 14,
+              "repeated_three_interval_pattern_rate": 0.6666666666666666
+            },
+            "touching": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.0,
+              "semitone_rate": 0.5217391304347826,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 14,
+              "repeated_three_interval_pattern_rate": 0.6666666666666666,
+              "time_contiguity_checked": true
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 1,
+                "alternating_pitch": 5
+              },
+              "attack_order": {
+                "same_pitch": 1,
+                "alternating_pitch": 5
+              },
+              "positive_gaps_between_attacks": 0,
+              "maximum_gap_ticks": 0,
+              "total_gap_ticks": 0,
+              "identical_interval_gap_duration_transition_run": 2
+            }
+          },
+          {
+            "case": "case-2",
+            "pitch_attack_order": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.6956521739130435,
+              "semitone_rate": 0.0,
+              "longest_same_pitch_run": 16,
+              "repeated_three_interval_patterns": 12,
+              "repeated_three_interval_pattern_rate": 0.5714285714285714
+            },
+            "touching": {
+              "window_notes": 24,
+              "transitions": 0,
+              "same_pitch_rate": null,
+              "semitone_rate": null,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 0,
+              "repeated_three_interval_pattern_rate": null,
+              "time_contiguity_checked": true
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 1,
+                "alternating_pitch": 1
+              },
+              "attack_order": {
+                "same_pitch": 16,
+                "alternating_pitch": 3
+              },
+              "positive_gaps_between_attacks": 23,
+              "maximum_gap_ticks": 2,
+              "total_gap_ticks": 46,
+              "identical_interval_gap_duration_transition_run": 15
+            }
+          },
+          {
+            "case": "case-3",
+            "pitch_attack_order": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.0,
+              "semitone_rate": 0.043478260869565216,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 9,
+              "repeated_three_interval_pattern_rate": 0.42857142857142855
+            },
+            "touching": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.0,
+              "semitone_rate": 0.043478260869565216,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 9,
+              "repeated_three_interval_pattern_rate": 0.42857142857142855,
+              "time_contiguity_checked": true
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 1,
+                "alternating_pitch": 11
+              },
+              "attack_order": {
+                "same_pitch": 1,
+                "alternating_pitch": 11
+              },
+              "positive_gaps_between_attacks": 0,
+              "maximum_gap_ticks": 0,
+              "total_gap_ticks": 0,
+              "identical_interval_gap_duration_transition_run": 2
+            }
+          },
+          {
+            "case": "case-4",
+            "pitch_attack_order": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.0,
+              "semitone_rate": 0.4782608695652174,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 11,
+              "repeated_three_interval_pattern_rate": 0.5238095238095238
+            },
+            "touching": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.0,
+              "semitone_rate": 0.4782608695652174,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 11,
+              "repeated_three_interval_pattern_rate": 0.5238095238095238,
+              "time_contiguity_checked": true
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 1,
+                "alternating_pitch": 7
+              },
+              "attack_order": {
+                "same_pitch": 1,
+                "alternating_pitch": 7
+              },
+              "positive_gaps_between_attacks": 0,
+              "maximum_gap_ticks": 0,
+              "total_gap_ticks": 0,
+              "identical_interval_gap_duration_transition_run": 2
+            }
+          },
+          {
+            "case": "case-5",
+            "pitch_attack_order": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.13043478260869565,
+              "semitone_rate": 0.043478260869565216,
+              "longest_same_pitch_run": 4,
+              "repeated_three_interval_patterns": 11,
+              "repeated_three_interval_pattern_rate": 0.5238095238095238
+            },
+            "touching": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.13043478260869565,
+              "semitone_rate": 0.043478260869565216,
+              "longest_same_pitch_run": 4,
+              "repeated_three_interval_patterns": 11,
+              "repeated_three_interval_pattern_rate": 0.5238095238095238,
+              "time_contiguity_checked": true
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 4,
+                "alternating_pitch": 16
+              },
+              "attack_order": {
+                "same_pitch": 4,
+                "alternating_pitch": 16
+              },
+              "positive_gaps_between_attacks": 0,
+              "maximum_gap_ticks": 0,
+              "total_gap_ticks": 0,
+              "identical_interval_gap_duration_transition_run": 3
+            }
+          }
+        ]
+      },
+      "gate_margin_change_preference_minus_control": [
+        0.4145069122314453,
+        -0.3889579772949219
+      ]
+    },
+    {
+      "seed": 43,
+      "control": {
+        "fit_margin": [
+          -17.137916564941406,
+          19.876670837402344
+        ],
+        "gate_margin": [
+          -26.549407958984375,
+          -25.5223388671875
+        ],
+        "gate_preferred_higher": 0,
+        "validation_pitch_nll": 2.182263811429342,
+        "validation_pitch_accuracy": 0.3108625610669454,
+        "old_v40_patterns": [
+          {
+            "case": "case-1",
+            "pitch_attack_order": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.0,
+              "semitone_rate": 0.8260869565217391,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 14,
+              "repeated_three_interval_pattern_rate": 0.6666666666666666
+            },
+            "touching": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.0,
+              "semitone_rate": 0.8260869565217391,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 14,
+              "repeated_three_interval_pattern_rate": 0.6666666666666666,
+              "time_contiguity_checked": true
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 1,
+                "alternating_pitch": 14
+              },
+              "attack_order": {
+                "same_pitch": 1,
+                "alternating_pitch": 14
+              },
+              "positive_gaps_between_attacks": 0,
+              "maximum_gap_ticks": 0,
+              "total_gap_ticks": 0,
+              "identical_interval_gap_duration_transition_run": 2
+            }
+          },
+          {
+            "case": "case-2",
+            "pitch_attack_order": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.13043478260869565,
+              "semitone_rate": 0.0,
+              "longest_same_pitch_run": 3,
+              "repeated_three_interval_patterns": 10,
+              "repeated_three_interval_pattern_rate": 0.47619047619047616
+            },
+            "touching": {
+              "window_notes": 24,
+              "transitions": 0,
+              "same_pitch_rate": null,
+              "semitone_rate": null,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 0,
+              "repeated_three_interval_pattern_rate": null,
+              "time_contiguity_checked": true
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 1,
+                "alternating_pitch": 1
+              },
+              "attack_order": {
+                "same_pitch": 3,
+                "alternating_pitch": 3
+              },
+              "positive_gaps_between_attacks": 23,
+              "maximum_gap_ticks": 2,
+              "total_gap_ticks": 46,
+              "identical_interval_gap_duration_transition_run": 2
+            }
+          },
+          {
+            "case": "case-3",
+            "pitch_attack_order": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.043478260869565216,
+              "semitone_rate": 0.13043478260869565,
+              "longest_same_pitch_run": 2,
+              "repeated_three_interval_patterns": 6,
+              "repeated_three_interval_pattern_rate": 0.2857142857142857
+            },
+            "touching": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.043478260869565216,
+              "semitone_rate": 0.13043478260869565,
+              "longest_same_pitch_run": 2,
+              "repeated_three_interval_patterns": 6,
+              "repeated_three_interval_pattern_rate": 0.2857142857142857,
+              "time_contiguity_checked": true
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 2,
+                "alternating_pitch": 6
+              },
+              "attack_order": {
+                "same_pitch": 2,
+                "alternating_pitch": 6
+              },
+              "positive_gaps_between_attacks": 0,
+              "maximum_gap_ticks": 0,
+              "total_gap_ticks": 0,
+              "identical_interval_gap_duration_transition_run": 2
+            }
+          },
+          {
+            "case": "case-4",
+            "pitch_attack_order": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.8695652173913043,
+              "semitone_rate": 0.0,
+              "longest_same_pitch_run": 21,
+              "repeated_three_interval_patterns": 17,
+              "repeated_three_interval_pattern_rate": 0.8095238095238095
+            },
+            "touching": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.8695652173913043,
+              "semitone_rate": 0.0,
+              "longest_same_pitch_run": 21,
+              "repeated_three_interval_patterns": 17,
+              "repeated_three_interval_pattern_rate": 0.8095238095238095,
+              "time_contiguity_checked": true
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 21,
+                "alternating_pitch": 2
+              },
+              "attack_order": {
+                "same_pitch": 21,
+                "alternating_pitch": 2
+              },
+              "positive_gaps_between_attacks": 0,
+              "maximum_gap_ticks": 0,
+              "total_gap_ticks": 0,
+              "identical_interval_gap_duration_transition_run": 20
+            }
+          },
+          {
+            "case": "case-5",
+            "pitch_attack_order": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.2608695652173913,
+              "semitone_rate": 0.30434782608695654,
+              "longest_same_pitch_run": 4,
+              "repeated_three_interval_patterns": 8,
+              "repeated_three_interval_pattern_rate": 0.38095238095238093
+            },
+            "touching": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.2608695652173913,
+              "semitone_rate": 0.30434782608695654,
+              "longest_same_pitch_run": 4,
+              "repeated_three_interval_patterns": 8,
+              "repeated_three_interval_pattern_rate": 0.38095238095238093,
+              "time_contiguity_checked": true
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 4,
+                "alternating_pitch": 3
+              },
+              "attack_order": {
+                "same_pitch": 4,
+                "alternating_pitch": 3
+              },
+              "positive_gaps_between_attacks": 0,
+              "maximum_gap_ticks": 0,
+              "total_gap_ticks": 0,
+              "identical_interval_gap_duration_transition_run": 3
+            }
+          }
+        ]
+      },
+      "preference": {
+        "fit_margin": [
+          1.2172813415527344,
+          24.40703773498535
+        ],
+        "gate_margin": [
+          -26.088720321655273,
+          -25.913043975830078
+        ],
+        "gate_preferred_higher": 0,
+        "validation_pitch_nll": 2.1882451375325522,
+        "validation_pitch_accuracy": 0.31479263802369434,
+        "old_v40_patterns": [
+          {
+            "case": "case-1",
+            "pitch_attack_order": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.0,
+              "semitone_rate": 0.8260869565217391,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 14,
+              "repeated_three_interval_pattern_rate": 0.6666666666666666
+            },
+            "touching": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.0,
+              "semitone_rate": 0.8260869565217391,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 14,
+              "repeated_three_interval_pattern_rate": 0.6666666666666666,
+              "time_contiguity_checked": true
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 1,
+                "alternating_pitch": 16
+              },
+              "attack_order": {
+                "same_pitch": 1,
+                "alternating_pitch": 16
+              },
+              "positive_gaps_between_attacks": 0,
+              "maximum_gap_ticks": 0,
+              "total_gap_ticks": 0,
+              "identical_interval_gap_duration_transition_run": 2
+            }
+          },
+          {
+            "case": "case-2",
+            "pitch_attack_order": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.6956521739130435,
+              "semitone_rate": 0.0,
+              "longest_same_pitch_run": 16,
+              "repeated_three_interval_patterns": 12,
+              "repeated_three_interval_pattern_rate": 0.5714285714285714
+            },
+            "touching": {
+              "window_notes": 24,
+              "transitions": 0,
+              "same_pitch_rate": null,
+              "semitone_rate": null,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 0,
+              "repeated_three_interval_pattern_rate": null,
+              "time_contiguity_checked": true
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 1,
+                "alternating_pitch": 1
+              },
+              "attack_order": {
+                "same_pitch": 16,
+                "alternating_pitch": 3
+              },
+              "positive_gaps_between_attacks": 23,
+              "maximum_gap_ticks": 2,
+              "total_gap_ticks": 46,
+              "identical_interval_gap_duration_transition_run": 15
+            }
+          },
+          {
+            "case": "case-3",
+            "pitch_attack_order": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.0,
+              "semitone_rate": 0.08695652173913043,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 8,
+              "repeated_three_interval_pattern_rate": 0.38095238095238093
+            },
+            "touching": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.0,
+              "semitone_rate": 0.08695652173913043,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 8,
+              "repeated_three_interval_pattern_rate": 0.38095238095238093,
+              "time_contiguity_checked": true
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 1,
+                "alternating_pitch": 8
+              },
+              "attack_order": {
+                "same_pitch": 1,
+                "alternating_pitch": 8
+              },
+              "positive_gaps_between_attacks": 0,
+              "maximum_gap_ticks": 0,
+              "total_gap_ticks": 0,
+              "identical_interval_gap_duration_transition_run": 2
+            }
+          },
+          {
+            "case": "case-4",
+            "pitch_attack_order": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.0,
+              "semitone_rate": 0.4782608695652174,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 11,
+              "repeated_three_interval_pattern_rate": 0.5238095238095238
+            },
+            "touching": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.0,
+              "semitone_rate": 0.4782608695652174,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 11,
+              "repeated_three_interval_pattern_rate": 0.5238095238095238,
+              "time_contiguity_checked": true
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 1,
+                "alternating_pitch": 7
+              },
+              "attack_order": {
+                "same_pitch": 1,
+                "alternating_pitch": 7
+              },
+              "positive_gaps_between_attacks": 0,
+              "maximum_gap_ticks": 0,
+              "total_gap_ticks": 0,
+              "identical_interval_gap_duration_transition_run": 2
+            }
+          },
+          {
+            "case": "case-5",
+            "pitch_attack_order": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.2608695652173913,
+              "semitone_rate": 0.30434782608695654,
+              "longest_same_pitch_run": 4,
+              "repeated_three_interval_patterns": 8,
+              "repeated_three_interval_pattern_rate": 0.38095238095238093
+            },
+            "touching": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.2608695652173913,
+              "semitone_rate": 0.30434782608695654,
+              "longest_same_pitch_run": 4,
+              "repeated_three_interval_patterns": 8,
+              "repeated_three_interval_pattern_rate": 0.38095238095238093,
+              "time_contiguity_checked": true
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 4,
+                "alternating_pitch": 3
+              },
+              "attack_order": {
+                "same_pitch": 4,
+                "alternating_pitch": 3
+              },
+              "positive_gaps_between_attacks": 0,
+              "maximum_gap_ticks": 0,
+              "total_gap_ticks": 0,
+              "identical_interval_gap_duration_transition_run": 3
+            }
+          }
+        ]
+      },
+      "gate_margin_change_preference_minus_control": [
+        0.46068763732910156,
+        -0.3907051086425781
+      ]
+    },
+    {
+      "seed": 44,
+      "control": {
+        "fit_margin": [
+          -17.671981811523438,
+          19.853952407836914
+        ],
+        "gate_margin": [
+          -27.531631469726562,
+          -25.000030517578125
+        ],
+        "gate_preferred_higher": 0,
+        "validation_pitch_nll": 2.1836570501327515,
+        "validation_pitch_accuracy": 0.3106021483739217,
+        "old_v40_patterns": [
+          {
+            "case": "case-1",
+            "pitch_attack_order": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.0,
+              "semitone_rate": 0.8260869565217391,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 14,
+              "repeated_three_interval_pattern_rate": 0.6666666666666666
+            },
+            "touching": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.0,
+              "semitone_rate": 0.8260869565217391,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 14,
+              "repeated_three_interval_pattern_rate": 0.6666666666666666,
+              "time_contiguity_checked": true
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 1,
+                "alternating_pitch": 14
+              },
+              "attack_order": {
+                "same_pitch": 1,
+                "alternating_pitch": 14
+              },
+              "positive_gaps_between_attacks": 0,
+              "maximum_gap_ticks": 0,
+              "total_gap_ticks": 0,
+              "identical_interval_gap_duration_transition_run": 2
+            }
+          },
+          {
+            "case": "case-2",
+            "pitch_attack_order": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.5652173913043478,
+              "semitone_rate": 0.0,
+              "longest_same_pitch_run": 14,
+              "repeated_three_interval_patterns": 11,
+              "repeated_three_interval_pattern_rate": 0.5238095238095238
+            },
+            "touching": {
+              "window_notes": 24,
+              "transitions": 0,
+              "same_pitch_rate": null,
+              "semitone_rate": null,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 0,
+              "repeated_three_interval_pattern_rate": null,
+              "time_contiguity_checked": true
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 1,
+                "alternating_pitch": 1
+              },
+              "attack_order": {
+                "same_pitch": 14,
+                "alternating_pitch": 3
+              },
+              "positive_gaps_between_attacks": 23,
+              "maximum_gap_ticks": 2,
+              "total_gap_ticks": 46,
+              "identical_interval_gap_duration_transition_run": 13
+            }
+          },
+          {
+            "case": "case-3",
+            "pitch_attack_order": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.0,
+              "semitone_rate": 0.0,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 9,
+              "repeated_three_interval_pattern_rate": 0.42857142857142855
+            },
+            "touching": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.0,
+              "semitone_rate": 0.0,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 9,
+              "repeated_three_interval_pattern_rate": 0.42857142857142855,
+              "time_contiguity_checked": true
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 1,
+                "alternating_pitch": 11
+              },
+              "attack_order": {
+                "same_pitch": 1,
+                "alternating_pitch": 11
+              },
+              "positive_gaps_between_attacks": 0,
+              "maximum_gap_ticks": 0,
+              "total_gap_ticks": 0,
+              "identical_interval_gap_duration_transition_run": 2
+            }
+          },
+          {
+            "case": "case-4",
+            "pitch_attack_order": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.8695652173913043,
+              "semitone_rate": 0.0,
+              "longest_same_pitch_run": 21,
+              "repeated_three_interval_patterns": 17,
+              "repeated_three_interval_pattern_rate": 0.8095238095238095
+            },
+            "touching": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.8695652173913043,
+              "semitone_rate": 0.0,
+              "longest_same_pitch_run": 21,
+              "repeated_three_interval_patterns": 17,
+              "repeated_three_interval_pattern_rate": 0.8095238095238095,
+              "time_contiguity_checked": true
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 21,
+                "alternating_pitch": 2
+              },
+              "attack_order": {
+                "same_pitch": 21,
+                "alternating_pitch": 2
+              },
+              "positive_gaps_between_attacks": 0,
+              "maximum_gap_ticks": 0,
+              "total_gap_ticks": 0,
+              "identical_interval_gap_duration_transition_run": 20
+            }
+          },
+          {
+            "case": "case-5",
+            "pitch_attack_order": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.21739130434782608,
+              "semitone_rate": 0.08695652173913043,
+              "longest_same_pitch_run": 4,
+              "repeated_three_interval_patterns": 11,
+              "repeated_three_interval_pattern_rate": 0.5238095238095238
+            },
+            "touching": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.21739130434782608,
+              "semitone_rate": 0.08695652173913043,
+              "longest_same_pitch_run": 4,
+              "repeated_three_interval_patterns": 11,
+              "repeated_three_interval_pattern_rate": 0.5238095238095238,
+              "time_contiguity_checked": true
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 4,
+                "alternating_pitch": 14
+              },
+              "attack_order": {
+                "same_pitch": 4,
+                "alternating_pitch": 14
+              },
+              "positive_gaps_between_attacks": 0,
+              "maximum_gap_ticks": 0,
+              "total_gap_ticks": 0,
+              "identical_interval_gap_duration_transition_run": 3
+            }
+          }
+        ]
+      },
+      "preference": {
+        "fit_margin": [
+          0.9021797180175781,
+          24.499645233154297
+        ],
+        "gate_margin": [
+          -27.032745361328125,
+          -25.405536651611328
+        ],
+        "gate_preferred_higher": 0,
+        "validation_pitch_nll": 2.188787817955017,
+        "validation_pitch_accuracy": 0.3113691012064616,
+        "old_v40_patterns": [
+          {
+            "case": "case-1",
+            "pitch_attack_order": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.0,
+              "semitone_rate": 0.8260869565217391,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 14,
+              "repeated_three_interval_pattern_rate": 0.6666666666666666
+            },
+            "touching": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.0,
+              "semitone_rate": 0.8260869565217391,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 14,
+              "repeated_three_interval_pattern_rate": 0.6666666666666666,
+              "time_contiguity_checked": true
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 1,
+                "alternating_pitch": 14
+              },
+              "attack_order": {
+                "same_pitch": 1,
+                "alternating_pitch": 14
+              },
+              "positive_gaps_between_attacks": 0,
+              "maximum_gap_ticks": 0,
+              "total_gap_ticks": 0,
+              "identical_interval_gap_duration_transition_run": 2
+            }
+          },
+          {
+            "case": "case-2",
+            "pitch_attack_order": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.6956521739130435,
+              "semitone_rate": 0.0,
+              "longest_same_pitch_run": 16,
+              "repeated_three_interval_patterns": 12,
+              "repeated_three_interval_pattern_rate": 0.5714285714285714
+            },
+            "touching": {
+              "window_notes": 24,
+              "transitions": 0,
+              "same_pitch_rate": null,
+              "semitone_rate": null,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 0,
+              "repeated_three_interval_pattern_rate": null,
+              "time_contiguity_checked": true
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 1,
+                "alternating_pitch": 1
+              },
+              "attack_order": {
+                "same_pitch": 16,
+                "alternating_pitch": 3
+              },
+              "positive_gaps_between_attacks": 23,
+              "maximum_gap_ticks": 2,
+              "total_gap_ticks": 46,
+              "identical_interval_gap_duration_transition_run": 15
+            }
+          },
+          {
+            "case": "case-3",
+            "pitch_attack_order": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.0,
+              "semitone_rate": 0.08695652173913043,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 8,
+              "repeated_three_interval_pattern_rate": 0.38095238095238093
+            },
+            "touching": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.0,
+              "semitone_rate": 0.08695652173913043,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 8,
+              "repeated_three_interval_pattern_rate": 0.38095238095238093,
+              "time_contiguity_checked": true
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 1,
+                "alternating_pitch": 8
+              },
+              "attack_order": {
+                "same_pitch": 1,
+                "alternating_pitch": 8
+              },
+              "positive_gaps_between_attacks": 0,
+              "maximum_gap_ticks": 0,
+              "total_gap_ticks": 0,
+              "identical_interval_gap_duration_transition_run": 2
+            }
+          },
+          {
+            "case": "case-4",
+            "pitch_attack_order": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.0,
+              "semitone_rate": 0.4782608695652174,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 11,
+              "repeated_three_interval_pattern_rate": 0.5238095238095238
+            },
+            "touching": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.0,
+              "semitone_rate": 0.4782608695652174,
+              "longest_same_pitch_run": 1,
+              "repeated_three_interval_patterns": 11,
+              "repeated_three_interval_pattern_rate": 0.5238095238095238,
+              "time_contiguity_checked": true
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 1,
+                "alternating_pitch": 7
+              },
+              "attack_order": {
+                "same_pitch": 1,
+                "alternating_pitch": 7
+              },
+              "positive_gaps_between_attacks": 0,
+              "maximum_gap_ticks": 0,
+              "total_gap_ticks": 0,
+              "identical_interval_gap_duration_transition_run": 2
+            }
+          },
+          {
+            "case": "case-5",
+            "pitch_attack_order": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.21739130434782608,
+              "semitone_rate": 0.08695652173913043,
+              "longest_same_pitch_run": 4,
+              "repeated_three_interval_patterns": 11,
+              "repeated_three_interval_pattern_rate": 0.5238095238095238
+            },
+            "touching": {
+              "window_notes": 24,
+              "transitions": 23,
+              "same_pitch_rate": 0.21739130434782608,
+              "semitone_rate": 0.08695652173913043,
+              "longest_same_pitch_run": 4,
+              "repeated_three_interval_patterns": 11,
+              "repeated_three_interval_pattern_rate": 0.5238095238095238,
+              "time_contiguity_checked": true
+            },
+            "pattern_summary": {
+              "touching": {
+                "same_pitch": 4,
+                "alternating_pitch": 14
+              },
+              "attack_order": {
+                "same_pitch": 4,
+                "alternating_pitch": 14
+              },
+              "positive_gaps_between_attacks": 0,
+              "maximum_gap_ticks": 0,
+              "total_gap_ticks": 0,
+              "identical_interval_gap_duration_transition_run": 3
+            }
+          }
+        ]
+      },
+      "gate_margin_change_preference_minus_control": [
+        0.4988861083984375,
+        -0.4055061340332031
+      ]
+    }
+  ],
+  "optimizer_updates": 600,
+  "scope": "Only two fit contexts and two gate contrasts; no musicality/generalization certification, no desktop installation. Gate never used to tune/select. Pitch order across rests and touching attacks reported separately."
+}

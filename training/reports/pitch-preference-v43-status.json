@@ -84,5 +84,23 @@
   "human_labels": "pending",
   "optimizer_updates": 0,
   "installed_in_desktop": false,
-  "music_quality_verified": false
+  "music_quality_verified": false,
+  "listener_collection": {
+    "cohorts": {
+      "fit": {
+        "contexts": 3,
+        "contexts_with_explicit_preference": 2,
+        "pairs": 2
+      },
+      "gate": {
+        "contexts": 3,
+        "contexts_with_explicit_preference": 2,
+        "pairs": 2
+      }
+    },
+    "eligible_for_predeclared_small_test": true,
+    "labels_locked": true,
+    "scope": "Collection only,no training. Allnatural/allunnatural/unsure yield no forced pairs. Gate labels separated and must not guide fitting/hyperparameters/epoch choice. These six contexts are not a general musicality benchmark.",
+    "ratings_received": true
+  }
 }
