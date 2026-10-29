@@ -1,0 +1,31 @@
+{
+  "native_client_output": "motif-plan-semi-markov-v1: native HTTP, one-note validation, accept/save, undo/redo and model mismatch rejection passed",
+  "http_accept_iterations": 24,
+  "each_reply_exactly_one_note": true,
+  "prior_notes_preserved": true,
+  "matches_frozen_model_regression": true,
+  "accepted_project": "training/runs/motif-native-v57/accepted-project.json",
+  "warm_loopback_http_median_ms": 4.109294997761026,
+  "warm_loopback_http_p95_ms": 5.3497879998758435,
+  "latency_scope": "Linux cloud CPU single thread, complete loopback HTTP request with real weights; excludes100mseditor debounce/UIframe,not minimumMaccertification.",
+  "model": {
+    "ready": true,
+    "model": "motif-plan-semi-markov-v1",
+    "sha256": "31b0992ee5193e8997af5cadc7e73ccb5508026be4837fb3b1e5c3b3487607a8",
+    "trained_steps": 512,
+    "parameters": 1087292,
+    "device": "cpu",
+    "native_protocol": 2,
+    "next_note_protocol": 2,
+    "prediction_evidence": true,
+    "repetition_control": false,
+    "decoding_policy": "posterior-episode-plan-v2",
+    "capabilities": [
+      "next_note"
+    ],
+    "conditioning": "observed motif seed with up to64past notes; one source-trained episode duration and exit; one note exposed per call",
+    "music_quality_verified": false,
+    "minimum_mac_verified": false
+  },
+  "installed_on_user_mac": false
+}

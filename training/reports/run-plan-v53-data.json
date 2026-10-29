@@ -1,0 +1,65 @@
+{
+  "dataset": "run-plans-personal-v53",
+  "splits": {
+    "train": {
+      "counts": {
+        "unknown_left_boundary": 14370,
+        "target_still_inside_run": 47811,
+        "episodes": 211925
+      },
+      "length_counts": {
+        "2": 19365,
+        "1": 185209,
+        "3": 4783,
+        "4": 1677,
+        "5": 600,
+        "6": 180,
+        "7": 74,
+        "11": 4,
+        "9": 14,
+        "10": 4,
+        "8": 11,
+        "13": 2,
+        "16": 2
+      },
+      "sha256": "72f2c0b1a8af1869022a3fde081b9abd3cf1ae14920fbc405965123a4b0c3517"
+    },
+    "validation": {
+      "counts": {
+        "unknown_left_boundary": 1827,
+        "episodes": 27291,
+        "target_still_inside_run": 5801
+      },
+      "length_counts": {
+        "2": 2371,
+        "1": 23989,
+        "3": 641,
+        "4": 204,
+        "6": 23,
+        "5": 52,
+        "7": 5,
+        "12": 1,
+        "11": 3,
+        "8": 2
+      },
+      "sha256": "27e177852007a3b82f0bc065f6667a0d3e7c854f9692a30bbb53e24daa2aacba"
+    }
+  },
+  "length_vocabulary": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    16
+  ],
+  "scope": "Complete source same-pitch runs with observed different predecessor AND exit. Source labels only; left-censored/all-constant prefixes excluded, not assigned invented run ends. Vocabulary is empirical, not a manual repetition cap; unseen longer runs outside these stored64note windows remain a limitation. New TESTuntouched; personal research.",
+  "optimizer_updates": 0
+}

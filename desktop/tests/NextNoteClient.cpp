@@ -3,13 +3,13 @@
 #include <iostream>
 int main(int argc,char** argv) {
     try {
-        if(argc!=4 && argc!=5) throw std::runtime_error("source.json accepted.json interval|legacy");
+        if(argc!=4 && argc!=5) throw std::runtime_error("source.json accepted.json interval|legacy|motif");
         juce::ScopedJuceInitialiser_GUI init;
         const auto source=studio::readProject(juce::File(juce::String::fromUTF8(argv[1])));
         const auto id=source.tracks.front().id;
-        const std::string choice=argv[3],expected=choice=="interval" ? "interval-note-gru-v2" : "midi-model-tv2o-medium";
+        const std::string choice=argv[3],expected=choice=="motif" ? "motif-plan-semi-markov-v1" : choice=="interval" ? "interval-note-gru-v2" : "midi-model-tv2o-medium";
         juce::var payload(new juce::DynamicObject());payload.getDynamicObject()->setProperty("task","next_note");
-        payload.getDynamicObject()->setProperty("note_model",juce::String(choice));
+        payload.getDynamicObject()->setProperty("note_model",juce::String(choice=="motif" ? "interval" : choice));
         payload.getDynamicObject()->setProperty("project",studio::projectJson(source));
         payload.getDynamicObject()->setProperty("selected_track_id",juce::String(id));
         payload.getDynamicObject()->setProperty("reduce_repetition",false);

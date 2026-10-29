@@ -13,6 +13,15 @@ int main(int argc, char** argv) {
         score.tracks={a,b}; score.chords="C | G";score.harmonyStartBar=2;score.harmonyBars=2;score.harmonyGuidance=false;
         // Exercise the exact helper used by both Tab/button acceptance and preview.
         juce::var next=juce::JSON::parse(R"({"kind":"next_note","track_id":"lead","notes":[{"pitch":69,"start_beat":2,"duration_beats":0.5,"velocity":85}],"model":{"ready":true,"model":"midi-model-tv2o-medium","sha256":"82ac8b2217f8f66f79737e444fe60c686d3cbfee54b0c8ef717f701213bbbb83"}})");
+        auto motif=juce::JSON::parse(juce::JSON::toString(next));
+        auto* motifInfo=new juce::DynamicObject();motifInfo->setProperty("ready",true);motifInfo->setProperty("model","motif-plan-semi-markov-v1");
+        motifInfo->setProperty("sha256","31b0992ee5193e8997af5cadc7e73ccb5508026be4837fb3b1e5c3b3487607a8");motifInfo->setProperty("trained_steps",512);motifInfo->setProperty("decoding_policy","posterior-episode-plan-v2");
+        motif.getDynamicObject()->setProperty("model",juce::var(motifInfo));
+        studio::readNextNote(score,"lead",motif,"lightweight-note");
+        bool badMotif=false;try {studio::readNextNote(score,"lead",motif,"interval-note-gru-v2");}catch(...) {badMotif=true;}
+        if(!badMotif)throw std::runtime_error("New model masqueraded as old GRU");
+        motifInfo->setProperty("sha256",juce::String::repeatedString("0",64));badMotif=false;try {studio::readNextNote(score,"lead",motif,"lightweight-note");}catch(...) {badMotif=true;}
+        if(!badMotif)throw std::runtime_error("Unverified motif weights accepted");
         const auto nextNote=studio::readNextNote(score,"lead",next);
         const auto preview=studio::withNextNote(score,"lead",nextNote);
         if(score.tracks[0].notes.size()!=2 || preview.tracks[0].notes.size()!=3 || preview.tracks[1].notes.size()!=1) throw std::runtime_error("Preview changed original score or other track");

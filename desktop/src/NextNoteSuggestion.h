@@ -1,6 +1,12 @@
 #pragma once
 #include "ProjectIO.h"
 namespace studio {
+inline bool verifiedMotifModel(const juce::var& model) {
+    return static_cast<bool>(model["ready"]) && model["model"].toString()=="motif-plan-semi-markov-v1"
+        && model["sha256"].toString()=="31b0992ee5193e8997af5cadc7e73ccb5508026be4837fb3b1e5c3b3487607a8"
+        && static_cast<int>(model["trained_steps"])==512 && model["decoding_policy"].toString()=="posterior-episode-plan-v2";
+}
+
 // Shared by preview and acceptance: one validated note on the original track.
 inline Score withNextNote(const Score& source, const std::string& trackId, const Note& note) {
     auto score=source;
@@ -20,7 +26,9 @@ inline Note readNextNote(const Score& source, const std::string& id, const juce:
     const auto name=model["model"].toString(),hash=model["sha256"].toString();
     const bool original=name=="midi-model-tv2o-medium" && hash=="82ac8b2217f8f66f79737e444fe60c686d3cbfee54b0c8ef717f701213bbbb83";
     const bool learned=name=="interval-note-gru-v2" && hash=="e7206395b721e41594ed03d0c51a4b50f4974ac68ecff32d515f4e35b35de1d7" && static_cast<int>(model["trained_steps"])==2220;
-    if(!static_cast<bool>(model["ready"]) || (!original && !learned) || (!expectedModel.empty() && name!=juce::String(expectedModel)))
+    const bool motif=verifiedMotifModel(model),family=expectedModel=="lightweight-note";
+    if(!static_cast<bool>(model["ready"]) || (!original && !learned && !motif) ||
+       (family ? (!learned && !motif) : (!expectedModel.empty() && name!=juce::String(expectedModel))))
         throw std::runtime_error("预测模型与所选模型不符或权重未验证，请重启本次更新的音符补全AI服务");
     const auto n=(*notes)[0];
     for(const auto* field:{"pitch","start_beat","duration_beats","velocity"}) {

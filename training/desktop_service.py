@@ -244,14 +244,19 @@ def replace_existing_service(port):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--checkpoint')
-    parser.add_argument('--backend', choices=['checkpoint', 'aria', 'studio', 'note'], default='checkpoint')
+    parser.add_argument('--backend', choices=['checkpoint', 'aria', 'studio', 'note', 'motif'], default='checkpoint')
     parser.add_argument('--cache', default=str(Path(__file__).parent/'runs/aria-cache'))
     parser.add_argument('--port', type=int, default=54329)
     parser.add_argument('--device', default='auto')
     parser.add_argument('--replace-existing',action='store_true')
     args = parser.parse_args()
     try:
-        if args.backend == 'note':
+        if args.backend == 'motif':
+            import torch
+            torch.set_num_threads(1)
+            from .motif_note_backend import MotifNoteEngines,DEFAULT_WEIGHTS
+            engine=MotifNoteEngines(Path(args.cache).parent/'multitrack-cache',args.device,path=args.checkpoint or DEFAULT_WEIGHTS)
+        elif args.backend == 'note':
             import torch
             torch.set_num_threads(2)
             from .interval_note_backend import NoteEngines
