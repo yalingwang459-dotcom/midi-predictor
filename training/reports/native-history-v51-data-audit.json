@@ -1,0 +1,60 @@
+{
+  "dataset": "native-history-personal-v51",
+  "parent_manifest_sha256": "8350b8ff7cc77fd8c94654cd611cc30304537641884bbc854fc6b5e6d5d1d865",
+  "splits": {
+    "train": {
+      "counts": {
+        "rows": 274106,
+        "extended_rows": 42859,
+        "original_context_notes": 5534850,
+        "new_context_notes": 6163716,
+        "at64": 21906
+      },
+      "works_before": {
+        "16": 2038,
+        "24": 1834,
+        "32": 1541,
+        "48": 636,
+        "64": 40
+      },
+      "works_after": {
+        "16": 2039,
+        "24": 1890,
+        "32": 1701,
+        "48": 1006,
+        "64": 487
+      },
+      "sha256": "94e3bf9d0bbe6b96d05aa2ee9f9053cf7c08fd9b3dbedb73cad926412c0bab12"
+    },
+    "validation": {
+      "counts": {
+        "rows": 34919,
+        "extended_rows": 5745,
+        "original_context_notes": 728568,
+        "new_context_notes": 808339,
+        "at64": 3142
+      },
+      "works_before": {
+        "16": 263,
+        "24": 241,
+        "32": 201,
+        "48": 97,
+        "64": 7
+      },
+      "works_after": {
+        "16": 264,
+        "24": 248,
+        "32": 223,
+        "48": 135,
+        "64": 70
+      },
+      "sha256": "b9f5630c270937edfe6b834b67485616ec2f0bc997f9df1c2128a6fa1e89209f"
+    }
+  },
+  "encoding": "Direct note arrays plus observed timing, same event features and <=64model positions; no absolute POS token limit.",
+  "validation": "Every supervised label identical to parent; original observed timing suffix identical; unique validated past edges only, no ambiguous phase/edge traversal, no event retuning, new overlap/gap checks, no crossing unknown source boundaries.",
+  "new_test_sealed": true,
+  "optimizer_updates": 0,
+  "installed_in_desktop": false,
+  "scope": "Data representation repair, not evidence of loop/music improvement. Existing capped target roster unchanged; cannot reconstruct unobserved valid source links or rest-reset boundaries. Real note source durations quantized relative to original parent origin, original suffix ticks preserved. No complete phrase annotation or new product feature."
+}

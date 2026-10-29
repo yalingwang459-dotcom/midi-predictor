@@ -1,0 +1,203 @@
+{
+  "paired_results": [
+    {
+      "seed": 42,
+      "control": {
+        "legacy_input_nll": 1.9553554666150983,
+        "restored_input_nll": 1.9547647594590671,
+        "legacy_input_accuracy": 0.34765625,
+        "restored_input_accuracy": 0.3450520833333333,
+        "old_validation_nll": 2.164076690688545,
+        "raw_legacy": {
+          "contexts": 18,
+          "same24": 3,
+          "same_ge8": 4,
+          "alternating_ge8": 4,
+          "maximum_same": 24,
+          "maximum_alternating": 24
+        },
+        "raw_restored": {
+          "contexts": 18,
+          "same24": 2,
+          "same_ge8": 5,
+          "alternating_ge8": 5,
+          "maximum_same": 24,
+          "maximum_alternating": 16
+        },
+        "selected_new_rows_with_extension": 1147
+      },
+      "restored": {
+        "legacy_input_nll": 1.9549933637996826,
+        "restored_input_nll": 1.9541247295370947,
+        "legacy_input_accuracy": 0.34765625,
+        "restored_input_accuracy": 0.34375,
+        "old_validation_nll": 2.164021060455201,
+        "raw_legacy": {
+          "contexts": 18,
+          "same24": 3,
+          "same_ge8": 4,
+          "alternating_ge8": 5,
+          "maximum_same": 24,
+          "maximum_alternating": 24
+        },
+        "raw_restored": {
+          "contexts": 18,
+          "same24": 2,
+          "same_ge8": 5,
+          "alternating_ge8": 5,
+          "maximum_same": 24,
+          "maximum_alternating": 16
+        },
+        "selected_new_rows_with_extension": 1147
+      }
+    },
+    {
+      "seed": 43,
+      "control": {
+        "legacy_input_nll": 1.9568197281914763,
+        "restored_input_nll": 1.956488257739693,
+        "legacy_input_accuracy": 0.3424479166666667,
+        "restored_input_accuracy": 0.3385416666666667,
+        "old_validation_nll": 2.166632850375195,
+        "raw_legacy": {
+          "contexts": 18,
+          "same24": 4,
+          "same_ge8": 5,
+          "alternating_ge8": 1,
+          "maximum_same": 24,
+          "maximum_alternating": 8
+        },
+        "raw_restored": {
+          "contexts": 18,
+          "same24": 3,
+          "same_ge8": 5,
+          "alternating_ge8": 1,
+          "maximum_same": 24,
+          "maximum_alternating": 8
+        },
+        "selected_new_rows_with_extension": 1202
+      },
+      "restored": {
+        "legacy_input_nll": 1.9562468945320386,
+        "restored_input_nll": 1.955571960133966,
+        "legacy_input_accuracy": 0.3385416666666667,
+        "restored_input_accuracy": 0.3359375,
+        "old_validation_nll": 2.166861738788594,
+        "raw_legacy": {
+          "contexts": 18,
+          "same24": 4,
+          "same_ge8": 5,
+          "alternating_ge8": 2,
+          "maximum_same": 24,
+          "maximum_alternating": 8
+        },
+        "raw_restored": {
+          "contexts": 18,
+          "same24": 3,
+          "same_ge8": 5,
+          "alternating_ge8": 1,
+          "maximum_same": 24,
+          "maximum_alternating": 8
+        },
+        "selected_new_rows_with_extension": 1202
+      }
+    },
+    {
+      "seed": 44,
+      "control": {
+        "legacy_input_nll": 1.955437215549561,
+        "restored_input_nll": 1.9565405022197713,
+        "legacy_input_accuracy": 0.3424479166666667,
+        "restored_input_accuracy": 0.3372395833333333,
+        "old_validation_nll": 2.1574234479137875,
+        "raw_legacy": {
+          "contexts": 18,
+          "same24": 4,
+          "same_ge8": 4,
+          "alternating_ge8": 4,
+          "maximum_same": 24,
+          "maximum_alternating": 15
+        },
+        "raw_restored": {
+          "contexts": 18,
+          "same24": 3,
+          "same_ge8": 4,
+          "alternating_ge8": 3,
+          "maximum_same": 24,
+          "maximum_alternating": 15
+        },
+        "selected_new_rows_with_extension": 1190
+      },
+      "restored": {
+        "legacy_input_nll": 1.9550517312794302,
+        "restored_input_nll": 1.9559333286015317,
+        "legacy_input_accuracy": 0.3463541666666667,
+        "restored_input_accuracy": 0.3411458333333333,
+        "old_validation_nll": 2.157579097328995,
+        "raw_legacy": {
+          "contexts": 18,
+          "same24": 4,
+          "same_ge8": 4,
+          "alternating_ge8": 4,
+          "maximum_same": 24,
+          "maximum_alternating": 24
+        },
+        "raw_restored": {
+          "contexts": 18,
+          "same24": 3,
+          "same_ge8": 5,
+          "alternating_ge8": 2,
+          "maximum_same": 24,
+          "maximum_alternating": 11
+        },
+        "selected_new_rows_with_extension": 1190
+      }
+    }
+  ],
+  "checkpoints": [
+    {
+      "seed": 42,
+      "arm": "control",
+      "checkpoint_sha256": "31728c8a8d6ac88839d2250cca82f4d216cf19bb4e67c4bcf0b5aaa5b8336842",
+      "updates": 128
+    },
+    {
+      "seed": 42,
+      "arm": "restored",
+      "checkpoint_sha256": "7bcd22a63807542e2a6ec86834e0f7a199276c95f56aed775ea3232950cc277e",
+      "updates": 128
+    },
+    {
+      "seed": 43,
+      "arm": "control",
+      "checkpoint_sha256": "ef1b80f50542ea2ec0676eb791b79048edbb67eb7097d37ed56f254a0ade9c63",
+      "updates": 128
+    },
+    {
+      "seed": 43,
+      "arm": "restored",
+      "checkpoint_sha256": "731c7b3e9f70130439659b165462e6eaf680adbc5c816cb23febca58635096db",
+      "updates": 128
+    },
+    {
+      "seed": 44,
+      "arm": "control",
+      "checkpoint_sha256": "1ca5587eb48333e5bc796a6ec9bab5939e9ac6f58a3d051c0989812a3313fcc5",
+      "updates": 128
+    },
+    {
+      "seed": 44,
+      "arm": "restored",
+      "checkpoint_sha256": "440fd4e4f2a63c75538d56cd110ef12a4b31e55b1cbcbefb68763b918dcfe7d6",
+      "updates": 128
+    }
+  ],
+  "optimizer_updates": 768,
+  "same_target_streams_verified": true,
+  "new_validation_subset_size": 768,
+  "rollout_contexts": 18,
+  "new_test_sealed": true,
+  "installed_in_desktop": false,
+  "music_quality_verified": false,
+  "scope": "Fixed small representation pilot, source-selected extended-history prompts. Same18contexts reused across arms/seeds, not54independent works. Context extension also changes ordinal positions and first-boundary features; not isolated pure memory causality. No listener acceptability claim, no hyperparameter selection or production promotion."
+}
