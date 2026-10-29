@@ -1,0 +1,531 @@
+{
+  "reference": {
+    "old_validation": {
+      "all": {
+        "pitch_nll": 2.2545032224497774,
+        "pitch_accuracy": 0.29317147192716236,
+        "examples": 3295,
+        "top1_same_as_last_rate": 0.16024279210925646
+      },
+      "style:pop_song": {
+        "pitch_nll": 2.130641609756276,
+        "pitch_accuracy": 0.27578125,
+        "examples": 1280,
+        "top1_same_as_last_rate": 0.25625
+      },
+      "domain:pop_song": {
+        "pitch_nll": 2.130641609756276,
+        "pitch_accuracy": 0.27578125,
+        "examples": 1280,
+        "top1_same_as_last_rate": 0.25625
+      },
+      "context:1": {
+        "pitch_nll": 2.7251597035088038,
+        "pitch_accuracy": 0.16447368421052633,
+        "examples": 152,
+        "top1_same_as_last_rate": 0.625
+      },
+      "context:2-4": {
+        "pitch_nll": 2.33647617851336,
+        "pitch_accuracy": 0.2757731958762887,
+        "examples": 388,
+        "top1_same_as_last_rate": 0.2551546391752577
+      },
+      "context:5-16": {
+        "pitch_nll": 2.187739196985045,
+        "pitch_accuracy": 0.2916666666666667,
+        "examples": 912,
+        "top1_same_as_last_rate": 0.14473684210526316
+      },
+      "context:17-64": {
+        "pitch_nll": 2.231466596920854,
+        "pitch_accuracy": 0.3081931633206728,
+        "examples": 1843,
+        "top1_same_as_last_rate": 0.10960390667390124
+      },
+      "style:traditional_tune": {
+        "pitch_nll": 1.7062074923224373,
+        "pitch_accuracy": 0.41952506596306066,
+        "examples": 758,
+        "top1_same_as_last_rate": 0.07255936675461741
+      },
+      "domain:traditional_tune": {
+        "pitch_nll": 1.7062074923224373,
+        "pitch_accuracy": 0.41952506596306066,
+        "examples": 758,
+        "top1_same_as_last_rate": 0.07255936675461741
+      },
+      "style:classical": {
+        "pitch_nll": 2.711266172079217,
+        "pitch_accuracy": 0.2346857597454256,
+        "examples": 1257,
+        "top1_same_as_last_rate": 0.11535401750198886
+      },
+      "domain:classical_piano": {
+        "pitch_nll": 2.7278959027584726,
+        "pitch_accuracy": 0.23029229406554472,
+        "examples": 1129,
+        "top1_same_as_last_rate": 0.11160318866253321
+      },
+      "domain:classical_quartet": {
+        "pitch_nll": 2.5645867506973445,
+        "pitch_accuracy": 0.2734375,
+        "examples": 128,
+        "top1_same_as_last_rate": 0.1484375
+      },
+      "macro_style_pitch_nll": 2.1827050913859765,
+      "macro_style_pitch_accuracy": 0.3099973585694954,
+      "macro_style_composition_accuracy": 0.31429141026499025,
+      "seconds": 4.970453367001028
+    },
+    "new_validation": {
+      "all": {
+        "pitch_nll": 2.0995658181791006,
+        "pitch_accuracy": 0.30825625017898567,
+        "examples": 34919,
+        "top1_same_as_last_rate": 0.16753057074944872
+      },
+      "style:pop_song": {
+        "pitch_nll": 2.2988644134977227,
+        "pitch_accuracy": 0.27160129755234447,
+        "examples": 16955,
+        "top1_same_as_last_rate": 0.2832202890002949
+      },
+      "domain:pop_song": {
+        "pitch_nll": 2.2988644134977227,
+        "pitch_accuracy": 0.27160129755234447,
+        "examples": 16955,
+        "top1_same_as_last_rate": 0.2832202890002949
+      },
+      "context:1": {
+        "pitch_nll": 2.5233048785034295,
+        "pitch_accuracy": 0.20389884088514226,
+        "examples": 1898,
+        "top1_same_as_last_rate": 0.6770284510010537
+      },
+      "context:2-4": {
+        "pitch_nll": 2.1783809576195052,
+        "pitch_accuracy": 0.3025561921551344,
+        "examples": 4538,
+        "top1_same_as_last_rate": 0.2974878801234024
+      },
+      "context:5-16": {
+        "pitch_nll": 2.137192271016709,
+        "pitch_accuracy": 0.30092549312891465,
+        "examples": 10697,
+        "top1_same_as_last_rate": 0.15695989529774704
+      },
+      "context:17-64": {
+        "pitch_nll": 2.011608435671509,
+        "pitch_accuracy": 0.32525581918362756,
+        "examples": 17786,
+        "top1_same_as_last_rate": 0.08636005847295626
+      },
+      "style:traditional_tune": {
+        "pitch_nll": 1.912620217382774,
+        "pitch_accuracy": 0.3412501477017606,
+        "examples": 16926,
+        "top1_same_as_last_rate": 0.05730828311473473
+      },
+      "domain:traditional_tune": {
+        "pitch_nll": 1.912620217382774,
+        "pitch_accuracy": 0.3412501477017606,
+        "examples": 16926,
+        "top1_same_as_last_rate": 0.05730828311473473
+      },
+      "style:classical": {
+        "pitch_nll": 1.8925653899049024,
+        "pitch_accuracy": 0.36897880539499034,
+        "examples": 1038,
+        "top1_same_as_last_rate": 0.07514450867052024
+      },
+      "domain:classical_chorale_soprano": {
+        "pitch_nll": 1.8925653899049024,
+        "pitch_accuracy": 0.36897880539499034,
+        "examples": 1038,
+        "top1_same_as_last_rate": 0.07514450867052024
+      },
+      "macro_style_pitch_nll": 2.0346833402618,
+      "macro_style_pitch_accuracy": 0.32727675021636515,
+      "macro_style_composition_accuracy": 0.32747324760774377,
+      "seconds": 48.51769894400786
+    },
+    "old_raw": {
+      "attack_order": {
+        "same_ge8": 1,
+        "same_24": 0,
+        "same_max": 21,
+        "alternating_ge8": 3,
+        "alternating_24": 0,
+        "alternating_max": 16,
+        "contexts": 5
+      },
+      "touching": {
+        "same_ge8": 1,
+        "same_24": 0,
+        "same_max": 21,
+        "alternating_ge8": 3,
+        "alternating_24": 0,
+        "alternating_max": 16,
+        "contexts": 5
+      }
+    },
+    "new_raw": {
+      "attack_order": {
+        "same_ge8": 9,
+        "same_24": 4,
+        "same_max": 24,
+        "alternating_ge8": 5,
+        "alternating_24": 0,
+        "alternating_max": 19,
+        "contexts": 30
+      },
+      "touching": {
+        "same_ge8": 2,
+        "same_24": 0,
+        "same_max": 9,
+        "alternating_ge8": 5,
+        "alternating_24": 0,
+        "alternating_max": 19,
+        "contexts": 30
+      }
+    }
+  },
+  "paired_results": [
+    {
+      "seed": 42,
+      "control": {
+        "old_validation_nll": 2.1922828860862986,
+        "new_validation_nll": 2.037340369040221,
+        "old_validation_accuracy": 0.30830893719008207,
+        "new_validation_accuracy": 0.3299454168944285,
+        "new_raw": {
+          "attack_order": {
+            "same_ge8": 7,
+            "same_24": 1,
+            "same_max": 24,
+            "alternating_ge8": 4,
+            "alternating_24": 0,
+            "alternating_max": 22,
+            "contexts": 30
+          },
+          "touching": {
+            "same_ge8": 1,
+            "same_24": 0,
+            "same_max": 12,
+            "alternating_ge8": 3,
+            "alternating_24": 0,
+            "alternating_max": 22,
+            "contexts": 30
+          }
+        },
+        "old_raw": {
+          "attack_order": {
+            "same_ge8": 1,
+            "same_24": 0,
+            "same_max": 21,
+            "alternating_ge8": 1,
+            "alternating_24": 0,
+            "alternating_max": 11,
+            "contexts": 5
+          },
+          "touching": {
+            "same_ge8": 1,
+            "same_24": 0,
+            "same_max": 21,
+            "alternating_ge8": 1,
+            "alternating_24": 0,
+            "alternating_max": 11,
+            "contexts": 5
+          }
+        },
+        "unique_new_compositions": 0,
+        "new_compositions_by_style": {},
+        "unique_new_rows": 0
+      },
+      "expanded": {
+        "old_validation_nll": 2.1653478198475455,
+        "new_validation_nll": 1.9445680108004275,
+        "old_validation_accuracy": 0.31965952790582064,
+        "new_validation_accuracy": 0.34840294281803275,
+        "new_raw": {
+          "attack_order": {
+            "same_ge8": 7,
+            "same_24": 4,
+            "same_max": 24,
+            "alternating_ge8": 6,
+            "alternating_24": 0,
+            "alternating_max": 21,
+            "contexts": 30
+          },
+          "touching": {
+            "same_ge8": 0,
+            "same_24": 0,
+            "same_max": 2,
+            "alternating_ge8": 6,
+            "alternating_24": 0,
+            "alternating_max": 21,
+            "contexts": 30
+          }
+        },
+        "old_raw": {
+          "attack_order": {
+            "same_ge8": 1,
+            "same_24": 0,
+            "same_max": 21,
+            "alternating_ge8": 1,
+            "alternating_24": 0,
+            "alternating_max": 12,
+            "contexts": 5
+          },
+          "touching": {
+            "same_ge8": 1,
+            "same_24": 0,
+            "same_max": 21,
+            "alternating_ge8": 1,
+            "alternating_24": 0,
+            "alternating_max": 12,
+            "contexts": 5
+          }
+        },
+        "unique_new_compositions": 2122,
+        "new_compositions_by_style": {
+          "classical": 176,
+          "pop_song": 637,
+          "traditional_tune": 1309
+        },
+        "unique_new_rows": 20887
+      },
+      "expanded_minus_control": {
+        "new_validation_nll": -0.09277235823979346,
+        "old_validation_nll": -0.02693506623875308,
+        "new_validation_accuracy": 0.018457525923604223
+      }
+    },
+    {
+      "seed": 43,
+      "control": {
+        "old_validation_nll": 2.1989146671304445,
+        "new_validation_nll": 2.0450249597719923,
+        "old_validation_accuracy": 0.30627332857283296,
+        "new_validation_accuracy": 0.32888111156854916,
+        "new_raw": {
+          "attack_order": {
+            "same_ge8": 5,
+            "same_24": 1,
+            "same_max": 24,
+            "alternating_ge8": 3,
+            "alternating_24": 0,
+            "alternating_max": 23,
+            "contexts": 30
+          },
+          "touching": {
+            "same_ge8": 0,
+            "same_24": 0,
+            "same_max": 7,
+            "alternating_ge8": 1,
+            "alternating_24": 0,
+            "alternating_max": 23,
+            "contexts": 30
+          }
+        },
+        "old_raw": {
+          "attack_order": {
+            "same_ge8": 0,
+            "same_24": 0,
+            "same_max": 2,
+            "alternating_ge8": 0,
+            "alternating_24": 0,
+            "alternating_max": 5,
+            "contexts": 5
+          },
+          "touching": {
+            "same_ge8": 0,
+            "same_24": 0,
+            "same_max": 2,
+            "alternating_ge8": 0,
+            "alternating_24": 0,
+            "alternating_max": 5,
+            "contexts": 5
+          }
+        },
+        "unique_new_compositions": 0,
+        "new_compositions_by_style": {},
+        "unique_new_rows": 0
+      },
+      "expanded": {
+        "old_validation_nll": 2.1689277251171286,
+        "new_validation_nll": 1.9491875100310148,
+        "old_validation_accuracy": 0.32361919359764735,
+        "new_validation_accuracy": 0.3494001151466402,
+        "new_raw": {
+          "attack_order": {
+            "same_ge8": 9,
+            "same_24": 3,
+            "same_max": 24,
+            "alternating_ge8": 3,
+            "alternating_24": 0,
+            "alternating_max": 23,
+            "contexts": 30
+          },
+          "touching": {
+            "same_ge8": 1,
+            "same_24": 1,
+            "same_max": 24,
+            "alternating_ge8": 3,
+            "alternating_24": 0,
+            "alternating_max": 23,
+            "contexts": 30
+          }
+        },
+        "old_raw": {
+          "attack_order": {
+            "same_ge8": 2,
+            "same_24": 0,
+            "same_max": 21,
+            "alternating_ge8": 1,
+            "alternating_24": 0,
+            "alternating_max": 12,
+            "contexts": 5
+          },
+          "touching": {
+            "same_ge8": 1,
+            "same_24": 0,
+            "same_max": 21,
+            "alternating_ge8": 1,
+            "alternating_24": 0,
+            "alternating_max": 12,
+            "contexts": 5
+          }
+        },
+        "unique_new_compositions": 2121,
+        "new_compositions_by_style": {
+          "classical": 176,
+          "pop_song": 637,
+          "traditional_tune": 1308
+        },
+        "unique_new_rows": 20972
+      },
+      "expanded_minus_control": {
+        "new_validation_nll": -0.09583744974097752,
+        "old_validation_nll": -0.029986942013315865,
+        "new_validation_accuracy": 0.020519003578091055
+      }
+    },
+    {
+      "seed": 44,
+      "control": {
+        "old_validation_nll": 2.1933609720832146,
+        "new_validation_nll": 2.046645322206345,
+        "old_validation_accuracy": 0.31458852796809283,
+        "new_validation_accuracy": 0.33129355975712005,
+        "new_raw": {
+          "attack_order": {
+            "same_ge8": 10,
+            "same_24": 1,
+            "same_max": 24,
+            "alternating_ge8": 3,
+            "alternating_24": 0,
+            "alternating_max": 21,
+            "contexts": 30
+          },
+          "touching": {
+            "same_ge8": 3,
+            "same_24": 0,
+            "same_max": 23,
+            "alternating_ge8": 1,
+            "alternating_24": 0,
+            "alternating_max": 21,
+            "contexts": 30
+          }
+        },
+        "old_raw": {
+          "attack_order": {
+            "same_ge8": 1,
+            "same_24": 0,
+            "same_max": 21,
+            "alternating_ge8": 2,
+            "alternating_24": 0,
+            "alternating_max": 13,
+            "contexts": 5
+          },
+          "touching": {
+            "same_ge8": 1,
+            "same_24": 0,
+            "same_max": 21,
+            "alternating_ge8": 1,
+            "alternating_24": 0,
+            "alternating_max": 12,
+            "contexts": 5
+          }
+        },
+        "unique_new_compositions": 0,
+        "new_compositions_by_style": {},
+        "unique_new_rows": 0
+      },
+      "expanded": {
+        "old_validation_nll": 2.1603089036311047,
+        "new_validation_nll": 1.9492057674245593,
+        "old_validation_accuracy": 0.3166728621828578,
+        "new_validation_accuracy": 0.34951262433796876,
+        "new_raw": {
+          "attack_order": {
+            "same_ge8": 7,
+            "same_24": 3,
+            "same_max": 24,
+            "alternating_ge8": 4,
+            "alternating_24": 1,
+            "alternating_max": 24,
+            "contexts": 30
+          },
+          "touching": {
+            "same_ge8": 1,
+            "same_24": 0,
+            "same_max": 21,
+            "alternating_ge8": 4,
+            "alternating_24": 1,
+            "alternating_max": 24,
+            "contexts": 30
+          }
+        },
+        "old_raw": {
+          "attack_order": {
+            "same_ge8": 1,
+            "same_24": 0,
+            "same_max": 21,
+            "alternating_ge8": 2,
+            "alternating_24": 0,
+            "alternating_max": 16,
+            "contexts": 5
+          },
+          "touching": {
+            "same_ge8": 1,
+            "same_24": 0,
+            "same_max": 21,
+            "alternating_ge8": 1,
+            "alternating_24": 0,
+            "alternating_max": 12,
+            "contexts": 5
+          }
+        },
+        "unique_new_compositions": 2123,
+        "new_compositions_by_style": {
+          "classical": 176,
+          "pop_song": 637,
+          "traditional_tune": 1310
+        },
+        "unique_new_rows": 20986
+      },
+      "expanded_minus_control": {
+        "new_validation_nll": -0.09743955478178568,
+        "old_validation_nll": -0.03305206845210984,
+        "new_validation_accuracy": 0.01821906458084871
+      }
+    }
+  ],
+  "total_optimizer_updates": 3072,
+  "new_test_sealed": true,
+  "installed_in_desktop": false,
+  "music_quality_verified": false,
+  "scope": "Fixed512step breadth pilot, all3paired seeds.30source-selected newvalidation prompts reused across arms/seeds; count contexts, not90independent works. >=8repetition is a descriptive flag, not a universal bad-music rule. Same source probability does not establish listener acceptability; test untouched."
+}

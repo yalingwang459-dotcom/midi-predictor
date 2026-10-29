@@ -1,0 +1,51 @@
+{
+  "checkpoints": [
+    {
+      "seed": 42,
+      "arm": "control",
+      "checkpoint_sha256": "aaa4baf2e1f1be5f8871ab4b35b8b7559721429c0e8a927d02ae1ffc9fbbb9f0",
+      "updates": 512,
+      "reproduced_trajectories": 3
+    },
+    {
+      "seed": 42,
+      "arm": "expanded",
+      "checkpoint_sha256": "d5b815de52878ec9c42e349faf4d1f18d8ad7887e24dd5ff8aaa55d8a8f3aed4",
+      "updates": 512,
+      "reproduced_trajectories": 3
+    },
+    {
+      "seed": 43,
+      "arm": "control",
+      "checkpoint_sha256": "141b8c480336f0620fa7e010cf1409df5c8e31a18ec1f21b070ab3ecc397d9e6",
+      "updates": 512,
+      "reproduced_trajectories": 3
+    },
+    {
+      "seed": 43,
+      "arm": "expanded",
+      "checkpoint_sha256": "3de6cd0a63cd1c47a35016935b9c4beeff3b8a21c6f8186a999ae5fb5d1436fa",
+      "updates": 512,
+      "reproduced_trajectories": 3
+    },
+    {
+      "seed": 44,
+      "arm": "control",
+      "checkpoint_sha256": "2873672101663de90ddf7f466ece3d2da2b9c8be26f083f0d55e1dae93644908",
+      "updates": 512,
+      "reproduced_trajectories": 3
+    },
+    {
+      "seed": 44,
+      "arm": "expanded",
+      "checkpoint_sha256": "a302ea2c695769275ac7546d8caa25938b148ad928c30b716a21a77df693b08a",
+      "updates": 512,
+      "reproduced_trajectories": 3
+    }
+  ],
+  "frozen_source_prompts_reproduced": true,
+  "protocol_hash_matches": true,
+  "new_test_file_unchanged_and_not_inferred": true,
+  "optimizer_updates": 3072,
+  "scope": "Stored final weight provenance and raw greedy trajectory reproduction. Not musicality, Mac latency, or full fuzzy source isolation certification."
+}
