@@ -1,0 +1,21 @@
+{
+  "status": "RESEARCH_LISTENING_ONLY_NOT_DEPLOYED",
+  "model": "source-path-dual-gru-long32-v64",
+  "base": "source-path-dual-gru-v61",
+  "new_updates": 384,
+  "memory_entries": 2918,
+  "source_horizon": 32,
+  "files": {
+    "long-path-v64.safetensors": {
+      "bytes": 343648,
+      "sha256": "c1e13f07e9ff6ce0c672a10454a049a661ddbd01f0953e3a7412b9bc9ddaa895"
+    },
+    "long-path-v64-memory.json.gz": {
+      "bytes": 343339,
+      "sha256": "53bc1c1f1ca8f92927ab82f78b752b3e0eb0cd5fa1b66a3f9ee23dee5eab81ba"
+    }
+  },
+  "music_quality_verified": false,
+  "minimum_mac_verified": false,
+  "rights": "Personal noncommercial source retrieval; licensing not commercially cleared. See ../MOTIF-SOURCE-NOTES.md."
+}

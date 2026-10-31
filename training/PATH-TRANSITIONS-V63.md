@@ -1,0 +1,9 @@
+# Source continuation preference pilot v63
+
+Preserve the v61 baseline with listener's limited positive feedback. v62 found whole-source-path recurrence. Do not repair this by excluding recent path IDs, imposing a three-repeat limit, or rewriting output notes.
+
+Freeze existing4094training-memory entries and49validation prompts. Both arms start from the identical v61 checkpoint and receive384identical balanced source minibatches, seed63042, AdamW1e-4. Each eligible actual native source record has at least17notes; split after at least9past notes with8actual future events. Sample observed context length1/3/8/16/32/64 equally. The continued contrastive control gets the original paired loss. The transition arm adds0.5times a source preference margin0.2 between similarity to the observed future and similarity to a uniformly transposed replay of the preceding8events.
+
+A replay identical to the source-observed continuation is NOT a negative: mask it, preserving genuine source repetition. Also mask invalid out-of-range replay candidates. Other replay candidates are unobserved alternatives, not aesthetically impossible melodies. This is an explicit learned ranking preference, not a weights-only discovery free of task design. It may overdiscourage other legitimate repetitions; track that limitation. No generated-history teacher pitch labels are invented.
+
+Inference is unmodified cosine retrieval with actual learned weights, same training memory and64-note maximum query for BOTH arms; MIDI bounds validation unchanged. Evaluate96successive accepted notes for every frozen prompt. Count full24same, consecutive same-memory-path and identical transposed-path-shape recurrence, rhythm run lengths. Test legitimate repeated source continuations separately, and compare against v61 under the same64-note query. Reused validation does not certify musicality. No installation or default weight replacement.
