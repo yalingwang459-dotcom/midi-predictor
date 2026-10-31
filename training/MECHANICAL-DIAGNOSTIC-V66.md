@@ -1,0 +1,9 @@
+# Mechanical-feel diagnostic v66 — no training
+
+After v65 was rejected on group2, do not train another encoder without identifying what the listener is comparing. The exact user descriptors are kept; no assumed rhythm/pitch diagnosis is assigned. An asynchronous question asks whether the issue concerns pitch relations, rhythm/stops, playing dynamics or general taste; no answer is inferred from silence.
+
+Group2 sources: retainedv64 has six duration values and two velocity values (mostly76, some80), while listener-preferredv61 has four duration values and uniform76. All31inter-note gaps in each32-event source are zero. Therefore duration diversity alone and velocity diversity alone cannot explain the preference. Render code honors note-on/off times and stored velocities; it does not secretly humanize or flatten them.
+
+Prepare fixed2x2diagnostics: A=v64pitch/v64rhythm; B=v64pitch/v61rhythm; C=v61pitch/v64rhythm; D=v61pitch/v61rhythm. Set all velocities76, identicalC4D4E4prompt, piano,100BPM,and ONEsharedgain. Only onset/duration sequence comes from the rhythm donor; all32pitches come from the pitch donor, unchanged. A/B and C/D isolate rhythm for fixed pitch; A/C and B/D isolate pitch for fixed rhythm. These are manually crossed diagnosis conditions, not model predictions or new trained musicality. Crossed combinations may disrupt original accent/pitch coupling; a preference alone is limited evidence, not a clean causal decomposition of musical quality. The comparison is not fully blinded: the controlled factor is explained.
+
+All four MP3s decode finite/nonzero/unclipped. Tests verify exact factor separation, unchanged source inputs and length-mismatch rejection. All MIDI paths are checked chronological/nonoverlapping. Zero optimizer updates, no model/default/backend/Studio modifications. Two existing research baselines remain frozen. Listen to one pair first; no requirement to rate all four or download an installer.
