@@ -1,0 +1,7 @@
+# Retain positive short-form baseline; reject long-form deployment
+
+2026-10-31 Asia/Shanghai: listener said “还可以” following the v61 preview. Treat as limited positive feedback, not approval of all clips, blind comparison, product deployment or commercial rights. Preserve weights0e6c337c and training memory unchanged.
+
+Without any optimization, extend the same49frozen contexts to96accepted suggestions each. No24same recurrence (max same-pitch run5), but44/49trajectories choose the identical source-memory path at least three times consecutively. Median same-path run8, max12; transposition-normalized interval/rest/duration path shapes show the same recurrence. Thus short-form variety masks a whole-phrase retrieval attractor. Maximum same-or-second run95 also shows unresolved neighbor-motion persistence.
+
+No new installer or replacement of the listener's accepted baseline. A subsequent candidate must address context-dependent transitions between source paths and measure complete-path recurrence, including transposed copies, alongside same-pitch and rhythm metrics. Do not merely exclude the last path ID or impose a three-path cap and call it learning. Freeze a source-path transition task from genuine contiguous source paths before training, compare with the unchangedv61 baseline and preserve positive short-form examples. The96-note stress test reuses validation prompts and is not an independent final test.
