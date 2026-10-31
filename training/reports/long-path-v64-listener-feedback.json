@@ -22,11 +22,29 @@
       "rejected_arm": "v64",
       "rejected_reason_verbatim": "太机械",
       "interpretation": "User did not specify whether mechanical quality primarily concerns pitch, rhythm, articulation or boundaries; do not invent that detail."
+    },
+    {
+      "group": 3,
+      "prompt": "交替C4–D4–C4",
+      "verbatim": "Bhao",
+      "normalized_feedback": "B好",
+      "preferred_label": "B",
+      "preferred_arm": "v64",
+      "preference_strength": "unspecified"
     }
   ],
-  "interpretation": "Mixed context-dependent preference: group1 slightly favors v64; group2 favors retained v61 and identifies v64 as too mechanical. No overall win for longer paths, and no musicality/deployment approval.",
-  "unrated_groups": [
-    3
-  ],
-  "next_action": "Preserve both models, retain rejected group2 as a listening regression, complete group3 comparison before choosing a development baseline. Do not infer longer source paths universally improve musicality."
+  "interpretation": "v64 is a provisional development baseline with context-dependent failure. Preserve v61 and group2 as a regression reference; no Studio replacement or commercial/installer approval.",
+  "unrated_groups": [],
+  "next_action": "Use v64 as provisional research baseline; focus on the group2 mechanical failure while preserving positive groups1/3. Prepare broader fixed-prompt comparisons before promotion.",
+  "summary": {
+    "v64_preferred_groups": [
+      1,
+      3
+    ],
+    "v61_preferred_groups": [
+      2
+    ],
+    "v64_specific_failure": "第二组被评价为太机械",
+    "interpretation": "Descriptive two-versus-one preference on three fixed diagnostic prompts; not statistical proof or general musicality approval. Longer source paths contribute to v64; neural training alone has not been isolated as the cause."
+  }
 }
