@@ -1,0 +1,192 @@
+{
+  "status": "RETRIEVAL_ROUTE_NOT_ACCEPTED_FOR_MUSICALITY",
+  "optimizer_updates": 0,
+  "source_roles": {
+    "train/pop_song": {
+      "Exactly one named MELODY track": 637
+    },
+    "validation/pop_song": {
+      "Exactly one named MELODY track": 79
+    },
+    "train/traditional_tune": {
+      "Only notated part": 1315
+    },
+    "validation/traditional_tune": {
+      "Only notated part": 173
+    },
+    "train/classical": {
+      "Explicit Soprano in four-part SATB score; not all voices": 176
+    },
+    "validation/classical": {
+      "Explicit Soprano in four-part SATB score; not all voices": 23
+    }
+  },
+  "source_manifest_sha256": "493fa636d1c2fb7af88f55a35c45f4e431d4b8a795c2aa925c48f2f007c66dc1",
+  "sealed_test_inference": false,
+  "current_retrieval_features": {
+    "observed_pitch": true,
+    "interval": true,
+    "note_duration": true,
+    "rest_gap": true,
+    "velocity": true,
+    "explicit_observed_meter": false,
+    "explicit_observed_beat_phase": false,
+    "annotated_key": false,
+    "formal_phrase_boundary": false,
+    "user_style_condition": false
+  },
+  "second_group_source_contexts": [
+    {
+      "report": "long-path-v64-listening.json",
+      "label": "A",
+      "model": "v64",
+      "source_work": "pop:四季歌",
+      "user_prefix": [
+        60,
+        62,
+        64
+      ],
+      "transposed_source_prefix": [
+        59,
+        62,
+        64
+      ],
+      "source_prefix_intervals": [
+        3,
+        2
+      ],
+      "source_horizon": 32,
+      "first_predicted_pitch": 66,
+      "interpretation": "Prefix mismatch is descriptive, not a proof of wrong or unmusical continuation. True source future is preserved but belongs to another source context."
+    },
+    {
+      "report": "long-path-v64-listening.json",
+      "label": "B",
+      "model": "v61",
+      "source_work": "bach-hymn:achgotterhörmeinseufzen",
+      "user_prefix": [
+        60,
+        62,
+        64
+      ],
+      "transposed_source_prefix": [
+        64,
+        65,
+        64
+      ],
+      "source_prefix_intervals": [
+        1,
+        -1
+      ],
+      "source_horizon": 8,
+      "first_predicted_pitch": 62,
+      "interpretation": "Prefix mismatch is descriptive, not a proof of wrong or unmusical continuation. True source future is preserved but belongs to another source context."
+    },
+    {
+      "report": "boundary-path-v65-listening.json",
+      "label": "A",
+      "model": "v65",
+      "source_work": "bach-hymn:aufaufmeinherzunddumeinganzersinn",
+      "user_prefix": [
+        60,
+        62,
+        64
+      ],
+      "transposed_source_prefix": [
+        66,
+        66,
+        64
+      ],
+      "source_prefix_intervals": [
+        0,
+        -2
+      ],
+      "source_horizon": 32,
+      "first_predicted_pitch": 64,
+      "interpretation": "Prefix mismatch is descriptive, not a proof of wrong or unmusical continuation. True source future is preserved but belongs to another source context."
+    },
+    {
+      "report": "boundary-path-v65-listening.json",
+      "label": "B",
+      "model": "v64",
+      "source_work": "pop:四季歌",
+      "user_prefix": [
+        60,
+        62,
+        64
+      ],
+      "transposed_source_prefix": [
+        59,
+        62,
+        64
+      ],
+      "source_prefix_intervals": [
+        3,
+        2
+      ],
+      "source_horizon": 32,
+      "first_predicted_pitch": 66,
+      "interpretation": "Prefix mismatch is descriptive, not a proof of wrong or unmusical continuation. True source future is preserved but belongs to another source context."
+    },
+    {
+      "report": "chroma-path-v67-listening.json",
+      "label": "A",
+      "model": "v67",
+      "source_work": "bach-hymn:jesuderduselbstsowohl",
+      "user_prefix": [
+        60,
+        62,
+        64
+      ],
+      "transposed_source_prefix": [
+        66,
+        66,
+        64
+      ],
+      "source_prefix_intervals": [
+        0,
+        -2
+      ],
+      "source_horizon": 32,
+      "first_predicted_pitch": 64,
+      "interpretation": "Prefix mismatch is descriptive, not a proof of wrong or unmusical continuation. True source future is preserved but belongs to another source context."
+    },
+    {
+      "report": "chroma-path-v67-listening.json",
+      "label": "B",
+      "model": "v61",
+      "source_work": "bach-hymn:achgotterhörmeinseufzen",
+      "user_prefix": [
+        60,
+        62,
+        64
+      ],
+      "transposed_source_prefix": [
+        64,
+        65,
+        64
+      ],
+      "source_prefix_intervals": [
+        1,
+        -1
+      ],
+      "source_horizon": 8,
+      "first_predicted_pitch": 62,
+      "interpretation": "Prefix mismatch is descriptive, not a proof of wrong or unmusical continuation. True source future is preserved but belongs to another source context."
+    }
+  ],
+  "findings": [
+    "Source metadata explicitly identifies pop MELODY tracks, traditional single notated parts and classical soprano; do not blame unverified inner-voice extraction for the current failure.",
+    "Training ranks source prefix/future associations, while inference attaches another work excerpt through one anchor transposition. This is not direct source-conditioned next-event composition.",
+    "Actual source meter and phase are available upstream but absent from the retrieval input; arbitrary32-note cuts are not verified formal phrase boundaries.",
+    "The short three-note prompt does not uniquely establish key, style or phrase role. None of these gaps authorizes hard C-major assumptions or forced interval rules.",
+    "Earlier relative preferences are not absolute quality approval. Both final candidates are rejected."
+  ],
+  "next_gate": [
+    "Stop promoting retrieval embedding variants from numerical matching scores alone.",
+    "Prepare a source-contiguous generative task retaining observed meter/phase and genuine source labels; preserve chromaticism and legitimate repetitions.",
+    "Freeze a confirmation cohort distinct from frequently reused audition prompts before evaluating a replacement.",
+    "Validate source-conditioned learning and closed-loop stability, then solicit a limited new listening set only after substantive improvement evidence."
+  ],
+  "installed": false
+}

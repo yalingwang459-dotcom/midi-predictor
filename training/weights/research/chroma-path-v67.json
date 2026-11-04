@@ -1,5 +1,5 @@
 {
-  "status": "RESEARCH_LISTENING_ONLY_NOT_DEPLOYED",
+  "status": "REJECTED_RESEARCH_SNAPSHOT_NOT_DEPLOYED",
   "model": "source-path-relative-chroma-v67",
   "base": "source-path-dual-gru-long32-v64",
   "new_updates": 768,
@@ -23,6 +23,6 @@
     "bytes": 343648,
     "sha256": "fc82d29588681ad81c029983b010ed5b261593a26167672bca1fb7c6fb7842dc"
   },
-  "promotion_status": "Not promoted; paired matching worse than matched control, listener review pending.",
+  "promotion_status": "Rejected by listener on target group2 comparison; preserve only for provenance/regression.",
   "architecture": "GRU source retrieval with learned duration-weighted relative12bin pitch-class residuals; no key mask or output retuning."
 }
