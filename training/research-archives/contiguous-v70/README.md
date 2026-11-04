@@ -1,0 +1,1 @@
+Verified source-contiguous training task backup for personal noncommercial research. These archives contain mixed-source melody excerpts and are not commercially cleared. See ../../weights/MOTIF-SOURCE-NOTES.md. Not included in a Studio installer. Gzip round trips and SHA256 checks passed; no sealed test examples are included.

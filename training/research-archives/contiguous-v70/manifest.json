@@ -1,0 +1,61 @@
+{
+  "dataset": "contiguous-melodies-v70",
+  "parent_manifest_sha256": "8350b8ff7cc77fd8c94654cd611cc30304537641884bbc854fc6b5e6d5d1d865",
+  "splits": {
+    "train": {
+      "counts": {
+        "segments": 14262,
+        "windows": 15032,
+        "unique_edges": 283908,
+        "invalid_or_boundary_events": 16140,
+        "observed_phase_discontinuity_boundaries": 5
+      },
+      "works": 2125,
+      "style_edges": {
+        "pop_song": 152164,
+        "traditional_tune": 123392,
+        "classical": 8352
+      },
+      "style_windows": {
+        "pop_song": 11084,
+        "traditional_tune": 3643,
+        "classical": 305
+      },
+      "phase_step_errors_before_boundary_split": {
+        "0": 283908,
+        "48": 1,
+        "-24": 3,
+        "24": 1
+      },
+      "sha256": "a13f72f697db6974c51bd4663329103ae78d50b5c2a858a85ff3989b21dc16b2"
+    },
+    "validation": {
+      "counts": {
+        "segments": 1797,
+        "windows": 1904,
+        "unique_edges": 36204,
+        "invalid_or_boundary_events": 2041
+      },
+      "works": 274,
+      "style_edges": {
+        "pop_song": 18366,
+        "traditional_tune": 16842,
+        "classical": 996
+      },
+      "style_windows": {
+        "pop_song": 1339,
+        "traditional_tune": 525,
+        "classical": 40
+      },
+      "phase_step_errors_before_boundary_split": {
+        "0": 36204
+      },
+      "sha256": "61d22577b853ae6a626f697e051d88519a277dd3c9d834f3591384e84f6c7bab"
+    }
+  },
+  "source_edges_unique_within_split": true,
+  "train_validation_works_disjoint": true,
+  "sealed_test_used": false,
+  "optimizer_updates": 0,
+  "scope": "Only uniquely linked validated source edges. Disjoint64edge windows, no duplicated supervised edges within one corpus pass. Windows may share the boundary note. Source timing globally quantized at24ticks/quarter; phase annotations retained; same-meter discontinuities split rather than relabeled. No annotated phrase boundary or musicality claim. Personal research."
+}

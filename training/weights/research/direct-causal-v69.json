@@ -1,0 +1,20 @@
+{
+  "status": "FAILED_LONG_LOOP_GATE_RESEARCH_ONLY",
+  "model": "direct-causal-event-transformer-v69",
+  "new_updates_per_arm": 512,
+  "files": {
+    "direct-causal-v69-last_target.safetensors": {
+      "bytes": 3386976,
+      "sha256": "00b554de7687471dc45f0ca339f6b8361b41bb2cffed93b4e0b7338b6af0cffd"
+    },
+    "direct-causal-v69-all_transitions.safetensors": {
+      "bytes": 3386976,
+      "sha256": "2393007c20951dae37016fbb9e1708180115fc091d555530da944e07db957f4d"
+    }
+  },
+  "task": "Observed meter/phase; one-event absolute-pitch/gap/duration/velocity prediction. No retrieval or note correction.",
+  "music_quality_verified": false,
+  "installed": false,
+  "optimizer_resume_state_saved": false,
+  "rights": "Mixed-source personal research only, not commercially cleared. See ../MOTIF-SOURCE-NOTES.md."
+}

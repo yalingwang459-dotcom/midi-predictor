@@ -1,0 +1,20 @@
+{
+  "verified": true,
+  "splits": {
+    "train": {
+      "windows": 15032,
+      "unique_physical_edges": 283908,
+      "works": 2125,
+      "phase_edges_checked": 268876
+    },
+    "validation": {
+      "windows": 1904,
+      "unique_physical_edges": 36204,
+      "works": 274,
+      "phase_edges_checked": 34300
+    }
+  },
+  "work_splits_disjoint": true,
+  "model_inputs_source_only": true,
+  "scope": "Every stored note matches original raw onset/pitch/duration/velocity. Source decimal keys are linkage identifiers; quantization is checked against full precision raw onsets, not rounded linkage keys. File-contract checks are not musical quality or complete raw-source coverage."
+}

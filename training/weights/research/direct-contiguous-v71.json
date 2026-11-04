@@ -1,0 +1,38 @@
+{
+  "status": "FAILED_LONG_LOOP_GATE_RESEARCH_ONLY",
+  "model": "direct-causal-contiguous-event-v71",
+  "parameters": 835490,
+  "source_corpus_passes": [
+    {
+      "epoch": 1,
+      "windows": 15032,
+      "source_edges": 283908
+    },
+    {
+      "epoch": 2,
+      "windows": 15032,
+      "source_edges": 283908
+    }
+  ],
+  "new_updates": 1254,
+  "total_updates_in_this_model": 1766,
+  "selected_epoch": 2,
+  "selection": "Fixed final epoch, no best checkpoint selection.",
+  "files": {
+    "direct-contiguous-v71-epoch1.safetensors": {
+      "bytes": 3386976,
+      "sha256": "16308b3d572cda37c2fad70f76d00e1493e361e364409f159881dbc54229a74d"
+    },
+    "direct-contiguous-v71-epoch2.safetensors": {
+      "bytes": 3386976,
+      "sha256": "d961b03bbfe60d4a9412cd90469a11bba816b7fb6596b568b655842798dca841"
+    }
+  },
+  "optimizer_resume_state_saved": false,
+  "source_archive": "../../research-archives/contiguous-v70",
+  "same24_or_longer": 23,
+  "test_contexts": 43,
+  "music_quality_verified": false,
+  "installed": false,
+  "rights": "Mixed-source personal/noncommercial research, not commercially cleared. See ../MOTIF-SOURCE-NOTES.md."
+}
