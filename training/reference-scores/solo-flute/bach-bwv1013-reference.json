@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-05",
+  "timezone": "Asia/Shanghai",
+  "status": "SOURCE_AUDITED_EVALUATION_ONLY_LISTENER_APPROVAL_PENDING",
+  "canonical_work": "BachJS:BWV1013",
+  "composer": "Johann Sebastian Bach",
+  "title": "Partita in A minor for solo flute, BWV 1013",
+  "selected_movement": "Sarabande",
+  "instrument": "Flute, unaccompanied",
+  "mode_notation": "A minor",
+  "meter_notation": "3/4",
+  "provenance": {
+    "repository": "https://github.com/MutopiaProject/MutopiaProject",
+    "commit": "2144afd6f52d56c5b6995b8b589ef1268b3139f0",
+    "path": "ftp/BachJS/BWV1013/bwv1013/bwv1013.ly",
+    "git_blob": "e207f84261b8c061969fb6bdf63e3220bb04644c",
+    "sha256": "03dcdeab3ff17cb0ef331e0e96277c2c48450d68f0aad5c603870dfbf512c008",
+    "url": "https://github.com/MutopiaProject/MutopiaProject/blob/2144afd6f52d56c5b6995b8b589ef1268b3139f0/ftp/BachJS/BWV1013/bwv1013/bwv1013.ly"
+  },
+  "edition": {
+    "editor": "J. Shapiro",
+    "maintainer": "Jacob Shapiro",
+    "license_as_declared": "Public Domain",
+    "source_as_declared": "IMSLP. Manuscript, n.d.(ca.1722-23)"
+  },
+  "structural_checks": {
+    "original_header_says_solo_flute": true,
+    "score_staff_declarations": 4,
+    "sarabande_has_no_simultaneous_voice_or_chord_syntax": true,
+    "sarabande_explicit_repeat_blocks": 2,
+    "sarabande_has_ties": true,
+    "ornaments_preserved": true
+  },
+  "exclusion_policy": "Reserve ALL movements and transposed editions of canonical work BWV1013 from training. Do not split movements between train and evaluation.",
+  "training_updates": 0,
+  "midi_conversion_performed": false,
+  "rendering_performed": false,
+  "musical_quality_approved_by_listener": false,
+  "notes": "Static score/source review only, not a completed parser or performance audit. No timing/pitch/repeat rewriting. This edition license does not clear the old mixed-source model. A single work is insufficient for a new training corpus."
+}

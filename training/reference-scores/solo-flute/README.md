@@ -1,0 +1,9 @@
+# Unaccompanied instrumental reference — source review only
+
+The listener selected classical instrumental melodies that stand independently without accompaniment on2026-11-05. Preserve the broader cross-style objective, but first calibrate one suitable reference. No new weights or musicality approval are implied.
+
+Candidate: J.S.Bach, Partita in A minor for Solo Flute BWV1013, Sarabande. The original Mutopia LilyPond source is preserved byte-for-byte with repository commit, Git blob and SHA256 in the adjacent JSON. Header declares solo flute and Public Domain (typesetting by J.Shapiro/Jacob Shapiro; source manuscript ca1722–23). Sarabande explicitly has A minor,3/4, repeats, ties and ornaments; no simultaneous voice/chord syntax was found in its music block. These are source/static structural checks, not proof that a rendered performance will meet the listener's target.
+
+Reserve the ENTIRE canonical work BWV1013, all movements and alternate/transposed editions for evaluation/reference, not training. Do not train on Allemande and call Sarabande an independent test. One reference work is not a sufficient corpus. C.P.E.Bach Wq132 is also explicitly solo flute but the examined edition has CC BY-SA2.5; it is not imported here or silently grouped under the Public Domain declaration. Telemann's examined TWV40folder was a duet and is excluded; do not extract one recorder and call it an unaccompanied reference.
+
+No LilyPond-to-MIDI conversion, hand-parsing of note durations, revoicing, pitch correction, rhythmic stretching, rendering or new training has been done. Accurate conversion must preserve notated rests, ties, repeats, ornaments and meter, with any performance interpretation stated separately. Do not call piano fallback playback the original performance or announce source quality as accepted before listening review. No Studio update or installer is provided.
