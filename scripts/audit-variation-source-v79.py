@@ -1,0 +1,22 @@
+#!/usr/bin/env python3
+"""Verify real source theme/variation family; not aligned training labels or model output."""
+import sys,json,subprocess,hashlib,re,argparse
+from fractions import Fraction
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+import lilypond
+from training.score_reference import read_monophonic_midi
+ROOT=Path(__file__).resolve().parents[1]
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def main():
+ parser=argparse.ArgumentParser();parser.add_argument('--out',type=Path,default=ROOT/'training/runs/quantz-relations-v79');parser.add_argument('--audit-existing',action='store_true');args=parser.parse_args();out=args.out;folder=ROOT/'training/source-candidates/quantz';source=folder/'Minuetto.ly';meta=json.loads((folder/'candidate.json').read_text());assert sha(source)==meta['provenance']['sha256'];text=source.read_text();expected=['staffFlute']+meta['variation_variables'];order=re.findall(r'\\score\s*\{\s*<<\s*\\(staffFlute(?:Var[IVX]+)?)',text);assert order==expected
+ converted=subprocess.run([str(lilypond.executable('convert-ly')),str(source.resolve())],stdout=subprocess.PIPE,stderr=subprocess.PIPE,check=True)
+ if args.audit_existing:assert (out/'Minuetto.ly').read_bytes()==converted.stdout
+ else:
+  out.mkdir(exist_ok=False);(out/'Minuetto.ly').write_bytes(converted.stdout);(out/'convert.log').write_bytes(converted.stderr)
+  with (out/'compile.log').open('w') as log:subprocess.run([str(lilypond.executable()),'-o',str((out/'Minuetto').resolve()),str((out/'Minuetto.ly').resolve())],stdout=log,stderr=subprocess.STDOUT,check=True)
+ assert 'error:' not in (out/'compile.log').read_text().lower();variants=[];events={}
+ for i,name in enumerate(expected):
+  file=out/('Minuetto.midi' if i==0 else f'Minuetto-{i}.midi');data=read_monophonic_midi(file);tpq=data['ticks_per_quarter'];nonaligned=sum(n['onset_tick']*24%tpq!=0 or n['duration_tick']*24%tpq!=0 for n in data['notes']);variants.append(dict(score_index=i,source_variable=name,role='theme' if i==0 else f'variation{i}',note_events=len(data['notes']),ticks_per_quarter=tpq,track_end_quarters=str(Fraction(data['track_end_tick'],tpq)),last_note_end_quarters=str(Fraction(data['last_note_end_tick'],tpq)),meters=data['meters'],key_signature_events=data['keys'],tempo_events=data['tempos'],events_not_exactly_on_24tick_grid=nonaligned,monophonic_reader_passed=True,midi_sha256=sha(file)));events[name]=data
+ (folder/'compiled-events-quarantined.json').write_text(json.dumps(events,ensure_ascii=False,indent=2)+'\n');(folder/'converted-notation.ly').write_bytes(converted.stdout);report=dict(status='SOURCE_RELATIONS_VERIFIED_ALIGNMENT_PENDING_NOT_TRAINING_READY',canonical_work=meta['canonical_work'],independent_works=1,theme_and_variations=11,original_source_sha256=sha(source),converted_source_sha256=sha(out/'Minuetto.ly'),compiler=subprocess.check_output([str(lilypond.executable()),'--version'],text=True).splitlines()[0],variants=variants,source_appoggiatura_signs=text.count('\\appoggiatura'),source_tuplet_constructs=text.count('\\times'),source_repeat_barlines=text.count('\\bar ":|:"'),optimizer_updates=0,training_admitted=False,split='unassigned_whole_work_only',limitations=['MIDI single-pass duration differs between variants; do not force uniform length or assume note-to-note alignment.','Visual repeat barlines need independent form/realization audit; compilation is not a complete performance certification.','Grace/appoggiatura events may use pre-roll/finer timing than24ticks per quarter. Do not round them silently into existing model slots.','One work with ten variants is not eleven independent compositions and is insufficient corpus diversity.','Source encodes a one-sharp signature as G major; heard tonic/function are not independently annotated.','CC BY-SA3.0edition remains separately identified; no model/commercial clearance is asserted.']);(ROOT/'training/reports/theme-variation-v79-source-audit.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n');meta['status']=report['status'];meta['midi_conversion_performed']=True;meta['source_relation_labels_verified']=True;meta['note_or_phrase_alignment_verified']=False;meta['training_admitted']=False;meta['conversion_audit']='training/reports/theme-variation-v79-source-audit.json';(folder/'candidate.json').write_text(json.dumps(meta,ensure_ascii=False,indent=2)+'\n');print(json.dumps(dict(variants=variants,status=report['status']),ensure_ascii=False,indent=2))
+if __name__=='__main__':main()
