@@ -1,0 +1,38 @@
+{
+  "canonical_work": "BeethovenLv:WoO78",
+  "composer": "BeethovenLv",
+  "declared_variations": 7,
+  "independent_works": 1,
+  "edition_license": "Public Domain",
+  "source_revision": "2144afd6f52d56c5b6995b8b589ef1268b3139f0",
+  "source_repository": "https://github.com/MutopiaProject/MutopiaProject",
+  "entry": "seven_variations_opuswoo78.ly",
+  "files": [
+    {
+      "path": "seven_variations_opuswoo78.ly",
+      "repository_path": "ftp/BeethovenLv/WoO78/seven_variations_opuswoo78/seven_variations_opuswoo78.ly",
+      "sha256": "ce9ef765dfd7972c5694d0a26da84ef9dfe9ee0b65d52e8d5d8033139952a398",
+      "converted_sha256": "003d37aa541892fe2a36283e47e2285a79fd9a08ccd6d4f66957223620891b44"
+    }
+  ],
+  "compile_returncode": 0,
+  "midi": [
+    {
+      "file": "score.midi",
+      "sha256": "be2c6eedf254fa57f474b2268df4488efa8ba85e36859f97d2562711a3e36929",
+      "tracks": 3,
+      "ticks_per_quarter": 384,
+      "note_attacks": 3215,
+      "simultaneous_attack_times": 902
+    }
+  ],
+  "training_admitted": false,
+  "optimizer_updates": 0,
+  "status": "COMPILED_POLYPHONIC_SOURCE_MELODY_AND_FORM_AUDIT_PENDING",
+  "limitations": [
+    "Preserve simultaneous notes and independent voices; do not flatten into a monophonic sequence or assume highest note is melody.",
+    "Variation names are source family metadata, not verified note/phrase alignment.",
+    "All variations, editions and transpositions must share one canonical-work split.",
+    "Edition license retained separately; no commercial model clearance asserted."
+  ]
+}

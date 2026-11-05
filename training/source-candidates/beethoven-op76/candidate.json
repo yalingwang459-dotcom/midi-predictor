@@ -1,0 +1,38 @@
+{
+  "canonical_work": "BeethovenLv:Op76",
+  "composer": "BeethovenLv",
+  "declared_variations": 6,
+  "independent_works": 1,
+  "edition_license": "Public Domain",
+  "source_revision": "2144afd6f52d56c5b6995b8b589ef1268b3139f0",
+  "source_repository": "https://github.com/MutopiaProject/MutopiaProject",
+  "entry": "Six_Variations_Opus76.ly",
+  "files": [
+    {
+      "path": "Six_Variations_Opus76.ly",
+      "repository_path": "ftp/BeethovenLv/O76/Six_Variations_Opus76/Six_Variations_Opus76.ly",
+      "sha256": "82a2939c8eb9867fd0e9ab36cd04f4c61a256d022c04f2d6071fdb4a9f3f5b53",
+      "converted_sha256": "bc21fd41417df0281d7ad5bea89f1992b41d96f85e53133583b100b0c996ac91"
+    }
+  ],
+  "compile_returncode": 0,
+  "midi": [
+    {
+      "file": "score.midi",
+      "sha256": "854775f7fa78662cc2a63650a389332c417b6b9d9132c3dba3006d64c82b0ecd",
+      "tracks": 3,
+      "ticks_per_quarter": 384,
+      "note_attacks": 3177,
+      "simultaneous_attack_times": 967
+    }
+  ],
+  "training_admitted": false,
+  "optimizer_updates": 0,
+  "status": "COMPILED_POLYPHONIC_SOURCE_MELODY_AND_FORM_AUDIT_PENDING",
+  "limitations": [
+    "Preserve simultaneous notes and independent voices; do not flatten into a monophonic sequence or assume highest note is melody.",
+    "Variation names are source family metadata, not verified note/phrase alignment.",
+    "All variations, editions and transpositions must share one canonical-work split.",
+    "Edition license retained separately; no commercial model clearance asserted."
+  ]
+}
