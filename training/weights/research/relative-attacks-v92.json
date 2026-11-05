@@ -1,0 +1,90 @@
+{
+  "status": "RESEARCH_ONLY_NOT_STUDIO_MODEL",
+  "report": "training/reports/relative-attacks-v92-training.json",
+  "protocol": "training/reports/relative-attacks-v92-protocol.json",
+  "source_scope": "Personal research on CC BY-SA editions; not commercially cleared",
+  "installed": false,
+  "music_quality_verified": false,
+  "models": [
+    {
+      "seed": 17,
+      "variant": "absolute_full",
+      "parameters": 28321,
+      "weight_path": "training/weights/research/relative-attacks-v92-absolute_full-seed17.safetensors",
+      "weight_sha256": "9af15fbf37241ed4249a5f1ac0fd6c43db8d7781806463220ca72af81bcfbcf4",
+      "resume_archive": "training/research-archives/relative-attacks-v92/absolute_full-seed17-resume.pt.gz",
+      "resume_uncompressed_sha256": "0a9f180b778758e60ca51132e36185e7c18de0150c283b13acf0ce4b90e5b462",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 17,
+      "variant": "absolute_last",
+      "parameters": 28321,
+      "weight_path": "training/weights/research/relative-attacks-v92-absolute_last-seed17.safetensors",
+      "weight_sha256": "d82e21e4b39e818259ce4c5f57490e3928b00c52f8b3a180fd9e9dc36cd46690",
+      "resume_archive": "training/research-archives/relative-attacks-v92/absolute_last-seed17-resume.pt.gz",
+      "resume_uncompressed_sha256": "b5de3733b6a2f6056462c39758ac9300e53e83f832c5836c0ab99dfe6c1bc585",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 17,
+      "variant": "relative_full",
+      "parameters": 28321,
+      "weight_path": "training/weights/research/relative-attacks-v92-relative_full-seed17.safetensors",
+      "weight_sha256": "9d57ff096f40f71bda9c53d0e8092f4add8b4902631b7edfbd5ab4c4c1cafa2e",
+      "resume_archive": "training/research-archives/relative-attacks-v92/relative_full-seed17-resume.pt.gz",
+      "resume_uncompressed_sha256": "53bd4fd641b5907b675e6c7560c5b243424609904014f7115b6e6d11a86fa2c1",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 17,
+      "variant": "relative_last",
+      "parameters": 28321,
+      "weight_path": "training/weights/research/relative-attacks-v92-relative_last-seed17.safetensors",
+      "weight_sha256": "25c436fcf942e18bed3d014879928f8e005362213290825681a27684145afd9f",
+      "resume_archive": "training/research-archives/relative-attacks-v92/relative_last-seed17-resume.pt.gz",
+      "resume_uncompressed_sha256": "5db306d8a47655d58ec11da7374bce9286c9fd97bb20727dfc0c468c515ba04a",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 29,
+      "variant": "absolute_full",
+      "parameters": 28321,
+      "weight_path": "training/weights/research/relative-attacks-v92-absolute_full-seed29.safetensors",
+      "weight_sha256": "765fe21370bf70dd1574c313109685795e7e3d43e24de670157d8c452fe2a48f",
+      "resume_archive": "training/research-archives/relative-attacks-v92/absolute_full-seed29-resume.pt.gz",
+      "resume_uncompressed_sha256": "ecf0f848ea91ac9db9f4b5417d952be3cb229284995d2fe1865ed1b8f35c46e4",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 29,
+      "variant": "absolute_last",
+      "parameters": 28321,
+      "weight_path": "training/weights/research/relative-attacks-v92-absolute_last-seed29.safetensors",
+      "weight_sha256": "aec0e716633581c7f682d1fc62369778e3a6498b7c884e898d7e5c158ab4deae",
+      "resume_archive": "training/research-archives/relative-attacks-v92/absolute_last-seed29-resume.pt.gz",
+      "resume_uncompressed_sha256": "c7ce41b92e084312028ecccd215ebe2e4c7eebd01255b7f9c5aca33ef75b8875",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 29,
+      "variant": "relative_full",
+      "parameters": 28321,
+      "weight_path": "training/weights/research/relative-attacks-v92-relative_full-seed29.safetensors",
+      "weight_sha256": "9301e80e392fe116ac409dcbba257cfddb001f4aa6f568ca2fd48067c0089153",
+      "resume_archive": "training/research-archives/relative-attacks-v92/relative_full-seed29-resume.pt.gz",
+      "resume_uncompressed_sha256": "508615afeb68e76ece585f039cc6b560876336ce1d456bc1904f8afd40b8b490",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 29,
+      "variant": "relative_last",
+      "parameters": 28321,
+      "weight_path": "training/weights/research/relative-attacks-v92-relative_last-seed29.safetensors",
+      "weight_sha256": "0ce51f048fa4b6853339a20173216c53874c738f0465daac9abc34491e15a3ec",
+      "resume_archive": "training/research-archives/relative-attacks-v92/relative_last-seed29-resume.pt.gz",
+      "resume_uncompressed_sha256": "7740ed464c5545a18542114c0a8109594d1d5f13921a9c182447a567656a9bcb",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    }
+  ]
+}
