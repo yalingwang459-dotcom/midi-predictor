@@ -1,0 +1,11 @@
+# Calibrated source-reference check — no new model training
+
+v72isolates the existing greedy-loop contribution; v73implements stable one-note sampling and tests idempotence. Neither proves musicality. Instead of another near-identical upgraded-model A/B, prepare an explicitly labeled calibration: actual source continuation versus direct-model continuation from the SAME8-note genuine prefix. The source continuation is a reference, not the only legitimate musical answer. This is a new evaluation condition, not promotion of the failed training snapshot.
+
+Before inference choose one existing validated source window per style by minimum SHA256(workID,source-first-key), requiring24source events. Fix seed0,16accepted model suggestions, full unchanged v71weights, same legal event codec and stable-proposal implementation. Do not scan outputs or retry samples. Only8observed events and their observed timing enter the model; next phases are generated from its own events. Actual future notes are used exclusively for reference rendering. No source memory retrieval or imported future segment is used in generated notes.
+
+Same SF2,piano,100BPM,one common gain, no pitch/rhythm/velocity retuning. Real/reference performances preserve original event velocities; model preserves generated velocities. Validate decoded finite/nonzero/unclipped audio. The selected source works belong to the existing validation split, not an untouched final benchmark. A model continuation may differ and still be musical; source recordings may also be rejected. Labels are explicit, not blinded A/B. This is a limited check of the quality target and conditional generation, not an asserted upgrade. No app/default/installer change.
+
+## Artifact checks
+
+All six recordings have finite, nonzero, unclipped decoded audio, share one render gain, and preserve the generated/reference event lists exactly. Generated continuations use only8actual observed source events; actual future16events are confined to the reference branch. No new optimizer updates, musicality labels, selected favorable draws or Studio changes. Listener judgment is pending. A failed score-reference audition should trigger a reassessment of the target/data/model, not an automatic assumption that sampling itself solves music quality.
