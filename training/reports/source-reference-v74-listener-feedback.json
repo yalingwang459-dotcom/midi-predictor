@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-05",
+  "timezone": "Asia/Shanghai",
+  "verbatim": "特别难听两个",
+  "group": 1,
+  "source_work": "pop:中华民谣",
+  "source_reference_accepted": false,
+  "model_continuation_accepted": false,
+  "verdict": "BOTH_REJECTED_FOR_MUSICALITY",
+  "interpretation": "Neither this source-derived monophonic piano fragment nor the generated continuation meets the listener target. This rejects this pair, not necessarily the underlying full song, all source works or all styles.",
+  "fragment_audit": [
+    {
+      "label": "原谱后续",
+      "notes": 24,
+      "most_common_pitch": [
+        70,
+        13
+      ],
+      "median_duration_beats": 0.25,
+      "median_duration_to_next_onset_ratio": 0.2916666666666667,
+      "active_fraction": 0.2811918063314711
+    },
+    {
+      "label": "模型预测",
+      "notes": 24,
+      "most_common_pitch": [
+        70,
+        12
+      ],
+      "median_duration_beats": 0.4166666666666667,
+      "median_duration_to_next_onset_ratio": 0.6666666666666666,
+      "active_fraction": 0.6144578313253012
+    }
+  ],
+  "reference_limits": [
+    "Quantized extracted MIDI lead fragment, not original audio or complete arrangement.",
+    "Single piano and fixed100BPM flatten the original MIDI performance/tempo context.",
+    "Reference repeated pitch13of24, median quarter-beat note duration, active fraction~28%; unsuitable as an automatically declared attractive solo reference.",
+    "These statistics do not prove the cause of the listener judgment. Do not stretch durations, rewrite pitch or add accompaniment and claim the neural model improved."
+  ],
+  "decision": "NO_MUSICALITY_PROMOTION; pause similar auditions and automatic retraining pending target calibration",
+  "target_question_pending": true,
+  "installed": false
+}
