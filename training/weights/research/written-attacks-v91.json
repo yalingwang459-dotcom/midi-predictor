@@ -1,0 +1,48 @@
+{
+  "status": "FAILED_RESEARCH_ONLY_NOT_STUDIO_MODEL",
+  "torch_version": "2.9.1+cpu",
+  "source_scope": "six-work written-attack representation pilot; CC BY-SA source editions, not commercially cleared",
+  "protocol": "training/reports/written-attacks-v91-protocol.json",
+  "report": "training/reports/written-attacks-v91-training.json",
+  "parameters_per_model": 20066,
+  "models": [
+    {
+      "seed": 17,
+      "variant": "full_history",
+      "weight_path": "training/weights/research/written-attacks-v91-full_history-seed17.safetensors",
+      "weight_sha256": "b3fb380e0272c688982aa91516ef0f80dc0c9caaeb496e798e4300fe8ef260d6",
+      "resume_archive": "training/research-archives/written-attacks-v91/full_history-seed17-resume.pt.gz",
+      "resume_uncompressed_sha256": "2d31a96dacde87639ab34911226903b98aeacced76f5b44c2054de8583a586d2",
+      "decision": "FAILED_AUTOREGRESSIVE_LOOP_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 17,
+      "variant": "last_attack_only",
+      "weight_path": "training/weights/research/written-attacks-v91-last_attack_only-seed17.safetensors",
+      "weight_sha256": "3c86ac0e9a36eded731a5904c6133765748f2bec99996c64e7480c7b3a18f816",
+      "resume_archive": "training/research-archives/written-attacks-v91/last_attack_only-seed17-resume.pt.gz",
+      "resume_uncompressed_sha256": "f35864b354490299c3ebb4bd035b8b761ba7972198fc8d06f45093ce64c78906",
+      "decision": "FAILED_AUTOREGRESSIVE_LOOP_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 29,
+      "variant": "full_history",
+      "weight_path": "training/weights/research/written-attacks-v91-full_history-seed29.safetensors",
+      "weight_sha256": "32030fef7451812391fc16757c93c07065fbb32a8c71e51585ea69c1d8543198",
+      "resume_archive": "training/research-archives/written-attacks-v91/full_history-seed29-resume.pt.gz",
+      "resume_uncompressed_sha256": "a24a1d7a3357596310b32b11c941010af8d090681c5fd8ba0de8805ca9fc6dc6",
+      "decision": "FAILED_AUTOREGRESSIVE_LOOP_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 29,
+      "variant": "last_attack_only",
+      "weight_path": "training/weights/research/written-attacks-v91-last_attack_only-seed29.safetensors",
+      "weight_sha256": "3eeea60f99532d46af6d43deea58d1d7ae66e91fd80d49c223a6e6e3631a95f0",
+      "resume_archive": "training/research-archives/written-attacks-v91/last_attack_only-seed29-resume.pt.gz",
+      "resume_uncompressed_sha256": "b667174637c49198c491190c40bff68324d7cd07b7b07fb3f0ee4cf014b75d16",
+      "decision": "FAILED_AUTOREGRESSIVE_LOOP_GATE_NO_PROMOTION"
+    }
+  ],
+  "installed": false,
+  "music_quality_verified": false
+}

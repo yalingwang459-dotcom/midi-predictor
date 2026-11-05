@@ -1,0 +1,165 @@
+{
+  "data_sha256": "4157500a85019bbd89c935dfffc696e3f582ae595e082bd03a8caaeec6505170",
+  "train_work_groups": [
+    "BachJS:BWV1005",
+    "GiulianiM:Op38",
+    "QuantzJJ:Capricio:Gieddes-I17-mu6310.0860",
+    "QuantzJJ:Minuetto:Gieddes-I17-mu6310.0860"
+  ],
+  "validation_work_groups": [
+    "BachCPE:Wq132-H562",
+    "BachJS:BWV1006-family"
+  ],
+  "train_records": 4274,
+  "validation_records": 1673,
+  "seeds": [
+    17,
+    29
+  ],
+  "epochs": 6,
+  "batch": 128,
+  "learning_rate": 0.001,
+  "variants": [
+    "full_history",
+    "last_attack_only"
+  ],
+  "initialization": "from scratch, same state per seed",
+  "loss": "pitch + .3 role + .3 written duration + .3 waiting duration",
+  "checkpoint_selection": "final epoch only, every seed reported",
+  "durations": [
+    "UNKNOWN",
+    "1/8",
+    "1/4",
+    "1/3",
+    "1/2",
+    "3/4",
+    "1",
+    "3/2",
+    "2",
+    "3"
+  ],
+  "waits": [
+    "UNKNOWN",
+    "0",
+    "1/4",
+    "1/3",
+    "1/2",
+    "1"
+  ],
+  "validation_unknown_duration": 9,
+  "validation_unknown_wait": 1,
+  "roster": [
+    {
+      "canonical_work": "BachJS:BWV1006-family",
+      "source_line": "bach-1006-gigue:stream0",
+      "source_target_event_index": 1
+    },
+    {
+      "canonical_work": "BachJS:BWV1006-family",
+      "source_line": "bach-1006-gigue:stream0",
+      "source_target_event_index": 8
+    },
+    {
+      "canonical_work": "BachJS:BWV1006-family",
+      "source_line": "bach-1006-gigue:stream0",
+      "source_target_event_index": 16
+    },
+    {
+      "canonical_work": "BachJS:BWV1006-family",
+      "source_line": "bach-1006-gigue:stream0",
+      "source_target_event_index": 32
+    },
+    {
+      "canonical_work": "BachJS:BWV1006-family",
+      "source_line": "bach-1006-gigue:stream0",
+      "source_target_event_index": 64
+    },
+    {
+      "canonical_work": "BachJS:BWV1006-family",
+      "source_line": "bach-1006-gigue:stream0",
+      "source_target_event_index": 128
+    },
+    {
+      "canonical_work": "BachJS:BWV1006-family",
+      "source_line": "bach-1006-gigue:stream0",
+      "source_target_event_index": 257
+    },
+    {
+      "canonical_work": "BachCPE:Wq132-H562",
+      "source_line": "cpe-wq132:stream1",
+      "source_target_event_index": 1
+    },
+    {
+      "canonical_work": "BachCPE:Wq132-H562",
+      "source_line": "cpe-wq132:stream1",
+      "source_target_event_index": 8
+    },
+    {
+      "canonical_work": "BachCPE:Wq132-H562",
+      "source_line": "cpe-wq132:stream1",
+      "source_target_event_index": 16
+    },
+    {
+      "canonical_work": "BachCPE:Wq132-H562",
+      "source_line": "cpe-wq132:stream1",
+      "source_target_event_index": 33
+    },
+    {
+      "canonical_work": "BachCPE:Wq132-H562",
+      "source_line": "cpe-wq132:stream1",
+      "source_target_event_index": 65
+    },
+    {
+      "canonical_work": "BachCPE:Wq132-H562",
+      "source_line": "cpe-wq132:stream1",
+      "source_target_event_index": 133
+    },
+    {
+      "canonical_work": "BachCPE:Wq132-H562",
+      "source_line": "cpe-wq132:stream1",
+      "source_target_event_index": 265
+    },
+    {
+      "canonical_work": "BachCPE:Wq132-H562",
+      "source_line": "cpe-wq132:stream2",
+      "source_target_event_index": 1
+    },
+    {
+      "canonical_work": "BachCPE:Wq132-H562",
+      "source_line": "cpe-wq132:stream2",
+      "source_target_event_index": 8
+    },
+    {
+      "canonical_work": "BachCPE:Wq132-H562",
+      "source_line": "cpe-wq132:stream2",
+      "source_target_event_index": 17
+    },
+    {
+      "canonical_work": "BachCPE:Wq132-H562",
+      "source_line": "cpe-wq132:stream2",
+      "source_target_event_index": 33
+    },
+    {
+      "canonical_work": "BachCPE:Wq132-H562",
+      "source_line": "cpe-wq132:stream2",
+      "source_target_event_index": 66
+    },
+    {
+      "canonical_work": "BachCPE:Wq132-H562",
+      "source_line": "cpe-wq132:stream2",
+      "source_target_event_index": 133
+    },
+    {
+      "canonical_work": "BachCPE:Wq132-H562",
+      "source_line": "cpe-wq132:stream2",
+      "source_target_event_index": 268
+    }
+  ],
+  "limitations": [
+    "Six small source work groups; validation has been inspected during curation and is not a sealed test.",
+    "Equal weight per target, not per work; per-work counts/accuracy reported.",
+    "Waiting-time head predicts summed intervening written timing, not rest/skip subtype or expressive performance.",
+    "Autoregressive wait is represented as a generic rest; a pilot rollout is not a faithful notation-to-performance renderer.",
+    "Final weights are personal research candidates, not commercially cleared/installed/promoted models."
+  ]
+}
