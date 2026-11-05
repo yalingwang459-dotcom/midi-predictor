@@ -1,0 +1,98 @@
+{
+  "status": "SOURCE_REFERENCE_ONLY_LISTENER_APPROVAL_PENDING",
+  "compiler": "GNU LilyPond 2.24.3 (running Guile 2.2)",
+  "source_sha256": "03dcdeab3ff17cb0ef331e0e96277c2c48450d68f0aad5c603870dfbf512c008",
+  "original_music_expression_unchanged": true,
+  "notated_key": "A minor",
+  "notated_meter": "3/4",
+  "notated_instrument": "Solo flute",
+  "render_program": 73,
+  "demonstration_bpm": 60,
+  "tempo_is_editorial_not_source_marking": true,
+  "ticks_per_quarter": 384,
+  "note_events": 602,
+  "full_unfolded_duration_quarters": 276,
+  "repeat_checks": {
+    "first_section_quarters": 48,
+    "second_section_quarters": 90,
+    "both_sections_repeat_exactly": true
+  },
+  "tie_checks": [
+    {
+      "onset_quarter": 27,
+      "pitch": 67,
+      "duration_quarter": "5/4"
+    },
+    {
+      "onset_quarter": 75,
+      "pitch": 67,
+      "duration_quarter": "5/4"
+    },
+    {
+      "onset_quarter": 33,
+      "pitch": 69,
+      "duration_quarter": "3/2"
+    },
+    {
+      "onset_quarter": 81,
+      "pitch": 69,
+      "duration_quarter": "3/2"
+    },
+    {
+      "onset_quarter": 165,
+      "pitch": 64,
+      "duration_quarter": "3/2"
+    },
+    {
+      "onset_quarter": 255,
+      "pitch": 64,
+      "duration_quarter": "3/2"
+    },
+    {
+      "onset_quarter": 171,
+      "pitch": 66,
+      "duration_quarter": "3/2"
+    },
+    {
+      "onset_quarter": 261,
+      "pitch": 66,
+      "duration_quarter": "3/2"
+    }
+  ],
+  "source_prall_symbols": 3,
+  "ornament_support_probe_notes_equal": true,
+  "ornaments_realized_in_midi": false,
+  "fermata_held_beyond_notation": false,
+  "preview": {
+    "written_bars": 16,
+    "repeat_passes": 1,
+    "notes": 103,
+    "seconds": 48.8,
+    "peak": 0.8399304747581482,
+    "label": "First written section once; not full performance, no human expressive timing or ornament realization."
+  },
+  "files": {
+    "training/reference-scores/solo-flute/bwv1013-sarabande.pdf": {
+      "bytes": 135482,
+      "sha256": "150c084d156ad4e13baba13e5d45461f1cc7401ff40140092be157ba270a56c5"
+    },
+    "training/reference-scores/solo-flute/bwv1013-sarabande-unfolded.midi": {
+      "bytes": 5304,
+      "sha256": "416abfa74ff418b80238a737dfcdc6720bef8685f9baae896c81c9edd6cb29aa"
+    },
+    "training/reference-scores/solo-flute/bwv1013-sarabande-render.ly": {
+      "bytes": 2501,
+      "sha256": "45a49555a213734ae449250b6055c5ead560d13c714e6c404670149020a066d1"
+    },
+    "training/review/bwv1013-sarabande-reference.mp3": {
+      "bytes": 391252,
+      "sha256": "1ff9de740e7a9038d5d2e6fbf1c423d964543a733b1afdb9066b94350d82cc01"
+    }
+  },
+  "training_updates": 0,
+  "listener_music_quality_approved": false,
+  "scope": "Official notation compilation preserves source expression, ties and unfolded repeats. MIDI does not realize prall embellishments or expressive fermata; retained in PDF, disclosed rather than invented. Entire BWV1013reserved from training. No model output, no learned improvement, no Studio update.",
+  "all_four_notated_ties_verified_in_both_repeat_passes": true,
+  "midi_positive_rest_gaps": 0,
+  "note": "Sarabande contains no written rests; rest preservation is additionally tested with a synthetic parser fixture, not inferred from this no-rest movement."
+}

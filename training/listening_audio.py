@@ -5,9 +5,10 @@ import numpy as np
 
 RATE=22050
 
-def render_notes(notes,soundfont,bpm=100):
+def render_notes(notes,soundfont,bpm=100,program=0):
     """Render quantized24-ticks/quarter monophonic MIDI events to mono float PCM."""
     if not notes or bpm<=0:raise ValueError('Empty score or invalid tempo')
+    if not isinstance(program,int) or not 0<=program<=127:raise ValueError('Invalid GM program')
     lib=C.CDLL(ctypes.util.find_library('fluidsynth') or 'libfluidsynth.so.3')
     def bind(name,result,args):
         fn=getattr(lib,name);fn.restype=result;fn.argtypes=args;return fn
@@ -21,7 +22,7 @@ def render_notes(notes,soundfont,bpm=100):
     try:
         sfid=bind('fluid_synth_sfload',integer,[ptr,C.c_char_p,integer])(synth,str(soundfont).encode(),1)
         if sfid<0:raise ValueError('Cannot load SF2')
-        bind('fluid_synth_program_select',integer,[ptr,integer,integer,integer,integer])(synth,0,sfid,0,0)
+        bind('fluid_synth_program_select',integer,[ptr,integer,integer,integer,integer])(synth,0,sfid,0,program)
         on=bind('fluid_synth_noteon',integer,[ptr,integer,integer,integer]);off=bind('fluid_synth_noteoff',integer,[ptr,integer,integer])
         write=bind('fluid_synth_write_float',integer,[ptr,integer,ptr,integer,integer,ptr,integer,integer])
         origin=notes[0][0];seconds_per_tick=60/bpm/24;events=[]
