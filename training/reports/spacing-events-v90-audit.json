@@ -1,0 +1,214 @@
+{
+  "status": "SOURCE_SPACING_EXPORTED_WITHOUT_IMPUTATION_REVIEW_ONLY",
+  "works": [
+    {
+      "canonical_work": "BachCPE:Wq132-H562",
+      "original_event_archive_sha256": "4480fd9bd1f2770a15947565821e12ab8317f9cfa9421d7049d8a15b2952d0df",
+      "old_events_unchanged": true,
+      "midi_outputs": 3,
+      "midi_messages_unchanged": true,
+      "streams": [
+        {
+          "stream": 0,
+          "records": 0,
+          "codec_eligible": false,
+          "reason": "Chord or simultaneous events require polyphonic codec",
+          "explicit_spacing_events": [
+            {
+              "kind": "skip",
+              "onset_quarters": "13/2",
+              "grace_offset_quarters": "0",
+              "is_grace": false,
+              "bar_number": 5,
+              "bar_position_quarters": "1/2",
+              "bar_grace_position_quarters": "0",
+              "pitch_midi": null,
+              "pitch_semitone_value": null,
+              "duration_quarters": "1/4",
+              "meter": [
+                3,
+                8
+              ],
+              "mark": ""
+            },
+            {
+              "kind": "skip",
+              "onset_quarters": "27/4",
+              "grace_offset_quarters": "0",
+              "is_grace": false,
+              "bar_number": 5,
+              "bar_position_quarters": "3/4",
+              "bar_grace_position_quarters": "0",
+              "pitch_midi": null,
+              "pitch_semitone_value": null,
+              "duration_quarters": "1/4",
+              "meter": [
+                3,
+                8
+              ],
+              "mark": ""
+            },
+            {
+              "kind": "skip",
+              "onset_quarters": "110",
+              "grace_offset_quarters": "0",
+              "is_grace": false,
+              "bar_number": 74,
+              "bar_position_quarters": "1/2",
+              "bar_grace_position_quarters": "0",
+              "pitch_midi": null,
+              "pitch_semitone_value": null,
+              "duration_quarters": "1/4",
+              "meter": [
+                3,
+                8
+              ],
+              "mark": ""
+            },
+            {
+              "kind": "skip",
+              "onset_quarters": "441/4",
+              "grace_offset_quarters": "0",
+              "is_grace": false,
+              "bar_number": 74,
+              "bar_position_quarters": "3/4",
+              "bar_grace_position_quarters": "0",
+              "pitch_midi": null,
+              "pitch_semitone_value": null,
+              "duration_quarters": "1/4",
+              "meter": [
+                3,
+                8
+              ],
+              "mark": ""
+            },
+            {
+              "kind": "multirest",
+              "onset_quarters": "135",
+              "grace_offset_quarters": "0",
+              "is_grace": false,
+              "bar_number": 91,
+              "bar_position_quarters": "0",
+              "bar_grace_position_quarters": "0",
+              "pitch_midi": null,
+              "pitch_semitone_value": null,
+              "duration_quarters": "3/2",
+              "meter": [
+                3,
+                8
+              ],
+              "mark": ""
+            }
+          ]
+        },
+        {
+          "stream": 1,
+          "codec_eligible": true,
+          "records": 693,
+          "source_attacks": 694,
+          "explicit_spacing_events": []
+        },
+        {
+          "stream": 2,
+          "codec_eligible": true,
+          "records": 648,
+          "source_attacks": 649,
+          "explicit_spacing_events": [
+            {
+              "kind": "multirest",
+              "onset_quarters": "138",
+              "grace_offset_quarters": "0",
+              "is_grace": false,
+              "bar_number": 93,
+              "bar_position_quarters": "0",
+              "bar_grace_position_quarters": "0",
+              "pitch_midi": null,
+              "pitch_semitone_value": null,
+              "duration_quarters": "3/2",
+              "meter": [
+                3,
+                8
+              ],
+              "mark": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "canonical_work": "BachJS:BWV1006-family",
+      "original_event_archive_sha256": "04cce7ff836e4634e4e5b11804934634f302c23ced7564b43d13372549c3092b",
+      "old_events_unchanged": true,
+      "midi_outputs": 1,
+      "midi_messages_unchanged": true,
+      "streams": [
+        {
+          "stream": 0,
+          "codec_eligible": true,
+          "records": 332,
+          "source_attacks": 333,
+          "explicit_spacing_events": [
+            {
+              "kind": "skip",
+              "onset_quarters": "48",
+              "grace_offset_quarters": "0",
+              "is_grace": false,
+              "bar_number": 16,
+              "bar_position_quarters": "5/2",
+              "bar_grace_position_quarters": "0",
+              "pitch_midi": null,
+              "pitch_semitone_value": null,
+              "duration_quarters": "1/2",
+              "meter": [
+                6,
+                8
+              ],
+              "mark": ""
+            },
+            {
+              "kind": "skip",
+              "onset_quarters": "193/2",
+              "grace_offset_quarters": "0",
+              "is_grace": false,
+              "bar_number": 33,
+              "bar_position_quarters": "5/2",
+              "bar_grace_position_quarters": "0",
+              "pitch_midi": null,
+              "pitch_semitone_value": null,
+              "duration_quarters": "1/2",
+              "meter": [
+                6,
+                8
+              ],
+              "mark": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "old_records": 4967,
+  "replaced_old_records": 693,
+  "new_replacement_records": 1673,
+  "records": 5947,
+  "grace_targets": 50,
+  "work_groups": [
+    "BachCPE:Wq132-H562",
+    "BachJS:BWV1005",
+    "BachJS:BWV1006-family",
+    "GiulianiM:Op38",
+    "QuantzJJ:Capricio:Gieddes-I17-mu6310.0860",
+    "QuantzJJ:Minuetto:Gieddes-I17-mu6310.0860"
+  ],
+  "uncompressed_sha256": "4157500a85019bbd89c935dfffc696e3f582ae595e082bd03a8caaeec6505170",
+  "training_admitted": false,
+  "optimizer_updates": 0,
+  "limitations": [
+    "Skip is explicit source spacing, not silently relabeled as an audible rest.",
+    "Multi-measure rest preserves full written duration rather than repeating/trimming notes.",
+    "Spacing targets remain labels until observed; no future silence or grace offsets enter input.",
+    "Merged records replace affected v89 lines; counts must not be added to earlier review archives.",
+    "Six work groups are still a small mostly Baroque collection; no music-quality or commercial-model clearance asserted.",
+    "No optimizer updates, runtime codec replacement, installed Studio changes or installer."
+  ]
+}
