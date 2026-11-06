@@ -1,0 +1,142 @@
+{
+  "source_report_sha256": "8c5dbcafcf55c2aab0cabc72cc52fab14d81c037c0270082e4e6b21d69e1367f",
+  "data_sha256": "4157500a85019bbd89c935dfffc696e3f582ae595e082bd03a8caaeec6505170",
+  "models": [
+    {
+      "seed": 17,
+      "variant": "meter_off",
+      "weight_path": "training/weights/research/meter-attacks-v94-meter_off-seed17.safetensors",
+      "weight_sha256": "85831c6ccbd5cb92c6270abfe5a66fdb9f22ab4844c10b733ad22839e49ba930"
+    },
+    {
+      "seed": 17,
+      "variant": "meter_on",
+      "weight_path": "training/weights/research/meter-attacks-v94-meter_on-seed17.safetensors",
+      "weight_sha256": "83c5c3bf14fa898557917ca267ee57839ab1b34f07f38e639af5be2ff9e01722"
+    },
+    {
+      "seed": 29,
+      "variant": "meter_off",
+      "weight_path": "training/weights/research/meter-attacks-v94-meter_off-seed29.safetensors",
+      "weight_sha256": "e0fc667b721cf7f76a2688dcbe8130a6e2ff18c982ffbe6f3cd668612ba1e5d1"
+    },
+    {
+      "seed": 29,
+      "variant": "meter_on",
+      "weight_path": "training/weights/research/meter-attacks-v94-meter_on-seed29.safetensors",
+      "weight_sha256": "d80b0138b0476cfd3e6e0b1e774bba9a4753228b948b5d538b552c2c4214d79d"
+    }
+  ],
+  "roster": [
+    {
+      "canonical_work": "BachJS:BWV1006-family",
+      "source_line": "bach-1006-gigue:stream0",
+      "source_target_event_index": 1
+    },
+    {
+      "canonical_work": "BachJS:BWV1006-family",
+      "source_line": "bach-1006-gigue:stream0",
+      "source_target_event_index": 8
+    },
+    {
+      "canonical_work": "BachJS:BWV1006-family",
+      "source_line": "bach-1006-gigue:stream0",
+      "source_target_event_index": 16
+    },
+    {
+      "canonical_work": "BachJS:BWV1006-family",
+      "source_line": "bach-1006-gigue:stream0",
+      "source_target_event_index": 32
+    },
+    {
+      "canonical_work": "BachJS:BWV1006-family",
+      "source_line": "bach-1006-gigue:stream0",
+      "source_target_event_index": 64
+    },
+    {
+      "canonical_work": "BachJS:BWV1006-family",
+      "source_line": "bach-1006-gigue:stream0",
+      "source_target_event_index": 128
+    },
+    {
+      "canonical_work": "BachJS:BWV1006-family",
+      "source_line": "bach-1006-gigue:stream0",
+      "source_target_event_index": 257
+    },
+    {
+      "canonical_work": "BachCPE:Wq132-H562",
+      "source_line": "cpe-wq132:stream1",
+      "source_target_event_index": 1
+    },
+    {
+      "canonical_work": "BachCPE:Wq132-H562",
+      "source_line": "cpe-wq132:stream1",
+      "source_target_event_index": 8
+    },
+    {
+      "canonical_work": "BachCPE:Wq132-H562",
+      "source_line": "cpe-wq132:stream1",
+      "source_target_event_index": 16
+    },
+    {
+      "canonical_work": "BachCPE:Wq132-H562",
+      "source_line": "cpe-wq132:stream1",
+      "source_target_event_index": 33
+    },
+    {
+      "canonical_work": "BachCPE:Wq132-H562",
+      "source_line": "cpe-wq132:stream1",
+      "source_target_event_index": 65
+    },
+    {
+      "canonical_work": "BachCPE:Wq132-H562",
+      "source_line": "cpe-wq132:stream1",
+      "source_target_event_index": 133
+    },
+    {
+      "canonical_work": "BachCPE:Wq132-H562",
+      "source_line": "cpe-wq132:stream1",
+      "source_target_event_index": 265
+    },
+    {
+      "canonical_work": "BachCPE:Wq132-H562",
+      "source_line": "cpe-wq132:stream2",
+      "source_target_event_index": 1
+    },
+    {
+      "canonical_work": "BachCPE:Wq132-H562",
+      "source_line": "cpe-wq132:stream2",
+      "source_target_event_index": 8
+    },
+    {
+      "canonical_work": "BachCPE:Wq132-H562",
+      "source_line": "cpe-wq132:stream2",
+      "source_target_event_index": 17
+    },
+    {
+      "canonical_work": "BachCPE:Wq132-H562",
+      "source_line": "cpe-wq132:stream2",
+      "source_target_event_index": 33
+    },
+    {
+      "canonical_work": "BachCPE:Wq132-H562",
+      "source_line": "cpe-wq132:stream2",
+      "source_target_event_index": 66
+    },
+    {
+      "canonical_work": "BachCPE:Wq132-H562",
+      "source_line": "cpe-wq132:stream2",
+      "source_target_event_index": 133
+    },
+    {
+      "canonical_work": "BachCPE:Wq132-H562",
+      "source_line": "cpe-wq132:stream2",
+      "source_target_event_index": 268
+    }
+  ],
+  "teacher_prefixes": "All1673unique validation targets, plus source-link following for paired paths.",
+  "self_prefixes": "Replay ALL saved21x96rollouts/model, assert every attack identical; no regeneration selection.",
+  "metrics": "Actual masked policy summary and unmasked-head JS divergence; do not score a divergent generated prefix against a unique source continuation.",
+  "older_pitch_ablation": "Fixed seed95017 shuffles older attack pitches only; last attack, roles, durations and observed timing remain unchanged. Diagnostic OOD query, not a valid composed alternative or training label.",
+  "optimizer_updates": 0
+}

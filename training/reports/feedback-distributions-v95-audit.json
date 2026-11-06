@@ -1,0 +1,1101 @@
+{
+  "status": "FROZEN_SOURCE_SELF_PREFIX_DIAGNOSTIC_NOT_NEW_TRAINING",
+  "protocol": {
+    "source_report_sha256": "8c5dbcafcf55c2aab0cabc72cc52fab14d81c037c0270082e4e6b21d69e1367f",
+    "data_sha256": "4157500a85019bbd89c935dfffc696e3f582ae595e082bd03a8caaeec6505170",
+    "models": [
+      {
+        "seed": 17,
+        "variant": "meter_off",
+        "weight_path": "training/weights/research/meter-attacks-v94-meter_off-seed17.safetensors",
+        "weight_sha256": "85831c6ccbd5cb92c6270abfe5a66fdb9f22ab4844c10b733ad22839e49ba930"
+      },
+      {
+        "seed": 17,
+        "variant": "meter_on",
+        "weight_path": "training/weights/research/meter-attacks-v94-meter_on-seed17.safetensors",
+        "weight_sha256": "83c5c3bf14fa898557917ca267ee57839ab1b34f07f38e639af5be2ff9e01722"
+      },
+      {
+        "seed": 29,
+        "variant": "meter_off",
+        "weight_path": "training/weights/research/meter-attacks-v94-meter_off-seed29.safetensors",
+        "weight_sha256": "e0fc667b721cf7f76a2688dcbe8130a6e2ff18c982ffbe6f3cd668612ba1e5d1"
+      },
+      {
+        "seed": 29,
+        "variant": "meter_on",
+        "weight_path": "training/weights/research/meter-attacks-v94-meter_on-seed29.safetensors",
+        "weight_sha256": "d80b0138b0476cfd3e6e0b1e774bba9a4753228b948b5d538b552c2c4214d79d"
+      }
+    ],
+    "roster": [
+      {
+        "canonical_work": "BachJS:BWV1006-family",
+        "source_line": "bach-1006-gigue:stream0",
+        "source_target_event_index": 1
+      },
+      {
+        "canonical_work": "BachJS:BWV1006-family",
+        "source_line": "bach-1006-gigue:stream0",
+        "source_target_event_index": 8
+      },
+      {
+        "canonical_work": "BachJS:BWV1006-family",
+        "source_line": "bach-1006-gigue:stream0",
+        "source_target_event_index": 16
+      },
+      {
+        "canonical_work": "BachJS:BWV1006-family",
+        "source_line": "bach-1006-gigue:stream0",
+        "source_target_event_index": 32
+      },
+      {
+        "canonical_work": "BachJS:BWV1006-family",
+        "source_line": "bach-1006-gigue:stream0",
+        "source_target_event_index": 64
+      },
+      {
+        "canonical_work": "BachJS:BWV1006-family",
+        "source_line": "bach-1006-gigue:stream0",
+        "source_target_event_index": 128
+      },
+      {
+        "canonical_work": "BachJS:BWV1006-family",
+        "source_line": "bach-1006-gigue:stream0",
+        "source_target_event_index": 257
+      },
+      {
+        "canonical_work": "BachCPE:Wq132-H562",
+        "source_line": "cpe-wq132:stream1",
+        "source_target_event_index": 1
+      },
+      {
+        "canonical_work": "BachCPE:Wq132-H562",
+        "source_line": "cpe-wq132:stream1",
+        "source_target_event_index": 8
+      },
+      {
+        "canonical_work": "BachCPE:Wq132-H562",
+        "source_line": "cpe-wq132:stream1",
+        "source_target_event_index": 16
+      },
+      {
+        "canonical_work": "BachCPE:Wq132-H562",
+        "source_line": "cpe-wq132:stream1",
+        "source_target_event_index": 33
+      },
+      {
+        "canonical_work": "BachCPE:Wq132-H562",
+        "source_line": "cpe-wq132:stream1",
+        "source_target_event_index": 65
+      },
+      {
+        "canonical_work": "BachCPE:Wq132-H562",
+        "source_line": "cpe-wq132:stream1",
+        "source_target_event_index": 133
+      },
+      {
+        "canonical_work": "BachCPE:Wq132-H562",
+        "source_line": "cpe-wq132:stream1",
+        "source_target_event_index": 265
+      },
+      {
+        "canonical_work": "BachCPE:Wq132-H562",
+        "source_line": "cpe-wq132:stream2",
+        "source_target_event_index": 1
+      },
+      {
+        "canonical_work": "BachCPE:Wq132-H562",
+        "source_line": "cpe-wq132:stream2",
+        "source_target_event_index": 8
+      },
+      {
+        "canonical_work": "BachCPE:Wq132-H562",
+        "source_line": "cpe-wq132:stream2",
+        "source_target_event_index": 17
+      },
+      {
+        "canonical_work": "BachCPE:Wq132-H562",
+        "source_line": "cpe-wq132:stream2",
+        "source_target_event_index": 33
+      },
+      {
+        "canonical_work": "BachCPE:Wq132-H562",
+        "source_line": "cpe-wq132:stream2",
+        "source_target_event_index": 66
+      },
+      {
+        "canonical_work": "BachCPE:Wq132-H562",
+        "source_line": "cpe-wq132:stream2",
+        "source_target_event_index": 133
+      },
+      {
+        "canonical_work": "BachCPE:Wq132-H562",
+        "source_line": "cpe-wq132:stream2",
+        "source_target_event_index": 268
+      }
+    ],
+    "teacher_prefixes": "All1673unique validation targets, plus source-link following for paired paths.",
+    "self_prefixes": "Replay ALL saved21x96rollouts/model, assert every attack identical; no regeneration selection.",
+    "metrics": "Actual masked policy summary and unmasked-head JS divergence; do not score a divergent generated prefix against a unique source continuation.",
+    "older_pitch_ablation": "Fixed seed95017 shuffles older attack pitches only; last attack, roles, durations and observed timing remain unchanged. Diagnostic OOD query, not a valid composed alternative or training label.",
+    "optimizer_updates": 0
+  },
+  "train_mode_interval": -2,
+  "train_mode_validation_accuracy": 0.13687985654512852,
+  "validation_actual_negative_fraction": 0.5182307232516438,
+  "validation_actual_zero_fraction": 0.045427375971309025,
+  "validation_actual_positive_fraction": 0.4363419007770472,
+  "results": [
+    {
+      "seed": 17,
+      "variant": "meter_off",
+      "weight_sha256": "85831c6ccbd5cb92c6270abfe5a66fdb9f22ab4844c10b733ad22839e49ba930",
+      "all_unique_source_prefixes": {
+        "n": 1673,
+        "mode_negative_fraction": 0.9569635385534967,
+        "mode_zero_fraction": 0.02630005977286312,
+        "mode_positive_fraction": 0.016736401673640166,
+        "mean_mode_probability": 0.14910687513769705,
+        "mean_runner_up_margin": 0.04837806455154157,
+        "mean_entropy_nats": 3.068477479840066,
+        "mean_expected_interval": -0.3141809028539377,
+        "mean_negative_mass": 0.5197190322957207
+      },
+      "all_self_prefixes": {
+        "n": 2016,
+        "mode_negative_fraction": 0.6552579365079365,
+        "mode_zero_fraction": 0.047619047619047616,
+        "mode_positive_fraction": 0.29712301587301587,
+        "mean_mode_probability": 0.16766358421568478,
+        "mean_runner_up_margin": 0.05661482871731832,
+        "mean_entropy_nats": 3.2721215566945454,
+        "mean_expected_interval": 21.555045876645075,
+        "mean_negative_mass": 0.29190610635227393
+      },
+      "source_mode_interval_counts": {
+        "-1": 20,
+        "-2": 1581,
+        "2": 28,
+        "0": 44
+      },
+      "older_pitch_shuffle_top_choice_changed": 0.06096832038254633,
+      "older_pitch_shuffle_mean_raw_js": 0.00418023144265718,
+      "paired_step_buckets": [
+        {
+          "step_start": 0,
+          "step_end_exclusive": 1,
+          "source": {
+            "n": 21,
+            "mode_negative_fraction": 0.9047619047619048,
+            "mode_zero_fraction": 0.047619047619047616,
+            "mode_positive_fraction": 0.047619047619047616,
+            "mean_mode_probability": 0.13314508682205564,
+            "mean_runner_up_margin": 0.03347790099325634,
+            "mean_entropy_nats": 3.195102180753435,
+            "mean_expected_interval": -0.47991709783673286,
+            "mean_negative_mass": 0.5083474289803278
+          },
+          "self": {
+            "n": 21,
+            "mode_negative_fraction": 0.9047619047619048,
+            "mode_zero_fraction": 0.047619047619047616,
+            "mode_positive_fraction": 0.047619047619047616,
+            "mean_mode_probability": 0.13314508682205564,
+            "mean_runner_up_margin": 0.03347790099325634,
+            "mean_entropy_nats": 3.195102180753435,
+            "mean_expected_interval": -0.47991709783673286,
+            "mean_negative_mass": 0.5083474289803278
+          },
+          "mean_raw_js": 0.0,
+          "before_bound_pairs": 21
+        },
+        {
+          "step_start": 1,
+          "step_end_exclusive": 4,
+          "source": {
+            "n": 63,
+            "mode_negative_fraction": 0.9047619047619048,
+            "mode_zero_fraction": 0.047619047619047616,
+            "mode_positive_fraction": 0.047619047619047616,
+            "mean_mode_probability": 0.14291833849653365,
+            "mean_runner_up_margin": 0.043161308008527,
+            "mean_entropy_nats": 3.094366633702838,
+            "mean_expected_interval": -0.4507341931263606,
+            "mean_negative_mass": 0.5231025417645773
+          },
+          "self": {
+            "n": 63,
+            "mode_negative_fraction": 0.9523809523809523,
+            "mode_zero_fraction": 0.047619047619047616,
+            "mode_positive_fraction": 0.0,
+            "mean_mode_probability": 0.14605048866499037,
+            "mean_runner_up_margin": 0.02798071243460216,
+            "mean_entropy_nats": 3.0909135417332725,
+            "mean_expected_interval": -0.0823045742535402,
+            "mean_negative_mass": 0.5231206024449969
+          },
+          "mean_raw_js": 0.010580408141120441,
+          "before_bound_pairs": 63
+        },
+        {
+          "step_start": 4,
+          "step_end_exclusive": 8,
+          "source": {
+            "n": 84,
+            "mode_negative_fraction": 0.9523809523809523,
+            "mode_zero_fraction": 0.011904761904761904,
+            "mode_positive_fraction": 0.03571428571428571,
+            "mean_mode_probability": 0.14532872857082457,
+            "mean_runner_up_margin": 0.04606165337775435,
+            "mean_entropy_nats": 3.079856452487764,
+            "mean_expected_interval": -0.28907035158148836,
+            "mean_negative_mass": 0.51641705454815
+          },
+          "self": {
+            "n": 84,
+            "mode_negative_fraction": 0.9523809523809523,
+            "mode_zero_fraction": 0.047619047619047616,
+            "mode_positive_fraction": 0.0,
+            "mean_mode_probability": 0.14270330255939848,
+            "mean_runner_up_margin": 0.019338586589410192,
+            "mean_entropy_nats": 3.0695097815422785,
+            "mean_expected_interval": 0.3277180166582444,
+            "mean_negative_mass": 0.512113135485422
+          },
+          "mean_raw_js": 0.010225987789453939,
+          "before_bound_pairs": 84
+        },
+        {
+          "step_start": 8,
+          "step_end_exclusive": 16,
+          "source": {
+            "n": 168,
+            "mode_negative_fraction": 0.9404761904761905,
+            "mode_zero_fraction": 0.02976190476190476,
+            "mode_positive_fraction": 0.02976190476190476,
+            "mean_mode_probability": 0.14511225807170072,
+            "mean_runner_up_margin": 0.044058840367056075,
+            "mean_entropy_nats": 3.0733457065763927,
+            "mean_expected_interval": -0.2558847703150518,
+            "mean_negative_mass": 0.5161364181410699
+          },
+          "self": {
+            "n": 168,
+            "mode_negative_fraction": 0.9523809523809523,
+            "mode_zero_fraction": 0.047619047619047616,
+            "mode_positive_fraction": 0.0,
+            "mean_mode_probability": 0.14410039436604297,
+            "mean_runner_up_margin": 0.021682749014525188,
+            "mean_entropy_nats": 3.0759602714152563,
+            "mean_expected_interval": 0.6880755429821355,
+            "mean_negative_mass": 0.5089691247613657
+          },
+          "mean_raw_js": 0.009611688561562914,
+          "before_bound_pairs": 168
+        },
+        {
+          "step_start": 16,
+          "step_end_exclusive": 32,
+          "source": {
+            "n": 336,
+            "mode_negative_fraction": 0.9523809523809523,
+            "mode_zero_fraction": 0.01488095238095238,
+            "mode_positive_fraction": 0.03273809523809524,
+            "mean_mode_probability": 0.15251215126010634,
+            "mean_runner_up_margin": 0.050395600586420015,
+            "mean_entropy_nats": 3.0599544644355774,
+            "mean_expected_interval": -0.3494413559702003,
+            "mean_negative_mass": 0.5254324953116122
+          },
+          "self": {
+            "n": 336,
+            "mode_negative_fraction": 0.9523809523809523,
+            "mode_zero_fraction": 0.047619047619047616,
+            "mode_positive_fraction": 0.0,
+            "mean_mode_probability": 0.13808990939564647,
+            "mean_runner_up_margin": 0.023839685622425305,
+            "mean_entropy_nats": 3.247668336544718,
+            "mean_expected_interval": 7.663108508102596,
+            "mean_negative_mass": 0.4720395542681217
+          },
+          "mean_raw_js": 0.009158591349963293,
+          "before_bound_pairs": 336
+        },
+        {
+          "step_start": 32,
+          "step_end_exclusive": 64,
+          "source": {
+            "n": 672,
+            "mode_negative_fraction": 0.9330357142857143,
+            "mode_zero_fraction": 0.03422619047619048,
+            "mode_positive_fraction": 0.03273809523809524,
+            "mean_mode_probability": 0.15280377416915836,
+            "mean_runner_up_margin": 0.050022291751312356,
+            "mean_entropy_nats": 3.0534167037833306,
+            "mean_expected_interval": -0.38832528757241863,
+            "mean_negative_mass": 0.526945058788572
+          },
+          "self": {
+            "n": 672,
+            "mode_negative_fraction": 0.5386904761904762,
+            "mode_zero_fraction": 0.047619047619047616,
+            "mode_positive_fraction": 0.41369047619047616,
+            "mean_mode_probability": 0.1716564135914225,
+            "mean_runner_up_margin": 0.06663052362966396,
+            "mean_entropy_nats": 3.346237334112326,
+            "mean_expected_interval": 29.952331426387122,
+            "mean_negative_mass": 0.19436595810665971
+          },
+          "mean_raw_js": 0.012364462546472731,
+          "before_bound_pairs": 128
+        },
+        {
+          "step_start": 64,
+          "step_end_exclusive": 96,
+          "source": {
+            "n": 653,
+            "mode_negative_fraction": 0.9617151607963247,
+            "mode_zero_fraction": 0.026033690658499236,
+            "mode_positive_fraction": 0.01225114854517611,
+            "mean_mode_probability": 0.15458455446759556,
+            "mean_runner_up_margin": 0.05149803545673993,
+            "mean_entropy_nats": 3.0504091859411497,
+            "mean_expected_interval": -0.41503371209316925,
+            "mean_negative_mass": 0.5297294874286214
+          },
+          "self": {
+            "n": 653,
+            "mode_negative_fraction": 0.47473200612557426,
+            "mode_zero_fraction": 0.04900459418070444,
+            "mode_positive_fraction": 0.4762633996937213,
+            "mean_mode_probability": 0.19024038787183864,
+            "mean_runner_up_margin": 0.07918570075429417,
+            "mean_entropy_nats": 3.303362762033483,
+            "mean_expected_interval": 30.60819446584167,
+            "mean_negative_mass": 0.19024215456081203
+          },
+          "mean_raw_js": 0.012706235131380044,
+          "before_bound_pairs": 32
+        }
+      ],
+      "traced_cases": 21
+    },
+    {
+      "seed": 17,
+      "variant": "meter_on",
+      "weight_sha256": "83c5c3bf14fa898557917ca267ee57839ab1b34f07f38e639af5be2ff9e01722",
+      "all_unique_source_prefixes": {
+        "n": 1673,
+        "mode_negative_fraction": 0.8302450687387926,
+        "mode_zero_fraction": 0.11356843992827256,
+        "mode_positive_fraction": 0.056186491332934844,
+        "mean_mode_probability": 0.15932216461429466,
+        "mean_runner_up_margin": 0.04540702458793933,
+        "mean_entropy_nats": 3.0293210610186208,
+        "mean_expected_interval": -0.34605867225338316,
+        "mean_negative_mass": 0.520101636951011
+      },
+      "all_self_prefixes": {
+        "n": 2016,
+        "mode_negative_fraction": 0.6587301587301587,
+        "mode_zero_fraction": 0.047619047619047616,
+        "mode_positive_fraction": 0.29365079365079366,
+        "mean_mode_probability": 0.19407877960937128,
+        "mean_runner_up_margin": 0.09116349496789986,
+        "mean_entropy_nats": 3.249991653102731,
+        "mean_expected_interval": 22.22174369811823,
+        "mean_negative_mass": 0.2800490600426519
+      },
+      "source_mode_interval_counts": {
+        "-1": 204,
+        "-2": 1175,
+        "0": 190,
+        "2": 94,
+        "-5": 10
+      },
+      "older_pitch_shuffle_top_choice_changed": 0.28511655708308425,
+      "older_pitch_shuffle_mean_raw_js": 0.01085244837964095,
+      "paired_step_buckets": [
+        {
+          "step_start": 0,
+          "step_end_exclusive": 1,
+          "source": {
+            "n": 21,
+            "mode_negative_fraction": 0.9523809523809523,
+            "mode_zero_fraction": 0.047619047619047616,
+            "mode_positive_fraction": 0.0,
+            "mean_mode_probability": 0.14289747604301997,
+            "mean_runner_up_margin": 0.029588682310921804,
+            "mean_entropy_nats": 3.1522867793128606,
+            "mean_expected_interval": -0.506808909011029,
+            "mean_negative_mass": 0.5089671526636396
+          },
+          "self": {
+            "n": 21,
+            "mode_negative_fraction": 0.9523809523809523,
+            "mode_zero_fraction": 0.047619047619047616,
+            "mode_positive_fraction": 0.0,
+            "mean_mode_probability": 0.14289747604301997,
+            "mean_runner_up_margin": 0.029588682310921804,
+            "mean_entropy_nats": 3.1522867793128606,
+            "mean_expected_interval": -0.506808909011029,
+            "mean_negative_mass": 0.5089671526636396
+          },
+          "mean_raw_js": 0.0,
+          "before_bound_pairs": 21
+        },
+        {
+          "step_start": 1,
+          "step_end_exclusive": 4,
+          "source": {
+            "n": 63,
+            "mode_negative_fraction": 0.7301587301587301,
+            "mode_zero_fraction": 0.1746031746031746,
+            "mode_positive_fraction": 0.09523809523809523,
+            "mean_mode_probability": 0.15163237873523955,
+            "mean_runner_up_margin": 0.04134650232772979,
+            "mean_entropy_nats": 3.0621792248317172,
+            "mean_expected_interval": -0.5502975312253785,
+            "mean_negative_mass": 0.530117878838191
+          },
+          "self": {
+            "n": 63,
+            "mode_negative_fraction": 0.9365079365079365,
+            "mode_zero_fraction": 0.047619047619047616,
+            "mode_positive_fraction": 0.015873015873015872,
+            "mean_mode_probability": 0.16783544326585437,
+            "mean_runner_up_margin": 0.039194511752279976,
+            "mean_entropy_nats": 3.0398925448220875,
+            "mean_expected_interval": -0.29436386716625995,
+            "mean_negative_mass": 0.5325290201202272
+          },
+          "mean_raw_js": 0.02345008921388182,
+          "before_bound_pairs": 63
+        },
+        {
+          "step_start": 4,
+          "step_end_exclusive": 8,
+          "source": {
+            "n": 84,
+            "mode_negative_fraction": 0.8214285714285714,
+            "mode_zero_fraction": 0.10714285714285714,
+            "mode_positive_fraction": 0.07142857142857142,
+            "mean_mode_probability": 0.1581165213137865,
+            "mean_runner_up_margin": 0.047230852501732964,
+            "mean_entropy_nats": 3.0397294078554427,
+            "mean_expected_interval": -0.29401619936383905,
+            "mean_negative_mass": 0.516514295623416
+          },
+          "self": {
+            "n": 84,
+            "mode_negative_fraction": 0.9285714285714286,
+            "mode_zero_fraction": 0.047619047619047616,
+            "mode_positive_fraction": 0.023809523809523808,
+            "mean_mode_probability": 0.1644638895633675,
+            "mean_runner_up_margin": 0.041436431131192615,
+            "mean_entropy_nats": 3.04513110433306,
+            "mean_expected_interval": 0.08433386732247614,
+            "mean_negative_mass": 0.520546460435504
+          },
+          "mean_raw_js": 0.021952641248520064,
+          "before_bound_pairs": 84
+        },
+        {
+          "step_start": 8,
+          "step_end_exclusive": 16,
+          "source": {
+            "n": 168,
+            "mode_negative_fraction": 0.8035714285714286,
+            "mode_zero_fraction": 0.1488095238095238,
+            "mode_positive_fraction": 0.047619047619047616,
+            "mean_mode_probability": 0.15427333537843965,
+            "mean_runner_up_margin": 0.04237258749171382,
+            "mean_entropy_nats": 3.041914769581386,
+            "mean_expected_interval": -0.30665309310314204,
+            "mean_negative_mass": 0.5182333382822218
+          },
+          "self": {
+            "n": 168,
+            "mode_negative_fraction": 0.9285714285714286,
+            "mode_zero_fraction": 0.047619047619047616,
+            "mode_positive_fraction": 0.023809523809523808,
+            "mean_mode_probability": 0.16835994353251799,
+            "mean_runner_up_margin": 0.05060966632195881,
+            "mean_entropy_nats": 3.050059118441173,
+            "mean_expected_interval": 0.3784635661147712,
+            "mean_negative_mass": 0.5254495745258672
+          },
+          "mean_raw_js": 0.021217220145834808,
+          "before_bound_pairs": 168
+        },
+        {
+          "step_start": 16,
+          "step_end_exclusive": 32,
+          "source": {
+            "n": 336,
+            "mode_negative_fraction": 0.8333333333333334,
+            "mode_zero_fraction": 0.10119047619047619,
+            "mode_positive_fraction": 0.06547619047619048,
+            "mean_mode_probability": 0.16319421131075137,
+            "mean_runner_up_margin": 0.045697999674649464,
+            "mean_entropy_nats": 3.0161238263050714,
+            "mean_expected_interval": -0.4144679558230564,
+            "mean_negative_mass": 0.5281605468619437
+          },
+          "self": {
+            "n": 336,
+            "mode_negative_fraction": 0.9464285714285714,
+            "mode_zero_fraction": 0.047619047619047616,
+            "mode_positive_fraction": 0.005952380952380952,
+            "mean_mode_probability": 0.16113429188373543,
+            "mean_runner_up_margin": 0.05060204695023242,
+            "mean_entropy_nats": 3.218730180036454,
+            "mean_expected_interval": 7.283757040942354,
+            "mean_negative_mass": 0.486085092471469
+          },
+          "mean_raw_js": 0.02024347094733717,
+          "before_bound_pairs": 336
+        },
+        {
+          "step_start": 32,
+          "step_end_exclusive": 64,
+          "source": {
+            "n": 672,
+            "mode_negative_fraction": 0.8005952380952381,
+            "mode_zero_fraction": 0.1056547619047619,
+            "mode_positive_fraction": 0.09375,
+            "mean_mode_probability": 0.16220152228405432,
+            "mean_runner_up_margin": 0.04418849013745785,
+            "mean_entropy_nats": 3.0106584309112456,
+            "mean_expected_interval": -0.4407137744960242,
+            "mean_negative_mass": 0.5294875737634444
+          },
+          "self": {
+            "n": 672,
+            "mode_negative_fraction": 0.5610119047619048,
+            "mode_zero_fraction": 0.047619047619047616,
+            "mode_positive_fraction": 0.3913690476190476,
+            "mean_mode_probability": 0.19917836925014853,
+            "mean_runner_up_margin": 0.10094393480436079,
+            "mean_entropy_nats": 3.3194557843463763,
+            "mean_expected_interval": 30.144983623354207,
+            "mean_negative_mass": 0.18925267817186459
+          },
+          "mean_raw_js": 0.032389156603737014,
+          "before_bound_pairs": 152
+        },
+        {
+          "step_start": 64,
+          "step_end_exclusive": 96,
+          "source": {
+            "n": 653,
+            "mode_negative_fraction": 0.8453292496171516,
+            "mode_zero_fraction": 0.07963246554364471,
+            "mode_positive_fraction": 0.07503828483920368,
+            "mean_mode_probability": 0.1647766477116034,
+            "mean_runner_up_margin": 0.04642215336902583,
+            "mean_entropy_nats": 3.006134996370371,
+            "mean_expected_interval": -0.4633944865293333,
+            "mean_negative_mass": 0.5315510899421815
+          },
+          "self": {
+            "n": 653,
+            "mode_negative_fraction": 0.4762633996937213,
+            "mode_zero_fraction": 0.04900459418070444,
+            "mode_positive_fraction": 0.47473200612557426,
+            "mean_mode_probability": 0.22009622658193567,
+            "mean_runner_up_margin": 0.1255059132942927,
+            "mean_entropy_nats": 3.292991561875044,
+            "mean_expected_interval": 32.7312487160265,
+            "mean_negative_mass": 0.14775565618030145
+          },
+          "mean_raw_js": 0.03688604486528584,
+          "before_bound_pairs": 32
+        }
+      ],
+      "traced_cases": 21
+    },
+    {
+      "seed": 29,
+      "variant": "meter_off",
+      "weight_sha256": "e0fc667b721cf7f76a2688dcbe8130a6e2ff18c982ffbe6f3cd668612ba1e5d1",
+      "all_unique_source_prefixes": {
+        "n": 1673,
+        "mode_negative_fraction": 1.0,
+        "mode_zero_fraction": 0.0,
+        "mode_positive_fraction": 0.0,
+        "mean_mode_probability": 0.15510522738963062,
+        "mean_runner_up_margin": 0.06061625123041801,
+        "mean_entropy_nats": 3.0665989520659505,
+        "mean_expected_interval": -0.28019340022022293,
+        "mean_negative_mass": 0.5098671555804123
+      },
+      "all_self_prefixes": {
+        "n": 2016,
+        "mode_negative_fraction": 0.5739087301587301,
+        "mode_zero_fraction": 0.310515873015873,
+        "mode_positive_fraction": 0.11557539682539683,
+        "mean_mode_probability": 0.15822767402370652,
+        "mean_runner_up_margin": 0.05292976766248189,
+        "mean_entropy_nats": 3.2325681867817093,
+        "mean_expected_interval": 18.586971408544322,
+        "mean_negative_mass": 0.25153743265388856
+      },
+      "source_mode_interval_counts": {
+        "-1": 615,
+        "-2": 1058
+      },
+      "older_pitch_shuffle_top_choice_changed": 0.15481171548117154,
+      "older_pitch_shuffle_mean_raw_js": 0.005056284393849779,
+      "paired_step_buckets": [
+        {
+          "step_start": 0,
+          "step_end_exclusive": 1,
+          "source": {
+            "n": 21,
+            "mode_negative_fraction": 1.0,
+            "mode_zero_fraction": 0.0,
+            "mode_positive_fraction": 0.0,
+            "mean_mode_probability": 0.14970856301841282,
+            "mean_runner_up_margin": 0.059294951458772026,
+            "mean_entropy_nats": 3.1925610928308394,
+            "mean_expected_interval": -0.7739292769914582,
+            "mean_negative_mass": 0.5142841466835567
+          },
+          "self": {
+            "n": 21,
+            "mode_negative_fraction": 1.0,
+            "mode_zero_fraction": 0.0,
+            "mode_positive_fraction": 0.0,
+            "mean_mode_probability": 0.14970856301841282,
+            "mean_runner_up_margin": 0.059294951458772026,
+            "mean_entropy_nats": 3.1925610928308394,
+            "mean_expected_interval": -0.7739292769914582,
+            "mean_negative_mass": 0.5142841466835567
+          },
+          "mean_raw_js": 0.0,
+          "before_bound_pairs": 21
+        },
+        {
+          "step_start": 1,
+          "step_end_exclusive": 4,
+          "source": {
+            "n": 63,
+            "mode_negative_fraction": 1.0,
+            "mode_zero_fraction": 0.0,
+            "mode_positive_fraction": 0.0,
+            "mean_mode_probability": 0.14604325639823126,
+            "mean_runner_up_margin": 0.053774158514681314,
+            "mean_entropy_nats": 3.1217135172041637,
+            "mean_expected_interval": -0.35461994254636386,
+            "mean_negative_mass": 0.5036054693517231
+          },
+          "self": {
+            "n": 63,
+            "mode_negative_fraction": 1.0,
+            "mode_zero_fraction": 0.0,
+            "mode_positive_fraction": 0.0,
+            "mean_mode_probability": 0.1895404728868651,
+            "mean_runner_up_margin": 0.08717428975635105,
+            "mean_entropy_nats": 3.0204047589074996,
+            "mean_expected_interval": -0.4279653373810034,
+            "mean_negative_mass": 0.538363326163519
+          },
+          "mean_raw_js": 0.016994732975338895,
+          "before_bound_pairs": 63
+        },
+        {
+          "step_start": 4,
+          "step_end_exclusive": 8,
+          "source": {
+            "n": 84,
+            "mode_negative_fraction": 1.0,
+            "mode_zero_fraction": 0.0,
+            "mode_positive_fraction": 0.0,
+            "mean_mode_probability": 0.14501933655923321,
+            "mean_runner_up_margin": 0.052024898518409045,
+            "mean_entropy_nats": 3.0967355342138383,
+            "mean_expected_interval": -0.17658565526029893,
+            "mean_negative_mass": 0.49690196272872744
+          },
+          "self": {
+            "n": 84,
+            "mode_negative_fraction": 1.0,
+            "mode_zero_fraction": 0.0,
+            "mode_positive_fraction": 0.0,
+            "mean_mode_probability": 0.19263822957873344,
+            "mean_runner_up_margin": 0.09277781498219285,
+            "mean_entropy_nats": 3.006414322626023,
+            "mean_expected_interval": -0.0949030754688595,
+            "mean_negative_mass": 0.5281082700405803
+          },
+          "mean_raw_js": 0.017949684001255913,
+          "before_bound_pairs": 84
+        },
+        {
+          "step_start": 8,
+          "step_end_exclusive": 16,
+          "source": {
+            "n": 168,
+            "mode_negative_fraction": 1.0,
+            "mode_zero_fraction": 0.0,
+            "mode_positive_fraction": 0.0,
+            "mean_mode_probability": 0.1484172712745411,
+            "mean_runner_up_margin": 0.05522396340079251,
+            "mean_entropy_nats": 3.0889640124071214,
+            "mean_expected_interval": -0.20231129526205005,
+            "mean_negative_mass": 0.5015589814810526
+          },
+          "self": {
+            "n": 168,
+            "mode_negative_fraction": 1.0,
+            "mode_zero_fraction": 0.0,
+            "mode_positive_fraction": 0.0,
+            "mean_mode_probability": 0.18778741208925134,
+            "mean_runner_up_margin": 0.08888193929479235,
+            "mean_entropy_nats": 3.0156659867082323,
+            "mean_expected_interval": 0.18714132949355103,
+            "mean_negative_mass": 0.5250549247222287
+          },
+          "mean_raw_js": 0.01504632878831693,
+          "before_bound_pairs": 168
+        },
+        {
+          "step_start": 16,
+          "step_end_exclusive": 32,
+          "source": {
+            "n": 336,
+            "mode_negative_fraction": 1.0,
+            "mode_zero_fraction": 0.0,
+            "mode_positive_fraction": 0.0,
+            "mean_mode_probability": 0.16355996760761454,
+            "mean_runner_up_margin": 0.06794632527799833,
+            "mean_entropy_nats": 3.0488150744211104,
+            "mean_expected_interval": -0.2988002837768623,
+            "mean_negative_mass": 0.5144610448429981
+          },
+          "self": {
+            "n": 336,
+            "mode_negative_fraction": 1.0,
+            "mode_zero_fraction": 0.0,
+            "mode_positive_fraction": 0.0,
+            "mean_mode_probability": 0.17867444415709802,
+            "mean_runner_up_margin": 0.08388479963122379,
+            "mean_entropy_nats": 3.14410306087562,
+            "mean_expected_interval": 4.702129196264737,
+            "mean_negative_mass": 0.5005887138346831
+          },
+          "mean_raw_js": 0.01593466418974761,
+          "before_bound_pairs": 336
+        },
+        {
+          "step_start": 32,
+          "step_end_exclusive": 64,
+          "source": {
+            "n": 672,
+            "mode_negative_fraction": 1.0,
+            "mode_zero_fraction": 0.0,
+            "mode_positive_fraction": 0.0,
+            "mean_mode_probability": 0.16489757081892872,
+            "mean_runner_up_margin": 0.06909586749749169,
+            "mean_entropy_nats": 3.042324942137514,
+            "mean_expected_interval": -0.2978325143672659,
+            "mean_negative_mass": 0.5154727800261407
+          },
+          "self": {
+            "n": 672,
+            "mode_negative_fraction": 0.6443452380952381,
+            "mode_zero_fraction": 0.06845238095238096,
+            "mode_positive_fraction": 0.28720238095238093,
+            "mean_mode_probability": 0.15001505083360134,
+            "mean_runner_up_margin": 0.04592306146930371,
+            "mean_entropy_nats": 3.3163124425780204,
+            "mean_expected_interval": 23.93862560533342,
+            "mean_negative_mass": 0.2155667734554126
+          },
+          "mean_raw_js": 0.015351861604185182,
+          "before_bound_pairs": 417
+        },
+        {
+          "step_start": 64,
+          "step_end_exclusive": 96,
+          "source": {
+            "n": 653,
+            "mode_negative_fraction": 1.0,
+            "mode_zero_fraction": 0.0,
+            "mode_positive_fraction": 0.0,
+            "mean_mode_probability": 0.16775080429284533,
+            "mean_runner_up_margin": 0.07168359510246863,
+            "mean_entropy_nats": 3.035754007000653,
+            "mean_expected_interval": -0.3307578069561519,
+            "mean_negative_mass": 0.5189047830940936
+          },
+          "self": {
+            "n": 653,
+            "mode_negative_fraction": 0.07963246554364471,
+            "mode_zero_fraction": 0.8591117917304747,
+            "mode_positive_fraction": 0.06125574272588055,
+            "mean_mode_probability": 0.14168791992056426,
+            "mean_runner_up_margin": 0.026934962052207263,
+            "mean_entropy_nats": 3.2966996100923733,
+            "mean_expected_interval": 29.48904600041201,
+            "mean_negative_mass": 0.025656364401759633
+          },
+          "mean_raw_js": 0.015501162146626734,
+          "before_bound_pairs": 74
+        }
+      ],
+      "traced_cases": 21
+    },
+    {
+      "seed": 29,
+      "variant": "meter_on",
+      "weight_sha256": "d80b0138b0476cfd3e6e0b1e774bba9a4753228b948b5d538b552c2c4214d79d",
+      "all_unique_source_prefixes": {
+        "n": 1673,
+        "mode_negative_fraction": 0.9982068141063957,
+        "mode_zero_fraction": 0.0,
+        "mode_positive_fraction": 0.0017931858936043037,
+        "mean_mode_probability": 0.14470858658395053,
+        "mean_runner_up_margin": 0.046752756921317286,
+        "mean_entropy_nats": 3.0803784434836707,
+        "mean_expected_interval": -0.32536336066823696,
+        "mean_negative_mass": 0.5107212752299757
+      },
+      "all_self_prefixes": {
+        "n": 2016,
+        "mode_negative_fraction": 0.59375,
+        "mode_zero_fraction": 0.26537698412698413,
+        "mode_positive_fraction": 0.14087301587301587,
+        "mean_mode_probability": 0.1463912121548746,
+        "mean_runner_up_margin": 0.04262763621019466,
+        "mean_entropy_nats": 3.3215452527242992,
+        "mean_expected_interval": 22.726533793154108,
+        "mean_negative_mass": 0.25160096275679295
+      },
+      "source_mode_interval_counts": {
+        "-1": 533,
+        "-2": 1136,
+        "2": 3,
+        "-4": 1
+      },
+      "older_pitch_shuffle_top_choice_changed": 0.17035265989240886,
+      "older_pitch_shuffle_mean_raw_js": 0.004641193045910422,
+      "paired_step_buckets": [
+        {
+          "step_start": 0,
+          "step_end_exclusive": 1,
+          "source": {
+            "n": 21,
+            "mode_negative_fraction": 1.0,
+            "mode_zero_fraction": 0.0,
+            "mode_positive_fraction": 0.0,
+            "mean_mode_probability": 0.14396334670129277,
+            "mean_runner_up_margin": 0.05151475149960745,
+            "mean_entropy_nats": 3.2013543787456693,
+            "mean_expected_interval": -0.7885908470267341,
+            "mean_negative_mass": 0.515990062838509
+          },
+          "self": {
+            "n": 21,
+            "mode_negative_fraction": 1.0,
+            "mode_zero_fraction": 0.0,
+            "mode_positive_fraction": 0.0,
+            "mean_mode_probability": 0.14396334670129277,
+            "mean_runner_up_margin": 0.05151475149960745,
+            "mean_entropy_nats": 3.2013543787456693,
+            "mean_expected_interval": -0.7885908470267341,
+            "mean_negative_mass": 0.515990062838509
+          },
+          "mean_raw_js": 0.0,
+          "before_bound_pairs": 21
+        },
+        {
+          "step_start": 1,
+          "step_end_exclusive": 4,
+          "source": {
+            "n": 63,
+            "mode_negative_fraction": 1.0,
+            "mode_zero_fraction": 0.0,
+            "mode_positive_fraction": 0.0,
+            "mean_mode_probability": 0.13318831520894217,
+            "mean_runner_up_margin": 0.038052429045949666,
+            "mean_entropy_nats": 3.1372863716549344,
+            "mean_expected_interval": -0.3974611746176841,
+            "mean_negative_mass": 0.5057133606501988
+          },
+          "self": {
+            "n": 63,
+            "mode_negative_fraction": 1.0,
+            "mode_zero_fraction": 0.0,
+            "mode_positive_fraction": 0.0,
+            "mean_mode_probability": 0.16768207945047864,
+            "mean_runner_up_margin": 0.06326208878604192,
+            "mean_entropy_nats": 3.0628358068920316,
+            "mean_expected_interval": -0.347850057429501,
+            "mean_negative_mass": 0.5259775859969003
+          },
+          "mean_raw_js": 0.014936614122855225,
+          "before_bound_pairs": 63
+        },
+        {
+          "step_start": 4,
+          "step_end_exclusive": 8,
+          "source": {
+            "n": 84,
+            "mode_negative_fraction": 1.0,
+            "mode_zero_fraction": 0.0,
+            "mode_positive_fraction": 0.0,
+            "mean_mode_probability": 0.13493143758248716,
+            "mean_runner_up_margin": 0.0396179688118753,
+            "mean_entropy_nats": 3.1111243594260443,
+            "mean_expected_interval": -0.2189346281368108,
+            "mean_negative_mass": 0.5003022242869649
+          },
+          "self": {
+            "n": 84,
+            "mode_negative_fraction": 1.0,
+            "mode_zero_fraction": 0.0,
+            "mode_positive_fraction": 0.0,
+            "mean_mode_probability": 0.17284767240995452,
+            "mean_runner_up_margin": 0.07055721121529739,
+            "mean_entropy_nats": 3.0385762481462386,
+            "mean_expected_interval": -0.03591435730812095,
+            "mean_negative_mass": 0.5195392948530969
+          },
+          "mean_raw_js": 0.01451580681827008,
+          "before_bound_pairs": 84
+        },
+        {
+          "step_start": 8,
+          "step_end_exclusive": 16,
+          "source": {
+            "n": 168,
+            "mode_negative_fraction": 1.0,
+            "mode_zero_fraction": 0.0,
+            "mode_positive_fraction": 0.0,
+            "mean_mode_probability": 0.13681857465278535,
+            "mean_runner_up_margin": 0.040880775167828516,
+            "mean_entropy_nats": 3.1013916447049095,
+            "mean_expected_interval": -0.25151530085575013,
+            "mean_negative_mass": 0.5038719136445295
+          },
+          "self": {
+            "n": 168,
+            "mode_negative_fraction": 1.0,
+            "mode_zero_fraction": 0.0,
+            "mode_positive_fraction": 0.0,
+            "mean_mode_probability": 0.16818179979565598,
+            "mean_runner_up_margin": 0.06715928874022904,
+            "mean_entropy_nats": 3.046869096301851,
+            "mean_expected_interval": 0.28905743582262877,
+            "mean_negative_mass": 0.5139513326187929
+          },
+          "mean_raw_js": 0.012971844933850835,
+          "before_bound_pairs": 168
+        },
+        {
+          "step_start": 16,
+          "step_end_exclusive": 32,
+          "source": {
+            "n": 336,
+            "mode_negative_fraction": 1.0,
+            "mode_zero_fraction": 0.0,
+            "mode_positive_fraction": 0.0,
+            "mean_mode_probability": 0.14916584396823532,
+            "mean_runner_up_margin": 0.049960733258298466,
+            "mean_entropy_nats": 3.07096334085578,
+            "mean_expected_interval": -0.31707342805540456,
+            "mean_negative_mass": 0.5128678497636602
+          },
+          "self": {
+            "n": 336,
+            "mode_negative_fraction": 1.0,
+            "mode_zero_fraction": 0.0,
+            "mode_positive_fraction": 0.0,
+            "mean_mode_probability": 0.1601171844328443,
+            "mean_runner_up_margin": 0.06359443543035359,
+            "mean_entropy_nats": 3.1916129482643947,
+            "mean_expected_interval": 5.805844997743233,
+            "mean_negative_mass": 0.48511575171280474
+          },
+          "mean_raw_js": 0.01415324471712492,
+          "before_bound_pairs": 336
+        },
+        {
+          "step_start": 32,
+          "step_end_exclusive": 64,
+          "source": {
+            "n": 672,
+            "mode_negative_fraction": 1.0,
+            "mode_zero_fraction": 0.0,
+            "mode_positive_fraction": 0.0,
+            "mean_mode_probability": 0.14906231919303536,
+            "mean_runner_up_margin": 0.049126292856055354,
+            "mean_entropy_nats": 3.0653002758820853,
+            "mean_expected_interval": -0.30915027798341943,
+            "mean_negative_mass": 0.5122349759829896
+          },
+          "self": {
+            "n": 672,
+            "mode_negative_fraction": 0.6175595238095238,
+            "mode_zero_fraction": 0.10714285714285714,
+            "mode_positive_fraction": 0.27529761904761907,
+            "mean_mode_probability": 0.1346525330916934,
+            "mean_runner_up_margin": 0.03408221950355385,
+            "mean_entropy_nats": 3.4174469549741064,
+            "mean_expected_interval": 28.94060072728566,
+            "mean_negative_mass": 0.20199390101645673
+          },
+          "mean_raw_js": 0.014022821780166677,
+          "before_bound_pairs": 431
+        },
+        {
+          "step_start": 64,
+          "step_end_exclusive": 96,
+          "source": {
+            "n": 653,
+            "mode_negative_fraction": 0.998468606431853,
+            "mode_zero_fraction": 0.0,
+            "mode_positive_fraction": 0.0015313935681470138,
+            "mean_mode_probability": 0.15268679956975428,
+            "mean_runner_up_margin": 0.05297010275570941,
+            "mean_entropy_nats": 3.057500255783338,
+            "mean_expected_interval": -0.3482233624460367,
+            "mean_negative_mass": 0.5154757766683471
+          },
+          "self": {
+            "n": 653,
+            "mode_negative_fraction": 0.16845329249617153,
+            "mode_zero_fraction": 0.6799387442572741,
+            "mode_positive_fraction": 0.15160796324655437,
+            "mean_mode_probability": 0.14059336396764285,
+            "mean_runner_up_margin": 0.0289394031143298,
+            "mean_entropy_nats": 3.4223459427791205,
+            "mean_expected_interval": 36.27261153041495,
+            "mean_negative_mass": 0.052880923390662325
+          },
+          "mean_raw_js": 0.013368281485975662,
+          "before_bound_pairs": 89
+        }
+      ],
+      "traced_cases": 21
+    }
+  ],
+  "optimizer_updates": 0,
+  "installed": false,
+  "music_quality_verified": false,
+  "limitations": [
+    "Source-prefix statistics count unique targets; paired rollout paths overlap and are not independent works.",
+    "JS on unmasked neural pitch logits separates model-distribution changes from physical-bound masking, but is not a music-quality score.",
+    "Source and generated prefixes diverge; no original future is asserted to be the only correct continuation of a changed prefix.",
+    "Pitch shuffle creates counterfactual/OOD contexts for sensitivity only, not music labels or training examples.",
+    "Teacher prefixes have observed score placement resets; generated timing has no future source schedule, so divergence includes rhythm/meter and pitch effects.",
+    "No optimizer update, inference correction, sampling claim, installer or Studio change."
+  ],
+  "trace_archive": "training/research-archives/feedback-distributions-v95/prefix-traces.jsonl.gz",
+  "trace_uncompressed_sha256": "fadd11a524ac2a75dd769415b80e6dfd5638dbbb6e42716659619a1366c688b6",
+  "trace_cases": 84
+}
