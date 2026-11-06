@@ -1,0 +1,50 @@
+{
+  "status": "RESEARCH_ONLY_NOT_STUDIO_MODEL",
+  "report": "training/reports/meter-attacks-v94-training.json",
+  "protocol": "training/reports/meter-attacks-v94-protocol.json",
+  "source_scope": "Personal research on CC BY-SA editions; not commercially cleared",
+  "installed": false,
+  "music_quality_verified": false,
+  "models": [
+    {
+      "seed": 17,
+      "variant": "meter_off",
+      "parameters": 29041,
+      "weight_path": "training/weights/research/meter-attacks-v94-meter_off-seed17.safetensors",
+      "weight_sha256": "85831c6ccbd5cb92c6270abfe5a66fdb9f22ab4844c10b733ad22839e49ba930",
+      "resume_archive": "training/research-archives/meter-attacks-v94/meter_off-seed17-resume.pt.gz",
+      "resume_uncompressed_sha256": "06f15f5d2d4f9dabd56581eb2ccf2c3c4fe48c2997c040332528d874392d168a",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 17,
+      "variant": "meter_on",
+      "parameters": 29041,
+      "weight_path": "training/weights/research/meter-attacks-v94-meter_on-seed17.safetensors",
+      "weight_sha256": "83c5c3bf14fa898557917ca267ee57839ab1b34f07f38e639af5be2ff9e01722",
+      "resume_archive": "training/research-archives/meter-attacks-v94/meter_on-seed17-resume.pt.gz",
+      "resume_uncompressed_sha256": "eff277d6c4e80854278cfa4bcf0c6d8d6db29b4a8c76ea1416a12da724d7158d",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 29,
+      "variant": "meter_off",
+      "parameters": 29041,
+      "weight_path": "training/weights/research/meter-attacks-v94-meter_off-seed29.safetensors",
+      "weight_sha256": "e0fc667b721cf7f76a2688dcbe8130a6e2ff18c982ffbe6f3cd668612ba1e5d1",
+      "resume_archive": "training/research-archives/meter-attacks-v94/meter_off-seed29-resume.pt.gz",
+      "resume_uncompressed_sha256": "cf24d7b108a7f6ca8f35d08f6a3ffaa1453ba726f49b61ea333d67fdaf57c432",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 29,
+      "variant": "meter_on",
+      "parameters": 29041,
+      "weight_path": "training/weights/research/meter-attacks-v94-meter_on-seed29.safetensors",
+      "weight_sha256": "d80b0138b0476cfd3e6e0b1e774bba9a4753228b948b5d538b552c2c4214d79d",
+      "resume_archive": "training/research-archives/meter-attacks-v94/meter_on-seed29-resume.pt.gz",
+      "resume_uncompressed_sha256": "009e2e9f86460c4a42b712abc405b839afdeda5f9c3ba626021d619c0e46c62c",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    }
+  ]
+}
