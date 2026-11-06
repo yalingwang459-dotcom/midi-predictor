@@ -1,0 +1,50 @@
+{
+  "status": "RESEARCH_ONLY_NOT_STUDIO_MODEL",
+  "report": "training/reports/multihorizon-attacks-v93-training.json",
+  "protocol": "training/reports/multihorizon-attacks-v93-protocol.json",
+  "source_scope": "Personal research on CC BY-SA editions; not commercially cleared",
+  "installed": false,
+  "music_quality_verified": false,
+  "models": [
+    {
+      "seed": 17,
+      "variant": "next_only",
+      "parameters": 65806,
+      "weight_path": "training/weights/research/multihorizon-attacks-v93-next_only-seed17.safetensors",
+      "weight_sha256": "9c75129e6a434bc15a261f8ae1f57e979a2c0c31f81043b4e8f6504bf0ba51cc",
+      "resume_archive": "training/research-archives/multihorizon-attacks-v93/next_only-seed17-resume.pt.gz",
+      "resume_uncompressed_sha256": "dd2dbde88e52435a1b2302babaefa722153f27e60293e687f08560531970c594",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 17,
+      "variant": "multihorizon",
+      "parameters": 65806,
+      "weight_path": "training/weights/research/multihorizon-attacks-v93-multihorizon-seed17.safetensors",
+      "weight_sha256": "14b1c0bfc66a6aaa1f07ab3196a138f8121f19e1d518a1603b16b77a3c67349f",
+      "resume_archive": "training/research-archives/multihorizon-attacks-v93/multihorizon-seed17-resume.pt.gz",
+      "resume_uncompressed_sha256": "ae987467a26c1e93cf7c223099f9ff064ca3a0c26307ac8a084c5d5a70407507",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 29,
+      "variant": "next_only",
+      "parameters": 65806,
+      "weight_path": "training/weights/research/multihorizon-attacks-v93-next_only-seed29.safetensors",
+      "weight_sha256": "40c82d1619bc44891ff97e2997b68f5cbc563db2f2c389b36417636b888a8504",
+      "resume_archive": "training/research-archives/multihorizon-attacks-v93/next_only-seed29-resume.pt.gz",
+      "resume_uncompressed_sha256": "b8ae96130c99a077926bfefd45e848a12e80654deb29d1ede7bf437be2e24062",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 29,
+      "variant": "multihorizon",
+      "parameters": 65806,
+      "weight_path": "training/weights/research/multihorizon-attacks-v93-multihorizon-seed29.safetensors",
+      "weight_sha256": "7229a3f4809331a4f79de60eed2684cdf9573559caa69feac4a050ee4d8082da",
+      "resume_archive": "training/research-archives/multihorizon-attacks-v93/multihorizon-seed29-resume.pt.gz",
+      "resume_uncompressed_sha256": "745554a19a5520bac7f5f532f04dcba4b331dba6be38c56114861c5e74da4645",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    }
+  ]
+}
