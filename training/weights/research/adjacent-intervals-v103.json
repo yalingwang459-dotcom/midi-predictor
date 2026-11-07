@@ -1,0 +1,116 @@
+{
+  "status": "RESEARCH_ONLY_NO_AUTOMATIC_PROMOTION",
+  "report": "training/reports/adjacent-intervals-v103-training.json",
+  "models": [
+    {
+      "seed": 17,
+      "variant": "anchor",
+      "updates": 204,
+      "weight_path": "training/weights/research/adjacent-intervals-v103-anchor-seed17-step204.safetensors",
+      "weight_sha256": "74de015316170b4cb939e2f230aa6b9a2ad1c6c2733d1bd3f4e55e09ff969837",
+      "resume_archive": "training/research-archives/adjacent-intervals-v103/anchor-seed17-step204-resume.pt.gz",
+      "resume_uncompressed_sha256": "2d4b1075c62ec4539446b07978ecfeee23d944a94d408ccb8f57b2820f24e2eb"
+    },
+    {
+      "seed": 17,
+      "variant": "anchor",
+      "updates": 512,
+      "weight_path": "training/weights/research/adjacent-intervals-v103-anchor-seed17-step512.safetensors",
+      "weight_sha256": "fe3afbd4ce283c08f42de695661193ffb4f7d224a63bf2dbf1aeab1b8b5fc8c9",
+      "resume_archive": "training/research-archives/adjacent-intervals-v103/anchor-seed17-step512-resume.pt.gz",
+      "resume_uncompressed_sha256": "729b9c875074ac0de0267d492e929b21a22d67b100668475483e22b669bc25c2"
+    },
+    {
+      "seed": 17,
+      "variant": "anchor",
+      "updates": 1024,
+      "weight_path": "training/weights/research/adjacent-intervals-v103-anchor-seed17-step1024.safetensors",
+      "weight_sha256": "039fdf6a745c8b3f9404fb25b5cde6b02222710f30cf3fa6b378f01c74627f17",
+      "resume_archive": "training/research-archives/adjacent-intervals-v103/anchor-seed17-step1024-resume.pt.gz",
+      "resume_uncompressed_sha256": "885e5f5dd8b87f05d04abd793e9f1d94509317b998851f2746502810bcaa0370"
+    },
+    {
+      "seed": 17,
+      "variant": "adjacent",
+      "updates": 204,
+      "weight_path": "training/weights/research/adjacent-intervals-v103-adjacent-seed17-step204.safetensors",
+      "weight_sha256": "e0532a5d3c6ee69da01f66944a73d92170887e93d8fa101bfeafc75a9f8be9bf",
+      "resume_archive": "training/research-archives/adjacent-intervals-v103/adjacent-seed17-step204-resume.pt.gz",
+      "resume_uncompressed_sha256": "e5dfbcf07357716be78afc275d8403072d4d537275f79e2db6be73cc09250ac3"
+    },
+    {
+      "seed": 17,
+      "variant": "adjacent",
+      "updates": 512,
+      "weight_path": "training/weights/research/adjacent-intervals-v103-adjacent-seed17-step512.safetensors",
+      "weight_sha256": "d33622ee0f380319c4d47e3e6ac7c39842a60996e9ed30a5f065bf13493a7287",
+      "resume_archive": "training/research-archives/adjacent-intervals-v103/adjacent-seed17-step512-resume.pt.gz",
+      "resume_uncompressed_sha256": "e127705a9e5a1758fa9564395c9762de3d3d3c673cefd2cac2f4761d022b0ce1"
+    },
+    {
+      "seed": 17,
+      "variant": "adjacent",
+      "updates": 1024,
+      "weight_path": "training/weights/research/adjacent-intervals-v103-adjacent-seed17-step1024.safetensors",
+      "weight_sha256": "cc17f2f3c6611bf731c84ea6eb4ccd735cc61b32f54032f4f24f4f27c43225ee",
+      "resume_archive": "training/research-archives/adjacent-intervals-v103/adjacent-seed17-step1024-resume.pt.gz",
+      "resume_uncompressed_sha256": "1a9e98dca55c1ea37dfbe4f9e2b42080a86919839923a4cb78284e9a60af0c3d"
+    },
+    {
+      "seed": 29,
+      "variant": "anchor",
+      "updates": 204,
+      "weight_path": "training/weights/research/adjacent-intervals-v103-anchor-seed29-step204.safetensors",
+      "weight_sha256": "995e2fb5dc42a11fa618086729e47e76123b791fe12bddd6317f4b4fe2a8112d",
+      "resume_archive": "training/research-archives/adjacent-intervals-v103/anchor-seed29-step204-resume.pt.gz",
+      "resume_uncompressed_sha256": "aa5a548eac2a907802e265ff8a42f86990126566e93f5bbc8bac2152b5babbfb"
+    },
+    {
+      "seed": 29,
+      "variant": "anchor",
+      "updates": 512,
+      "weight_path": "training/weights/research/adjacent-intervals-v103-anchor-seed29-step512.safetensors",
+      "weight_sha256": "147eb118557ce3cd87d32ef42f5a3d458715dd2bc38033cc28329364db0ce987",
+      "resume_archive": "training/research-archives/adjacent-intervals-v103/anchor-seed29-step512-resume.pt.gz",
+      "resume_uncompressed_sha256": "190a5f3636e0c9f4ca2de9d4186e7d2fb1a2b65348c01e65efed28adc665a338"
+    },
+    {
+      "seed": 29,
+      "variant": "anchor",
+      "updates": 1024,
+      "weight_path": "training/weights/research/adjacent-intervals-v103-anchor-seed29-step1024.safetensors",
+      "weight_sha256": "dd2a70eeb9b817428fdb15f86b2d2475ebc8126e85d9bea3c0a2765964efc433",
+      "resume_archive": "training/research-archives/adjacent-intervals-v103/anchor-seed29-step1024-resume.pt.gz",
+      "resume_uncompressed_sha256": "fd5e08f42f55d3012ebc09d2565bddb651344b085400dffb44ec6d2b14bce615"
+    },
+    {
+      "seed": 29,
+      "variant": "adjacent",
+      "updates": 204,
+      "weight_path": "training/weights/research/adjacent-intervals-v103-adjacent-seed29-step204.safetensors",
+      "weight_sha256": "268ee8b1002673698fabdb5249680aa855989c7a8137b56726915ce45db1a7ef",
+      "resume_archive": "training/research-archives/adjacent-intervals-v103/adjacent-seed29-step204-resume.pt.gz",
+      "resume_uncompressed_sha256": "0595f2c22743e1f87e8db393c44d5793325806cd9c5d9fc19e81fac274be14a6"
+    },
+    {
+      "seed": 29,
+      "variant": "adjacent",
+      "updates": 512,
+      "weight_path": "training/weights/research/adjacent-intervals-v103-adjacent-seed29-step512.safetensors",
+      "weight_sha256": "95b03379351f3568b0e466f6228912afa9ba6de73cab8342374b0a4be4c4ecaa",
+      "resume_archive": "training/research-archives/adjacent-intervals-v103/adjacent-seed29-step512-resume.pt.gz",
+      "resume_uncompressed_sha256": "812c2319c4ef5a9e0d6a4ceaba2b09bdc60b6fc5e0c665d553682a7cc7f24967"
+    },
+    {
+      "seed": 29,
+      "variant": "adjacent",
+      "updates": 1024,
+      "weight_path": "training/weights/research/adjacent-intervals-v103-adjacent-seed29-step1024.safetensors",
+      "weight_sha256": "6e694ab2b190498ffc53764db057aad4db564af1b0e4f5de2ec85701338f9c2a",
+      "resume_archive": "training/research-archives/adjacent-intervals-v103/adjacent-seed29-step1024-resume.pt.gz",
+      "resume_uncompressed_sha256": "33031d81e14eeb78020de3bab4c22df96a22d24166dab344654d8d9e5eb6156a"
+    }
+  ],
+  "music_quality_verified": false,
+  "installed": false
+}

@@ -13,7 +13,7 @@ This experiment tests a different learning signal, not a new decoding rule. Each
 
 ## Interpretation limits
 
-Nonmatching source continuations are association negatives, **not** a claim that they are bad or impossible music. Many musically valid alternatives to an original continuation exist. This task may reward source association without improving generation. Neither its loss nor source next-note accuracy establishes musicality. The narrow, score-derived corpus and the 16-note core context remain limitations. This experiment does not change the underlying architecture, add a musicality classifier, or certify a compositional rule system.
+Nonmatching source continuations are association negatives, **not** a claim that they are bad or impossible music. Many musically valid alternatives to an original continuation exist. This task may reward source association without improving generation. Neither its loss nor source next-note accuracy establishes musicality. The narrow, score-derived corpus and the up-to-64-event core context remain limitations. This experiment does not change the underlying architecture, add a musicality classifier, or certify a compositional rule system.
 
 The same 21 cases per seed generate 96 raw attacks, including self-generated prefixes. Same-pitch runs, periods 2–8, MIDI boundary attacks, and held-out source accuracy are reported for every milestone. Passing structural checks would still require listening evaluation; failing them prevents promotion.
 
