@@ -1,0 +1,43 @@
+17 next_only {'updates': 1152, 'next_loss': 1.9297508001327515, 'association_loss': 0.0}
+17 next_only {'updates': 1280, 'next_loss': 2.062924385070801, 'association_loss': 0.0}
+MILESTONE 17 next_only 1280 validation 0.25702331141661683 same24 6
+17 next_only {'updates': 1408, 'next_loss': 1.7573304176330566, 'association_loss': 0.0}
+17 next_only {'updates': 1536, 'next_loss': 1.8776708841323853, 'association_loss': 0.0}
+MILESTONE 17 next_only 1536 validation 0.25702331141661683 same24 5
+17 association {'updates': 1152, 'next_loss': 1.937694787979126, 'association_loss': 4.14328670501709}
+17 association {'updates': 1280, 'next_loss': 2.076141357421875, 'association_loss': 4.1010589599609375}
+Traceback (most recent call last):
+  File "/workspace/midi-predictor/scripts/train-continuation-association-v102.py", line 44, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/midi-predictor/scripts/train-continuation-association-v102.py", line 40, in main
+    tr=base.evaluate(m,rows,train,views,dv,wv);va=base.evaluate(m,rows,val,views,dv,wv);cases=[dict(roster_index=k,**base.rollout(m,rows[i],timings[i],states[i],durations,waits,True)) for k,i in enumerate(roster)];file=ROOT/f'training/weights/research/continuation-association-v102-{variant}-seed{seed}-step{step}.safetensors';save_file(m.state_dict(),str(file));buf=io.BytesIO();torch.save(dict(model=m.state_dict(),optimizer=opt.state_dict(),torch_rng=torch.get_rng_state(),seed=seed,updates=step,variant=variant,protocol=protocol),buf);checkpoint=run/f'{variant}-seed{seed}-step{step}-resume.pt.gz';checkpoint.write_bytes(gzip.compress(buf.getvalue(),mtime=0));curve.append(dict(updates=step,train=tr,validation=va,rollouts=cases,weight_path=str(file.relative_to(ROOT)),weight_sha256=sha(file.read_bytes()),resume_archive=str(checkpoint.relative_to(ROOT)),resume_uncompressed_sha256=sha(buf.getvalue()),schedule_sha256=schedule.hexdigest(),baseline=False));print('MILESTONE',seed,variant,step,'validation',va['pitch_accuracy'],'same24',sum(c['same24'] for c in cases),flush=True)
+                                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/midi-predictor/scripts/train-meter-attacks-v94.py", line 60, in rollout
+    x=torch.tensor([[a+(b if meter_on else [0.]*5) for a,b in zip(representation_features(context,'relative'),timing)]]);z=masked_heads(m,x,torch.tensor([len(context)]),torch.tensor([context[-1]['pitch']]),'relative');p,r,d,w=[int(head.argmax()) for head in z]
+                                                                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/midi-predictor/training/relative_written_attack.py", line 21, in masked_heads
+    z=model(x,lengths);classes=torch.arange(255,device=x.device)[None,:]
+      ^^^^^^^^^^^^^^^^
+  File "/workspace/midi-research-env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/midi-research-env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/midi-predictor/training/contrastive_written_attack.py", line 12, in forward
+    h=self.encode(x,lengths);return [head(h) for head in self.heads]
+      ^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/midi-predictor/training/contrastive_written_attack.py", line 10, in encode
+    embedded=torch.cat([self.pitch(x[:,:,0].long()),self.role(x[:,:,1].long()),x[:,:,2:3],x[:,:,3:8]],-1);packed=nn.utils.rnn.pack_padded_sequence(embedded,lengths.cpu(),batch_first=True,enforce_sorted=False);_,hidden=self.rnn(packed);return hidden[-1]
+                                                                                                                                                                                                                          ^^^^^^^^^^^^^^^^
+  File "/workspace/midi-research-env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/midi-research-env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/midi-research-env/lib/python3.12/site-packages/torch/nn/modules/rnn.py", line 1406, in forward
+    result = _VF.gru(
+             ^^^^^^^^
+KeyboardInterrupt

@@ -1,0 +1,1 @@
+Aborted diagnostic trial, excluded from conclusions. AdamW load_state_dict can retain same-device tensor aliases. The checkpoint was loaded once outside the variant loop; the second arm could inherit optimizer updates from the first. All arms are rerun from independent deserializations. Partial outputs are preserved, not promoted.

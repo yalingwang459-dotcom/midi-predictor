@@ -1,0 +1,81 @@
+{
+  "status": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION",
+  "report": "training/reports/continuation-association-v102-training.json",
+  "audit": "training/reports/continuation-association-v102-audit.json",
+  "music_quality_verified": false,
+  "installed": false,
+  "models": [
+    {
+      "seed": 17,
+      "variant": "next_only",
+      "updates": 1280,
+      "weight_path": "training/weights/research/continuation-association-v102-next_only-seed17-step1280.safetensors",
+      "weight_sha256": "8118d86f4b5ac412c24aee2a5bf9bf76edad56e59a5e2cf5310a06ef9853d17f",
+      "resume_archive": "training/research-archives/continuation-association-v102/next_only-seed17-step1280-resume.pt.gz",
+      "resume_uncompressed_sha256": "f3a9714ac574176686141814431c7ff4b0e736483e0cf90fa2c70d707a6fc627"
+    },
+    {
+      "seed": 17,
+      "variant": "next_only",
+      "updates": 1536,
+      "weight_path": "training/weights/research/continuation-association-v102-next_only-seed17-step1536.safetensors",
+      "weight_sha256": "a3939c5dab7002f914f3271e0d95db8089b0c2e6a9e4b152f446c78b6b0c4e9c",
+      "resume_archive": "training/research-archives/continuation-association-v102/next_only-seed17-step1536-resume.pt.gz",
+      "resume_uncompressed_sha256": "a3fe3436a92c97300597a4c93ec6c38fe4da8e5e2bc8602f548765c6768c08c1"
+    },
+    {
+      "seed": 17,
+      "variant": "association",
+      "updates": 1280,
+      "weight_path": "training/weights/research/continuation-association-v102-association-seed17-step1280.safetensors",
+      "weight_sha256": "00b7a282b4b71baff4ccd48fd195166dcc9c0bcaa5cd6fea3bb3dc65b8e047f5",
+      "resume_archive": "training/research-archives/continuation-association-v102/association-seed17-step1280-resume.pt.gz",
+      "resume_uncompressed_sha256": "77d38db9d7632c68b5607b579c04653b3ca23d27a9c7d72313dc3a58f706d08e"
+    },
+    {
+      "seed": 17,
+      "variant": "association",
+      "updates": 1536,
+      "weight_path": "training/weights/research/continuation-association-v102-association-seed17-step1536.safetensors",
+      "weight_sha256": "46444bdb1992a9fba464374f5e884bdaa061059c9668cdb7f6ddf30f6c76fbba",
+      "resume_archive": "training/research-archives/continuation-association-v102/association-seed17-step1536-resume.pt.gz",
+      "resume_uncompressed_sha256": "f3e75b97b5272c841818171b1566304f54cb3c27de63c4c25ba315778d5a9a5d"
+    },
+    {
+      "seed": 29,
+      "variant": "next_only",
+      "updates": 1280,
+      "weight_path": "training/weights/research/continuation-association-v102-next_only-seed29-step1280.safetensors",
+      "weight_sha256": "657a58cedc3b922666e8908964020cc6e09a2477de4f02363b20b9d20746bb7e",
+      "resume_archive": "training/research-archives/continuation-association-v102/next_only-seed29-step1280-resume.pt.gz",
+      "resume_uncompressed_sha256": "d0719a108984fe2c64bd42909a0a1b0471ba40aa1c81ccedc105a1059b4570ad"
+    },
+    {
+      "seed": 29,
+      "variant": "next_only",
+      "updates": 1536,
+      "weight_path": "training/weights/research/continuation-association-v102-next_only-seed29-step1536.safetensors",
+      "weight_sha256": "7708fd00613db685752243075884ef2081f395ff3e69752b1b877b494187f05d",
+      "resume_archive": "training/research-archives/continuation-association-v102/next_only-seed29-step1536-resume.pt.gz",
+      "resume_uncompressed_sha256": "ee0dff8eca4cea6ada37e650e876018db4f6ed6843d0c56f316fdafe7903b58f"
+    },
+    {
+      "seed": 29,
+      "variant": "association",
+      "updates": 1280,
+      "weight_path": "training/weights/research/continuation-association-v102-association-seed29-step1280.safetensors",
+      "weight_sha256": "f2acc445ced16879b7f7c1b00f24c17effa36a850e9fd6916cd35d601005d3c2",
+      "resume_archive": "training/research-archives/continuation-association-v102/association-seed29-step1280-resume.pt.gz",
+      "resume_uncompressed_sha256": "86b230c9887bdf237c6d132245c6f3072eb47a5f6748dd4baec426b131941607"
+    },
+    {
+      "seed": 29,
+      "variant": "association",
+      "updates": 1536,
+      "weight_path": "training/weights/research/continuation-association-v102-association-seed29-step1536.safetensors",
+      "weight_sha256": "62017010851f287d3d9fe579974cb1330fa0ba9c90236296bf3c9d3b3324403c",
+      "resume_archive": "training/research-archives/continuation-association-v102/association-seed29-step1536-resume.pt.gz",
+      "resume_uncompressed_sha256": "45e96009b133b4f28d286eb840e36054ced1da9e5a661d86d31fb263500df788"
+    }
+  ]
+}
