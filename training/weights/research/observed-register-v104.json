@@ -1,0 +1,80 @@
+{
+  "status": "RESEARCH_ONLY_NO_AUTOMATIC_PROMOTION",
+  "models": [
+    {
+      "seed": 17,
+      "variant": "zero",
+      "updates": 1280,
+      "weight_path": "training/weights/research/observed-register-v104-zero-seed17-step1280.safetensors",
+      "weight_sha256": "d2b40dede110d9ccac8b70aff437c41c5fce6534b12dee1884323684b4955330",
+      "resume_archive": "training/research-archives/observed-register-v104/zero-seed17-step1280-resume.pt.gz",
+      "resume_uncompressed_sha256": "709b5d4ae1014316e8a7c83198279203513f9e3839219a57122ccce93a382a75"
+    },
+    {
+      "seed": 17,
+      "variant": "zero",
+      "updates": 1536,
+      "weight_path": "training/weights/research/observed-register-v104-zero-seed17-step1536.safetensors",
+      "weight_sha256": "1a696cd500f12770514b151099034facb69f0f5eb7422f3cb02f26ac7941d225",
+      "resume_archive": "training/research-archives/observed-register-v104/zero-seed17-step1536-resume.pt.gz",
+      "resume_uncompressed_sha256": "19e61aaf56fae2f2f73d51bcb225bcfc507f4c3ebaa7b4b367163fe990161a65"
+    },
+    {
+      "seed": 17,
+      "variant": "register",
+      "updates": 1280,
+      "weight_path": "training/weights/research/observed-register-v104-register-seed17-step1280.safetensors",
+      "weight_sha256": "e5fa088174d9b469dcf10e84283a548604b5498ee5e4c4524f456e54397b95ff",
+      "resume_archive": "training/research-archives/observed-register-v104/register-seed17-step1280-resume.pt.gz",
+      "resume_uncompressed_sha256": "c72501db77d97269b0c7f9be705155b5512af2d64a2e60a35a8cc147646a18d4"
+    },
+    {
+      "seed": 17,
+      "variant": "register",
+      "updates": 1536,
+      "weight_path": "training/weights/research/observed-register-v104-register-seed17-step1536.safetensors",
+      "weight_sha256": "cc8774e8ea71e23945397ea196bbfa5facb8fc238634311b2172c8e60ff4f032",
+      "resume_archive": "training/research-archives/observed-register-v104/register-seed17-step1536-resume.pt.gz",
+      "resume_uncompressed_sha256": "a0f320302f04414a9e2a7ca7a4a6148d9ced9573f4d026ed1fae7686405c9ec1"
+    },
+    {
+      "seed": 29,
+      "variant": "zero",
+      "updates": 1280,
+      "weight_path": "training/weights/research/observed-register-v104-zero-seed29-step1280.safetensors",
+      "weight_sha256": "1c9af3e017fe523b0eefd2f4b50f159c743b8348448bf8e0f395b5854706fb61",
+      "resume_archive": "training/research-archives/observed-register-v104/zero-seed29-step1280-resume.pt.gz",
+      "resume_uncompressed_sha256": "b13e8f4af5affd5eba079f6aceab9c4689e8ef62f13d231d5d76e94842b16a47"
+    },
+    {
+      "seed": 29,
+      "variant": "zero",
+      "updates": 1536,
+      "weight_path": "training/weights/research/observed-register-v104-zero-seed29-step1536.safetensors",
+      "weight_sha256": "6b01340499e4041dcc5145626e9c1fe5736cc457c5c32fd206017b453d0956ab",
+      "resume_archive": "training/research-archives/observed-register-v104/zero-seed29-step1536-resume.pt.gz",
+      "resume_uncompressed_sha256": "69d9cf6520e210a25372d7f0b0842b633f5d19b9b21a400e65f910e5e7347dca"
+    },
+    {
+      "seed": 29,
+      "variant": "register",
+      "updates": 1280,
+      "weight_path": "training/weights/research/observed-register-v104-register-seed29-step1280.safetensors",
+      "weight_sha256": "8468c5ecf2c1facd9cce27a4f1f5058fa9e007462712a804e562bb287a135fd7",
+      "resume_archive": "training/research-archives/observed-register-v104/register-seed29-step1280-resume.pt.gz",
+      "resume_uncompressed_sha256": "a00394cb1e01bf94a6fed80e995114ef39e3f46de252defacbfa2ef8a0cea303"
+    },
+    {
+      "seed": 29,
+      "variant": "register",
+      "updates": 1536,
+      "weight_path": "training/weights/research/observed-register-v104-register-seed29-step1536.safetensors",
+      "weight_sha256": "f6e585b3771fcb20556cdc66e713fdd077ca2e30b363565eda02df55bb34155a",
+      "resume_archive": "training/research-archives/observed-register-v104/register-seed29-step1536-resume.pt.gz",
+      "resume_uncompressed_sha256": "9515ab3a4b4afa9e0b695e10a7629d399ee9abd847dfa2b1f7532753747f594d"
+    }
+  ],
+  "report": "training/reports/observed-register-v104-training.json",
+  "music_quality_verified": false,
+  "installed": false
+}

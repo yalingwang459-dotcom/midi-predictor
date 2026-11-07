@@ -37,7 +37,7 @@ def features_for(tokens, representation):
     raise ValueError('Unknown research representation')
 
 
-def rollout(model, row, timing, state, durations, waits, representation, attacks=96):
+def rollout(model, row, timing, state, durations, waits, representation, attacks=96, feature_function=None):
     """Original v94 raw rollout, changing only observed pitch representation."""
     context = list(row['observed'])
     timing = list(timing)
@@ -46,7 +46,8 @@ def rollout(model, row, timing, state, durations, waits, representation, attacks
     model.eval()
     with torch.no_grad():
         for _ in range(attacks):
-            features = [a + b for a, b in zip(features_for(context, representation), timing)]
+            observed = features_for(context, representation) if feature_function is None else feature_function(context)
+            features = [a + b for a, b in zip(observed, timing)]
             x = torch.tensor([features])
             heads = masked_heads(model, x, torch.tensor([len(context)]),
                                  torch.tensor([context[-1]['pitch']]), 'relative')

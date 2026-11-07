@@ -10,7 +10,7 @@ Both representations retain the same relative-pitch information up to a uniform 
 
 - Exact same 7657 score-derived rows: 5984 training, 1673 validation; work/collection split groups remain separated. Source archives and score sidecars are SHA256 checked.
 - Same up-to-64 **notation events** in each observed window, including silence and graces. This is not necessarily 64 notes. The prior v102 document's mistaken 16-note wording has been corrected; the implementation already used 64 events.
-- Same 29090-parameter GRU, heads, vocabulary, next-attack objective, batch128, AdamW lr0.001/weight decay0.01 and gradient clip1. No auxiliary heads or future descriptors.
+- Same 29090-parameter GRU, heads, vocabulary, next-attack objective, batch 128, AdamW lr0.001/weight decay0.01 and gradient clip1. No auxiliary heads or future descriptors.
 - Both arms start from identical complete initialization tensors for each seed17/29; each optimizer is fresh and independent. Each arm trains 1024 updates, 4096 actual updates in total.
 - Identical fixed shuffled data schedules and source exposures within each seed. Every 204/512/1024 checkpoint is retained and reported; no best seed or milestone selection.
 - Anchor controls must reproduce **every model tensor, source metric, and raw trajectory** from the historical v97/v99 checkpoints at all three milestones. They are rerun, not treated as an unmatched old result.
@@ -46,8 +46,8 @@ The runner refuses to overwrite an existing archive directory.
 | 1024 | anchor | 13/42 | 34/42 | 0/42 | 25.49% |
 | 1024 | adjacent | 2/42 | 22/42 | 11/42 | 23.31% |
 
-At the fixed endpoint, adjacent intervals reduce long same-pitch cases from13to2and persistent-cycle cases from34to22, but introduce boundary visits in11cases (control0). Source-match accuracy also falls. This is a mixed, insufficient result, not a loop or musicality solution. Every raw output is preserved, including the early checkpoints with strong boundary collapse.
+At the fixed endpoint, adjacent intervals reduce long same-pitch cases from 13 to 2 and persistent-cycle cases from 34 to 22, but introduce boundary visits in 11 cases (control 0). Source-match accuracy also falls. This is a mixed, insufficient result, not a loop or musicality solution. Every raw output is preserved, including the early checkpoints with strong boundary collapse.
 
-A secondary descriptive source-future audit follows exact source attack links for the same21prefixes:20have96actual future attacks and one has77; no tail is padded. None of these source excerpts has a24same-pitch run or three full repetitions of a2–8attack pitch pattern. This observation does not make short repeats universally invalid. Source futures are audit references only and never used by the prediction path or to select a checkpoint.
+A secondary descriptive source-future audit follows exact source attack links for the same 21 prefixes:20 have 96 actual future attacks and one has 77; no tail is padded. None of these source excerpts has a 24-same-pitch run or three full repetitions of a 2–8-attack pitch pattern. This observation does not make short repeats universally invalid. Source futures are audit references only and never used by the prediction path or to select a checkpoint.
 
-All418training tests pass; all six historical control checkpoints reproduce exactly. Twelve checkpoint/model/optimizer audits and36saved-weight raw replays pass. All7657rows have identical targets and nonpitch observed inputs between arms. Studio remains unchanged.
+All 418 training tests pass; all six historical control checkpoints reproduce exactly. Twelve checkpoint/model/optimizer audits and 36 saved-weight raw replays pass. All 7657 rows have identical targets and nonpitch observed inputs between arms. Studio remains unchanged.
