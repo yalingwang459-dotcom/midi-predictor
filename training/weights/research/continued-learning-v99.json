@@ -1,0 +1,46 @@
+{
+  "status": "RESEARCH_CONTINUATION_NOT_INSTALLED_OR_MUSIC_APPROVED",
+  "report": "training/reports/continued-learning-v99-training.json",
+  "protocol": "training/reports/continued-learning-v99-protocol.json",
+  "source_scope": "Personal research; mixed CC BY-SA/Public Domain scores, not commercially admitted",
+  "models": [
+    {
+      "seed": 17,
+      "updates": 512,
+      "weight_path": "training/weights/research/continued-learning-v99-seed17-step512.safetensors",
+      "weight_sha256": "fe3afbd4ce283c08f42de695661193ffb4f7d224a63bf2dbf1aeab1b8b5fc8c9",
+      "resume_archive": "training/research-archives/continued-learning-v99/seed17-step512-resume.pt.gz",
+      "resume_uncompressed_sha256": "b54753002a03365a9d5f17f4761e69fc17db98aa2edba7eb4e9579153f885401",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 17,
+      "updates": 1024,
+      "weight_path": "training/weights/research/continued-learning-v99-seed17-step1024.safetensors",
+      "weight_sha256": "039fdf6a745c8b3f9404fb25b5cde6b02222710f30cf3fa6b378f01c74627f17",
+      "resume_archive": "training/research-archives/continued-learning-v99/seed17-step1024-resume.pt.gz",
+      "resume_uncompressed_sha256": "ccb9ab7fae0ec3fb96413bb7e085c1e0f4a4e64c72a97c633999ae4d1ba46d59",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 29,
+      "updates": 512,
+      "weight_path": "training/weights/research/continued-learning-v99-seed29-step512.safetensors",
+      "weight_sha256": "147eb118557ce3cd87d32ef42f5a3d458715dd2bc38033cc28329364db0ce987",
+      "resume_archive": "training/research-archives/continued-learning-v99/seed29-step512-resume.pt.gz",
+      "resume_uncompressed_sha256": "650304eddf455eb5fc933391356b1bb97528b7d2e2ee5082ac976db33f923113",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 29,
+      "updates": 1024,
+      "weight_path": "training/weights/research/continued-learning-v99-seed29-step1024.safetensors",
+      "weight_sha256": "dd2a70eeb9b817428fdb15f86b2d2475ebc8126e85d9bea3c0a2765964efc433",
+      "resume_archive": "training/research-archives/continued-learning-v99/seed29-step1024-resume.pt.gz",
+      "resume_uncompressed_sha256": "ecf507655616d38fd6c6f13738e04d23a3381db4189bdccf4e96f14dfa43e3ee",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    }
+  ],
+  "installed": false,
+  "music_quality_verified": false
+}

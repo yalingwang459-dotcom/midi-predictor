@@ -7,4 +7,6 @@ class FixedBudget(unittest.TestCase):
   a=list(fixed_batches(list(range(7)),29,9,4));self.assertEqual(a,list(fixed_batches(list(range(7)),29,9,4)));self.assertEqual(len(a),len(list(fixed_batches(list(range(17)),29,9,4))))
  def test_no_repeated_index_in_one_pass(self):
   with self.assertRaises(ValueError):list(fixed_batches([1,1],0,1,2))
+ def test_resume_prefix_does_not_depend_on_final_budget(self):
+  ids=list(range(9));short=list(fixed_batches(ids,17,5,4));full=list(fixed_batches(ids,17,12,4));self.assertEqual(short,full[:5]);self.assertEqual(len(full[5:]),7)
 if __name__=='__main__':unittest.main()
