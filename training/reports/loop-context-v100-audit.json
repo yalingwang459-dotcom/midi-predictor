@@ -1,0 +1,807 @@
+{
+  "status": "FROZEN_REPEATED_NOTE_CONTEXT_PROBE_NOT_TRAINING",
+  "source_report_sha256": "2e729e7ba11e5aebc0c7d0aa4c352b46d60189bd02dd13d44671b83ca80e76b1",
+  "selection": "All final1024same24failures in both seeds; probes at first repetition and sixteen steps into same-note window.",
+  "results": [
+    {
+      "seed": 17,
+      "weight_sha256": "039fdf6a745c8b3f9404fb25b5cde6b02222710f30cf3fa6b378f01c74627f17",
+      "all_same24_cases": [
+        {
+          "roster_index": 4,
+          "same24_start": 22,
+          "probes": [
+            {
+              "step": 23,
+              "context_length": 64,
+              "older_than8_pitch_values": 56,
+              "older_than8_unique_pitches": 9,
+              "full": {
+                "mode_interval": 0,
+                "mode_probability": 0.19420695304870605,
+                "runner_up_margin": 0.04697480797767639,
+                "entropy_nats": 2.6121978759765625,
+                "negative_mass": 0.2832126021385193,
+                "zero_mass": 0.19420695304870605,
+                "positive_mass": 0.5225805044174194,
+                "expected_interval": 1.477170467376709
+              },
+              "last8_only": {
+                "mode_interval": 0,
+                "mode_probability": 0.25345373153686523,
+                "runner_up_margin": 0.15182426571846008,
+                "entropy_nats": 2.7588047981262207,
+                "negative_mass": 0.42176109552383423,
+                "zero_mass": 0.25345373153686523,
+                "positive_mass": 0.3247852325439453,
+                "expected_interval": -0.628153920173645
+              },
+              "js": 0.0453740656375885
+            },
+            {
+              "step": 38,
+              "context_length": 64,
+              "older_than8_pitch_values": 56,
+              "older_than8_unique_pitches": 8,
+              "full": {
+                "mode_interval": 0,
+                "mode_probability": 0.3756803274154663,
+                "runner_up_margin": 0.2690035402774811,
+                "entropy_nats": 2.402892589569092,
+                "negative_mass": 0.22528286278247833,
+                "zero_mass": 0.3756803274154663,
+                "positive_mass": 0.3990367650985718,
+                "expected_interval": 1.2017931938171387
+              },
+              "last8_only": {
+                "mode_interval": 0,
+                "mode_probability": 0.5229476094245911,
+                "runner_up_margin": 0.44883573055267334,
+                "entropy_nats": 2.156278133392334,
+                "negative_mass": 0.3271700143814087,
+                "zero_mass": 0.5229476094245911,
+                "positive_mass": 0.1498822271823883,
+                "expected_interval": -1.3937546014785767
+              },
+              "js": 0.06897535920143127
+            }
+          ]
+        },
+        {
+          "roster_index": 14,
+          "same24_start": 0,
+          "probes": [
+            {
+              "step": 1,
+              "context_length": 2,
+              "older_than8_pitch_values": 0,
+              "older_than8_unique_pitches": 0,
+              "full": {
+                "mode_interval": 0,
+                "mode_probability": 0.2012171596288681,
+                "runner_up_margin": 0.11322799324989319,
+                "entropy_nats": 3.182279109954834,
+                "negative_mass": 0.4889134466648102,
+                "zero_mass": 0.2012171596288681,
+                "positive_mass": 0.3098694384098053,
+                "expected_interval": -1.3710726499557495
+              },
+              "last8_only": {
+                "mode_interval": 0,
+                "mode_probability": 0.2012171596288681,
+                "runner_up_margin": 0.11322799324989319,
+                "entropy_nats": 3.182279109954834,
+                "negative_mass": 0.4889134466648102,
+                "zero_mass": 0.2012171596288681,
+                "positive_mass": 0.3098694384098053,
+                "expected_interval": -1.3710726499557495
+              },
+              "js": 0.0
+            },
+            {
+              "step": 16,
+              "context_length": 17,
+              "older_than8_pitch_values": 9,
+              "older_than8_unique_pitches": 1,
+              "full": {
+                "mode_interval": 0,
+                "mode_probability": 0.6148942708969116,
+                "runner_up_margin": 0.5466609001159668,
+                "entropy_nats": 1.8274582624435425,
+                "negative_mass": 0.2647475004196167,
+                "zero_mass": 0.6148942708969116,
+                "positive_mass": 0.12035809457302094,
+                "expected_interval": -1.1426433324813843
+              },
+              "last8_only": {
+                "mode_interval": 0,
+                "mode_probability": 0.5327275395393372,
+                "runner_up_margin": 0.4581725597381592,
+                "entropy_nats": 2.120954990386963,
+                "negative_mass": 0.31799179315567017,
+                "zero_mass": 0.5327275395393372,
+                "positive_mass": 0.1492806375026703,
+                "expected_interval": -1.3081045150756836
+              },
+              "js": 0.004328504204750061
+            }
+          ]
+        },
+        {
+          "roster_index": 15,
+          "same24_start": 72,
+          "probes": [
+            {
+              "step": 73,
+              "context_length": 64,
+              "older_than8_pitch_values": 56,
+              "older_than8_unique_pitches": 3,
+              "full": {
+                "mode_interval": 0,
+                "mode_probability": 0.38424891233444214,
+                "runner_up_margin": 0.05504196882247925,
+                "entropy_nats": 1.8522982597351074,
+                "negative_mass": 0.5664367079734802,
+                "zero_mass": 0.38424891233444214,
+                "positive_mass": 0.04931427538394928,
+                "expected_interval": -3.1139373779296875
+              },
+              "last8_only": {
+                "mode_interval": 0,
+                "mode_probability": 0.35733136534690857,
+                "runner_up_margin": 0.04636046290397644,
+                "entropy_nats": 2.0754499435424805,
+                "negative_mass": 0.5625728368759155,
+                "zero_mass": 0.35733136534690857,
+                "positive_mass": 0.08009572327136993,
+                "expected_interval": -2.8598721027374268
+              },
+              "js": 0.01382390782237053
+            },
+            {
+              "step": 88,
+              "context_length": 64,
+              "older_than8_pitch_values": 56,
+              "older_than8_unique_pitches": 2,
+              "full": {
+                "mode_interval": 0,
+                "mode_probability": 0.664204478263855,
+                "runner_up_margin": 0.586595356464386,
+                "entropy_nats": 1.523590087890625,
+                "negative_mass": 0.28711554408073425,
+                "zero_mass": 0.664204478263855,
+                "positive_mass": 0.04867994785308838,
+                "expected_interval": -1.7450907230377197
+              },
+              "last8_only": {
+                "mode_interval": 0,
+                "mode_probability": 0.5132856369018555,
+                "runner_up_margin": 0.4381111264228821,
+                "entropy_nats": 2.18947434425354,
+                "negative_mass": 0.3328671157360077,
+                "zero_mass": 0.5132856369018555,
+                "positive_mass": 0.15384715795516968,
+                "expected_interval": -1.4709675312042236
+              },
+              "js": 0.0271470844745636
+            }
+          ]
+        },
+        {
+          "roster_index": 16,
+          "same24_start": 0,
+          "probes": [
+            {
+              "step": 1,
+              "context_length": 18,
+              "older_than8_pitch_values": 10,
+              "older_than8_unique_pitches": 8,
+              "full": {
+                "mode_interval": 0,
+                "mode_probability": 0.28439730405807495,
+                "runner_up_margin": 0.07849474251270294,
+                "entropy_nats": 2.4756064414978027,
+                "negative_mass": 0.15856467187404633,
+                "zero_mass": 0.28439730405807495,
+                "positive_mass": 0.5570380687713623,
+                "expected_interval": 3.173753261566162
+              },
+              "last8_only": {
+                "mode_interval": 8,
+                "mode_probability": 0.2290685623884201,
+                "runner_up_margin": 0.04412566125392914,
+                "entropy_nats": 2.674237012863159,
+                "negative_mass": 0.14869479835033417,
+                "zero_mass": 0.18494290113449097,
+                "positive_mass": 0.6663622856140137,
+                "expected_interval": 4.014622211456299
+              },
+              "js": 0.010585466399788857
+            },
+            {
+              "step": 16,
+              "context_length": 33,
+              "older_than8_pitch_values": 24,
+              "older_than8_unique_pitches": 9,
+              "full": {
+                "mode_interval": 0,
+                "mode_probability": 0.5493502020835876,
+                "runner_up_margin": 0.4272468686103821,
+                "entropy_nats": 1.8563565015792847,
+                "negative_mass": 0.12057730555534363,
+                "zero_mass": 0.5493502020835876,
+                "positive_mass": 0.33007240295410156,
+                "expected_interval": 1.732658863067627
+              },
+              "last8_only": {
+                "mode_interval": 0,
+                "mode_probability": 0.5327752828598022,
+                "runner_up_margin": 0.4582136273384094,
+                "entropy_nats": 2.120279312133789,
+                "negative_mass": 0.3183930218219757,
+                "zero_mass": 0.5327752828598022,
+                "positive_mass": 0.14883165061473846,
+                "expected_interval": -1.3608828783035278
+              },
+              "js": 0.07070861011743546
+            }
+          ]
+        },
+        {
+          "roster_index": 19,
+          "same24_start": 57,
+          "probes": [
+            {
+              "step": 58,
+              "context_length": 64,
+              "older_than8_pitch_values": 55,
+              "older_than8_unique_pitches": 6,
+              "full": {
+                "mode_interval": 0,
+                "mode_probability": 0.35784927010536194,
+                "runner_up_margin": 0.016578376293182373,
+                "entropy_nats": 1.8779816627502441,
+                "negative_mass": 0.5739796757698059,
+                "zero_mass": 0.35784927010536194,
+                "positive_mass": 0.06817101687192917,
+                "expected_interval": -3.468480348587036
+              },
+              "last8_only": {
+                "mode_interval": 0,
+                "mode_probability": 0.2899842858314514,
+                "runner_up_margin": 0.018511980772018433,
+                "entropy_nats": 2.221330165863037,
+                "negative_mass": 0.6121426224708557,
+                "zero_mass": 0.2899842858314514,
+                "positive_mass": 0.09787318110466003,
+                "expected_interval": -3.578749656677246
+              },
+              "js": 0.01250259205698967
+            },
+            {
+              "step": 73,
+              "context_length": 64,
+              "older_than8_pitch_values": 56,
+              "older_than8_unique_pitches": 2,
+              "full": {
+                "mode_interval": 0,
+                "mode_probability": 0.44511255621910095,
+                "runner_up_margin": 0.151046484708786,
+                "entropy_nats": 1.8234000205993652,
+                "negative_mass": 0.47791218757629395,
+                "zero_mass": 0.44511255621910095,
+                "positive_mass": 0.07697522640228271,
+                "expected_interval": -2.9003899097442627
+              },
+              "last8_only": {
+                "mode_interval": 0,
+                "mode_probability": 0.5327752828598022,
+                "runner_up_margin": 0.4582136273384094,
+                "entropy_nats": 2.120279312133789,
+                "negative_mass": 0.3183930218219757,
+                "zero_mass": 0.5327752828598022,
+                "positive_mass": 0.14883165061473846,
+                "expected_interval": -1.3608828783035278
+              },
+              "js": 0.05297849327325821
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 29,
+      "weight_sha256": "dd2a70eeb9b817428fdb15f86b2d2475ebc8126e85d9bea3c0a2765964efc433",
+      "all_same24_cases": [
+        {
+          "roster_index": 0,
+          "same24_start": 0,
+          "probes": [
+            {
+              "step": 1,
+              "context_length": 2,
+              "older_than8_pitch_values": 0,
+              "older_than8_unique_pitches": 0,
+              "full": {
+                "mode_interval": 0,
+                "mode_probability": 0.2482776939868927,
+                "runner_up_margin": 0.17503604292869568,
+                "entropy_nats": 3.0072593688964844,
+                "negative_mass": 0.33686748147010803,
+                "zero_mass": 0.2482776939868927,
+                "positive_mass": 0.41485482454299927,
+                "expected_interval": 0.8557307720184326
+              },
+              "last8_only": {
+                "mode_interval": 0,
+                "mode_probability": 0.2482776939868927,
+                "runner_up_margin": 0.17503604292869568,
+                "entropy_nats": 3.0072593688964844,
+                "negative_mass": 0.33686748147010803,
+                "zero_mass": 0.2482776939868927,
+                "positive_mass": 0.41485482454299927,
+                "expected_interval": 0.8557307720184326
+              },
+              "js": 0.0
+            },
+            {
+              "step": 16,
+              "context_length": 17,
+              "older_than8_pitch_values": 9,
+              "older_than8_unique_pitches": 1,
+              "full": {
+                "mode_interval": 0,
+                "mode_probability": 0.603904128074646,
+                "runner_up_margin": 0.5498818159103394,
+                "entropy_nats": 1.7839083671569824,
+                "negative_mass": 0.14630159735679626,
+                "zero_mass": 0.603904128074646,
+                "positive_mass": 0.24979433417320251,
+                "expected_interval": 0.8918396234512329
+              },
+              "last8_only": {
+                "mode_interval": 0,
+                "mode_probability": 0.5479937195777893,
+                "runner_up_margin": 0.4969208836555481,
+                "entropy_nats": 2.00520396232605,
+                "negative_mass": 0.171364888548851,
+                "zero_mass": 0.5479937195777893,
+                "positive_mass": 0.2806412875652313,
+                "expected_interval": 1.0485875606536865
+              },
+              "js": 0.003598371520638466
+            }
+          ]
+        },
+        {
+          "roster_index": 7,
+          "same24_start": 0,
+          "probes": [
+            {
+              "step": 1,
+              "context_length": 2,
+              "older_than8_pitch_values": 0,
+              "older_than8_unique_pitches": 0,
+              "full": {
+                "mode_interval": 0,
+                "mode_probability": 0.24955317378044128,
+                "runner_up_margin": 0.18256276845932007,
+                "entropy_nats": 3.016846179962158,
+                "negative_mass": 0.3384475111961365,
+                "zero_mass": 0.24955317378044128,
+                "positive_mass": 0.41199934482574463,
+                "expected_interval": 0.8431236743927002
+              },
+              "last8_only": {
+                "mode_interval": 0,
+                "mode_probability": 0.24955317378044128,
+                "runner_up_margin": 0.18256276845932007,
+                "entropy_nats": 3.016846179962158,
+                "negative_mass": 0.3384475111961365,
+                "zero_mass": 0.24955317378044128,
+                "positive_mass": 0.41199934482574463,
+                "expected_interval": 0.8431236743927002
+              },
+              "js": 0.0
+            },
+            {
+              "step": 16,
+              "context_length": 17,
+              "older_than8_pitch_values": 9,
+              "older_than8_unique_pitches": 1,
+              "full": {
+                "mode_interval": 0,
+                "mode_probability": 0.6039367318153381,
+                "runner_up_margin": 0.5504664778709412,
+                "entropy_nats": 1.7890841960906982,
+                "negative_mass": 0.14744390547275543,
+                "zero_mass": 0.6039367318153381,
+                "positive_mass": 0.2486194223165512,
+                "expected_interval": 0.9071732759475708
+              },
+              "last8_only": {
+                "mode_interval": 0,
+                "mode_probability": 0.5511429309844971,
+                "runner_up_margin": 0.5016762614250183,
+                "entropy_nats": 2.000485897064209,
+                "negative_mass": 0.17264536023139954,
+                "zero_mass": 0.5511429309844971,
+                "positive_mass": 0.276211678981781,
+                "expected_interval": 1.0485241413116455
+              },
+              "js": 0.0034946296364068985
+            }
+          ]
+        },
+        {
+          "roster_index": 12,
+          "same24_start": 0,
+          "probes": [
+            {
+              "step": 1,
+              "context_length": 64,
+              "older_than8_pitch_values": 52,
+              "older_than8_unique_pitches": 13,
+              "full": {
+                "mode_interval": 0,
+                "mode_probability": 0.1966690719127655,
+                "runner_up_margin": 0.03877055644989014,
+                "entropy_nats": 2.6097445487976074,
+                "negative_mass": 0.37348535656929016,
+                "zero_mass": 0.1966690719127655,
+                "positive_mass": 0.4298456311225891,
+                "expected_interval": 0.384292870759964
+              },
+              "last8_only": {
+                "mode_interval": 0,
+                "mode_probability": 0.22602391242980957,
+                "runner_up_margin": 0.05753530561923981,
+                "entropy_nats": 2.359130620956421,
+                "negative_mass": 0.5105972290039062,
+                "zero_mass": 0.22602391242980957,
+                "positive_mass": 0.263378769159317,
+                "expected_interval": -1.368074893951416
+              },
+              "js": 0.0391499400138855
+            },
+            {
+              "step": 16,
+              "context_length": 64,
+              "older_than8_pitch_values": 53,
+              "older_than8_unique_pitches": 13,
+              "full": {
+                "mode_interval": 0,
+                "mode_probability": 0.4735507071018219,
+                "runner_up_margin": 0.381921648979187,
+                "entropy_nats": 2.1192941665649414,
+                "negative_mass": 0.21584556996822357,
+                "zero_mass": 0.4735507071018219,
+                "positive_mass": 0.3106037378311157,
+                "expected_interval": 0.9187100529670715
+              },
+              "last8_only": {
+                "mode_interval": 0,
+                "mode_probability": 0.5461341142654419,
+                "runner_up_margin": 0.493022620677948,
+                "entropy_nats": 2.010155200958252,
+                "negative_mass": 0.17268012464046478,
+                "zero_mass": 0.5461341142654419,
+                "positive_mass": 0.2811858057975769,
+                "expected_interval": 1.0812568664550781
+              },
+              "js": 0.014164583757519722
+            }
+          ]
+        },
+        {
+          "roster_index": 13,
+          "same24_start": 33,
+          "probes": [
+            {
+              "step": 34,
+              "context_length": 64,
+              "older_than8_pitch_values": 55,
+              "older_than8_unique_pitches": 13,
+              "full": {
+                "mode_interval": 0,
+                "mode_probability": 0.33618518710136414,
+                "runner_up_margin": 0.0064778923988342285,
+                "entropy_nats": 1.955552577972412,
+                "negative_mass": 0.5254843235015869,
+                "zero_mass": 0.33618518710136414,
+                "positive_mass": 0.13833045959472656,
+                "expected_interval": -2.490455150604248
+              },
+              "last8_only": {
+                "mode_interval": -7,
+                "mode_probability": 0.5007421970367432,
+                "runner_up_margin": 0.29605424404144287,
+                "entropy_nats": 1.8372408151626587,
+                "negative_mass": 0.6813609004020691,
+                "zero_mass": 0.2046879678964615,
+                "positive_mass": 0.11395120620727539,
+                "expected_interval": -3.9998178482055664
+              },
+              "js": 0.031147388741374016
+            },
+            {
+              "step": 49,
+              "context_length": 64,
+              "older_than8_pitch_values": 55,
+              "older_than8_unique_pitches": 7,
+              "full": {
+                "mode_interval": 0,
+                "mode_probability": 0.6682485342025757,
+                "runner_up_margin": 0.5469983816146851,
+                "entropy_nats": 1.4225585460662842,
+                "negative_mass": 0.24397586286067963,
+                "zero_mass": 0.6682485342025757,
+                "positive_mass": 0.08777565509080887,
+                "expected_interval": -0.9523751139640808
+              },
+              "last8_only": {
+                "mode_interval": 0,
+                "mode_probability": 0.5510923266410828,
+                "runner_up_margin": 0.50018310546875,
+                "entropy_nats": 1.9964903593063354,
+                "negative_mass": 0.1694881170988083,
+                "zero_mass": 0.5510923266410828,
+                "positive_mass": 0.27941951155662537,
+                "expected_interval": 1.1125028133392334
+              },
+              "js": 0.05474713444709778
+            }
+          ]
+        },
+        {
+          "roster_index": 14,
+          "same24_start": 0,
+          "probes": [
+            {
+              "step": 1,
+              "context_length": 2,
+              "older_than8_pitch_values": 0,
+              "older_than8_unique_pitches": 0,
+              "full": {
+                "mode_interval": 0,
+                "mode_probability": 0.2668030261993408,
+                "runner_up_margin": 0.20684561133384705,
+                "entropy_nats": 2.9667210578918457,
+                "negative_mass": 0.329985111951828,
+                "zero_mass": 0.2668030261993408,
+                "positive_mass": 0.4032118618488312,
+                "expected_interval": 1.0916131734848022
+              },
+              "last8_only": {
+                "mode_interval": 0,
+                "mode_probability": 0.2668030261993408,
+                "runner_up_margin": 0.20684561133384705,
+                "entropy_nats": 2.9667210578918457,
+                "negative_mass": 0.329985111951828,
+                "zero_mass": 0.2668030261993408,
+                "positive_mass": 0.4032118618488312,
+                "expected_interval": 1.0916131734848022
+              },
+              "js": 0.0
+            },
+            {
+              "step": 16,
+              "context_length": 17,
+              "older_than8_pitch_values": 9,
+              "older_than8_unique_pitches": 1,
+              "full": {
+                "mode_interval": 0,
+                "mode_probability": 0.5999506115913391,
+                "runner_up_margin": 0.5432504415512085,
+                "entropy_nats": 1.7984645366668701,
+                "negative_mass": 0.14722752571105957,
+                "zero_mass": 0.5999506115913391,
+                "positive_mass": 0.2528218626976013,
+                "expected_interval": 0.9568213224411011
+              },
+              "last8_only": {
+                "mode_interval": 0,
+                "mode_probability": 0.5426644682884216,
+                "runner_up_margin": 0.49091362953186035,
+                "entropy_nats": 2.026746988296509,
+                "negative_mass": 0.1746179312467575,
+                "zero_mass": 0.5426644682884216,
+                "positive_mass": 0.28271758556365967,
+                "expected_interval": 1.1279670000076294
+              },
+              "js": 0.004084067419171333
+            }
+          ]
+        },
+        {
+          "roster_index": 16,
+          "same24_start": 7,
+          "probes": [
+            {
+              "step": 8,
+              "context_length": 25,
+              "older_than8_pitch_values": 16,
+              "older_than8_unique_pitches": 9,
+              "full": {
+                "mode_interval": 0,
+                "mode_probability": 0.29432782530784607,
+                "runner_up_margin": 0.03886851668357849,
+                "entropy_nats": 2.270138740539551,
+                "negative_mass": 0.20868182182312012,
+                "zero_mass": 0.29432782530784607,
+                "positive_mass": 0.4969903230667114,
+                "expected_interval": 1.848205804824829
+              },
+              "last8_only": {
+                "mode_interval": 0,
+                "mode_probability": 0.35969746112823486,
+                "runner_up_margin": 0.06470620632171631,
+                "entropy_nats": 1.9395285844802856,
+                "negative_mass": 0.1961330771446228,
+                "zero_mass": 0.35969746112823486,
+                "positive_mass": 0.4441695213317871,
+                "expected_interval": 1.6749781370162964
+              },
+              "js": 0.027570268139243126
+            },
+            {
+              "step": 23,
+              "context_length": 40,
+              "older_than8_pitch_values": 31,
+              "older_than8_unique_pitches": 10,
+              "full": {
+                "mode_interval": 0,
+                "mode_probability": 0.603416919708252,
+                "runner_up_margin": 0.5200040340423584,
+                "entropy_nats": 1.7096309661865234,
+                "negative_mass": 0.13017913699150085,
+                "zero_mass": 0.603416919708252,
+                "positive_mass": 0.2664039134979248,
+                "expected_interval": 1.0508074760437012
+              },
+              "last8_only": {
+                "mode_interval": 0,
+                "mode_probability": 0.5470608472824097,
+                "runner_up_margin": 0.49378702044487,
+                "entropy_nats": 2.010958194732666,
+                "negative_mass": 0.17319107055664062,
+                "zero_mass": 0.5470608472824097,
+                "positive_mass": 0.2797481119632721,
+                "expected_interval": 1.0471419095993042
+              },
+              "js": 0.013944542035460472
+            }
+          ]
+        },
+        {
+          "roster_index": 18,
+          "same24_start": 7,
+          "probes": [
+            {
+              "step": 8,
+              "context_length": 64,
+              "older_than8_pitch_values": 54,
+              "older_than8_unique_pitches": 18,
+              "full": {
+                "mode_interval": 0,
+                "mode_probability": 0.3200530707836151,
+                "runner_up_margin": 0.17609640955924988,
+                "entropy_nats": 2.437523365020752,
+                "negative_mass": 0.4287162721157074,
+                "zero_mass": 0.3200530707836151,
+                "positive_mass": 0.2512306571006775,
+                "expected_interval": -0.929681658744812
+              },
+              "last8_only": {
+                "mode_interval": -2,
+                "mode_probability": 0.28393203020095825,
+                "runner_up_margin": 0.12267984449863434,
+                "entropy_nats": 2.323673725128174,
+                "negative_mass": 0.6499409079551697,
+                "zero_mass": 0.1317882239818573,
+                "positive_mass": 0.21827079355716705,
+                "expected_interval": -1.8782401084899902
+              },
+              "js": 0.07387944310903549
+            },
+            {
+              "step": 23,
+              "context_length": 64,
+              "older_than8_pitch_values": 55,
+              "older_than8_unique_pitches": 16,
+              "full": {
+                "mode_interval": 0,
+                "mode_probability": 0.6092612743377686,
+                "runner_up_margin": 0.5232235193252563,
+                "entropy_nats": 1.7265782356262207,
+                "negative_mass": 0.22983460128307343,
+                "zero_mass": 0.6092612743377686,
+                "positive_mass": 0.16090412437915802,
+                "expected_interval": -0.2629828453063965
+              },
+              "last8_only": {
+                "mode_interval": 0,
+                "mode_probability": 0.5433970093727112,
+                "runner_up_margin": 0.4904106557369232,
+                "entropy_nats": 2.0208241939544678,
+                "negative_mass": 0.1739518791437149,
+                "zero_mass": 0.5433970093727112,
+                "positive_mass": 0.2826510965824127,
+                "expected_interval": 1.1088486909866333
+              },
+              "js": 0.02069038897752762
+            }
+          ]
+        },
+        {
+          "roster_index": 19,
+          "same24_start": 0,
+          "probes": [
+            {
+              "step": 1,
+              "context_length": 64,
+              "older_than8_pitch_values": 54,
+              "older_than8_unique_pitches": 17,
+              "full": {
+                "mode_interval": 0,
+                "mode_probability": 0.14818701148033142,
+                "runner_up_margin": 0.009861230850219727,
+                "entropy_nats": 2.619210958480835,
+                "negative_mass": 0.34924328327178955,
+                "zero_mass": 0.14818701148033142,
+                "positive_mass": 0.5025697946548462,
+                "expected_interval": 1.2152255773544312
+              },
+              "last8_only": {
+                "mode_interval": 5,
+                "mode_probability": 0.3129560351371765,
+                "runner_up_margin": 0.16256965696811676,
+                "entropy_nats": 2.504502773284912,
+                "negative_mass": 0.29038006067276,
+                "zero_mass": 0.15038637816905975,
+                "positive_mass": 0.5592336654663086,
+                "expected_interval": 1.5822302103042603
+              },
+              "js": 0.040056273341178894
+            },
+            {
+              "step": 16,
+              "context_length": 64,
+              "older_than8_pitch_values": 53,
+              "older_than8_unique_pitches": 16,
+              "full": {
+                "mode_interval": 0,
+                "mode_probability": 0.5311987400054932,
+                "runner_up_margin": 0.433529257774353,
+                "entropy_nats": 1.8728599548339844,
+                "negative_mass": 0.1590864211320877,
+                "zero_mass": 0.5311987400054932,
+                "positive_mass": 0.30971479415893555,
+                "expected_interval": 1.2919577360153198
+              },
+              "last8_only": {
+                "mode_interval": 0,
+                "mode_probability": 0.5438835024833679,
+                "runner_up_margin": 0.49179887771606445,
+                "entropy_nats": 2.0234627723693848,
+                "negative_mass": 0.17420123517513275,
+                "zero_mass": 0.5438835024833679,
+                "positive_mass": 0.28191518783569336,
+                "expected_interval": 1.108834981918335
+              },
+              "js": 0.03175358101725578
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "optimizer_updates": 0,
+  "music_quality_verified": false,
+  "installed": false,
+  "limitations": [
+    "Last8truncation is an OOD context-sensitivity query, not a musical correctness label.",
+    "A same-note prefix is not universally wrong; this diagnoses long attractors in the user-rejected trajectories.",
+    "No sole causal claim about GRU memory, no correction, sampling or architecture benefit asserted."
+  ]
+}

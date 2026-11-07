@@ -1,0 +1,47 @@
+17 100 2.9022371768951416
+17 200 2.5975658893585205
+MILESTONE 17 204 train 0.29378342245989303 validation 0.1679617453676031
+17 300 2.608499050140381
+17 400 2.2846853733062744
+17 500 2.254319190979004
+Traceback (most recent call last):
+  File "/workspace/midi-predictor/scripts/train-attention-context-v101.py", line 34, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/midi-predictor/scripts/train-attention-context-v101.py", line 31, in main
+    training=base.evaluate(m,rows,train,views,dv,wv);validation=base.evaluate(m,rows,val,views,dv,wv);cases=[dict(roster_index=k,**base.rollout(m,rows[i],timings[i],states[i],durations,waits,True)) for k,i in enumerate(roster)];file=ROOT/f'training/weights/research/attention-context-v101-seed{seed}-step{step}.safetensors';save_file(m.state_dict(),str(file));torch.save(dict(model=m.state_dict(),optimizer=opt.state_dict(),torch_rng=torch.get_rng_state(),seed=seed,updates=step,protocol=protocol,sampler_scope='Reconstruct deterministic fixed_batches and skip completed updates.'),run/f'seed{seed}-step{step}-resume.pt');curve.append(dict(updates=step,train=training,validation=validation,weight_path=str(file.relative_to(ROOT)),weight_sha256=hashlib.sha256(file.read_bytes()).hexdigest(),rollouts=cases));print('MILESTONE',seed,step,'train',training['pitch_accuracy'],'validation',validation['pitch_accuracy'],flush=True)
+                                                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/midi-predictor/scripts/train-meter-attacks-v94.py", line 60, in rollout
+    x=torch.tensor([[a+(b if meter_on else [0.]*5) for a,b in zip(representation_features(context,'relative'),timing)]]);z=masked_heads(m,x,torch.tensor([len(context)]),torch.tensor([context[-1]['pitch']]),'relative');p,r,d,w=[int(head.argmax()) for head in z]
+                                                                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/midi-predictor/training/relative_written_attack.py", line 21, in masked_heads
+    z=model(x,lengths);classes=torch.arange(255,device=x.device)[None,:]
+      ^^^^^^^^^^^^^^^^
+  File "/workspace/midi-research-env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/midi-research-env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/midi-predictor/training/attention_written_attack.py", line 16, in forward
+    embedded=torch.cat([self.pitch(x[:,:,0].long()),self.role(x[:,:,1].long()),x[:,:,2:3],x[:,:,3:8]],-1);h=self.input_projection(embedded)+self.positions[:x.shape[1]][None,:,:];count=x.shape[1];mask=torch.triu(torch.ones(count,count,dtype=torch.bool,device=x.device),diagonal=1);padding=torch.arange(count,device=x.device)[None,:]>=lengths[:,None];h=self.output_projection(self.norm(self.encoder(h,mask=mask,src_key_padding_mask=padding)))
+                                                                                                                                                                                                                                                                                                                                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/midi-research-env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/midi-research-env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/midi-research-env/lib/python3.12/site-packages/torch/nn/modules/transformer.py", line 524, in forward
+    output = mod(
+             ^^^^
+  File "/workspace/midi-research-env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/midi-research-env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/midi-research-env/lib/python3.12/site-packages/torch/nn/modules/transformer.py", line 902, in forward
+    return torch._transformer_encoder_layer_fwd(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

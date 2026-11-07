@@ -1,0 +1,19 @@
+{
+  "status": "ABORTED_CAPACITY_SANITY_TEST_FAILED",
+  "reason": "Measured attention28754vsGRU29090; intended near-equal capacity assertion failed. Trial was started before this failure was inspected; own job interrupted and artifacts retained. No performance-based selection.",
+  "retained_partial_weights": [
+    "attention-context-v101-seed17-step204.safetensors"
+  ],
+  "music_quality_verified": false,
+  "installed": false,
+  "exit_code": 130,
+  "weight_sha256": {
+    "attention-context-v101-seed17-step204.safetensors": "c6400582d88e6af848ba2bb4d66113cd13f632705b84c0f05608d0fc34747a6c"
+  },
+  "retained_resume_archives": [
+    {
+      "file": "seed17-step204-resume.pt.gz",
+      "uncompressed_sha256": "739c38f444b861d7d98f0122cc92bad9e037e054e70d4085a77fa2efa6627e41"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "status": "RESEARCH_ARCHITECTURE_COMPARISON_NOT_INSTALLED",
+  "report": "training/reports/attention-context-v101-training.json",
+  "models": [
+    {
+      "seed": 17,
+      "updates": 204,
+      "weight_path": "training/weights/research/attention-context-v101-seed17-step204.safetensors",
+      "weight_sha256": "39aecd1937dd7742dc814ebdd970642a68545ce75a56360199a9d0fe26275161",
+      "resume_archive": "training/research-archives/attention-context-v101/seed17-step204-resume.pt.gz",
+      "resume_uncompressed_sha256": "569a72f94ba13a3599e169533f129bbb5bab85bacb8cc0e095101c5475f7c9ac",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 17,
+      "updates": 512,
+      "weight_path": "training/weights/research/attention-context-v101-seed17-step512.safetensors",
+      "weight_sha256": "0e0d83a5c84c304335d7a25b78218a2cb5a715ee4e5fc100ad6bcb27c9b77b35",
+      "resume_archive": "training/research-archives/attention-context-v101/seed17-step512-resume.pt.gz",
+      "resume_uncompressed_sha256": "96116fffe6b20769eaaa878fc1b9bf9cd924b2b45d56c11781ab396f68d3e3b4",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 17,
+      "updates": 1024,
+      "weight_path": "training/weights/research/attention-context-v101-seed17-step1024.safetensors",
+      "weight_sha256": "7a4d602a238fe28be16036b2fe5a88349e573a785a2047fd4931af661a3e10cf",
+      "resume_archive": "training/research-archives/attention-context-v101/seed17-step1024-resume.pt.gz",
+      "resume_uncompressed_sha256": "c0c8f59a600d7fc13f614d09979916cd48dad70946928a49e8b9b7b159c04c7e",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 29,
+      "updates": 204,
+      "weight_path": "training/weights/research/attention-context-v101-seed29-step204.safetensors",
+      "weight_sha256": "5899594c04ecf7b0c97b0baa1ecd0cb50a8f2dba438b7554c11a2b05d0b6995a",
+      "resume_archive": "training/research-archives/attention-context-v101/seed29-step204-resume.pt.gz",
+      "resume_uncompressed_sha256": "236da40d5dcf2912de2b92a29ddeeaf61921a2550897c35f2bcd7c19758060d1",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 29,
+      "updates": 512,
+      "weight_path": "training/weights/research/attention-context-v101-seed29-step512.safetensors",
+      "weight_sha256": "191f09104714f28ede1227eaa3c1dcb350d9d8e55c5235f78569c0fa8bdef737",
+      "resume_archive": "training/research-archives/attention-context-v101/seed29-step512-resume.pt.gz",
+      "resume_uncompressed_sha256": "90b653aff136d38c1c2aea4e832ab9bda1b9c46f3422b8f1a706efc4684af8c8",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 29,
+      "updates": 1024,
+      "weight_path": "training/weights/research/attention-context-v101-seed29-step1024.safetensors",
+      "weight_sha256": "e8f96077b3e9cc2e13ceab0ce89eadae0b64eab4322ef68aaa6eabf441dbf5a2",
+      "resume_archive": "training/research-archives/attention-context-v101/seed29-step1024-resume.pt.gz",
+      "resume_uncompressed_sha256": "e670a1ed8ac139a979fc078e536ba61c9a4133870d314bbbd41eae8f10dbcdd7",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    }
+  ],
+  "music_quality_verified": false,
+  "installed": false
+}
