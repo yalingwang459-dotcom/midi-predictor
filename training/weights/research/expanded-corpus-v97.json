@@ -1,0 +1,90 @@
+{
+  "status": "RESEARCH_ONLY_NOT_STUDIO_MODEL",
+  "report": "training/reports/expanded-corpus-v97-training.json",
+  "protocol": "training/reports/expanded-corpus-v97-protocol.json",
+  "source_scope": "Personal research on CC BY-SA editions; not commercially cleared",
+  "installed": false,
+  "music_quality_verified": false,
+  "models": [
+    {
+      "seed": 17,
+      "variant": "fixed_target",
+      "parameters": 29090,
+      "weight_path": "training/weights/research/expanded-corpus-v97-fixed_target-seed17.safetensors",
+      "weight_sha256": "21785144d5ecbf651fd50416fb0fafa7b020d3a155b663e188151a1b026ea569",
+      "resume_archive": "training/research-archives/expanded-corpus-v97/fixed_target-seed17-resume.pt.gz",
+      "resume_uncompressed_sha256": "c5e50d7412f55cd3ce0c96eaf4c54bc1b2e66c7c9e066ab9455c373285e959fc",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 17,
+      "variant": "fixed_work",
+      "parameters": 29090,
+      "weight_path": "training/weights/research/expanded-corpus-v97-fixed_work-seed17.safetensors",
+      "weight_sha256": "da1df9d12a2fa9212f2b6dcecf3c226bc5c80e3adafa4741db5be36c58fd6c9f",
+      "resume_archive": "training/research-archives/expanded-corpus-v97/fixed_work-seed17-resume.pt.gz",
+      "resume_uncompressed_sha256": "4e73fabb00e645426ab541ed7a86c929973082c3aca0a24dc024934668d650b8",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 17,
+      "variant": "expanded_target",
+      "parameters": 29090,
+      "weight_path": "training/weights/research/expanded-corpus-v97-expanded_target-seed17.safetensors",
+      "weight_sha256": "74de015316170b4cb939e2f230aa6b9a2ad1c6c2733d1bd3f4e55e09ff969837",
+      "resume_archive": "training/research-archives/expanded-corpus-v97/expanded_target-seed17-resume.pt.gz",
+      "resume_uncompressed_sha256": "6ba97f0d31302dae782de6b794684928e96e8141ae910ac8441a1003ff2b159f",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 17,
+      "variant": "expanded_work",
+      "parameters": 29090,
+      "weight_path": "training/weights/research/expanded-corpus-v97-expanded_work-seed17.safetensors",
+      "weight_sha256": "90f2572cec8b49560ae278811174559825063443c3b208782043a38904a0b77f",
+      "resume_archive": "training/research-archives/expanded-corpus-v97/expanded_work-seed17-resume.pt.gz",
+      "resume_uncompressed_sha256": "e635ce1c3777e318843b2acf59dc5a0152f8d5e038ded7dd9f38693ac08b0781",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 29,
+      "variant": "fixed_target",
+      "parameters": 29090,
+      "weight_path": "training/weights/research/expanded-corpus-v97-fixed_target-seed29.safetensors",
+      "weight_sha256": "d32ad6d5eaeb5ef118325ab123cf21ff00bb930de80623e020f2e31b2e0833d9",
+      "resume_archive": "training/research-archives/expanded-corpus-v97/fixed_target-seed29-resume.pt.gz",
+      "resume_uncompressed_sha256": "b230c83aaa043701c4843da7dcc0bcaa69933c4f938bdcca1d2d734215afea2f",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 29,
+      "variant": "fixed_work",
+      "parameters": 29090,
+      "weight_path": "training/weights/research/expanded-corpus-v97-fixed_work-seed29.safetensors",
+      "weight_sha256": "b2b3048caa3d693bb9397dbe4caa6141cc8042de4ddc49a04729b1f169aa4940",
+      "resume_archive": "training/research-archives/expanded-corpus-v97/fixed_work-seed29-resume.pt.gz",
+      "resume_uncompressed_sha256": "9029987681e8c8d0d625518c44f80efeb21b35af7b48618054242b68027a299c",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 29,
+      "variant": "expanded_target",
+      "parameters": 29090,
+      "weight_path": "training/weights/research/expanded-corpus-v97-expanded_target-seed29.safetensors",
+      "weight_sha256": "995e2fb5dc42a11fa618086729e47e76123b791fe12bddd6317f4b4fe2a8112d",
+      "resume_archive": "training/research-archives/expanded-corpus-v97/expanded_target-seed29-resume.pt.gz",
+      "resume_uncompressed_sha256": "466d7622c16fbb0fc7d26487fe0321bf20499611381df88f6a274e4bede8d5ce",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 29,
+      "variant": "expanded_work",
+      "parameters": 29090,
+      "weight_path": "training/weights/research/expanded-corpus-v97-expanded_work-seed29.safetensors",
+      "weight_sha256": "36d489d11d643a307e713c7d69f742e25398b380acbae590a49dd9471215fa59",
+      "resume_archive": "training/research-archives/expanded-corpus-v97/expanded_work-seed29-resume.pt.gz",
+      "resume_uncompressed_sha256": "4d32eabfb9e2aa667f45465566920a0162b5fcfb432d0da60eed168caecd7c27",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    }
+  ]
+}
