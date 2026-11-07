@@ -1,0 +1,47 @@
+{
+  "status": "DIAGNOSTIC_MEMORIZATION_ONLY_NOT_MUSIC_MODEL",
+  "installable": false,
+  "music_quality_verified": false,
+  "installed": false,
+  "report": "training/reports/learnability-v98-training.json",
+  "models": [
+    {
+      "seed": 17,
+      "parameters": 29090,
+      "snapshots": [
+        {
+          "updates": 204,
+          "weight_path": "training/weights/research/learnability-v98-seed17-step204.safetensors",
+          "weight_sha256": "d2d794369f2ab833cc8dede52e2535cf237d024c6d3e46359ba27a96b69b3274"
+        },
+        {
+          "updates": 1024,
+          "weight_path": "training/weights/research/learnability-v98-seed17-step1024.safetensors",
+          "weight_sha256": "9bb6c31807b977c7b5bb56d48518e706af53b93c86ba7b37a6a42b4184f64e74"
+        }
+      ],
+      "resume_archive": "training/research-archives/learnability-v98/seed17-resume.pt.gz",
+      "resume_uncompressed_sha256": "66806c2492c26df7917e390d660985cbde689bac058ec9dd28894fc4e1d69fb5",
+      "decision": "DIAGNOSTIC_MEMORIZATION_ONLY_NOT_MUSIC_CANDIDATE"
+    },
+    {
+      "seed": 29,
+      "parameters": 29090,
+      "snapshots": [
+        {
+          "updates": 204,
+          "weight_path": "training/weights/research/learnability-v98-seed29-step204.safetensors",
+          "weight_sha256": "bbcb10599f9e5de8fbe6af5fa3c9ea7d78b83a7a6bc3a90ef3ff716c82a78419"
+        },
+        {
+          "updates": 1024,
+          "weight_path": "training/weights/research/learnability-v98-seed29-step1024.safetensors",
+          "weight_sha256": "661dd36da48b870d7f08241cb64920759bd951f77c71efa4917c947ed7debf1a"
+        }
+      ],
+      "resume_archive": "training/research-archives/learnability-v98/seed29-resume.pt.gz",
+      "resume_uncompressed_sha256": "f5ee818350448140612b354ddeb08125e4567ec5119d756c2b4498eed4dfa7d2",
+      "decision": "DIAGNOSTIC_MEMORIZATION_ONLY_NOT_MUSIC_CANDIDATE"
+    }
+  ]
+}
