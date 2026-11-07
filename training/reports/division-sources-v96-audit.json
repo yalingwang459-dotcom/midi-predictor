@@ -1,0 +1,87 @@
+{
+  "status": "NAMED_MELODY_SOURCE_EXPANSION_REVIEW_ONLY_NOT_USED_IN_WEIGHTING_TRIAL",
+  "sources": [
+    {
+      "canonical_work": "Anonymous:Playford1685:DivisionViolin:02",
+      "collection_group": "Playford:DivisionViolin:1685",
+      "title": "2. Duke of Norfolk, or Paul's Steeple",
+      "source_repository": "https://github.com/MutopiaProject/MutopiaProject",
+      "source_revision": "2144afd6f52d56c5b6995b8b589ef1268b3139f0",
+      "source_path": "ftp/Anonymous/division-violin-02/division-violin-02.ly",
+      "source_sha256": "37387c69fb94c00781904dfc64d04756c009d601494da736f2ccf4ca9c732750",
+      "converted_sha256": "c00aa3da06aef2354494ba0ecfd5f394fdb64ee399d052f1594237fc7f64e64e",
+      "source_edition_license": "Public Domain",
+      "source_maintainer": "Allen Garvin",
+      "source_role_order": [
+        "violin",
+        "groundbass"
+      ],
+      "midi_messages_unchanged": true,
+      "melody_midi_monophonic_verified": true,
+      "melody_source_attacks": 614,
+      "records": 613,
+      "ground_bass_training_records": 0,
+      "training_admitted": false,
+      "used_in_v96_weighting_trial": false
+    },
+    {
+      "canonical_work": "Anonymous:Playford1685:DivisionViolin:04",
+      "collection_group": "Playford:DivisionViolin:1685",
+      "title": "4. Old Simon the King",
+      "source_repository": "https://github.com/MutopiaProject/MutopiaProject",
+      "source_revision": "2144afd6f52d56c5b6995b8b589ef1268b3139f0",
+      "source_path": "ftp/Anonymous/division-violin-04/division-violin-04.ly",
+      "source_sha256": "73240d696e6311e556838c7711652a71dfd11c5b09257cb89ac6c4938be69448",
+      "converted_sha256": "671e4206da053907a2350a08e17633d121d0704bd8eef0465dbc00e851521481",
+      "source_edition_license": "Public Domain",
+      "source_maintainer": "Allen Garvin",
+      "source_role_order": [
+        "violin",
+        "groundbass"
+      ],
+      "midi_messages_unchanged": true,
+      "melody_midi_monophonic_verified": true,
+      "melody_source_attacks": 560,
+      "records": 559,
+      "ground_bass_training_records": 0,
+      "training_admitted": false,
+      "used_in_v96_weighting_trial": false
+    },
+    {
+      "canonical_work": "Anonymous:Playford1685:DivisionViolin:23",
+      "collection_group": "Playford:DivisionViolin:1685",
+      "title": "23. Johnny Cock thy Beaver",
+      "source_repository": "https://github.com/MutopiaProject/MutopiaProject",
+      "source_revision": "2144afd6f52d56c5b6995b8b589ef1268b3139f0",
+      "source_path": "ftp/Anonymous/division-violin-23/division-violin-23.ly",
+      "source_sha256": "6deb4f85450f71cc206729e3edec1ca34258834021a2ee481bbb8c96fa5b4d98",
+      "converted_sha256": "7e4337b724f6d45cc2db8f8dd237a2e758f5e6f79276c0e7b60c4f3f73ff7b95",
+      "source_edition_license": "Public Domain",
+      "source_maintainer": "Allen Garvin",
+      "source_role_order": [
+        "violin",
+        "groundbass"
+      ],
+      "midi_messages_unchanged": true,
+      "melody_midi_monophonic_verified": true,
+      "melody_source_attacks": 539,
+      "records": 538,
+      "ground_bass_training_records": 0,
+      "training_admitted": false,
+      "used_in_v96_weighting_trial": false
+    }
+  ],
+  "new_named_works": 3,
+  "new_collection_groups": 1,
+  "records": 1710,
+  "uncompressed_sha256": "ccedfd545d5606145f74f47ae46d0357099b475c066c7e0675f1680ce02488fd",
+  "optimizer_updates": 0,
+  "training_admitted": false,
+  "limitations": [
+    "Three distinct named tunes, but all share one edition/collection group; keep that group together in future data splits.",
+    "Violin is explicitly notated over separate ground bass; do not call it certified unaccompanied repertoire or turn bass into extra melody examples.",
+    "Each complete original edition and both note streams retained; no highest-pitch extraction or cropping.",
+    "These new source records are not mixed into the current work-weighting experiment.",
+    "Public Domain edition attribution retained; structural checks do not establish musicality or model improvement."
+  ]
+}

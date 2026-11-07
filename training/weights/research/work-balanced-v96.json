@@ -1,0 +1,50 @@
+{
+  "status": "RESEARCH_ONLY_NOT_STUDIO_MODEL",
+  "report": "training/reports/work-balanced-v96-training.json",
+  "protocol": "training/reports/work-balanced-v96-protocol.json",
+  "source_scope": "Personal research on CC BY-SA editions; not commercially cleared",
+  "installed": false,
+  "music_quality_verified": false,
+  "models": [
+    {
+      "seed": 17,
+      "variant": "per_target",
+      "parameters": 29041,
+      "weight_path": "training/weights/research/work-balanced-v96-per_target-seed17.safetensors",
+      "weight_sha256": "83c5c3bf14fa898557917ca267ee57839ab1b34f07f38e639af5be2ff9e01722",
+      "resume_archive": "training/research-archives/work-balanced-v96/per_target-seed17-resume.pt.gz",
+      "resume_uncompressed_sha256": "1a241c458d482ba6560d655bc4686ccd81eafbf33cce3d394b9ca374c5fa29f5",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 17,
+      "variant": "per_work",
+      "parameters": 29041,
+      "weight_path": "training/weights/research/work-balanced-v96-per_work-seed17.safetensors",
+      "weight_sha256": "f78e0681d6781256dc175e6450728bea7c7ae03bdd579170ed4ab1d4d1a80ba0",
+      "resume_archive": "training/research-archives/work-balanced-v96/per_work-seed17-resume.pt.gz",
+      "resume_uncompressed_sha256": "cdafd17a72ca1934834ae164bbc8bcc193971cdc79044238b66311011ff45b2e",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 29,
+      "variant": "per_target",
+      "parameters": 29041,
+      "weight_path": "training/weights/research/work-balanced-v96-per_target-seed29.safetensors",
+      "weight_sha256": "d80b0138b0476cfd3e6e0b1e774bba9a4753228b948b5d538b552c2c4214d79d",
+      "resume_archive": "training/research-archives/work-balanced-v96/per_target-seed29-resume.pt.gz",
+      "resume_uncompressed_sha256": "8b74fc92263a9171659615afa19536d5c344850b03f1ad2e8aab9ff3f1be297f",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    },
+    {
+      "seed": 29,
+      "variant": "per_work",
+      "parameters": 29041,
+      "weight_path": "training/weights/research/work-balanced-v96-per_work-seed29.safetensors",
+      "weight_sha256": "7336464393bfec1c0ee99232844be5cc98c6d7ba0bf01b8db94f643d13d8bb48",
+      "resume_archive": "training/research-archives/work-balanced-v96/per_work-seed29-resume.pt.gz",
+      "resume_uncompressed_sha256": "4c6c2e4e6ac1beb8a4ebc995a659a234cad4b9f062ed0146a82b27ad8823a454",
+      "decision": "FAILED_RAW_ROLLOUT_GATE_NO_PROMOTION"
+    }
+  ]
+}
