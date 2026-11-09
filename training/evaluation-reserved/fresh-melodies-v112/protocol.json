@@ -1,0 +1,20 @@
+{
+  "status": "FROZEN_BEFORE_MODEL_OUTPUTS_EVALUATION_ONLY",
+  "revision": "2144afd6f52d56c5b6995b8b589ef1268b3139f0",
+  "sources": [
+    {"slug":"telemann-canon1","work":"TelemannGP:CanonicSonata:1","group":"TelemannGP:CanonicSonatas:collection","path":"ftp/TelemannGP/TelemannGP-canons-sonate1/TelemannGP-canons-sonate1.ly","variables":["vivace","adagio","allegro"],"domain":"instrumental_duet_leading_line","voice_id":null},
+    {"slug":"telemann-canon2","work":"TelemannGP:CanonicSonata:2","group":"TelemannGP:CanonicSonatas:collection","path":"ftp/TelemannGP/TelemannGP-canons-sonate2/TelemannGP-canons-sonate2.ly","variables":["PrestoSII","LargoSII","VivaceSII"],"domain":"instrumental_duet_leading_line","voice_id":null},
+    {"slug":"mozart-k518","work":"MozartWA:KV518","group":"MozartWA:Lieder:TomasiEdition","path":"ftp/MozartWA/KV518/k518/k518-lys/k518.ly","variables":["melody"],"domain":"accompanied_song_vocal_line","voice_id":"mel"},
+    {"slug":"mozart-k523","work":"MozartWA:KV523","group":"MozartWA:Lieder:TomasiEdition","path":"ftp/MozartWA/KV523/k523/k523-lys/k523.ly","variables":["melody"],"domain":"accompanied_song_vocal_line","voice_id":"mel"},
+    {"slug":"schubert-d257","work":"SchubertF:D257","group":"SchubertF:ReservedLieder","path":"ftp/SchubertF/D257/SchubertF-D257-Heidenroeslein/SchubertF-D257-Heidenroeslein.ly","variables":["notePartChant"],"domain":"accompanied_song_vocal_line","voice_id":"chant"},
+    {"slug":"schubert-d498","work":"SchubertF:D498","group":"SchubertF:ReservedLieder","path":"ftp/SchubertF/D498/schubert_wiegen_lied/schubert_wiegen_lied.ly","variables":["melody"],"domain":"accompanied_song_vocal_line","voice_id":"mel"}
+  ],
+  "admission": "Whole named melody/movement only. Preserve original full score and rejected streams. No highest-pitch selection or cropping. Resolve only exact contiguous same-pitch main-note ties; reject ambiguity. Verify isolated named voice against original notation stream and compiler MIDI. Public Domain edition declarations retained.",
+  "roster": "For every admitted whole line, take rows with >=8 observed attacks and >=32 actual following source attacks. Select indices floor((N-1)*q) for q=1/4,1/2,3/4 of this source-position-ordered eligible list; deduplicate. Freeze roster before loading model weights.",
+  "generation": "Report 32-attack continuations and separate 96-attack stress continuations for all fixed prefixes; actual source32 reference available for every prefix. Do not compare counts directly to older96-only roster as an improvement claim.",
+  "models": "Both seeds17/29, v106 expanded fixed final512, v111 width48 final512, and v111 width128 final512. Every model is frozen; report all, no favorable checkpoint selection.",
+  "limits": "Six works are three heldout families/composers, not broad cross-style certification. Duet lead and song lines are not certified unaccompanied solo repertoire. Once evaluated this set becomes a regression set, not perpetually untouched validation.",
+  "optimizer_updates": 0,
+  "training_admitted": false,
+  "installed": false
+}

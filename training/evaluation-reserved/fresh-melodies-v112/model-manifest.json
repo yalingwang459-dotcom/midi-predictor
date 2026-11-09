@@ -1,0 +1,58 @@
+{
+  "models": [
+    {
+      "family": "v106",
+      "seed": 17,
+      "hidden": 48,
+      "weight_path": "training/weights/research/horn-expansion-v106-expanded-seed17-step512.safetensors",
+      "weight_sha256": "58d878041844ddc9a8a96c7ad8c1c607961ac64d6e2968ef7a2aa0439b7001e8"
+    },
+    {
+      "family": "v106",
+      "seed": 29,
+      "hidden": 48,
+      "weight_path": "training/weights/research/horn-expansion-v106-expanded-seed29-step512.safetensors",
+      "weight_sha256": "290a39cc3cb0ed9d248aa08a1121b2ba14a655eb666e5c323461b7cc19a05b12"
+    },
+    {
+      "family": "v111",
+      "seed": 17,
+      "hidden": 48,
+      "weight_path": "training/weights/research/gru-width-v111-width48-seed17-step512.safetensors",
+      "weight_sha256": "ea667c8a59b5432b57852eb3405b1dd1d51f90989ff5964dae7bf43cd1be2d74"
+    },
+    {
+      "family": "v111",
+      "seed": 17,
+      "hidden": 128,
+      "weight_path": "training/weights/research/gru-width-v111-width128-seed17-step512.safetensors",
+      "weight_sha256": "29fa547d27372fc970bad5c5ab5dd87804275c87022f8ef3d494add10cb98670"
+    },
+    {
+      "family": "v111",
+      "seed": 29,
+      "hidden": 48,
+      "weight_path": "training/weights/research/gru-width-v111-width48-seed29-step512.safetensors",
+      "weight_sha256": "6c1d0bb84523116c9c06d4f3e9c2e3347ad2ae4d710f4cf34784a6e4e2c26424"
+    },
+    {
+      "family": "v111",
+      "seed": 29,
+      "hidden": 128,
+      "weight_path": "training/weights/research/gru-width-v111-width128-seed29-step512.safetensors",
+      "weight_sha256": "2fd4b513a73791294ebd73a6419f2f9cb004480ba9c4339676dd6c7716f9e18b"
+    }
+  ],
+  "inputs": {
+    "training/evaluation-reserved/fresh-melodies-v112/protocol.json": "adfb1da63b034677922eba45e2e9ee40de166af9448ce9b4ce82cce511ad6f9c",
+    "training/evaluation-reserved/fresh-melodies-v112/roster.json": "0476af391ee7a358a277cccf11ab3c2ce70904c88e4cb47d31ea3cbd8cb750d5",
+    "training/evaluation-reserved/fresh-melodies-v112/notation-lines.json": "575a4ae5d7b1e77b99b3b43b26a23b5704dcc879a0b12e5210f0ee64eeabbecb",
+    "training/research-archives/fresh-heldout-v112/evaluation-records.jsonl.gz": "3e19e50f4d93e6ff27a3b7aa583599819a644d957a0e31acdf4a8fd03a58459b"
+  },
+  "horizons": [
+    32,
+    96
+  ],
+  "checkpoint_selection": "All predeclared final checkpoints and both seeds; no tuning",
+  "optimizer_updates": 0
+}
