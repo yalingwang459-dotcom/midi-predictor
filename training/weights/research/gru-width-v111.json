@@ -1,0 +1,81 @@
+{
+  "status": "WIDER_STATE_REDUCES_BOUNDARIES_BUT_WORSENS_CYCLES_NO_PROMOTION",
+  "models": [
+    {
+      "seed": 17,
+      "width": 48,
+      "updates": 256,
+      "weight_path": "training/weights/research/gru-width-v111-width48-seed17-step256.safetensors",
+      "weight_sha256": "d8e1dd4d649d35120edd436bd148cb9567a918a12f962a64caf5ec87bc6d2f25",
+      "resume_archive": "training/research-archives/gru-width-v111/width48-seed17-step256-resume.pt.gz",
+      "resume_uncompressed_sha256": "49e9942a0fb31a501b6dd9227f41ce5488130086baaaca8e79c83919260b729f"
+    },
+    {
+      "seed": 17,
+      "width": 48,
+      "updates": 512,
+      "weight_path": "training/weights/research/gru-width-v111-width48-seed17-step512.safetensors",
+      "weight_sha256": "ea667c8a59b5432b57852eb3405b1dd1d51f90989ff5964dae7bf43cd1be2d74",
+      "resume_archive": "training/research-archives/gru-width-v111/width48-seed17-step512-resume.pt.gz",
+      "resume_uncompressed_sha256": "ac64b4dbf57bc25171d8e61254656dd134bbc985f312e40fd67db91837791799"
+    },
+    {
+      "seed": 17,
+      "width": 128,
+      "updates": 256,
+      "weight_path": "training/weights/research/gru-width-v111-width128-seed17-step256.safetensors",
+      "weight_sha256": "75b221a0f83c08c28097e73c3b108ac31830452bf112037113fe2f625f515c4a",
+      "resume_archive": "training/research-archives/gru-width-v111/width128-seed17-step256-resume.pt.gz",
+      "resume_uncompressed_sha256": "67306c5984f6f3a32aed322764ed4cc3abd408b04f45bb48380f11573445088d"
+    },
+    {
+      "seed": 17,
+      "width": 128,
+      "updates": 512,
+      "weight_path": "training/weights/research/gru-width-v111-width128-seed17-step512.safetensors",
+      "weight_sha256": "29fa547d27372fc970bad5c5ab5dd87804275c87022f8ef3d494add10cb98670",
+      "resume_archive": "training/research-archives/gru-width-v111/width128-seed17-step512-resume.pt.gz",
+      "resume_uncompressed_sha256": "f27a12c344e68bf5439cfbeeeccdefeb4297672b0fad9496b4a32fc7d1b4b635"
+    },
+    {
+      "seed": 29,
+      "width": 48,
+      "updates": 256,
+      "weight_path": "training/weights/research/gru-width-v111-width48-seed29-step256.safetensors",
+      "weight_sha256": "f81a20c489254f393a110be97ed23f644030e553f97ee7706bad379248abfd83",
+      "resume_archive": "training/research-archives/gru-width-v111/width48-seed29-step256-resume.pt.gz",
+      "resume_uncompressed_sha256": "57c892add89bc0bc57244b40ce4c72cb37974f9788b59c38171eda4f5fa2798a"
+    },
+    {
+      "seed": 29,
+      "width": 48,
+      "updates": 512,
+      "weight_path": "training/weights/research/gru-width-v111-width48-seed29-step512.safetensors",
+      "weight_sha256": "6c1d0bb84523116c9c06d4f3e9c2e3347ad2ae4d710f4cf34784a6e4e2c26424",
+      "resume_archive": "training/research-archives/gru-width-v111/width48-seed29-step512-resume.pt.gz",
+      "resume_uncompressed_sha256": "34865f2f4b9e52e5c02378c4bd4e26998e6eb72821c4494281dc83d4ad27df6a"
+    },
+    {
+      "seed": 29,
+      "width": 128,
+      "updates": 256,
+      "weight_path": "training/weights/research/gru-width-v111-width128-seed29-step256.safetensors",
+      "weight_sha256": "2d74130e0544b160c5bb4e5725b28b81bf13bc44520b2aaecf402e94228f0dab",
+      "resume_archive": "training/research-archives/gru-width-v111/width128-seed29-step256-resume.pt.gz",
+      "resume_uncompressed_sha256": "2ef3397f596c04e9393e90a6ecd24622c4175cef8f2aefdaf7f76b47034fc1bd"
+    },
+    {
+      "seed": 29,
+      "width": 128,
+      "updates": 512,
+      "weight_path": "training/weights/research/gru-width-v111-width128-seed29-step512.safetensors",
+      "weight_sha256": "2fd4b513a73791294ebd73a6419f2f9cb004480ba9c4339676dd6c7716f9e18b",
+      "resume_archive": "training/research-archives/gru-width-v111/width128-seed29-step512-resume.pt.gz",
+      "resume_uncompressed_sha256": "1ab27a918715dad8509af5ad6d67f1d38f90c06f7ef0254e55d0dcaa772539fe"
+    }
+  ],
+  "report": "training/reports/gru-width-v111-training.json",
+  "verification": "training/reports/gru-width-v111-verification.json",
+  "music_quality_verified": false,
+  "installed": false
+}

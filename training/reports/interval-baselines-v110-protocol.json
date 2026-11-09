@@ -1,0 +1,33 @@
+{
+  "experiment": "v110 frozen reference baseline audit; no new neural training or app integration",
+  "orders": [
+    0,
+    1,
+    2,
+    4
+  ],
+  "prior_mass": 8.0,
+  "unigram_uniform_mass": 1.0,
+  "training_rows": 17400,
+  "weighted_mass": 17400.0,
+  "training_weighting": "Unique positions once; cohort importance weights sum8700old and8700new, matching v106 50/50 recent mixture without treating repeated epochs as independent observations.",
+  "context": "Only up to last4observed pitch intervals within the same last64notation-event window. No key/artist/source lookup, future note or source phrase path.",
+  "comparison": "Neural models have richer duration/role/register/clock features and historical pretraining. This is a reference baseline, not a matched neural architecture/optimization causal experiment.",
+  "validation": "Same reused two-work heldout set; no tuning of order/masses from validation. Every predefined order reported.",
+  "rollout": "Research pitch-policy baseline only: original frozen neural role/duration/wait heads retained for each seed. Neural timing sees each resulting self-fed prefix. Counts are one shared statistical model, not independently trained per neural seed.",
+  "decoder": "Raw probability argmax, original physical MIDI bound support only. No repeat ban, preferred direction, corrected pitch, temperature, sampling, retries or best example selection.",
+  "limitations": "Short ngram conditionals can incidentally regenerate source fragments. No musicality/creative/generalization approval; no claim of solving pitch completion through source phrase retrieval.",
+  "source_record_sha256": "6572fb20a3bb4f319959b3d6b0e6a6ea336fab15d5a856233dad78cc6d2287f3",
+  "neural_parents": [
+    {
+      "seed": 17,
+      "weight_path": "training/weights/research/horn-expansion-v106-expanded-seed17-step512.safetensors",
+      "weight_sha256": "58d878041844ddc9a8a96c7ad8c1c607961ac64d6e2968ef7a2aa0439b7001e8"
+    },
+    {
+      "seed": 29,
+      "weight_path": "training/weights/research/horn-expansion-v106-expanded-seed29-step512.safetensors",
+      "weight_sha256": "290a39cc3cb0ed9d248aa08a1121b2ba14a655eb666e5c323461b7cc19a05b12"
+    }
+  ]
+}

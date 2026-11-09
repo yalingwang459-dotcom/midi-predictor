@@ -93,7 +93,7 @@ def evaluate(model, rows, ids, views, dv, wv):
                 joint_accuracy=joint / len(ids), sum_head_nll=nll / len(ids), per_work=perwork)
 
 
-def rollout(model, row, timing, state, durations, waits, enabled, attacks=96):
+def rollout(model, row, timing, state, durations, waits, enabled, attacks=96, pitch_policy=None):
     # v103 appends the five clock values to supplied pitch/role/duration features.
     # Reorder register into the ninth column without changing clock arithmetic.
     model.eval()
@@ -101,4 +101,4 @@ def rollout(model, row, timing, state, durations, waits, enabled, attacks=96):
         def forward(self, x, lengths):
             return model(torch.cat([x[:, :, :3], x[:, :, 4:9], x[:, :, 3:4]], -1), lengths)
     return original_rollout(ClockOrder(), row, timing, state, durations, waits, 'adjacent', attacks,
-                            feature_function=lambda tokens: features(tokens, enabled))
+                            feature_function=lambda tokens: features(tokens, enabled), pitch_policy=pitch_policy)

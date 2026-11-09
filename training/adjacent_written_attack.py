@@ -37,7 +37,7 @@ def features_for(tokens, representation):
     raise ValueError('Unknown research representation')
 
 
-def rollout(model, row, timing, state, durations, waits, representation, attacks=96, feature_function=None):
+def rollout(model, row, timing, state, durations, waits, representation, attacks=96, feature_function=None, pitch_policy=None):
     """Original v94 raw rollout, changing only observed pitch representation."""
     context = list(row['observed'])
     timing = list(timing)
@@ -54,6 +54,8 @@ def rollout(model, row, timing, state, durations, waits, representation, attacks
             p, role, duration, wait = [int(head.argmax()) for head in heads]
             if duration == 0 or wait == 0:
                 return _result(events, 'unknown_timing_class')
+            if pitch_policy is not None:
+                p = int(pitch_policy(context))
             phase = advance(meter, phase, context[-1])
             token = dict(role='grace' if role else 'note',
                          pitch=context[-1]['pitch'] + p - 127,
