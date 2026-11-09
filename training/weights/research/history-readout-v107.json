@@ -1,0 +1,81 @@
+{
+  "status": "MIXED_REPEAT_REDUCTION_WORSE_REGISTER_DRIFT_NO_PROMOTION",
+  "models": [
+    {
+      "seed": 17,
+      "mode": "last",
+      "updates": 768,
+      "weight_path": "training/weights/research/history-readout-v107-last-seed17-step768.safetensors",
+      "weight_sha256": "2e6ea09804979b788f016e989fab3314932964c8330d3b5272a253da6c901532",
+      "resume_archive": "training/research-archives/history-readout-v107/last-seed17-step768-resume.pt.gz",
+      "resume_uncompressed_sha256": "13b29f06f3a374131c5b69c2d5867f15ba00b1110c88c05aace45477d843d538"
+    },
+    {
+      "seed": 17,
+      "mode": "last",
+      "updates": 1024,
+      "weight_path": "training/weights/research/history-readout-v107-last-seed17-step1024.safetensors",
+      "weight_sha256": "1549cc077873bb52f0a1ea0acdea9e19d4653b83b309bc678c3369c22127aaed",
+      "resume_archive": "training/research-archives/history-readout-v107/last-seed17-step1024-resume.pt.gz",
+      "resume_uncompressed_sha256": "ed9187006d1d101694cd41368ee1104c1e39d1e559f119691128a648d544b95a"
+    },
+    {
+      "seed": 17,
+      "mode": "history",
+      "updates": 768,
+      "weight_path": "training/weights/research/history-readout-v107-history-seed17-step768.safetensors",
+      "weight_sha256": "b4b556cf58727501e9429c9dd4c7836691186d34a0a8f12b7c4e81eada4dfbf2",
+      "resume_archive": "training/research-archives/history-readout-v107/history-seed17-step768-resume.pt.gz",
+      "resume_uncompressed_sha256": "a487ee31f04ea1b5d7c144c9cd40e69fe9d8c46c307561abb433240182727c83"
+    },
+    {
+      "seed": 17,
+      "mode": "history",
+      "updates": 1024,
+      "weight_path": "training/weights/research/history-readout-v107-history-seed17-step1024.safetensors",
+      "weight_sha256": "ef437511482a2cf794f1156209560fc98d4b3e35b01e21474dad9af4d8ce81bb",
+      "resume_archive": "training/research-archives/history-readout-v107/history-seed17-step1024-resume.pt.gz",
+      "resume_uncompressed_sha256": "0429bebd778fcafb6be48c3c4b383fb5f84246e88eb0d16987688ff36d0e26e3"
+    },
+    {
+      "seed": 29,
+      "mode": "last",
+      "updates": 768,
+      "weight_path": "training/weights/research/history-readout-v107-last-seed29-step768.safetensors",
+      "weight_sha256": "09f8d5cf75215f050032b7f29f213cbf682ec3320d351fd3023517d5efe46c3e",
+      "resume_archive": "training/research-archives/history-readout-v107/last-seed29-step768-resume.pt.gz",
+      "resume_uncompressed_sha256": "401de25d4524dd2233f961c2ecf6eb90c572164e8d2bfdcd06e28930b765a962"
+    },
+    {
+      "seed": 29,
+      "mode": "last",
+      "updates": 1024,
+      "weight_path": "training/weights/research/history-readout-v107-last-seed29-step1024.safetensors",
+      "weight_sha256": "ec02a618d25dc02274e4ced24b3c6a77bd9c4d0f028ee5a4b1eeb9d5bdbb23d5",
+      "resume_archive": "training/research-archives/history-readout-v107/last-seed29-step1024-resume.pt.gz",
+      "resume_uncompressed_sha256": "b517829de1e6e473afc8f2b09ac8ffe9b432a488b86e980fd2678e080362d696"
+    },
+    {
+      "seed": 29,
+      "mode": "history",
+      "updates": 768,
+      "weight_path": "training/weights/research/history-readout-v107-history-seed29-step768.safetensors",
+      "weight_sha256": "13c82232ec3a96d3c23e468a0703389c801cb1f3f88ee21e6fba77ef27659084",
+      "resume_archive": "training/research-archives/history-readout-v107/history-seed29-step768-resume.pt.gz",
+      "resume_uncompressed_sha256": "1956f941831649db922dc3c3442b1d87aa9303e7d80ad86af23dd43cf3a8eacd"
+    },
+    {
+      "seed": 29,
+      "mode": "history",
+      "updates": 1024,
+      "weight_path": "training/weights/research/history-readout-v107-history-seed29-step1024.safetensors",
+      "weight_sha256": "049d0c3268d522f72dfb7fed0cc2dcb2492e7815ac97f8ab06763402d6136988",
+      "resume_archive": "training/research-archives/history-readout-v107/history-seed29-step1024-resume.pt.gz",
+      "resume_uncompressed_sha256": "37ba079a7f7884301aa2daaf58d6d6bb7ab31cbf6bdc2646bd7d4c64343b1f9c"
+    }
+  ],
+  "report": "training/reports/history-readout-v107-training.json",
+  "verification": "training/reports/history-readout-v107-verification.json",
+  "music_quality_verified": false,
+  "installed": false
+}
