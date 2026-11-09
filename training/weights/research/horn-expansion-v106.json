@@ -1,0 +1,80 @@
+{
+  "status": "SOURCE_MATCH_AND_LOOP_REDUCTION_WITH_REMAINING_FAILURES_NO_PROMOTION",
+  "models": [
+    {
+      "seed": 17,
+      "variant": "old_only",
+      "updates": 256,
+      "weight_path": "training/weights/research/horn-expansion-v106-old_only-seed17-step256.safetensors",
+      "weight_sha256": "bc5fc32c269a0e9153b8d341e7ef3630e253a775dc20a4227832ae7ded675649",
+      "resume_archive": "training/research-archives/horn-expansion-v106/old_only-seed17-step256-resume.pt.gz",
+      "resume_uncompressed_sha256": "f85d615da78d38143e44c62620db1490f63276e4458e6e5ac4239d6187bd7730"
+    },
+    {
+      "seed": 17,
+      "variant": "old_only",
+      "updates": 512,
+      "weight_path": "training/weights/research/horn-expansion-v106-old_only-seed17-step512.safetensors",
+      "weight_sha256": "11c5e0a38d4bc25f7ce157900dda7f4d87276d298cdd355f6166406326763194",
+      "resume_archive": "training/research-archives/horn-expansion-v106/old_only-seed17-step512-resume.pt.gz",
+      "resume_uncompressed_sha256": "481a9da11d14482fb7df5f79927a55da5cb87a14387cffd87f4923ecf2408b4c"
+    },
+    {
+      "seed": 17,
+      "variant": "expanded",
+      "updates": 256,
+      "weight_path": "training/weights/research/horn-expansion-v106-expanded-seed17-step256.safetensors",
+      "weight_sha256": "9d80e291f3629035a7442c1ba7ba1dcf17ee69aa7a083b834024e7e5dead41e8",
+      "resume_archive": "training/research-archives/horn-expansion-v106/expanded-seed17-step256-resume.pt.gz",
+      "resume_uncompressed_sha256": "effba490b0f2bb19eed6762115f3ff1145b129363514213c9b743f274c58e4e4"
+    },
+    {
+      "seed": 17,
+      "variant": "expanded",
+      "updates": 512,
+      "weight_path": "training/weights/research/horn-expansion-v106-expanded-seed17-step512.safetensors",
+      "weight_sha256": "58d878041844ddc9a8a96c7ad8c1c607961ac64d6e2968ef7a2aa0439b7001e8",
+      "resume_archive": "training/research-archives/horn-expansion-v106/expanded-seed17-step512-resume.pt.gz",
+      "resume_uncompressed_sha256": "91a45950593e1d5e3f833072aae563ff42d7c9c3db3903ebc9c59a1d7ae7af6b"
+    },
+    {
+      "seed": 29,
+      "variant": "old_only",
+      "updates": 256,
+      "weight_path": "training/weights/research/horn-expansion-v106-old_only-seed29-step256.safetensors",
+      "weight_sha256": "e4474423078c89c189fdd2ff38d23b07f212b8a8686cd38d2111c937959dde85",
+      "resume_archive": "training/research-archives/horn-expansion-v106/old_only-seed29-step256-resume.pt.gz",
+      "resume_uncompressed_sha256": "f6a73d28cbbfefd6dd72806495d2411a67a7c645e13a73adc15bbbf39b8eee05"
+    },
+    {
+      "seed": 29,
+      "variant": "old_only",
+      "updates": 512,
+      "weight_path": "training/weights/research/horn-expansion-v106-old_only-seed29-step512.safetensors",
+      "weight_sha256": "437a7f515807005b7c7eb5f4b467fbe16f2fac612018e79c86ce05508474144f",
+      "resume_archive": "training/research-archives/horn-expansion-v106/old_only-seed29-step512-resume.pt.gz",
+      "resume_uncompressed_sha256": "0f11065e0fcf88ed51decd7c4239241f312aef21d17fc50f7d74728730b2c2c2"
+    },
+    {
+      "seed": 29,
+      "variant": "expanded",
+      "updates": 256,
+      "weight_path": "training/weights/research/horn-expansion-v106-expanded-seed29-step256.safetensors",
+      "weight_sha256": "b9fdbada647392295ff21a4495adedf4f7511a544b448b2e98892731a4648b26",
+      "resume_archive": "training/research-archives/horn-expansion-v106/expanded-seed29-step256-resume.pt.gz",
+      "resume_uncompressed_sha256": "e65c5559c841816b9b7fb4564d0bced3d64fa66a19762dbcbe4847a4b34669df"
+    },
+    {
+      "seed": 29,
+      "variant": "expanded",
+      "updates": 512,
+      "weight_path": "training/weights/research/horn-expansion-v106-expanded-seed29-step512.safetensors",
+      "weight_sha256": "290a39cc3cb0ed9d248aa08a1121b2ba14a655eb666e5c323461b7cc19a05b12",
+      "resume_archive": "training/research-archives/horn-expansion-v106/expanded-seed29-step512-resume.pt.gz",
+      "resume_uncompressed_sha256": "adbc73bf13443b0262af2332f6b94a8d202a3d171dade1fccfa765f8737bc216"
+    }
+  ],
+  "report": "training/reports/horn-expansion-v106-training.json",
+  "music_quality_verified": false,
+  "installed": false
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "Metadata description correction, no numerical rerun or result selection.",
+  "reason": "Inherited historical representation/control/scope/count descriptions were stale. Current reports and future runner use explicit v106 fields instead of copying an entire historical protocol.",
+  "original_protocol_archive": "training/research-archives/horn-expansion-v106/original-protocol-before-description-cleanup.json",
+  "removed_inherited_keys": [
+    "expanded_candidates_used",
+    "expanded_train_records",
+    "expanded_train_split_groups",
+    "expanded_train_work_groups",
+    "interval_boundary",
+    "new_records",
+    "observed_context",
+    "representation_scope",
+    "scope",
+    "source_phase_audit",
+    "train_records",
+    "train_work_groups",
+    "validation_unknown_duration",
+    "validation_unknown_wait"
+  ],
+  "all_training_hyperparameters_data_schedules_weights_and_results_unchanged": true,
+  "optimizer_archives_preserved_unmodified": true
+}
