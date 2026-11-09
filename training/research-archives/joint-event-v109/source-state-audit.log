@@ -1,0 +1,29 @@
+{
+  "old_train": {
+    "transitions": 5963,
+    "token_prefix_equal": 5963,
+    "target_meter_equal": 5961,
+    "target_phase_equal": 5960,
+    "phase_or_meter_mismatch": 3,
+    "unpredicted_meter_change": 2
+  },
+  "new_train": {
+    "transitions": 11382,
+    "token_prefix_equal": 11358,
+    "target_meter_equal": 11382,
+    "target_phase_equal": 11380,
+    "token_prefix_mismatch": 24,
+    "multiple_silence_events_merged": 22,
+    "phase_or_meter_mismatch": 2,
+    "silence_role_mismatch": 2
+  },
+  "validation": {
+    "transitions": 1670,
+    "token_prefix_equal": 1668,
+    "target_meter_equal": 1670,
+    "target_phase_equal": 1667,
+    "phase_or_meter_mismatch": 3,
+    "token_prefix_mismatch": 2,
+    "silence_role_mismatch": 2
+  }
+}

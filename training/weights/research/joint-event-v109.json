@@ -1,0 +1,81 @@
+{
+  "status": "NO_OVERALL_IMPROVEMENT_JOINT_EVENT_NO_PROMOTION",
+  "models": [
+    {
+      "seed": 17,
+      "mode": "separable",
+      "updates": 768,
+      "weight_path": "training/weights/research/joint-event-v109-separable-seed17-step768.safetensors",
+      "weight_sha256": "25e52ff2544c92d82fa53753181153ea910ecedc933c6eeda2b590c12beef957",
+      "resume_archive": "training/research-archives/joint-event-v109/separable-seed17-step768-resume.pt.gz",
+      "resume_uncompressed_sha256": "b528e49085faf008a5177697c0297ff5563f933bf00191da7cd01889a37f7543"
+    },
+    {
+      "seed": 17,
+      "mode": "separable",
+      "updates": 1024,
+      "weight_path": "training/weights/research/joint-event-v109-separable-seed17-step1024.safetensors",
+      "weight_sha256": "3250f63650e175dc23e3cba2853d8c40733557d3f559d292434d7eb9ae2189b0",
+      "resume_archive": "training/research-archives/joint-event-v109/separable-seed17-step1024-resume.pt.gz",
+      "resume_uncompressed_sha256": "adcfa618e339bcb43aac060d22998f8f2f771bbd5b5c3578b5a07c04e09b73be"
+    },
+    {
+      "seed": 17,
+      "mode": "coupled",
+      "updates": 768,
+      "weight_path": "training/weights/research/joint-event-v109-coupled-seed17-step768.safetensors",
+      "weight_sha256": "42e6c955225a0c250219c1cf67b214511c771a7b3ba897ad980e9da4d092572e",
+      "resume_archive": "training/research-archives/joint-event-v109/coupled-seed17-step768-resume.pt.gz",
+      "resume_uncompressed_sha256": "9dab5f6a6b696a6e0d67878353628d81677b0ed03f3e429a6beb1e6ee2b1aab7"
+    },
+    {
+      "seed": 17,
+      "mode": "coupled",
+      "updates": 1024,
+      "weight_path": "training/weights/research/joint-event-v109-coupled-seed17-step1024.safetensors",
+      "weight_sha256": "265900c69edc3be8f49be34eac2188dcb5628e5ce77e1749bcd14b74a855d181",
+      "resume_archive": "training/research-archives/joint-event-v109/coupled-seed17-step1024-resume.pt.gz",
+      "resume_uncompressed_sha256": "6ec50337b1a625d2e7f485e60408bfb089b72ce5f9af9b11f6974811083118ed"
+    },
+    {
+      "seed": 29,
+      "mode": "separable",
+      "updates": 768,
+      "weight_path": "training/weights/research/joint-event-v109-separable-seed29-step768.safetensors",
+      "weight_sha256": "1aa20cb6fe06e117b781a13f47d7d654430d0ffd22ed7d5d2365073fcd302b2d",
+      "resume_archive": "training/research-archives/joint-event-v109/separable-seed29-step768-resume.pt.gz",
+      "resume_uncompressed_sha256": "43dbe339a7eb5c4738ef4d6a83290d6356a1689ef6c9c14a6452d97208117012"
+    },
+    {
+      "seed": 29,
+      "mode": "separable",
+      "updates": 1024,
+      "weight_path": "training/weights/research/joint-event-v109-separable-seed29-step1024.safetensors",
+      "weight_sha256": "cfb039036dd1d8892cee0782951c7457571e886cc9accc8eab106cb7a7223a36",
+      "resume_archive": "training/research-archives/joint-event-v109/separable-seed29-step1024-resume.pt.gz",
+      "resume_uncompressed_sha256": "838003620313c2f17b03261f7de404a45033372101007dd585dd52b47441307c"
+    },
+    {
+      "seed": 29,
+      "mode": "coupled",
+      "updates": 768,
+      "weight_path": "training/weights/research/joint-event-v109-coupled-seed29-step768.safetensors",
+      "weight_sha256": "f7a92a034ff97e1505a881c50b399464718efa1ab8b854089021c6398bd2a8e9",
+      "resume_archive": "training/research-archives/joint-event-v109/coupled-seed29-step768-resume.pt.gz",
+      "resume_uncompressed_sha256": "474a5cdbdd28db036d8d6779f7cc429a6224cd931e0ee33659ac0fc72682f709"
+    },
+    {
+      "seed": 29,
+      "mode": "coupled",
+      "updates": 1024,
+      "weight_path": "training/weights/research/joint-event-v109-coupled-seed29-step1024.safetensors",
+      "weight_sha256": "b1578e77f3d9aaa35bbd171815cf2e942d6b8a796d864f4b2202040e6e7fb391",
+      "resume_archive": "training/research-archives/joint-event-v109/coupled-seed29-step1024-resume.pt.gz",
+      "resume_uncompressed_sha256": "07d668a82e2b8ba699e9083d7ecb3d4a03adac62458d8d8818fbdddfb2568706"
+    }
+  ],
+  "report": "training/reports/joint-event-v109-training.json",
+  "verification": "training/reports/joint-event-v109-verification.json",
+  "music_quality_verified": false,
+  "installed": false
+}

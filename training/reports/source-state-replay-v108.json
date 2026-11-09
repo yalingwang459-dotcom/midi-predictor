@@ -1,0 +1,1249 @@
+{
+  "scope": "Frozen exact-source target replay through the current generation codec, no model updates or output corrections. Tests input consistency, not musicality or unique causal explanation of degeneration.",
+  "source_rows": 19073,
+  "literal_source_replay_all_exact": true,
+  "groups": {
+    "old_train": {
+      "transitions": 5963,
+      "token_prefix_equal": 5963,
+      "target_meter_equal": 5961,
+      "target_phase_equal": 5960,
+      "phase_or_meter_mismatch": 3,
+      "unpredicted_meter_change": 2
+    },
+    "new_train": {
+      "transitions": 11382,
+      "token_prefix_equal": 11358,
+      "target_meter_equal": 11382,
+      "target_phase_equal": 11380,
+      "token_prefix_mismatch": 24,
+      "multiple_silence_events_merged": 22,
+      "phase_or_meter_mismatch": 2,
+      "silence_role_mismatch": 2
+    },
+    "validation": {
+      "transitions": 1670,
+      "token_prefix_equal": 1668,
+      "target_meter_equal": 1670,
+      "target_phase_equal": 1667,
+      "phase_or_meter_mismatch": 3,
+      "token_prefix_mismatch": 2,
+      "silence_role_mismatch": 2
+    }
+  },
+  "mismatches": [
+    {
+      "group": "validation",
+      "work": "BachCPE:Wq132-H562",
+      "line": "cpe-wq132:stream1",
+      "source_target_event_index": 234,
+      "input_tokens_equal": true,
+      "source_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1/2"
+        }
+      ],
+      "generated_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1/2"
+        }
+      ],
+      "source_next_state": {
+        "meter": [
+          2,
+          4
+        ],
+        "phase_quarters": "0"
+      },
+      "generated_next_meter": [
+        2,
+        4
+      ],
+      "generated_next_phase": "3/2"
+    },
+    {
+      "group": "validation",
+      "work": "BachCPE:Wq132-H562",
+      "line": "cpe-wq132:stream1",
+      "source_target_event_index": 235,
+      "input_tokens_equal": true,
+      "source_intervening": [],
+      "generated_intervening": [],
+      "source_next_state": {
+        "meter": [
+          2,
+          4
+        ],
+        "phase_quarters": "0"
+      },
+      "generated_next_meter": [
+        2,
+        4
+      ],
+      "generated_next_phase": "1/2"
+    },
+    {
+      "group": "validation",
+      "work": "BachCPE:Wq132-H562",
+      "line": "cpe-wq132:stream2",
+      "source_target_event_index": 409,
+      "input_tokens_equal": false,
+      "source_intervening": [
+        {
+          "role": "multirest",
+          "pitch": null,
+          "written_duration_quarters": "3/2"
+        }
+      ],
+      "generated_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "3/2"
+        }
+      ],
+      "source_next_state": {
+        "meter": [
+          3,
+          8
+        ],
+        "phase_quarters": "0"
+      },
+      "generated_next_meter": [
+        3,
+        8
+      ],
+      "generated_next_phase": "0"
+    },
+    {
+      "group": "validation",
+      "work": "BachJS:BWV1006-family",
+      "line": "bach-1006-gigue:stream0",
+      "source_target_event_index": 168,
+      "input_tokens_equal": false,
+      "source_intervening": [
+        {
+          "role": "skip",
+          "pitch": null,
+          "written_duration_quarters": "1/2"
+        }
+      ],
+      "generated_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1/2"
+        }
+      ],
+      "source_next_state": {
+        "meter": [
+          6,
+          8
+        ],
+        "phase_quarters": "0"
+      },
+      "generated_next_meter": [
+        6,
+        8
+      ],
+      "generated_next_phase": "0"
+    },
+    {
+      "group": "validation",
+      "work": "BachJS:BWV1006-family",
+      "line": "bach-1006-gigue:stream0",
+      "source_target_event_index": 169,
+      "input_tokens_equal": true,
+      "source_intervening": [],
+      "generated_intervening": [],
+      "source_next_state": {
+        "meter": [
+          6,
+          8
+        ],
+        "phase_quarters": "0"
+      },
+      "generated_next_meter": [
+        6,
+        8
+      ],
+      "generated_next_phase": "1/2"
+    },
+    {
+      "group": "old_train",
+      "work": "Anonymous:Playford1685:DivisionViolin:02",
+      "line": "division-violin-02:violin",
+      "source_target_event_index": 339,
+      "input_tokens_equal": true,
+      "source_intervening": [],
+      "generated_intervening": [],
+      "source_next_state": {
+        "meter": [
+          12,
+          8
+        ],
+        "phase_quarters": "0"
+      },
+      "generated_next_meter": [
+        2,
+        2
+      ],
+      "generated_next_phase": "0"
+    },
+    {
+      "group": "old_train",
+      "work": "Anonymous:Playford1685:DivisionViolin:02",
+      "line": "division-violin-02:violin",
+      "source_target_event_index": 429,
+      "input_tokens_equal": true,
+      "source_intervening": [],
+      "generated_intervening": [],
+      "source_next_state": {
+        "meter": [
+          12,
+          8
+        ],
+        "phase_quarters": "23/4"
+      },
+      "generated_next_meter": [
+        12,
+        8
+      ],
+      "generated_next_phase": "1/4"
+    },
+    {
+      "group": "old_train",
+      "work": "Anonymous:Playford1685:DivisionViolin:02",
+      "line": "division-violin-02:violin",
+      "source_target_event_index": 430,
+      "input_tokens_equal": true,
+      "source_intervening": [],
+      "generated_intervening": [],
+      "source_next_state": {
+        "meter": [
+          2,
+          2
+        ],
+        "phase_quarters": "0"
+      },
+      "generated_next_meter": [
+        12,
+        8
+      ],
+      "generated_next_phase": "0"
+    },
+    {
+      "group": "new_train",
+      "work": "KoppraschG:Op6:03",
+      "line": "kopprasch-op6:study03",
+      "source_target_event_index": 92,
+      "input_tokens_equal": false,
+      "source_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        }
+      ],
+      "generated_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "2"
+        }
+      ],
+      "source_next_state": {
+        "meter": [
+          3,
+          4
+        ],
+        "phase_quarters": "0"
+      },
+      "generated_next_meter": [
+        3,
+        4
+      ],
+      "generated_next_phase": "0"
+    },
+    {
+      "group": "new_train",
+      "work": "KoppraschG:Op6:13",
+      "line": "kopprasch-op6:study13",
+      "source_target_event_index": 160,
+      "input_tokens_equal": false,
+      "source_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        }
+      ],
+      "generated_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "2"
+        }
+      ],
+      "source_next_state": {
+        "meter": [
+          3,
+          4
+        ],
+        "phase_quarters": "0"
+      },
+      "generated_next_meter": [
+        3,
+        4
+      ],
+      "generated_next_phase": "0"
+    },
+    {
+      "group": "new_train",
+      "work": "KoppraschG:Op6:21",
+      "line": "kopprasch-op6:study21",
+      "source_target_event_index": 117,
+      "input_tokens_equal": false,
+      "source_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1/2"
+        }
+      ],
+      "generated_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "7/2"
+        }
+      ],
+      "source_next_state": {
+        "meter": [
+          3,
+          4
+        ],
+        "phase_quarters": "3/2"
+      },
+      "generated_next_meter": [
+        3,
+        4
+      ],
+      "generated_next_phase": "3/2"
+    },
+    {
+      "group": "new_train",
+      "work": "KoppraschG:Op6:21",
+      "line": "kopprasch-op6:study21",
+      "source_target_event_index": 257,
+      "input_tokens_equal": false,
+      "source_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        }
+      ],
+      "generated_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "2"
+        }
+      ],
+      "source_next_state": {
+        "meter": [
+          3,
+          4
+        ],
+        "phase_quarters": "0"
+      },
+      "generated_next_meter": [
+        3,
+        4
+      ],
+      "generated_next_phase": "0"
+    },
+    {
+      "group": "new_train",
+      "work": "KoppraschG:Op6:21",
+      "line": "kopprasch-op6:study21",
+      "source_target_event_index": 360,
+      "input_tokens_equal": false,
+      "source_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1/2"
+        }
+      ],
+      "generated_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "7/2"
+        }
+      ],
+      "source_next_state": {
+        "meter": [
+          3,
+          4
+        ],
+        "phase_quarters": "3/2"
+      },
+      "generated_next_meter": [
+        3,
+        4
+      ],
+      "generated_next_phase": "3/2"
+    },
+    {
+      "group": "new_train",
+      "work": "KoppraschG:Op6:26",
+      "line": "kopprasch-op6:study26",
+      "source_target_event_index": 173,
+      "input_tokens_equal": false,
+      "source_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1/2"
+        }
+      ],
+      "generated_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "3/2"
+        }
+      ],
+      "source_next_state": {
+        "meter": [
+          2,
+          4
+        ],
+        "phase_quarters": "3/2"
+      },
+      "generated_next_meter": [
+        2,
+        4
+      ],
+      "generated_next_phase": "3/2"
+    },
+    {
+      "group": "new_train",
+      "work": "KoppraschG:Op6:27",
+      "line": "kopprasch-op6:study27",
+      "source_target_event_index": 140,
+      "input_tokens_equal": true,
+      "source_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1/2"
+        }
+      ],
+      "generated_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1/2"
+        }
+      ],
+      "source_next_state": {
+        "meter": [
+          2,
+          4
+        ],
+        "phase_quarters": "0"
+      },
+      "generated_next_meter": [
+        2,
+        4
+      ],
+      "generated_next_phase": "3/2"
+    },
+    {
+      "group": "new_train",
+      "work": "KoppraschG:Op6:29",
+      "line": "kopprasch-op6:study29",
+      "source_target_event_index": 67,
+      "input_tokens_equal": false,
+      "source_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "2"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1/2"
+        }
+      ],
+      "generated_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "7/2"
+        }
+      ],
+      "source_next_state": {
+        "meter": [
+          4,
+          4
+        ],
+        "phase_quarters": "5/2"
+      },
+      "generated_next_meter": [
+        4,
+        4
+      ],
+      "generated_next_phase": "5/2"
+    },
+    {
+      "group": "new_train",
+      "work": "KoppraschG:Op6:29",
+      "line": "kopprasch-op6:study29",
+      "source_target_event_index": 102,
+      "input_tokens_equal": false,
+      "source_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "2"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1/2"
+        }
+      ],
+      "generated_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "7/2"
+        }
+      ],
+      "source_next_state": {
+        "meter": [
+          4,
+          4
+        ],
+        "phase_quarters": "5/2"
+      },
+      "generated_next_meter": [
+        4,
+        4
+      ],
+      "generated_next_phase": "5/2"
+    },
+    {
+      "group": "new_train",
+      "work": "KoppraschG:Op6:29",
+      "line": "kopprasch-op6:study29",
+      "source_target_event_index": 136,
+      "input_tokens_equal": true,
+      "source_intervening": [],
+      "generated_intervening": [],
+      "source_next_state": {
+        "meter": [
+          4,
+          4
+        ],
+        "phase_quarters": "10/3"
+      },
+      "generated_next_meter": [
+        4,
+        4
+      ],
+      "generated_next_phase": "1/3"
+    },
+    {
+      "group": "new_train",
+      "work": "KoppraschG:Op6:31",
+      "line": "kopprasch-op6:study31",
+      "source_target_event_index": 341,
+      "input_tokens_equal": false,
+      "source_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        }
+      ],
+      "generated_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "2"
+        }
+      ],
+      "source_next_state": {
+        "meter": [
+          3,
+          4
+        ],
+        "phase_quarters": "0"
+      },
+      "generated_next_meter": [
+        3,
+        4
+      ],
+      "generated_next_phase": "0"
+    },
+    {
+      "group": "new_train",
+      "work": "KoppraschG:Op6:40",
+      "line": "kopprasch-op6:study40",
+      "source_target_event_index": 94,
+      "input_tokens_equal": false,
+      "source_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1/2"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1/2"
+        }
+      ],
+      "generated_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "2"
+        }
+      ],
+      "source_next_state": {
+        "meter": [
+          6,
+          8
+        ],
+        "phase_quarters": "0"
+      },
+      "generated_next_meter": [
+        6,
+        8
+      ],
+      "generated_next_phase": "0"
+    },
+    {
+      "group": "new_train",
+      "work": "KoppraschG:Op6:40",
+      "line": "kopprasch-op6:study40",
+      "source_target_event_index": 190,
+      "input_tokens_equal": false,
+      "source_intervening": [
+        {
+          "role": "multirest",
+          "pitch": null,
+          "written_duration_quarters": "3"
+        }
+      ],
+      "generated_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "3"
+        }
+      ],
+      "source_next_state": {
+        "meter": [
+          6,
+          8
+        ],
+        "phase_quarters": "0"
+      },
+      "generated_next_meter": [
+        6,
+        8
+      ],
+      "generated_next_phase": "0"
+    },
+    {
+      "group": "new_train",
+      "work": "KoppraschG:Op6:41",
+      "line": "kopprasch-op6:study41",
+      "source_target_event_index": 134,
+      "input_tokens_equal": false,
+      "source_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1/2"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1/4"
+        }
+      ],
+      "generated_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "3/4"
+        }
+      ],
+      "source_next_state": {
+        "meter": [
+          2,
+          4
+        ],
+        "phase_quarters": "7/4"
+      },
+      "generated_next_meter": [
+        2,
+        4
+      ],
+      "generated_next_phase": "7/4"
+    },
+    {
+      "group": "new_train",
+      "work": "KoppraschG:Op6:41",
+      "line": "kopprasch-op6:study41",
+      "source_target_event_index": 176,
+      "input_tokens_equal": false,
+      "source_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1/4"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1/4"
+        }
+      ],
+      "generated_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1/2"
+        }
+      ],
+      "source_next_state": {
+        "meter": [
+          2,
+          4
+        ],
+        "phase_quarters": "1/4"
+      },
+      "generated_next_meter": [
+        2,
+        4
+      ],
+      "generated_next_phase": "1/4"
+    },
+    {
+      "group": "new_train",
+      "work": "KoppraschG:Op6:41",
+      "line": "kopprasch-op6:study41",
+      "source_target_event_index": 186,
+      "input_tokens_equal": false,
+      "source_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1/4"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1/2"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1/4"
+        }
+      ],
+      "generated_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "2"
+        }
+      ],
+      "source_next_state": {
+        "meter": [
+          2,
+          4
+        ],
+        "phase_quarters": "7/4"
+      },
+      "generated_next_meter": [
+        2,
+        4
+      ],
+      "generated_next_phase": "7/4"
+    },
+    {
+      "group": "new_train",
+      "work": "KoppraschG:Op6:42",
+      "line": "kopprasch-op6:study42",
+      "source_target_event_index": 309,
+      "input_tokens_equal": false,
+      "source_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        }
+      ],
+      "generated_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "2"
+        }
+      ],
+      "source_next_state": {
+        "meter": [
+          3,
+          4
+        ],
+        "phase_quarters": "0"
+      },
+      "generated_next_meter": [
+        3,
+        4
+      ],
+      "generated_next_phase": "0"
+    },
+    {
+      "group": "new_train",
+      "work": "KoppraschG:Op6:43",
+      "line": "kopprasch-op6:study43",
+      "source_target_event_index": 130,
+      "input_tokens_equal": false,
+      "source_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1/2"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1/2"
+        }
+      ],
+      "generated_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "2"
+        }
+      ],
+      "source_next_state": {
+        "meter": [
+          6,
+          8
+        ],
+        "phase_quarters": "0"
+      },
+      "generated_next_meter": [
+        6,
+        8
+      ],
+      "generated_next_phase": "0"
+    },
+    {
+      "group": "new_train",
+      "work": "KoppraschG:Op6:47",
+      "line": "kopprasch-op6:study47",
+      "source_target_event_index": 254,
+      "input_tokens_equal": false,
+      "source_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1/6"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1/2"
+        }
+      ],
+      "generated_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "2/3"
+        }
+      ],
+      "source_next_state": {
+        "meter": [
+          2,
+          4
+        ],
+        "phase_quarters": "1"
+      },
+      "generated_next_meter": [
+        2,
+        4
+      ],
+      "generated_next_phase": "1"
+    },
+    {
+      "group": "new_train",
+      "work": "KoppraschG:Op6:48",
+      "line": "kopprasch-op6:study48",
+      "source_target_event_index": 51,
+      "input_tokens_equal": false,
+      "source_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        }
+      ],
+      "generated_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "2"
+        }
+      ],
+      "source_next_state": {
+        "meter": [
+          4,
+          4
+        ],
+        "phase_quarters": "3"
+      },
+      "generated_next_meter": [
+        4,
+        4
+      ],
+      "generated_next_phase": "3"
+    },
+    {
+      "group": "new_train",
+      "work": "KoppraschG:Op6:48",
+      "line": "kopprasch-op6:study48",
+      "source_target_event_index": 288,
+      "input_tokens_equal": false,
+      "source_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        }
+      ],
+      "generated_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "2"
+        }
+      ],
+      "source_next_state": {
+        "meter": [
+          4,
+          4
+        ],
+        "phase_quarters": "1"
+      },
+      "generated_next_meter": [
+        4,
+        4
+      ],
+      "generated_next_phase": "1"
+    },
+    {
+      "group": "new_train",
+      "work": "KoppraschG:Op6:48",
+      "line": "kopprasch-op6:study48",
+      "source_target_event_index": 294,
+      "input_tokens_equal": false,
+      "source_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        }
+      ],
+      "generated_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "2"
+        }
+      ],
+      "source_next_state": {
+        "meter": [
+          4,
+          4
+        ],
+        "phase_quarters": "1"
+      },
+      "generated_next_meter": [
+        4,
+        4
+      ],
+      "generated_next_phase": "1"
+    },
+    {
+      "group": "new_train",
+      "work": "KoppraschG:Op6:52",
+      "line": "kopprasch-op6:study52",
+      "source_target_event_index": 359,
+      "input_tokens_equal": false,
+      "source_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        }
+      ],
+      "generated_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "2"
+        }
+      ],
+      "source_next_state": {
+        "meter": [
+          4,
+          4
+        ],
+        "phase_quarters": "3"
+      },
+      "generated_next_meter": [
+        4,
+        4
+      ],
+      "generated_next_phase": "3"
+    },
+    {
+      "group": "new_train",
+      "work": "KoppraschG:Op6:56",
+      "line": "kopprasch-op6:study56",
+      "source_target_event_index": 179,
+      "input_tokens_equal": false,
+      "source_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "2"
+        }
+      ],
+      "generated_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "3"
+        }
+      ],
+      "source_next_state": {
+        "meter": [
+          4,
+          4
+        ],
+        "phase_quarters": "0"
+      },
+      "generated_next_meter": [
+        4,
+        4
+      ],
+      "generated_next_phase": "0"
+    },
+    {
+      "group": "new_train",
+      "work": "KoppraschG:Op6:57",
+      "line": "kopprasch-op6:study57",
+      "source_target_event_index": 208,
+      "input_tokens_equal": false,
+      "source_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "2"
+        }
+      ],
+      "generated_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "3"
+        }
+      ],
+      "source_next_state": {
+        "meter": [
+          4,
+          4
+        ],
+        "phase_quarters": "0"
+      },
+      "generated_next_meter": [
+        4,
+        4
+      ],
+      "generated_next_phase": "0"
+    },
+    {
+      "group": "new_train",
+      "work": "KoppraschG:Op6:60",
+      "line": "kopprasch-op6:study60",
+      "source_target_event_index": 447,
+      "input_tokens_equal": false,
+      "source_intervening": [
+        {
+          "role": "multirest",
+          "pitch": null,
+          "written_duration_quarters": "4"
+        }
+      ],
+      "generated_intervening": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "4"
+        }
+      ],
+      "source_next_state": {
+        "meter": [
+          4,
+          4
+        ],
+        "phase_quarters": "0"
+      },
+      "generated_next_meter": [
+        4,
+        4
+      ],
+      "generated_next_phase": "0"
+    }
+  ],
+  "source_record_sha256": "6572fb20a3bb4f319959b3d6b0e6a6ea336fab15d5a856233dad78cc6d2287f3",
+  "optimizer_updates": 0,
+  "installed": false
+}
