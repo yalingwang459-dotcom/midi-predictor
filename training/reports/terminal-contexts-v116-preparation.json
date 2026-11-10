@@ -1,0 +1,828 @@
+{
+  "status": "DATA_ONLY_NOT_TRAINED",
+  "input_sha256": {
+    "training/source-candidates/kopprasch-op6/notation-events-quarantined.json": "7773fe8ef91cf40048af93ed5144d8cc5539de5708d6e2dcb3494b3ecf6da031",
+    "training/source-candidates/bach-1005-allegro/notation-events-quarantined.json": "7e23c3dfb7330f74a45ad03f70b5f8363987cbf5856aec41b756b55d9067380c",
+    "training/source-candidates/quantz-capricio/notation-events-quarantined.json": "e5a9f046a0399bab85339c712b6c67ed37c0f91d236e48ae2892bf27926dc4bf",
+    "training/source-candidates/division-violin-04/notation-events-quarantined.json": "1d476ba8f1a44c85caab4597f977939e1f39e01b536809b28ee4f56e0888e2b8",
+    "training/source-candidates/kopprasch-op6/original/kopp19.lyi": "0c98cfc5e136f51f31a862400fbf42a181ba69b6574594729c3741e35476917f",
+    "training/source-candidates/kopprasch-op6/original/kopp20.lyi": "8735f2c0c29bc6a7c172a71c6a3171fb4bf77c2d8e7a5ac95523d32df5ef5cd3",
+    "training/source-candidates/kopprasch-op6/original/kopp23.lyi": "020d8f27560df248b3d5055ddac4439381e15b3d4566aec92bb0d77e2cf5c42b",
+    "training/source-candidates/kopprasch-op6/original/kopp24.lyi": "c41db5e2e4f2f7f522db28c54b75cee4021cc5c0e47ea59875df8de7074098d0",
+    "training/source-candidates/kopprasch-op6/original/kopp27.lyi": "eae680b9b1562511af4c4baf3fb540fbc33bd870d417e64489c0a3f2ac91a152",
+    "training/source-candidates/kopprasch-op6/original/kopp28.lyi": "9a9f2f84f86874e63166e5ffb1c091c908fb197adbfa08dac9cbecfedf0c1010",
+    "training/source-candidates/kopprasch-op6/original/kopp29.lyi": "2dfabaf8816c20caca4ede251eea46a3e65d2548090aa6450af4c7c34e492cc6",
+    "training/source-candidates/kopprasch-op6/original/kopp30.lyi": "c0a0b39d2245672dd5bdbce45eebe79e7553a210ac7625c4b4d47387f431de3e",
+    "training/source-candidates/kopprasch-op6/original/kopp31.lyi": "5bb67f00b3d068852afdd8cfc89521a4affd85ed8d1afa10bccdc77769f418b8",
+    "training/source-candidates/kopprasch-op6/original/kopp35.lyi": "a4bbcd5cb763940eb97e4b979911fb35771f4249e57f6ddbe7f0628626c0c0f6",
+    "training/source-candidates/kopprasch-op6/original/kopp36.lyi": "fb3df084f8c61cf49c3257a225ae53ea85e66ec72ca69ddeab7caaf4005ec33b",
+    "training/source-candidates/kopprasch-op6/original/kopp37.lyi": "0bd45099a9ba3a6f494f4187d9be69ba0c89ad2c19d7e54b652750d14396b1ea",
+    "training/source-candidates/kopprasch-op6/original/kopp39.lyi": "16d85218b08fc89e41ed8f469e7ee9d256200bdfcacd537f4c5e1dd5d86553e1",
+    "training/source-candidates/kopprasch-op6/original/kopp40.lyi": "cec4dee8642a2fdf6d7a5a987f5372cd307205a314633042228495e34c25a7ab",
+    "training/source-candidates/kopprasch-op6/original/kopp41.lyi": "105d7895d1e7ebfad894330fdc30275d58fb66eafdb8d2224f0d8de5d59040aa",
+    "training/source-candidates/kopprasch-op6/original/kopp42.lyi": "91e5c2fae7a9456e350b94a0b7338b6d7a9fb8fdae1acb104c337981cbb5c837",
+    "training/source-candidates/kopprasch-op6/original/kopp47.lyi": "841fc1ba0919d238caa7fdb189e3cc5a20236045bfea798c9b6449a6e44ed56d",
+    "training/source-candidates/kopprasch-op6/original/kopp50.lyi": "904751cf0f8ba5852b7e6337bfcc9e5ed707bc55b5f9b2d47d18435d8b39987f",
+    "training/source-candidates/kopprasch-op6/original/kopp51.lyi": "a7bd06da836785748e64cb61416ecc1b8ee0c6946aec7698532854f97ae57394",
+    "training/source-candidates/kopprasch-op6/original/kopp52.lyi": "70072f9150d22abffd1897d748b64fe9e4560f141864179770b996b489678233",
+    "training/source-candidates/kopprasch-op6/original/kopp56.lyi": "f519551c3872742aa542801bf1f159b68c8068dcd683bd67ed10549090e513e5",
+    "training/source-candidates/kopprasch-op6/original/kopp57.lyi": "7180d2ad0808bfee2ac1b367a1cce874fdfa1d7ef9d7d1250454ac722ae07221",
+    "training/source-candidates/kopprasch-op6/original/kopp58.lyi": "23750b520735f1763923404beb924fe7e504ad6e51a21e329b6b5c0b96caccc5",
+    "training/source-candidates/kopprasch-op6/original/kopp60.lyi": "5584a219d4ebcc3843588b9055550fd32052e060e214ffc9d3611d86df3cddd2",
+    "training/source-candidates/bach-1005-allegro/bwv-1005_4.ly": "ee8b015f5fa6359b9bf0732edc2a390dc5e25f1f534c34cdbc72124be52fa2a6",
+    "training/source-candidates/quantz-capricio/Capricio.ly": "10ff319b916cd231d22e168a9fd004452ceb00019e86e43eb77d2d4c0ae2fadf",
+    "training/source-candidates/division-violin-04/division-violin-04.ly": "73240d696e6311e556838c7711652a71dfd11c5b09257cb89ac6c4938be69448"
+  },
+  "prior_v115_source_manifest_sha256": "1872dd062f392b618c4a6e2caac4f3774e2a050bd3de5e293d80423cdbb8791b",
+  "selection": "Start from24v115whole-horn endpoint candidates; reject unresolved explicit source returns; add every explicit-finalbar complete stream already admitted to TRAINamong Bach1005,QuantzCapricio,Playford04. All other old excerpts/ambiguous endings remain excluded. Record every real continuation once plus one actual terminal, no weighting or duplication. Flag all last32actual continuation positions as near-end negatives; distance stays audit metadata, never model input.",
+  "sources": [
+    {
+      "work": "KoppraschG:Op6:19",
+      "line": "kopprasch-op6:study19",
+      "group": "KoppraschG:Op6:complete-collection",
+      "domain": "unaccompanied_horn_study",
+      "edition_license": "Creative Commons Attribution-ShareAlike 3.0",
+      "scope": "Previously verified whole study v105/v115",
+      "source_notation": "training/source-candidates/kopprasch-op6/notation-events-quarantined.json",
+      "raw_source": "training/source-candidates/kopprasch-op6/original/kopp19.lyi",
+      "source_sha256": "0c98cfc5e136f51f31a862400fbf42a181ba69b6574594729c3741e35476917f",
+      "offset": 0,
+      "rows": 506,
+      "continue_rows": 505,
+      "end_rows": 1,
+      "near_end_continue_rows": 32,
+      "terminal_silence": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1/2"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1/2"
+        }
+      ],
+      "final_bar_onset": "159"
+    },
+    {
+      "work": "KoppraschG:Op6:20",
+      "line": "kopprasch-op6:study20",
+      "group": "KoppraschG:Op6:complete-collection",
+      "domain": "unaccompanied_horn_study",
+      "edition_license": "Creative Commons Attribution-ShareAlike 3.0",
+      "scope": "Previously verified whole study v105/v115",
+      "source_notation": "training/source-candidates/kopprasch-op6/notation-events-quarantined.json",
+      "raw_source": "training/source-candidates/kopprasch-op6/original/kopp20.lyi",
+      "source_sha256": "8735f2c0c29bc6a7c172a71c6a3171fb4bf77c2d8e7a5ac95523d32df5ef5cd3",
+      "offset": 506,
+      "rows": 174,
+      "continue_rows": 173,
+      "end_rows": 1,
+      "near_end_continue_rows": 32,
+      "terminal_silence": [],
+      "final_bar_onset": "188"
+    },
+    {
+      "work": "KoppraschG:Op6:23",
+      "line": "kopprasch-op6:study23",
+      "group": "KoppraschG:Op6:complete-collection",
+      "domain": "unaccompanied_horn_study",
+      "edition_license": "Creative Commons Attribution-ShareAlike 3.0",
+      "scope": "Previously verified whole study v105/v115",
+      "source_notation": "training/source-candidates/kopprasch-op6/notation-events-quarantined.json",
+      "raw_source": "training/source-candidates/kopprasch-op6/original/kopp23.lyi",
+      "source_sha256": "020d8f27560df248b3d5055ddac4439381e15b3d4566aec92bb0d77e2cf5c42b",
+      "offset": 680,
+      "rows": 214,
+      "continue_rows": 213,
+      "end_rows": 1,
+      "near_end_continue_rows": 32,
+      "terminal_silence": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "2"
+        }
+      ],
+      "final_bar_onset": "228"
+    },
+    {
+      "work": "KoppraschG:Op6:24",
+      "line": "kopprasch-op6:study24",
+      "group": "KoppraschG:Op6:complete-collection",
+      "domain": "unaccompanied_horn_study",
+      "edition_license": "Creative Commons Attribution-ShareAlike 3.0",
+      "scope": "Previously verified whole study v105/v115",
+      "source_notation": "training/source-candidates/kopprasch-op6/notation-events-quarantined.json",
+      "raw_source": "training/source-candidates/kopprasch-op6/original/kopp24.lyi",
+      "source_sha256": "c41db5e2e4f2f7f522db28c54b75cee4021cc5c0e47ea59875df8de7074098d0",
+      "offset": 894,
+      "rows": 404,
+      "continue_rows": 403,
+      "end_rows": 1,
+      "near_end_continue_rows": 32,
+      "terminal_silence": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        }
+      ],
+      "final_bar_onset": "120"
+    },
+    {
+      "work": "KoppraschG:Op6:27",
+      "line": "kopprasch-op6:study27",
+      "group": "KoppraschG:Op6:complete-collection",
+      "domain": "unaccompanied_horn_study",
+      "edition_license": "Creative Commons Attribution-ShareAlike 3.0",
+      "scope": "Previously verified whole study v105/v115",
+      "source_notation": "training/source-candidates/kopprasch-op6/notation-events-quarantined.json",
+      "raw_source": "training/source-candidates/kopprasch-op6/original/kopp27.lyi",
+      "source_sha256": "eae680b9b1562511af4c4baf3fb540fbc33bd870d417e64489c0a3f2ac91a152",
+      "offset": 1298,
+      "rows": 303,
+      "continue_rows": 302,
+      "end_rows": 1,
+      "near_end_continue_rows": 32,
+      "terminal_silence": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1/2"
+        }
+      ],
+      "final_bar_onset": "183/2"
+    },
+    {
+      "work": "KoppraschG:Op6:28",
+      "line": "kopprasch-op6:study28",
+      "group": "KoppraschG:Op6:complete-collection",
+      "domain": "unaccompanied_horn_study",
+      "edition_license": "Creative Commons Attribution-ShareAlike 3.0",
+      "scope": "Previously verified whole study v105/v115",
+      "source_notation": "training/source-candidates/kopprasch-op6/notation-events-quarantined.json",
+      "raw_source": "training/source-candidates/kopprasch-op6/original/kopp28.lyi",
+      "source_sha256": "9a9f2f84f86874e63166e5ffb1c091c908fb197adbfa08dac9cbecfedf0c1010",
+      "offset": 1601,
+      "rows": 219,
+      "continue_rows": 218,
+      "end_rows": 1,
+      "near_end_continue_rows": 32,
+      "terminal_silence": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        }
+      ],
+      "final_bar_onset": "116"
+    },
+    {
+      "work": "KoppraschG:Op6:30",
+      "line": "kopprasch-op6:study30",
+      "group": "KoppraschG:Op6:complete-collection",
+      "domain": "unaccompanied_horn_study",
+      "edition_license": "Creative Commons Attribution-ShareAlike 3.0",
+      "scope": "Previously verified whole study v105/v115",
+      "source_notation": "training/source-candidates/kopprasch-op6/notation-events-quarantined.json",
+      "raw_source": "training/source-candidates/kopprasch-op6/original/kopp30.lyi",
+      "source_sha256": "c0a0b39d2245672dd5bdbce45eebe79e7553a210ac7625c4b4d47387f431de3e",
+      "offset": 1820,
+      "rows": 486,
+      "continue_rows": 485,
+      "end_rows": 1,
+      "near_end_continue_rows": 32,
+      "terminal_silence": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        }
+      ],
+      "final_bar_onset": "90"
+    },
+    {
+      "work": "KoppraschG:Op6:31",
+      "line": "kopprasch-op6:study31",
+      "group": "KoppraschG:Op6:complete-collection",
+      "domain": "unaccompanied_horn_study",
+      "edition_license": "Creative Commons Attribution-ShareAlike 3.0",
+      "scope": "Previously verified whole study v105/v115",
+      "source_notation": "training/source-candidates/kopprasch-op6/notation-events-quarantined.json",
+      "raw_source": "training/source-candidates/kopprasch-op6/original/kopp31.lyi",
+      "source_sha256": "5bb67f00b3d068852afdd8cfc89521a4affd85ed8d1afa10bccdc77769f418b8",
+      "offset": 2306,
+      "rows": 512,
+      "continue_rows": 511,
+      "end_rows": 1,
+      "near_end_continue_rows": 32,
+      "terminal_silence": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        }
+      ],
+      "final_bar_onset": "162"
+    },
+    {
+      "work": "KoppraschG:Op6:35",
+      "line": "kopprasch-op6:study35",
+      "group": "KoppraschG:Op6:complete-collection",
+      "domain": "unaccompanied_horn_study",
+      "edition_license": "Creative Commons Attribution-ShareAlike 3.0",
+      "scope": "Previously verified whole study v105/v115",
+      "source_notation": "training/source-candidates/kopprasch-op6/notation-events-quarantined.json",
+      "raw_source": "training/source-candidates/kopprasch-op6/original/kopp35.lyi",
+      "source_sha256": "a4bbcd5cb763940eb97e4b979911fb35771f4249e57f6ddbe7f0628626c0c0f6",
+      "offset": 2818,
+      "rows": 523,
+      "continue_rows": 522,
+      "end_rows": 1,
+      "near_end_continue_rows": 32,
+      "terminal_silence": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        }
+      ],
+      "final_bar_onset": "172"
+    },
+    {
+      "work": "KoppraschG:Op6:36",
+      "line": "kopprasch-op6:study36",
+      "group": "KoppraschG:Op6:complete-collection",
+      "domain": "unaccompanied_horn_study",
+      "edition_license": "Creative Commons Attribution-ShareAlike 3.0",
+      "scope": "Previously verified whole study v105/v115",
+      "source_notation": "training/source-candidates/kopprasch-op6/notation-events-quarantined.json",
+      "raw_source": "training/source-candidates/kopprasch-op6/original/kopp36.lyi",
+      "source_sha256": "fb3df084f8c61cf49c3257a225ae53ea85e66ec72ca69ddeab7caaf4005ec33b",
+      "offset": 3341,
+      "rows": 446,
+      "continue_rows": 445,
+      "end_rows": 1,
+      "near_end_continue_rows": 32,
+      "terminal_silence": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        }
+      ],
+      "final_bar_onset": "245/2"
+    },
+    {
+      "work": "KoppraschG:Op6:37",
+      "line": "kopprasch-op6:study37",
+      "group": "KoppraschG:Op6:complete-collection",
+      "domain": "unaccompanied_horn_study",
+      "edition_license": "Creative Commons Attribution-ShareAlike 3.0",
+      "scope": "Previously verified whole study v105/v115",
+      "source_notation": "training/source-candidates/kopprasch-op6/notation-events-quarantined.json",
+      "raw_source": "training/source-candidates/kopprasch-op6/original/kopp37.lyi",
+      "source_sha256": "0bd45099a9ba3a6f494f4187d9be69ba0c89ad2c19d7e54b652750d14396b1ea",
+      "offset": 3787,
+      "rows": 435,
+      "continue_rows": 434,
+      "end_rows": 1,
+      "near_end_continue_rows": 32,
+      "terminal_silence": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        }
+      ],
+      "final_bar_onset": "124"
+    },
+    {
+      "work": "KoppraschG:Op6:39",
+      "line": "kopprasch-op6:study39",
+      "group": "KoppraschG:Op6:complete-collection",
+      "domain": "unaccompanied_horn_study",
+      "edition_license": "Creative Commons Attribution-ShareAlike 3.0",
+      "scope": "Previously verified whole study v105/v115",
+      "source_notation": "training/source-candidates/kopprasch-op6/notation-events-quarantined.json",
+      "raw_source": "training/source-candidates/kopprasch-op6/original/kopp39.lyi",
+      "source_sha256": "16d85218b08fc89e41ed8f469e7ee9d256200bdfcacd537f4c5e1dd5d86553e1",
+      "offset": 4222,
+      "rows": 390,
+      "continue_rows": 389,
+      "end_rows": 1,
+      "near_end_continue_rows": 32,
+      "terminal_silence": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        }
+      ],
+      "final_bar_onset": "112"
+    },
+    {
+      "work": "KoppraschG:Op6:40",
+      "line": "kopprasch-op6:study40",
+      "group": "KoppraschG:Op6:complete-collection",
+      "domain": "unaccompanied_horn_study",
+      "edition_license": "Creative Commons Attribution-ShareAlike 3.0",
+      "scope": "Previously verified whole study v105/v115",
+      "source_notation": "training/source-candidates/kopprasch-op6/notation-events-quarantined.json",
+      "raw_source": "training/source-candidates/kopprasch-op6/original/kopp40.lyi",
+      "source_sha256": "cec4dee8642a2fdf6d7a5a987f5372cd307205a314633042228495e34c25a7ab",
+      "offset": 4612,
+      "rows": 292,
+      "continue_rows": 291,
+      "end_rows": 1,
+      "near_end_continue_rows": 32,
+      "terminal_silence": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1/2"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1/2"
+        }
+      ],
+      "final_bar_onset": "156"
+    },
+    {
+      "work": "KoppraschG:Op6:41",
+      "line": "kopprasch-op6:study41",
+      "group": "KoppraschG:Op6:complete-collection",
+      "domain": "unaccompanied_horn_study",
+      "edition_license": "Creative Commons Attribution-ShareAlike 3.0",
+      "scope": "Previously verified whole study v105/v115",
+      "source_notation": "training/source-candidates/kopprasch-op6/notation-events-quarantined.json",
+      "raw_source": "training/source-candidates/kopprasch-op6/original/kopp41.lyi",
+      "source_sha256": "105d7895d1e7ebfad894330fdc30275d58fb66eafdb8d2224f0d8de5d59040aa",
+      "offset": 4904,
+      "rows": 241,
+      "continue_rows": 240,
+      "end_rows": 1,
+      "near_end_continue_rows": 32,
+      "terminal_silence": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        }
+      ],
+      "final_bar_onset": "68"
+    },
+    {
+      "work": "KoppraschG:Op6:42",
+      "line": "kopprasch-op6:study42",
+      "group": "KoppraschG:Op6:complete-collection",
+      "domain": "unaccompanied_horn_study",
+      "edition_license": "Creative Commons Attribution-ShareAlike 3.0",
+      "scope": "Previously verified whole study v105/v115",
+      "source_notation": "training/source-candidates/kopprasch-op6/notation-events-quarantined.json",
+      "raw_source": "training/source-candidates/kopprasch-op6/original/kopp42.lyi",
+      "source_sha256": "91e5c2fae7a9456e350b94a0b7338b6d7a9fb8fdae1acb104c337981cbb5c837",
+      "offset": 5145,
+      "rows": 334,
+      "continue_rows": 333,
+      "end_rows": 1,
+      "near_end_continue_rows": 32,
+      "terminal_silence": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        }
+      ],
+      "final_bar_onset": "180"
+    },
+    {
+      "work": "KoppraschG:Op6:47",
+      "line": "kopprasch-op6:study47",
+      "group": "KoppraschG:Op6:complete-collection",
+      "domain": "unaccompanied_horn_study",
+      "edition_license": "Creative Commons Attribution-ShareAlike 3.0",
+      "scope": "Previously verified whole study v105/v115",
+      "source_notation": "training/source-candidates/kopprasch-op6/notation-events-quarantined.json",
+      "raw_source": "training/source-candidates/kopprasch-op6/original/kopp47.lyi",
+      "source_sha256": "841fc1ba0919d238caa7fdb189e3cc5a20236045bfea798c9b6449a6e44ed56d",
+      "offset": 5479,
+      "rows": 304,
+      "continue_rows": 303,
+      "end_rows": 1,
+      "near_end_continue_rows": 32,
+      "terminal_silence": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1/6"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1/2"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        }
+      ],
+      "final_bar_onset": "56"
+    },
+    {
+      "work": "KoppraschG:Op6:50",
+      "line": "kopprasch-op6:study50",
+      "group": "KoppraschG:Op6:complete-collection",
+      "domain": "unaccompanied_horn_study",
+      "edition_license": "Creative Commons Attribution-ShareAlike 3.0",
+      "scope": "Previously verified whole study v105/v115",
+      "source_notation": "training/source-candidates/kopprasch-op6/notation-events-quarantined.json",
+      "raw_source": "training/source-candidates/kopprasch-op6/original/kopp50.lyi",
+      "source_sha256": "904751cf0f8ba5852b7e6337bfcc9e5ed707bc55b5f9b2d47d18435d8b39987f",
+      "offset": 5783,
+      "rows": 372,
+      "continue_rows": 371,
+      "end_rows": 1,
+      "near_end_continue_rows": 32,
+      "terminal_silence": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        }
+      ],
+      "final_bar_onset": "140"
+    },
+    {
+      "work": "KoppraschG:Op6:51",
+      "line": "kopprasch-op6:study51",
+      "group": "KoppraschG:Op6:complete-collection",
+      "domain": "unaccompanied_horn_study",
+      "edition_license": "Creative Commons Attribution-ShareAlike 3.0",
+      "scope": "Previously verified whole study v105/v115",
+      "source_notation": "training/source-candidates/kopprasch-op6/notation-events-quarantined.json",
+      "raw_source": "training/source-candidates/kopprasch-op6/original/kopp51.lyi",
+      "source_sha256": "a7bd06da836785748e64cb61416ecc1b8ee0c6946aec7698532854f97ae57394",
+      "offset": 6155,
+      "rows": 308,
+      "continue_rows": 307,
+      "end_rows": 1,
+      "near_end_continue_rows": 32,
+      "terminal_silence": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "2"
+        }
+      ],
+      "final_bar_onset": "84"
+    },
+    {
+      "work": "KoppraschG:Op6:52",
+      "line": "kopprasch-op6:study52",
+      "group": "KoppraschG:Op6:complete-collection",
+      "domain": "unaccompanied_horn_study",
+      "edition_license": "Creative Commons Attribution-ShareAlike 3.0",
+      "scope": "Previously verified whole study v105/v115",
+      "source_notation": "training/source-candidates/kopprasch-op6/notation-events-quarantined.json",
+      "raw_source": "training/source-candidates/kopprasch-op6/original/kopp52.lyi",
+      "source_sha256": "70072f9150d22abffd1897d748b64fe9e4560f141864179770b996b489678233",
+      "offset": 6463,
+      "rows": 546,
+      "continue_rows": 545,
+      "end_rows": 1,
+      "near_end_continue_rows": 32,
+      "terminal_silence": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        }
+      ],
+      "final_bar_onset": "208"
+    },
+    {
+      "work": "KoppraschG:Op6:56",
+      "line": "kopprasch-op6:study56",
+      "group": "KoppraschG:Op6:complete-collection",
+      "domain": "unaccompanied_horn_study",
+      "edition_license": "Creative Commons Attribution-ShareAlike 3.0",
+      "scope": "Previously verified whole study v105/v115",
+      "source_notation": "training/source-candidates/kopprasch-op6/notation-events-quarantined.json",
+      "raw_source": "training/source-candidates/kopprasch-op6/original/kopp56.lyi",
+      "source_sha256": "f519551c3872742aa542801bf1f159b68c8068dcd683bd67ed10549090e513e5",
+      "offset": 7009,
+      "rows": 364,
+      "continue_rows": 363,
+      "end_rows": 1,
+      "near_end_continue_rows": 32,
+      "terminal_silence": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "2"
+        }
+      ],
+      "final_bar_onset": "144"
+    },
+    {
+      "work": "KoppraschG:Op6:57",
+      "line": "kopprasch-op6:study57",
+      "group": "KoppraschG:Op6:complete-collection",
+      "domain": "unaccompanied_horn_study",
+      "edition_license": "Creative Commons Attribution-ShareAlike 3.0",
+      "scope": "Previously verified whole study v105/v115",
+      "source_notation": "training/source-candidates/kopprasch-op6/notation-events-quarantined.json",
+      "raw_source": "training/source-candidates/kopprasch-op6/original/kopp57.lyi",
+      "source_sha256": "7180d2ad0808bfee2ac1b367a1cce874fdfa1d7ef9d7d1250454ac722ae07221",
+      "offset": 7373,
+      "rows": 362,
+      "continue_rows": 361,
+      "end_rows": 1,
+      "near_end_continue_rows": 32,
+      "terminal_silence": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        }
+      ],
+      "final_bar_onset": "216"
+    },
+    {
+      "work": "KoppraschG:Op6:58",
+      "line": "kopprasch-op6:study58",
+      "group": "KoppraschG:Op6:complete-collection",
+      "domain": "unaccompanied_horn_study",
+      "edition_license": "Creative Commons Attribution-ShareAlike 3.0",
+      "scope": "Previously verified whole study v105/v115",
+      "source_notation": "training/source-candidates/kopprasch-op6/notation-events-quarantined.json",
+      "raw_source": "training/source-candidates/kopprasch-op6/original/kopp58.lyi",
+      "source_sha256": "23750b520735f1763923404beb924fe7e504ad6e51a21e329b6b5c0b96caccc5",
+      "offset": 7735,
+      "rows": 504,
+      "continue_rows": 503,
+      "end_rows": 1,
+      "near_end_continue_rows": 32,
+      "terminal_silence": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        },
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "2"
+        }
+      ],
+      "final_bar_onset": "168"
+    },
+    {
+      "work": "KoppraschG:Op6:60",
+      "line": "kopprasch-op6:study60",
+      "group": "KoppraschG:Op6:complete-collection",
+      "domain": "unaccompanied_horn_study",
+      "edition_license": "Creative Commons Attribution-ShareAlike 3.0",
+      "scope": "Previously verified whole study v105/v115",
+      "source_notation": "training/source-candidates/kopprasch-op6/notation-events-quarantined.json",
+      "raw_source": "training/source-candidates/kopprasch-op6/original/kopp60.lyi",
+      "source_sha256": "5584a219d4ebcc3843588b9055550fd32052e060e214ffc9d3611d86df3cddd2",
+      "offset": 8239,
+      "rows": 663,
+      "continue_rows": 662,
+      "end_rows": 1,
+      "near_end_continue_rows": 32,
+      "terminal_silence": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        }
+      ],
+      "final_bar_onset": "132"
+    },
+    {
+      "work": "BachJS:BWV1005",
+      "line": "bach-1005-allegro:stream0",
+      "group": "BachJS:BWV1005",
+      "domain": "unaccompanied_violin_movement",
+      "edition_license": "Creative Commons Attribution-ShareAlike 3.0",
+      "scope": "Previously verified complete source/named violin role; next-attack inputs must match all existing TRAINrows exactly",
+      "source_notation": "training/source-candidates/bach-1005-allegro/notation-events-quarantined.json",
+      "raw_source": "training/source-candidates/bach-1005-allegro/bwv-1005_4.ly",
+      "source_sha256": "ee8b015f5fa6359b9bf0732edc2a390dc5e25f1f534c34cdbc72124be52fa2a6",
+      "offset": 8902,
+      "rows": 1196,
+      "continue_rows": 1195,
+      "end_rows": 1,
+      "near_end_continue_rows": 32,
+      "terminal_silence": [],
+      "final_bar_onset": "306"
+    },
+    {
+      "work": "QuantzJJ:Capricio:Gieddes-I17-mu6310.0860",
+      "line": "quantz-capricio:stream0",
+      "group": "QuantzJJ:GieddesI17:mu6310.0860",
+      "domain": "flute_named_line",
+      "edition_license": "Creative Commons Attribution-ShareAlike 3.0",
+      "scope": "Previously verified complete source/named violin role; next-attack inputs must match all existing TRAINrows exactly",
+      "source_notation": "training/source-candidates/quantz-capricio/notation-events-quarantined.json",
+      "raw_source": "training/source-candidates/quantz-capricio/Capricio.ly",
+      "source_sha256": "10ff319b916cd231d22e168a9fd004452ceb00019e86e43eb77d2d4c0ae2fadf",
+      "offset": 10098,
+      "rows": 620,
+      "continue_rows": 619,
+      "end_rows": 1,
+      "near_end_continue_rows": 32,
+      "terminal_silence": [
+        {
+          "role": "rest",
+          "pitch": null,
+          "written_duration_quarters": "1"
+        }
+      ],
+      "final_bar_onset": "168"
+    },
+    {
+      "work": "Anonymous:Playford1685:DivisionViolin:04",
+      "line": "division-violin-04:violin",
+      "group": "Playford:DivisionViolin:1685",
+      "domain": "violin_line_with_ground_bass",
+      "edition_license": "Public Domain",
+      "scope": "Previously verified complete source/named violin role; next-attack inputs must match all existing TRAINrows exactly",
+      "source_notation": "training/source-candidates/division-violin-04/notation-events-quarantined.json",
+      "raw_source": "training/source-candidates/division-violin-04/division-violin-04.ly",
+      "source_sha256": "73240d696e6311e556838c7711652a71dfd11c5b09257cb89ac6c4938be69448",
+      "offset": 10718,
+      "rows": 560,
+      "continue_rows": 559,
+      "end_rows": 1,
+      "near_end_continue_rows": 32,
+      "terminal_silence": [],
+      "final_bar_onset": "397"
+    }
+  ],
+  "exclusions": [
+    {
+      "work": "KoppraschG:Op6:29",
+      "reason": "Unresolved explicit return directive",
+      "evidence": [
+        {
+          "start": 2211,
+          "text": "Da Capo"
+        }
+      ]
+    }
+  ],
+  "source_only_candidates": [
+    {
+      "slug": "bach-1013",
+      "work": "BachJS:BWV1013",
+      "source_repository": "https://github.com/MutopiaProject/MutopiaProject",
+      "revision": "2144afd6f52d56c5b6995b8b589ef1268b3139f0",
+      "path": "ftp/BachJS/BWV1013/bwv1013/bwv1013.ly",
+      "sha256": "03dcdeab3ff17cb0ef331e0e96277c2c48450d68f0aad5c603870dfbf512c008",
+      "edition_declaration": "Public Domain declaration in typesetter markup",
+      "explicit_bars": [
+        "||"
+      ],
+      "return_directives": [],
+      "status": "QUARANTINED_SOURCE_ONLY",
+      "reason": "Full movement/voice compilation, exact clock, repeat semantics and explicit-finalbar gate not verified; not admitted",
+      "training_rows": 0,
+      "training_admitted": false
+    },
+    {
+      "slug": "quantz-allegro",
+      "work": "QuantzJJ:Allegro:GieddesI17",
+      "source_repository": "https://github.com/MutopiaProject/MutopiaProject",
+      "revision": "2144afd6f52d56c5b6995b8b589ef1268b3139f0",
+      "path": "ftp/QuantzJJ/Allegro/Allegro.ly",
+      "sha256": "0db62ade67870400334fdc70bbc3b3cad644c240c64073e90226e5991de79c09",
+      "edition_declaration": "Creative Commons Attribution-ShareAlike 3.0",
+      "explicit_bars": [
+        ":|:",
+        ":|",
+        ":|:",
+        ":|"
+      ],
+      "return_directives": [],
+      "status": "QUARANTINED_SOURCE_ONLY",
+      "reason": "Full movement/voice compilation, exact clock, repeat semantics and explicit-finalbar gate not verified; not admitted",
+      "training_rows": 0,
+      "training_admitted": false
+    },
+    {
+      "slug": "devienne-op70",
+      "work": "DevienneF:Op70:Sonata2:Rondeau",
+      "source_repository": "https://github.com/MutopiaProject/MutopiaProject",
+      "revision": "2144afd6f52d56c5b6995b8b589ef1268b3139f0",
+      "path": "ftp/DevienneF/O70/Devienne/Devienne.ly",
+      "sha256": "fd60abf3acf959bb7637fa82519de2651617068fe07fda8534d7025e647e8e37",
+      "edition_declaration": "Public Domain",
+      "explicit_bars": [
+        "|.",
+        "||",
+        "||",
+        "||",
+        "|.",
+        "|.",
+        "||",
+        "||",
+        "||",
+        "|."
+      ],
+      "return_directives": [
+        {
+          "start": 1556,
+          "text": "\\segno"
+        },
+        {
+          "start": 3889,
+          "text": "Da Capo"
+        },
+        {
+          "start": 3905,
+          "text": "\\segno"
+        },
+        {
+          "start": 5649,
+          "text": "Da Capo"
+        },
+        {
+          "start": 5665,
+          "text": "\\segno"
+        },
+        {
+          "start": 5771,
+          "text": "\\segno"
+        },
+        {
+          "start": 7229,
+          "text": "Da Capo"
+        },
+        {
+          "start": 7245,
+          "text": "\\segno"
+        },
+        {
+          "start": 8433,
+          "text": "Da Capo"
+        },
+        {
+          "start": 8449,
+          "text": "\\segno"
+        }
+      ],
+      "status": "QUARANTINED_SOURCE_ONLY",
+      "reason": "Performance returns (Da Capo etc.) unresolved; final printed bar not sufficient",
+      "training_rows": 0,
+      "training_admitted": false
+    }
+  ],
+  "records": 11278,
+  "continue_records": 11252,
+  "terminal_records": 26,
+  "near_end_continue_records": 832,
+  "natural_terminal_fraction": 0.002305373293137081,
+  "work_count": 26,
+  "group_rows": {
+    "KoppraschG:Op6:complete-collection": 8902,
+    "BachJS:BWV1005": 1196,
+    "QuantzJJ:GieddesI17:mu6310.0860": 620,
+    "Playford:DivisionViolin:1685": 560
+  },
+  "terminal_groups": 4,
+  "archive": "training/research-archives/terminal-contexts-v116/natural-terminal-records.jsonl.gz",
+  "uncompressed_sha256": "b445046b2cb2d28b08adb85223b7e8d4bd8fb4ef410a32ff39d362f2a3fee0a8",
+  "reserved_work_overlap": false,
+  "optimizer_updates": 0,
+  "installed": false,
+  "limitations": "Admitted26line endpoints are4source families, not27independent styles. Note sequences already seen in parent TRAIN; newly labeled ENDpositions are not fresh melody validation. Near-ending is a source-position stratum, not a quality label or permission to expose future distance to the model. Natural prevalence describes selected complete lines, not all music or user requests. Missing repeats/DaCapo semantics are not repaired with a guessed END. No current model approved."
+}

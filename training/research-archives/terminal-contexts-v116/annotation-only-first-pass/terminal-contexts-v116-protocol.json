@@ -1,0 +1,35 @@
+{
+  "status": "FROZEN_MODELS_CORRECTED_SOURCE_AUDIT_NOT_TRAINING",
+  "preparation_sha256": "30024d73e58fc4744e60625f18decd2688f70c79a840cd0736cde551566bf1ba",
+  "uncompressed_record_sha256": "b445046b2cb2d28b08adb85223b7e8d4bd8fb4ef410a32ff39d362f2a3fee0a8",
+  "models": [
+    {
+      "seed": 17,
+      "variant": "control",
+      "weight_path": "training/weights/research/learned-end-v115-control-seed17-step512.safetensors",
+      "weight_sha256": "3bc6270a02472aeeb173babc8ba62c157bdc618c70997def9598700d7f3cb188"
+    },
+    {
+      "seed": 17,
+      "variant": "learned_end",
+      "weight_path": "training/weights/research/learned-end-v115-learned_end-seed17-step512.safetensors",
+      "weight_sha256": "384fdbc7b3c94c803ec32570903d21153345bed81d3ea8f5220322628fa3ca31"
+    },
+    {
+      "seed": 29,
+      "variant": "control",
+      "weight_path": "training/weights/research/learned-end-v115-control-seed29-step512.safetensors",
+      "weight_sha256": "ef82cf32bd11fd2dbcc0aabc35b68c7818ee44d2dc9f40a42189e1d831eb4fd7"
+    },
+    {
+      "seed": 29,
+      "variant": "learned_end",
+      "weight_path": "training/weights/research/learned-end-v115-learned_end-seed29-step512.safetensors",
+      "weight_sha256": "2f1c546c51c94a70b76e727f5fa8b966e7eb84c60b806d6d23f9ae8af82d36e7"
+    }
+  ],
+  "selection": "Every natural source-position row from corrected26line/fourfamily pool. ENDargmax fixed, no tuning. All four existing v115models retained, including controls.",
+  "limits": "Melodies are already in TRAIN;23endlabels were in v115ENDtraining and3are new endpoint annotations. This is a training-data/error audit, not independent generalization or musicality certification. Study29DaCapo is excluded from this pool but prior models/results/checkpoints preserved.",
+  "optimizer_updates": 0,
+  "installed": false
+}

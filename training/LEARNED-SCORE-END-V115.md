@@ -1,5 +1,9 @@
 # Verified complete-score END supervision v115
 
+## Source-admission correction (v116)
+
+The later raw-source/form audit found `Da Capo al Fine` in Kopprasch29, one of the24ENDtraining positives. Its printed final note is not a verified performance ending; “24verified endings” below describes the historical gate and is superseded. Preserve all historical labels/results/checkpoints as rejected research. The corrected pool excludes study29pending performance-order resolution. See `TERMINAL-CONTEXTS-V116.md`.
+
 ## Decision
 
 Four fixed512update runs completed (2048optimizer updates), both seeds17/29. This tested learned whole-score ending, not a repetition cap. **Reject as a replacement model.** On the reused reserved30prefixes per seed, learned cores with ENDdisabled still have8/60same24failures. Enabling END lowers that count to3/60but loses32attack completion coverage from60/60to40/60and produces5/60empty suggestions. At96attacks only30/60complete. The60are two seeds on the same30correlated prefixes, not60independent pieces. Fewer attacks cannot establish improved melody generation.

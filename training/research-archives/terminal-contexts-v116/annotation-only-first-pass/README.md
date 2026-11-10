@@ -1,0 +1,1 @@
+The first pass already contains26admitted endings and rejects study29DaCapo. Two prose fields still said27/from24verified rather than26/from24candidates. Correct only those annotations, preserve records/selection/model hashes and all previous outputs. Repeat frozen read-only scoring; no optimizer or label change.
