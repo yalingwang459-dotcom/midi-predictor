@@ -1,0 +1,15 @@
+{
+  "training_protocol_sha256": "3468ffedaa55ca2f23c68dc97ad2b3b55a654eed35f134a1d0f71fbbbcd71f93",
+  "source_roster_sha256": "0476af391ee7a358a277cccf11ab3c2ce70904c88e4cb47d31ea3cbd8cb750d5",
+  "models": "Both seeds17/29, both original/transposed arms, all fixed512final checkpoints; no selection",
+  "offsets": [
+    -12,
+    -5,
+    0,
+    5,
+    12
+  ],
+  "scope": "All1927reserved source rows for source-fed shifted pitch agreement/equivariance, and all30original-key prefixes for32/96raw rollouts. No shifted example enters training; all original identities retained. No best offset or favorable row selection.",
+  "optimizer_updates": 0,
+  "installed": false
+}

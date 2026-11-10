@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/midi-predictor/scripts/verify-source-transposition-v118.py", line 59, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/midi-predictor/scripts/verify-source-transposition-v118.py", line 46, in main
+    i=froster[k]['record_index'];actual=rollout(model,fr[i],ft[i],fs[i],ds,ws,True,96);assert all(actual[key]==arm['cases96'][k][key] for key in actual);short=rollout(model,fr[i],ft[i],fs[i],ds,ws,True,32);assert all(short[key]==arm['cases32'][k][key] for key in short);replays.append(dict(seed=arm['seed'],variant=arm['variant'],reserved_roster=k,exact=True,short_exact=True))
+                                                                                                                                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/midi-predictor/scripts/verify-source-transposition-v118.py", line 46, in <genexpr>
+    i=froster[k]['record_index'];actual=rollout(model,fr[i],ft[i],fs[i],ds,ws,True,96);assert all(actual[key]==arm['cases96'][k][key] for key in actual);short=rollout(model,fr[i],ft[i],fs[i],ds,ws,True,32);assert all(short[key]==arm['cases32'][k][key] for key in short);replays.append(dict(seed=arm['seed'],variant=arm['variant'],reserved_roster=k,exact=True,short_exact=True))
+                                                                                                                                                                                                                                     ~~~~~~~~~~~~~~~~~^^^^^
+KeyError: 'same24'

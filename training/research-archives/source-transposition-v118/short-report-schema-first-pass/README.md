@@ -1,0 +1,1 @@
+The raw96and32event/stopped outputs were retained, but the derived32record lacked the same24boolean returned by the native decoder. Add only the derived boolean from those same32events; no model, pitch, timing, stopping, seed or source selection change. Cold verifier is repeated.
