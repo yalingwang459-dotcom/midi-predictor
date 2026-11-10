@@ -1,0 +1,38 @@
+{
+  "experiment": "v114 read-only paired source-fed/self-fed context audit",
+  "training_report_sha256": "26964cfad27a9c81a5b7913b7cb9a40b9d1ea8797fd3f4245ca774e8e77817cc",
+  "regression_report_sha256": "f46c000ce0a68f778e4a223c9b120733fead33d35c68768dd75457c5db359822",
+  "models": [
+    {
+      "seed": 17,
+      "variant": "control",
+      "weight_path": "training/weights/research/future-attacks-v113-control-seed17-step512.safetensors",
+      "weight_sha256": "8c5a7e168b9e8b54deb0ef9fe4d064eac4c47e189892eb4d3d31f7a13f55cde5"
+    },
+    {
+      "seed": 17,
+      "variant": "future",
+      "weight_path": "training/weights/research/future-attacks-v113-future-seed17-step512.safetensors",
+      "weight_sha256": "fd05f25e0693c8f974c3da10d6cfadce6ed502ae084d214df35ae219f2e2c380"
+    },
+    {
+      "seed": 29,
+      "variant": "control",
+      "weight_path": "training/weights/research/future-attacks-v113-control-seed29-step512.safetensors",
+      "weight_sha256": "c8a27652d1542ec078c1bce34793ee0602522b05636a292f51ffd729b201a604"
+    },
+    {
+      "seed": 29,
+      "variant": "future",
+      "weight_path": "training/weights/research/future-attacks-v113-future-seed29-step512.safetensors",
+      "weight_sha256": "2b95d3e1c67992c0b0bee4472d354036dde7e8a257a7aefd29db6ffca3ce3730"
+    }
+  ],
+  "roster_sha256": "0476af391ee7a358a277cccf11ab3c2ce70904c88e4cb47d31ea3cbd8cb750d5",
+  "selection": "All four fixed final models and all30reserved prefixes. Self-fed96 must exactly replay archived raw outputs; source-fed32 guaranteed reference attacks. No favorable failures selected.",
+  "alignment": "Same ordinal attack from identical initial prefix, not matched elapsed time after divergence. Original-source continuation is not the unique correct answer to an altered generated prefix.",
+  "support": "TRAIN-only counts of last2/4/8observed pitch intervals, with same64notation-event window; excludes missing interval sentinel, preserves real zero intervals and intervals across observed silence. Diagnostic only, never queried by generation.",
+  "probes": "All96self predictions and32source predictions; report onset and16steps into first same24window when present. No intervention or truncation.",
+  "optimizer_updates": 0,
+  "installed": false
+}
