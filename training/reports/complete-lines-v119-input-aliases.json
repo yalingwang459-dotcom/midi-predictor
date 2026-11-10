@@ -1,0 +1,123 @@
+{
+  "source_record_sha256": "1d4e065442d60d855f00aa2d702470f2c9aa11f3277e9e4d89410e1ad50ebb7c",
+  "scope": "TRAINcandidate only. Identical current9feature float32inputs/length under same work/line. Full observed attack count/onset are audit metadata, not model inputs. No reserved target analysis, learned weights, optimizer or generation.",
+  "summary": {
+    "n": 3782,
+    "distinct_inputs": 2549,
+    "conflicting_pitch_input_groups": 3,
+    "positions_in_conflicts": 6,
+    "maximum_source_pitch_agreement_correct": 3779,
+    "maximum_source_pitch_agreement_fraction": 0.9992067689053411,
+    "witnesses": [
+      {
+        "record_indices": [
+          1238,
+          1456
+        ],
+        "input_sha256": "5c7c514bbb7316a87aaa9e27fea0a08cd54b5d493e52940feca797825edb3cfa",
+        "pitch_intervals": {
+          "12": 1,
+          "7": 1
+        },
+        "source_instances": [
+          {
+            "line": "bach-1013:corrente",
+            "source_previous_event_index": 217,
+            "observed_attack_count": 218,
+            "observed_onset_quarters": "131/2",
+            "next_target": {
+              "role": "note",
+              "pitch": 76,
+              "written_duration_quarters": "1/2"
+            }
+          },
+          {
+            "line": "bach-1013:corrente",
+            "source_previous_event_index": 435,
+            "observed_attack_count": 436,
+            "observed_onset_quarters": "263/2",
+            "next_target": {
+              "role": "note",
+              "pitch": 71,
+              "written_duration_quarters": "1/2"
+            }
+          }
+        ]
+      },
+      {
+        "record_indices": [
+          2460,
+          2563
+        ],
+        "input_sha256": "a5f4358a27ec63060141b89e5ad11a24633de9d61e9699c3dad379db3d0d2413",
+        "pitch_intervals": {
+          "-3": 1,
+          "4": 1
+        },
+        "source_instances": [
+          {
+            "line": "bach-1013:sarabande",
+            "source_previous_event_index": 102,
+            "observed_attack_count": 103,
+            "observed_onset_quarters": "45",
+            "next_target": {
+              "role": "note",
+              "pitch": 69,
+              "written_duration_quarters": "1/2"
+            }
+          },
+          {
+            "line": "bach-1013:sarabande",
+            "source_previous_event_index": 205,
+            "observed_attack_count": 206,
+            "observed_onset_quarters": "93",
+            "next_target": {
+              "role": "note",
+              "pitch": 76,
+              "written_duration_quarters": "1/2"
+            }
+          }
+        ]
+      },
+      {
+        "record_indices": [
+          3075,
+          3192
+        ],
+        "input_sha256": "f25f15b8838a25d9b41196e95997adc9bfc447153b781e9a31756a0028d5df5a",
+        "pitch_intervals": {
+          "4": 1,
+          "7": 1
+        },
+        "source_instances": [
+          {
+            "line": "bach-1013:bouree",
+            "source_previous_event_index": 116,
+            "observed_attack_count": 117,
+            "observed_onset_quarters": "77/2",
+            "next_target": {
+              "role": "note",
+              "pitch": 76,
+              "written_duration_quarters": "1/2"
+            }
+          },
+          {
+            "line": "bach-1013:bouree",
+            "source_previous_event_index": 233,
+            "observed_attack_count": 234,
+            "observed_onset_quarters": "157/2",
+            "next_target": {
+              "role": "note",
+              "pitch": 79,
+              "written_duration_quarters": "1/2"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "optimizer_updates": 0,
+  "models_loaded": false,
+  "installed": false,
+  "limitations": "Different genuine source successors for a repeated context are not bad music or corrupt labels. Agreement bound is about reproducing this source trace from this finite input, not musical quality or all valid continuations. Small alias count does not prove the cause of widespread looping; no repeat-count or progress feature is added."
+}

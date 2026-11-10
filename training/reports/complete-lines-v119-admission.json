@@ -1,0 +1,93 @@
+{
+  "status": "VERIFIED_SOURCE_CANDIDATES_NOT_OPTIMIZED",
+  "source_report_sha256": "5a2153c0f3fbf7e3fb80c00da6b598238e0271ccad9e8ea933920ec6e9d64648",
+  "source_verification_sha256": "c0b68caddf594733e9dbad66ff13bfa96189cd147c25ada7bdca5eadfbf0ec77",
+  "protected_collection_protocol_sha256": "12218f9a2e89d682020f1e38534a8976840d5e34e5c5ea1426a77fee174b02ad",
+  "eligible_research_train_candidate_lines": [
+    {
+      "work": "BachJS:BWV1013",
+      "split_group": "BachJS:BWV1013:all-editions",
+      "line": "bach-1013:allemande",
+      "records": 1021
+    },
+    {
+      "work": "BachJS:BWV1013",
+      "split_group": "BachJS:BWV1013:all-editions",
+      "line": "bach-1013:corrente",
+      "records": 1337
+    },
+    {
+      "work": "BachJS:BWV1013",
+      "split_group": "BachJS:BWV1013:all-editions",
+      "line": "bach-1013:sarabande",
+      "records": 601
+    },
+    {
+      "work": "BachJS:BWV1013",
+      "split_group": "BachJS:BWV1013:all-editions",
+      "line": "bach-1013:bouree",
+      "records": 823
+    }
+  ],
+  "permanently_reserved_lines": [
+    {
+      "work": "BoismortierJBd:Op40:Sonata1",
+      "split_group": "BoismortierJBd:Op40:complete-collection",
+      "line": "boismortier-op40-sonata1:fagotteinsa",
+      "records": 435
+    },
+    {
+      "work": "BoismortierJBd:Op40:Sonata1",
+      "split_group": "BoismortierJBd:Op40:complete-collection",
+      "line": "boismortier-op40-sonata1:fagotteinsb",
+      "records": 343
+    },
+    {
+      "work": "BoismortierJBd:Op40:Sonata1",
+      "split_group": "BoismortierJBd:Op40:complete-collection",
+      "line": "boismortier-op40-sonata1:fagottzweia",
+      "records": 325
+    },
+    {
+      "work": "BoismortierJBd:Op40:Sonata1",
+      "split_group": "BoismortierJBd:Op40:complete-collection",
+      "line": "boismortier-op40-sonata1:fagottzweib",
+      "records": 239
+    },
+    {
+      "work": "BoismortierJBd:Op40:Sonata1",
+      "split_group": "BoismortierJBd:Op40:complete-collection",
+      "line": "boismortier-op40-sonata1:fagottdreia",
+      "records": 74
+    },
+    {
+      "work": "BoismortierJBd:Op40:Sonata1",
+      "split_group": "BoismortierJBd:Op40:complete-collection",
+      "line": "boismortier-op40-sonata1:fagottdreib",
+      "records": 61
+    },
+    {
+      "work": "BoismortierJBd:Op40:Sonata1",
+      "split_group": "BoismortierJBd:Op40:complete-collection",
+      "line": "boismortier-op40-sonata1:fagottviera",
+      "records": 497
+    },
+    {
+      "work": "BoismortierJBd:Op40:Sonata1",
+      "split_group": "BoismortierJBd:Op40:complete-collection",
+      "line": "boismortier-op40-sonata1:fagottvierb",
+      "records": 361
+    }
+  ],
+  "quarantined_works": [
+    "QuantzJJ:Allegro:GieddesI17",
+    "DevienneF:Op70:Sonata2:Rondeau"
+  ],
+  "new_training_work_count": 1,
+  "new_reserved_work_count": 1,
+  "scope": "Approval is of exact source/codec evidence for prospective research, not musicality or production weights. No source flags/old datasets changed or optimizer run. All BWV1013editions share train-candidate group; all BoismortierOp40siblings reserved. No ENDsupervision inferred.",
+  "optimizer_updates": 0,
+  "models_loaded": false,
+  "installed": false,
+  "training_vocabulary_requirement": "Audit exact6new TRAINduration targets and admit semantic classes from TRAINonly in all matched arms before optimizing. Reserved2unknown waits must not define output classes."
+}

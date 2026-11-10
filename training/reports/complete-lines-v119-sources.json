@@ -1,0 +1,305 @@
+{
+  "status": "SOURCE_ONLY_COMPILER_REPEAT_ORDER_REVIEW",
+  "protocol_sha256": "57fc4ae11d3d5fe162a65165860d2fd8276a2eb320111fed8845654f49a938aa",
+  "sources": [
+    {
+      "slug": "bach-1013",
+      "work": "BachJS:BWV1013",
+      "group": "BachJS:BWV1013:all-editions",
+      "split": "train_candidate",
+      "path": "ftp/BachJS/BWV1013/bwv1013/bwv1013.ly",
+      "domain": "unaccompanied_flute",
+      "line_specifications": [
+        [
+          "allemande",
+          "",
+          ""
+        ],
+        [
+          "corrente",
+          "",
+          ""
+        ],
+        [
+          "sarabande",
+          "",
+          ""
+        ],
+        [
+          "bouree",
+          "",
+          ""
+        ]
+      ],
+      "source_sha256": "03dcdeab3ff17cb0ef331e0e96277c2c48450d68f0aad5c603870dfbf512c008",
+      "converted_sha256": "7326c1c08ea2858661c32aa63c57da0bfcd0d25e9a75fac8fcaa85451fa86e85",
+      "lines": [
+        {
+          "line": "bach-1013:allemande",
+          "variable": "allemande",
+          "eligible": true,
+          "reason": null,
+          "records": 1021,
+          "resolved_ties": 0,
+          "source_attack_count": 1022,
+          "observed_phase_resets": 0,
+          "original_unfolded_stream": 0
+        },
+        {
+          "line": "bach-1013:corrente",
+          "variable": "corrente",
+          "eligible": true,
+          "reason": null,
+          "records": 1337,
+          "resolved_ties": 6,
+          "source_attack_count": 1338,
+          "observed_phase_resets": 0,
+          "original_unfolded_stream": 1
+        },
+        {
+          "line": "bach-1013:sarabande",
+          "variable": "sarabande",
+          "eligible": true,
+          "reason": null,
+          "records": 601,
+          "resolved_ties": 8,
+          "source_attack_count": 602,
+          "observed_phase_resets": 0,
+          "original_unfolded_stream": 2
+        },
+        {
+          "line": "bach-1013:bouree",
+          "variable": "bouree",
+          "eligible": true,
+          "reason": null,
+          "records": 823,
+          "resolved_ties": 0,
+          "source_attack_count": 824,
+          "observed_phase_resets": 0,
+          "original_unfolded_stream": 3
+        }
+      ],
+      "error": null,
+      "edition_license": "Public Domain",
+      "original_midi_pairs": 4,
+      "score_blocks": 4,
+      "unfolded_midi_pairs": 4,
+      "zero_duration_layout_anchors": []
+    },
+    {
+      "slug": "quantz-allegro",
+      "work": "QuantzJJ:Allegro:GieddesI17",
+      "group": "QuantzJJ:GieddesI17:mu6310.0860",
+      "split": "quarantine",
+      "path": "ftp/QuantzJJ/Allegro/Allegro.ly",
+      "domain": "flute_and_basso_continuo",
+      "reason": "Barline-only repeats are not executed by compiler unfoldRepeats; performed causal order unresolved.",
+      "line_specifications": [
+        [
+          "staffFlute",
+          "",
+          ""
+        ]
+      ],
+      "source_sha256": "0db62ade67870400334fdc70bbc3b3cad644c240c64073e90226e5991de79c09",
+      "converted_sha256": "141d0bbe0d9ab27c44c1959b42d1ba574d72205711ebd10ce97b38657c9fbacf",
+      "lines": [],
+      "error": null,
+      "edition_license": "Creative Commons Attribution-ShareAlike 3.0",
+      "original_midi_pairs": 1,
+      "score_blocks": 1,
+      "unfolded_midi_pairs": 1,
+      "zero_duration_layout_anchors": [],
+      "admission": "QUARANTINE_RETURN_ORDER_UNRESOLVED"
+    },
+    {
+      "slug": "devienne-op70",
+      "work": "DevienneF:Op70:Sonata2:Rondeau",
+      "group": "DevienneF:Op70:Sonata2:all-editions",
+      "split": "quarantine",
+      "path": "ftp/DevienneF/O70/Devienne/Devienne.ly",
+      "domain": "oboe_and_bassoon",
+      "reason": "Textual Fine/DaCapo return order unresolved; do not treat printed file end as performed end.",
+      "line_specifications": [
+        [
+          "primo",
+          "",
+          ""
+        ]
+      ],
+      "source_sha256": "fd60abf3acf959bb7637fa82519de2651617068fe07fda8534d7025e647e8e37",
+      "converted_sha256": "c09406d6738fbf78ddd52622e85d808f90f44f232c48b702ce540f1def4b164f",
+      "lines": [],
+      "error": null,
+      "edition_license": "Public Domain",
+      "original_midi_pairs": 1,
+      "score_blocks": 1,
+      "unfolded_midi_pairs": 1,
+      "zero_duration_layout_anchors": [],
+      "admission": "QUARANTINE_RETURN_ORDER_UNRESOLVED"
+    },
+    {
+      "slug": "boismortier-op40-sonata1",
+      "work": "BoismortierJBd:Op40:Sonata1",
+      "group": "BoismortierJBd:Op40:complete-collection",
+      "split": "evaluation_reserved",
+      "path": "ftp/BoismortierJBd/O40/Sonate1/Sonate1.ly",
+      "domain": "bassoon_duet_voice",
+      "line_specifications": [
+        [
+          "fagotteinsa",
+          "\\global \\time 2/4",
+          ""
+        ],
+        [
+          "fagotteinsb",
+          "\\global \\time 2/4",
+          ""
+        ],
+        [
+          "fagottzweia",
+          "\\global \\time 3/4",
+          ""
+        ],
+        [
+          "fagottzweib",
+          "\\global \\time 3/4",
+          ""
+        ],
+        [
+          "fagottdreia",
+          "\\global \\time 2/2",
+          "\\bar \"||\""
+        ],
+        [
+          "fagottdreib",
+          "\\global \\time 2/2",
+          "\\bar \"||\""
+        ],
+        [
+          "fagottviera",
+          "\\global \\time 3/8",
+          ""
+        ],
+        [
+          "fagottvierb",
+          "\\global \\time 3/8",
+          ""
+        ]
+      ],
+      "source_sha256": "31ced65ba099eeeb8fbf55e371c2fd72c4c6264f2e8de3ed89537acf0937e535",
+      "converted_sha256": "ff487dacbc10ffdcdfcde2bd17fa91f4a0bd3bfabf83fc4d86021ab600f482dc",
+      "lines": [
+        {
+          "line": "boismortier-op40-sonata1:fagotteinsa",
+          "variable": "fagotteinsa",
+          "eligible": true,
+          "reason": null,
+          "records": 435,
+          "resolved_ties": 0,
+          "source_attack_count": 436,
+          "observed_phase_resets": 0,
+          "original_unfolded_stream": 0
+        },
+        {
+          "line": "boismortier-op40-sonata1:fagotteinsb",
+          "variable": "fagotteinsb",
+          "eligible": true,
+          "reason": null,
+          "records": 343,
+          "resolved_ties": 0,
+          "source_attack_count": 344,
+          "observed_phase_resets": 0,
+          "original_unfolded_stream": 1
+        },
+        {
+          "line": "boismortier-op40-sonata1:fagottzweia",
+          "variable": "fagottzweia",
+          "eligible": true,
+          "reason": null,
+          "records": 325,
+          "resolved_ties": 0,
+          "source_attack_count": 326,
+          "observed_phase_resets": 0,
+          "original_unfolded_stream": 2
+        },
+        {
+          "line": "boismortier-op40-sonata1:fagottzweib",
+          "variable": "fagottzweib",
+          "eligible": true,
+          "reason": null,
+          "records": 239,
+          "resolved_ties": 0,
+          "source_attack_count": 240,
+          "observed_phase_resets": 0,
+          "original_unfolded_stream": 3
+        },
+        {
+          "line": "boismortier-op40-sonata1:fagottdreia",
+          "variable": "fagottdreia",
+          "eligible": true,
+          "reason": null,
+          "records": 74,
+          "resolved_ties": 0,
+          "source_attack_count": 75,
+          "observed_phase_resets": 0,
+          "original_unfolded_stream": 4
+        },
+        {
+          "line": "boismortier-op40-sonata1:fagottdreib",
+          "variable": "fagottdreib",
+          "eligible": true,
+          "reason": null,
+          "records": 61,
+          "resolved_ties": 0,
+          "source_attack_count": 62,
+          "observed_phase_resets": 0,
+          "original_unfolded_stream": 5
+        },
+        {
+          "line": "boismortier-op40-sonata1:fagottviera",
+          "variable": "fagottviera",
+          "eligible": true,
+          "reason": null,
+          "records": 497,
+          "resolved_ties": 0,
+          "source_attack_count": 498,
+          "observed_phase_resets": 0,
+          "original_unfolded_stream": 6
+        },
+        {
+          "line": "boismortier-op40-sonata1:fagottvierb",
+          "variable": "fagottvierb",
+          "eligible": true,
+          "reason": null,
+          "records": 361,
+          "resolved_ties": 0,
+          "source_attack_count": 362,
+          "observed_phase_resets": 0,
+          "original_unfolded_stream": 7
+        }
+      ],
+      "error": null,
+      "edition_license": "Creative Commons Attribution-ShareAlike 3.0",
+      "original_midi_pairs": 4,
+      "score_blocks": 4,
+      "unfolded_midi_pairs": 4,
+      "zero_duration_layout_anchors": []
+    }
+  ],
+  "train_candidate_records": 3782,
+  "reserved_records": 2335,
+  "train_candidate_lines": 4,
+  "reserved_lines": 8,
+  "reserved_prefixes": 24,
+  "source_record_sha256": {
+    "train-candidate": "1d4e065442d60d855f00aa2d702470f2c9aa11f3277e9e4d89410e1ad50ebb7c",
+    "reserved-evaluation": "8d9770618dd4524e2c38013f36684ee0e166dca2050f1d8bbfc2af69873ae41c"
+  },
+  "notation_sha256": "c4c65734e4ec8c27206588133a1267f944f17cadf12ca3b7790cab6330d965de",
+  "optimizer_updates": 0,
+  "models_loaded": false,
+  "training_admitted": false,
+  "installed": false,
+  "limitations": "No rawsource notes selected by pitch or cropped. Whole named movements/parts only, exact compiler-executed repeats rather than file order. MIDIidentity proves observer did not alter a score, not edition/composition/performance quality. Unencoded barline/text returns remain wholly quarantined. Fresh Boismortier is a duet/onework, not independent solo/style certification. No ENDtargets or new trained weights."
+}
