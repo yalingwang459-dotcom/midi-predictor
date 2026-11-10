@@ -1,0 +1,398 @@
+{
+  "all_checks_passed": true,
+  "train_whole_score_terminals_independently_verified": 24,
+  "reserved_whole_score_terminals_independently_verified": 6,
+  "all_schedules_optimizer_counters_weights_and_metrics_verified": true,
+  "models": [
+    {
+      "seed": 17,
+      "variant": "control",
+      "parameters": 29773,
+      "optimizer_updates_verified": 512
+    },
+    {
+      "seed": 17,
+      "variant": "learned_end",
+      "parameters": 29773,
+      "optimizer_updates_verified": 512
+    },
+    {
+      "seed": 29,
+      "variant": "control",
+      "parameters": 29773,
+      "optimizer_updates_verified": 512
+    },
+    {
+      "seed": 29,
+      "variant": "learned_end",
+      "parameters": 29773,
+      "optimizer_updates_verified": 512
+    }
+  ],
+  "replays": [
+    {
+      "seed": 17,
+      "variant": "control",
+      "old_roster": 0,
+      "end_enabled": false,
+      "exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "control",
+      "old_roster": 10,
+      "end_enabled": false,
+      "exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "control",
+      "old_roster": 20,
+      "end_enabled": false,
+      "exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "control",
+      "old_roster": 0,
+      "end_enabled": true,
+      "exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "control",
+      "old_roster": 10,
+      "end_enabled": true,
+      "exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "control",
+      "old_roster": 20,
+      "end_enabled": true,
+      "exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "learned_end",
+      "old_roster": 0,
+      "end_enabled": false,
+      "exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "learned_end",
+      "old_roster": 10,
+      "end_enabled": false,
+      "exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "learned_end",
+      "old_roster": 20,
+      "end_enabled": false,
+      "exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "learned_end",
+      "old_roster": 0,
+      "end_enabled": true,
+      "exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "learned_end",
+      "old_roster": 10,
+      "end_enabled": true,
+      "exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "learned_end",
+      "old_roster": 20,
+      "end_enabled": true,
+      "exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "control",
+      "old_roster": 0,
+      "end_enabled": false,
+      "exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "control",
+      "old_roster": 10,
+      "end_enabled": false,
+      "exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "control",
+      "old_roster": 20,
+      "end_enabled": false,
+      "exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "control",
+      "old_roster": 0,
+      "end_enabled": true,
+      "exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "control",
+      "old_roster": 10,
+      "end_enabled": true,
+      "exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "control",
+      "old_roster": 20,
+      "end_enabled": true,
+      "exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "learned_end",
+      "old_roster": 0,
+      "end_enabled": false,
+      "exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "learned_end",
+      "old_roster": 10,
+      "end_enabled": false,
+      "exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "learned_end",
+      "old_roster": 20,
+      "end_enabled": false,
+      "exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "learned_end",
+      "old_roster": 0,
+      "end_enabled": true,
+      "exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "learned_end",
+      "old_roster": 10,
+      "end_enabled": true,
+      "exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "learned_end",
+      "old_roster": 20,
+      "end_enabled": true,
+      "exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "control",
+      "reserved_roster": 0,
+      "end_enabled": false,
+      "exact": true,
+      "short_horizon_exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "control",
+      "reserved_roster": 15,
+      "end_enabled": false,
+      "exact": true,
+      "short_horizon_exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "control",
+      "reserved_roster": 29,
+      "end_enabled": false,
+      "exact": true,
+      "short_horizon_exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "control",
+      "reserved_roster": 0,
+      "end_enabled": true,
+      "exact": true,
+      "short_horizon_exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "control",
+      "reserved_roster": 15,
+      "end_enabled": true,
+      "exact": true,
+      "short_horizon_exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "control",
+      "reserved_roster": 29,
+      "end_enabled": true,
+      "exact": true,
+      "short_horizon_exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "learned_end",
+      "reserved_roster": 0,
+      "end_enabled": false,
+      "exact": true,
+      "short_horizon_exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "learned_end",
+      "reserved_roster": 15,
+      "end_enabled": false,
+      "exact": true,
+      "short_horizon_exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "learned_end",
+      "reserved_roster": 29,
+      "end_enabled": false,
+      "exact": true,
+      "short_horizon_exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "learned_end",
+      "reserved_roster": 0,
+      "end_enabled": true,
+      "exact": true,
+      "short_horizon_exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "learned_end",
+      "reserved_roster": 15,
+      "end_enabled": true,
+      "exact": true,
+      "short_horizon_exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "learned_end",
+      "reserved_roster": 29,
+      "end_enabled": true,
+      "exact": true,
+      "short_horizon_exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "control",
+      "reserved_roster": 0,
+      "end_enabled": false,
+      "exact": true,
+      "short_horizon_exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "control",
+      "reserved_roster": 15,
+      "end_enabled": false,
+      "exact": true,
+      "short_horizon_exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "control",
+      "reserved_roster": 29,
+      "end_enabled": false,
+      "exact": true,
+      "short_horizon_exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "control",
+      "reserved_roster": 0,
+      "end_enabled": true,
+      "exact": true,
+      "short_horizon_exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "control",
+      "reserved_roster": 15,
+      "end_enabled": true,
+      "exact": true,
+      "short_horizon_exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "control",
+      "reserved_roster": 29,
+      "end_enabled": true,
+      "exact": true,
+      "short_horizon_exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "learned_end",
+      "reserved_roster": 0,
+      "end_enabled": false,
+      "exact": true,
+      "short_horizon_exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "learned_end",
+      "reserved_roster": 15,
+      "end_enabled": false,
+      "exact": true,
+      "short_horizon_exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "learned_end",
+      "reserved_roster": 29,
+      "end_enabled": false,
+      "exact": true,
+      "short_horizon_exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "learned_end",
+      "reserved_roster": 0,
+      "end_enabled": true,
+      "exact": true,
+      "short_horizon_exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "learned_end",
+      "reserved_roster": 15,
+      "end_enabled": true,
+      "exact": true,
+      "short_horizon_exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "learned_end",
+      "reserved_roster": 29,
+      "end_enabled": true,
+      "exact": true,
+      "short_horizon_exact": true
+    }
+  ],
+  "replay_count": 48,
+  "additional_short_replays": 24,
+  "original_decoder_disabled_replays": 12,
+  "installed": false
+}

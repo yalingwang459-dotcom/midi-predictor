@@ -1,0 +1,291 @@
+{
+  "experiment": "v115 actual whole-score terminal supervision vs matched no-END-learning control",
+  "seeds": [
+    17,
+    29
+  ],
+  "variants": [
+    "control",
+    "learned_end"
+  ],
+  "source_manifest_sha256": "1872dd062f392b618c4a6e2caac4f3774e2a050bd3de5e293d80423cdbb8791b",
+  "train_terminal_rows": 24,
+  "reserved_terminal_rows": 6,
+  "base_protocol": {
+    "data_sha256": "4157500a85019bbd89c935dfffc696e3f582ae595e082bd03a8caaeec6505170",
+    "new_record_sha256": "ccedfd545d5606145f74f47ae46d0357099b475c066c7e0675f1680ce02488fd",
+    "source_hashes": {
+      "training/source-candidates/quantz/notation-structure-quarantined.json": "e9ee165d5914f5afeff4462368c1933605322d7b3b4225f97597b832e29392cf",
+      "training/source-candidates/giuliani-op38/named-voices-quarantined.json": "af514920473b04ecae803038bb46228d1e58ebaec5fee6530238e03596d023ec",
+      "training/source-candidates/cpe-wq132/spacing-events-quarantined.json": "00ec044043303f012e6be7ee127701b3d4d773d8ded391a7fb77e0ad1f012ac6",
+      "training/source-candidates/quantz-capricio/notation-events-quarantined.json": "e5a9f046a0399bab85339c712b6c67ed37c0f91d236e48ae2892bf27926dc4bf",
+      "training/source-candidates/bach-1005-allegro/notation-events-quarantined.json": "7e23c3dfb7330f74a45ad03f70b5f8363987cbf5856aec41b756b55d9067380c",
+      "training/source-candidates/bach-1006-gigue/spacing-events-quarantined.json": "4d5ec6d0d4cce551a877d683eca89c98d265fab97931b543d7cf5359d55f67ed",
+      "training/source-candidates/division-violin-02/notation-events-quarantined.json": "15b7fb77b0a29cba88ef574234873bf23f13e9f2c5fc7969e7432c84ef00c910",
+      "training/source-candidates/division-violin-04/notation-events-quarantined.json": "1d476ba8f1a44c85caab4597f977939e1f39e01b536809b28ee4f56e0888e2b8",
+      "training/source-candidates/division-violin-23/notation-events-quarantined.json": "45e614d9dee06b6dc73220665019f6eb4b4054ca96cb16667fbbcc7e474929d0"
+    },
+    "validation_work_groups": [
+      "BachCPE:Wq132-H562",
+      "BachJS:BWV1006-family"
+    ],
+    "roster": [
+      {
+        "canonical_work": "BachJS:BWV1006-family",
+        "source_line": "bach-1006-gigue:stream0",
+        "source_target_event_index": 1
+      },
+      {
+        "canonical_work": "BachJS:BWV1006-family",
+        "source_line": "bach-1006-gigue:stream0",
+        "source_target_event_index": 8
+      },
+      {
+        "canonical_work": "BachJS:BWV1006-family",
+        "source_line": "bach-1006-gigue:stream0",
+        "source_target_event_index": 16
+      },
+      {
+        "canonical_work": "BachJS:BWV1006-family",
+        "source_line": "bach-1006-gigue:stream0",
+        "source_target_event_index": 32
+      },
+      {
+        "canonical_work": "BachJS:BWV1006-family",
+        "source_line": "bach-1006-gigue:stream0",
+        "source_target_event_index": 64
+      },
+      {
+        "canonical_work": "BachJS:BWV1006-family",
+        "source_line": "bach-1006-gigue:stream0",
+        "source_target_event_index": 128
+      },
+      {
+        "canonical_work": "BachJS:BWV1006-family",
+        "source_line": "bach-1006-gigue:stream0",
+        "source_target_event_index": 257
+      },
+      {
+        "canonical_work": "BachCPE:Wq132-H562",
+        "source_line": "cpe-wq132:stream1",
+        "source_target_event_index": 1
+      },
+      {
+        "canonical_work": "BachCPE:Wq132-H562",
+        "source_line": "cpe-wq132:stream1",
+        "source_target_event_index": 8
+      },
+      {
+        "canonical_work": "BachCPE:Wq132-H562",
+        "source_line": "cpe-wq132:stream1",
+        "source_target_event_index": 16
+      },
+      {
+        "canonical_work": "BachCPE:Wq132-H562",
+        "source_line": "cpe-wq132:stream1",
+        "source_target_event_index": 33
+      },
+      {
+        "canonical_work": "BachCPE:Wq132-H562",
+        "source_line": "cpe-wq132:stream1",
+        "source_target_event_index": 65
+      },
+      {
+        "canonical_work": "BachCPE:Wq132-H562",
+        "source_line": "cpe-wq132:stream1",
+        "source_target_event_index": 133
+      },
+      {
+        "canonical_work": "BachCPE:Wq132-H562",
+        "source_line": "cpe-wq132:stream1",
+        "source_target_event_index": 265
+      },
+      {
+        "canonical_work": "BachCPE:Wq132-H562",
+        "source_line": "cpe-wq132:stream2",
+        "source_target_event_index": 1
+      },
+      {
+        "canonical_work": "BachCPE:Wq132-H562",
+        "source_line": "cpe-wq132:stream2",
+        "source_target_event_index": 8
+      },
+      {
+        "canonical_work": "BachCPE:Wq132-H562",
+        "source_line": "cpe-wq132:stream2",
+        "source_target_event_index": 17
+      },
+      {
+        "canonical_work": "BachCPE:Wq132-H562",
+        "source_line": "cpe-wq132:stream2",
+        "source_target_event_index": 33
+      },
+      {
+        "canonical_work": "BachCPE:Wq132-H562",
+        "source_line": "cpe-wq132:stream2",
+        "source_target_event_index": 66
+      },
+      {
+        "canonical_work": "BachCPE:Wq132-H562",
+        "source_line": "cpe-wq132:stream2",
+        "source_target_event_index": 133
+      },
+      {
+        "canonical_work": "BachCPE:Wq132-H562",
+        "source_line": "cpe-wq132:stream2",
+        "source_target_event_index": 268
+      }
+    ],
+    "meter_features": [
+      "sin_main_bar_phase",
+      "cos_main_bar_phase",
+      "meter_numerator/16",
+      "meter_denominator/16",
+      "log1p_bar_quarters"
+    ],
+    "observed_state_scope": "Cumulative past main durations, initial observed pickup/meter, and currently observed score-placement resets. No future grace offset, target phase or future source schedule.",
+    "rollout_clock": "Seed from last observed placement, then generated main durations/waits only; grace advances zero; last known meter held fixed. No future source resets.",
+    "experiment": "v106 verified new collection vs old-only, common extended timing vocabulary",
+    "variants": [
+      "old_only",
+      "expanded"
+    ],
+    "seeds": [
+      17,
+      29
+    ],
+    "durations": [
+      "UNKNOWN",
+      "1/8",
+      "1/6",
+      "1/4",
+      "1/3",
+      "1/2",
+      "3/4",
+      "1",
+      "3/2",
+      "2",
+      "3",
+      "4"
+    ],
+    "waits": [
+      "UNKNOWN",
+      "0",
+      "1/6",
+      "1/4",
+      "1/3",
+      "1/2",
+      "2/3",
+      "3/4",
+      "1",
+      "3/2",
+      "2",
+      "3",
+      "7/2",
+      "4"
+    ],
+    "previous_durations": [
+      "UNKNOWN",
+      "1/8",
+      "1/4",
+      "1/3",
+      "1/2",
+      "3/4",
+      "1",
+      "3/2",
+      "2",
+      "3",
+      "4"
+    ],
+    "previous_waits": [
+      "UNKNOWN",
+      "0",
+      "1/4",
+      "1/3",
+      "1/2",
+      "1"
+    ],
+    "source_record_sha256": "6572fb20a3bb4f319959b3d6b0e6a6ea336fab15d5a856233dad78cc6d2287f3",
+    "source_notation_sha256": "7773fe8ef91cf40048af93ed5144d8cc5539de5708d6e2dcb3494b3ecf6da031",
+    "new_collection_group": "KoppraschG:Op6:complete-collection",
+    "new_rows": 11416,
+    "new_whole_studies": 34,
+    "new_independent_collection_groups": 1,
+    "trial_checkpoints": [
+      0,
+      256,
+      512
+    ],
+    "trial_updates_per_model": 512,
+    "parameters": 29675,
+    "optimizer": "Fresh independent AdamW for each arm, lr .001, weight_decay .01, clip 1; old optimizer moments deliberately not restored in this paired data experiment.",
+    "replay": "Each batch contains identical64old TRAIN rows in both arms. Supplement64comes from old TRAIN/control or new collection/expanded. Each stream traverses complete shuffled passes and carries tails across batch boundaries, so every batch is128and each half64. Seed+100000for supplement.",
+    "initialization": "Both arms copy the same v104 register final weights by semantic timing label. New duration/wait rows have trainable zero weights/bias. Existing logits preserved; added classes change the common normalization. No inference masks added.",
+    "decoder": "Same raw argmax, causal register/clock and physical MIDI0..127 pitch mask only.",
+    "checkpoint_selection": "All fixed checkpoints and both seeds reported, no best seed/milestone selection.",
+    "source_rights": "CC-BY-SA3 edition, attributed personal research; no production admission, commercial clearance or installer.",
+    "limitations": "34new studies are one collection/composer, not34new style domains; educational material is not an aesthetic label. Reused held-out two-work rollout roster; data effect does not prove general music quality.",
+    "warm_start_sources": [
+      {
+        "seed": 17,
+        "weight_path": "training/weights/research/observed-register-v104-register-seed17-step1536.safetensors",
+        "weight_sha256": "cc8774e8ea71e23945397ea196bbfa5facb8fc238634311b2172c8e60ff4f032",
+        "resume_archive": "training/research-archives/observed-register-v104/register-seed17-step1536-resume.pt.gz",
+        "resume_uncompressed_sha256": "a0f320302f04414a9e2a7ca7a4a6148d9ced9573f4d026ed1fae7686405c9ec1"
+      },
+      {
+        "seed": 29,
+        "weight_path": "training/weights/research/observed-register-v104-register-seed29-step1536.safetensors",
+        "weight_sha256": "f6e585b3771fcb20556cdc66e713fdd077ca2e30b363565eda02df55bb34155a",
+        "resume_archive": "training/research-archives/observed-register-v104/register-seed29-step1536-resume.pt.gz",
+        "resume_uncompressed_sha256": "9515ab3a4b4afa9e0b695e10a7629d399ee9abd847dfa2b1f7532753747f594d"
+      }
+    ],
+    "old_training_work_groups": [
+      "Anonymous:Playford1685:DivisionViolin:02",
+      "Anonymous:Playford1685:DivisionViolin:04",
+      "Anonymous:Playford1685:DivisionViolin:23",
+      "BachJS:BWV1005",
+      "GiulianiM:Op38",
+      "QuantzJJ:Capricio:Gieddes-I17-mu6310.0860",
+      "QuantzJJ:Minuetto:Gieddes-I17-mu6310.0860"
+    ],
+    "old_training_records": 5984,
+    "new_training_records": 11416,
+    "expanded_training_records": 17400,
+    "validation_records": 1673,
+    "batch": 128,
+    "learning_rate": 0.001,
+    "loss": "pitch CE + .3 role CE + .3 duration CE + .3 wait CE",
+    "input": "All arms: observed adjacent intervals, role, written duration, five causal clock values and observed MIDI pitch/127; no future input.",
+    "control": "Identical common old replay; supplementary old vs new source rows. Same model, fresh optimizer, batch size and raw decoder.",
+    "common_vocabulary": "Union of old TRAIN and new TRAIN timing labels only; semantic row copy, zero initialization for additional labels in both arms.",
+    "budget_scope": "512 updates, exact 128 rows per batch, 65536 exposures per arm; common replay exactly32768old rows."
+  },
+  "added_updates_per_arm": 512,
+  "checkpoints": [
+    0,
+    512
+  ],
+  "optimizer": "Fresh AdamW lr.001 wd.01 clip1both arms",
+  "batches": "Same128continuation rows(64old+64horn) from source stream512..1024. Same16terminal-positive rows per step traversing shuffled full passes, seed+115000.",
+  "loss": "Original pitchCE+.3roleCE+.3durationCE+.3waitCE; treatment adds.3*(.5mean continue-END-CE on128actual continuation rows+.5mean END-CE on16actual terminal rows). Balanced loss deliberately not natural prevalence calibrated. Control end head is untrained. Shared gradients/clipping change in treatment.",
+  "initialization": "Bit-exact parent core tensors, identical full model in paired arms. END weights0,bias[4,-4] so no initial END decisions. Core29675params, END98params, total29773.",
+  "decision": "Learned binary head argmax END vs CONTINUE; no tuned threshold, source lookup, repetition cap or forced direction. Report each core both with END disabled and enabled, separating core training from stopping effects.",
+  "success_gate": "Do not promote based on fewer repeated notes if source-fed false stops, empty suggestions or lost32attack completion coverage increase. Zero-note outputs are reported, never dropped. No universal aesthetic threshold asserted.",
+  "evaluation": "Reused old and v112regression only, not fresh validation or aesthetic approval. Six explicit-finalbar endings from v112remain reserved; no terminal data from cropped old staff excerpts. No evaluation-driven target/vocabulary changes.",
+  "rights": "CC-BY-SA3 edition, attributed personal research; no production admission, commercial clearance or installer.",
+  "warm_starts": [
+    {
+      "seed": 17,
+      "weight_path": "training/weights/research/horn-expansion-v106-expanded-seed17-step512.safetensors",
+      "weight_sha256": "58d878041844ddc9a8a96c7ad8c1c607961ac64d6e2968ef7a2aa0439b7001e8"
+    },
+    {
+      "seed": 29,
+      "weight_path": "training/weights/research/horn-expansion-v106-expanded-seed29-step512.safetensors",
+      "weight_sha256": "290a39cc3cb0ed9d248aa08a1121b2ba14a655eb666e5c323461b7cc19a05b12"
+    }
+  ],
+  "installed": false
+}
