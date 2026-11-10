@@ -14,7 +14,12 @@ class ExpandedTiming(unittest.TestCase):
         x = torch.zeros(2, 3, 9); x[:, :, 0] = 127
         before, after = old(x, torch.tensor([3, 3])), new(x, torch.tensor([3, 3]))
         for j, labels, expanded in [(2, a, na), (3, b, nb)]:
-            self.assertTrue(torch.equal(before[j], after[j][:, [expanded.index(v) for v in labels]]))
+            mapped = [expanded.index(v) for v in labels]
+            # Output shape can select a different float32 GEMM kernel. The
+            # copied semantic rows must be bit-exact; logits may round by1ULP.
+            self.assertTrue(torch.equal(old.heads[j].weight, new.heads[j].weight[mapped]))
+            self.assertTrue(torch.equal(old.heads[j].bias, new.heads[j].bias[mapped]))
+            torch.testing.assert_close(before[j], after[j][:, mapped], rtol=0, atol=1e-7)
         self.assertTrue(torch.equal(before[0], after[0]))
         self.assertTrue(torch.equal(before[1], after[1]))
         self.assertEqual(int(torch.count_nonzero(new.heads[2].weight[1])), 0)

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/midi-predictor/scripts/train-future-attacks-v113.py", line 43, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/midi-predictor/scripts/train-future-attacks-v113.py", line 26, in main
+    seed=parent['seed'];point=parent['learning_curve'][-1];assert sha((ROOT/point['weight_path']).read_bytes())==point['weight_sha256'];torch.manual_seed(seed+113000);initial=FutureAttackModel(len(ds),len(ws));missing=initial.load_state_dict(load_file(str(ROOT/point['weight_path'])),strict=False);assert set(missing.missing_keys)=={f'future.{k}.{part}' for k in range(3) for part in ['weight','bias']} and not missing.unexpected_keys;initial_state={k:v.clone() for k,v in initial.state_dict().items()};initial_hash=sha(save(initial_state));save_file(initial_state,str(run/f'initial-seed{seed}.safetensors'));assert evaluate(initial,rows,val,views,dv,wv)==point['validation'];streams=list(zip(full_batches(old,seed,1024,64),full_batches(new,seed+100000,1024,64)))
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

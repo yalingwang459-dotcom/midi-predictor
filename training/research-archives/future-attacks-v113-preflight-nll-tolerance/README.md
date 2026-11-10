@@ -1,0 +1,1 @@
+Pre-optimizer check stopped on exact floating NLL equality after environment Python3.11 to3.12 recreation. Current native core and auxiliary model logits/metrics equal; archived NLL differed by2.39e-8 while all1673decisions/per-work counts agree. No optimization occurred. Repeat requires all decisions/trajectories exact and NLL tolerance1e-5; retain original inputs unchanged.

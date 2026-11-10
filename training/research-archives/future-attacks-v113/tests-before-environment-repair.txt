@@ -1,0 +1,132 @@
+.........准备获取官方 Aria 钢琴权重，大小 2634170640 字节；缓存可复用，不会训练。
+.................................................................E.E......F........................E.......................................................................E........E..........................................E..........E.....................................................E.......................................................................................................................................
+======================================================================
+ERROR: test_all_prompt_tracks_preserved_in_one_continuous_model_cache (test_ensemble_preview.EnsemblePreviewTests.test_all_prompt_tracks_preserved_in_one_continuous_model_cache)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/midi-predictor/training/tests/test_ensemble_preview.py", line 37, in test_all_prompt_tracks_preserved_in_one_continuous_model_cache
+    song,report=continue_ensemble(engine,prompt,bars=6,seed=47)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/midi-predictor/training/ensemble_preview.py", line 41, in continue_ensemble
+    from transformers import DynamicCache
+ModuleNotFoundError: No module named 'transformers'
+
+======================================================================
+ERROR: test_invalid_length_is_rejected_before_model_sampling (test_ensemble_preview.EnsemblePreviewTests.test_invalid_length_is_rejected_before_model_sampling)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/midi-predictor/training/tests/test_ensemble_preview.py", line 47, in test_invalid_length_is_rejected_before_model_sampling
+    with self.assertRaises(ValueError):continue_ensemble(engine,make_prompt(),bars=bars)
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/midi-predictor/training/ensemble_preview.py", line 41, in continue_ensemble
+    from transformers import DynamicCache
+ModuleNotFoundError: No module named 'transformers'
+
+======================================================================
+ERROR: test_generated_teacher_context (unittest.loader._FailedTest.test_generated_teacher_context)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_generated_teacher_context
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/midi-predictor/training/tests/test_generated_teacher_context.py", line 5, in <module>
+    from training.teacher_next_pitch import context_events
+  File "/workspace/midi-predictor/training/teacher_next_pitch.py", line 4, in <module>
+    from transformers import DynamicCache
+ModuleNotFoundError: No module named 'transformers'
+
+
+======================================================================
+ERROR: test_long_rollout_context (unittest.loader._FailedTest.test_long_rollout_context)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_long_rollout_context
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/midi-predictor/training/tests/test_long_rollout_context.py", line 5, in <module>
+    from training.teacher_next_pitch import context_events
+  File "/workspace/midi-predictor/training/teacher_next_pitch.py", line 4, in <module>
+    from transformers import DynamicCache
+ModuleNotFoundError: No module named 'transformers'
+
+
+======================================================================
+ERROR: test_five_real_decoded_parts_and_monophonic_bass_without_demo_notes (test_melody_arranger.MelodyArrangerTests.test_five_real_decoded_parts_and_monophonic_bass_without_demo_notes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/midi-predictor/training/tests/test_melody_arranger.py", line 46, in test_five_real_decoded_parts_and_monophonic_bass_without_demo_notes
+    result=engine.generate(value)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/midi-predictor/training/multitrack_backend.py", line 99, in generate
+    try:return self._generate(prepared)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/midi-predictor/training/multitrack_backend.py", line 104, in _generate
+    from transformers import DynamicCache
+ModuleNotFoundError: No module named 'transformers'
+
+======================================================================
+ERROR: test_decode_covers_requested_parts_using_logits_without_editing_input (test_multitrack.MultitrackRequestTests.test_decode_covers_requested_parts_using_logits_without_editing_input)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/midi-predictor/training/tests/test_multitrack.py", line 27, in test_decode_covers_requested_parts_using_logits_without_editing_input
+    before=copy.deepcopy(value);result=engine.generate(value)
+                                       ^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/midi-predictor/training/multitrack_backend.py", line 99, in generate
+    try:return self._generate(prepared)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/midi-predictor/training/multitrack_backend.py", line 104, in _generate
+    from transformers import DynamicCache
+ModuleNotFoundError: No module named 'transformers'
+
+======================================================================
+ERROR: test_native_teacher_event (unittest.loader._FailedTest.test_native_teacher_event)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_native_teacher_event
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/midi-predictor/training/tests/test_native_teacher_event.py", line 3, in <module>
+    from training.native_teacher_event import next_native_event
+  File "/workspace/midi-predictor/training/native_teacher_event.py", line 3, in <module>
+    from transformers import DynamicCache
+ModuleNotFoundError: No module named 'transformers'
+
+
+======================================================================
+ERROR: test_pitch_distillation (unittest.loader._FailedTest.test_pitch_distillation)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_pitch_distillation
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/midi-predictor/training/tests/test_pitch_distillation.py", line 5, in <module>
+    from training.teacher_next_pitch import context_events,predict_pitch
+  File "/workspace/midi-predictor/training/teacher_next_pitch.py", line 4, in <module>
+    from transformers import DynamicCache
+ModuleNotFoundError: No module named 'transformers'
+
+
+======================================================================
+FAIL: test_semantic_mapping_preserves_all_original_logits (test_expanded_timing_heads.ExpandedTiming.test_semantic_mapping_preserves_all_original_logits)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/midi-predictor/training/tests/test_expanded_timing_heads.py", line 17, in test_semantic_mapping_preserves_all_original_logits
+    self.assertTrue(torch.equal(before[j], after[j][:, [expanded.index(v) for v in labels]]))
+AssertionError: False is not true
+
+----------------------------------------------------------------------
+Ran 433 tests in 6.431s
+
+FAILED (failures=1, errors=8)

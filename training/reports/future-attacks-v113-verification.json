@@ -1,0 +1,280 @@
+{
+  "all_checks_passed": true,
+  "train_labels_independently_reconstructed": 17400,
+  "reserved_works_excluded": true,
+  "schedules_and_optimizer_counters_verified": true,
+  "cores": [
+    {
+      "seed": 17,
+      "variant": "control",
+      "parameters": 29675,
+      "export_logits_metrics_exact": true,
+      "auxiliary_optimizer_updated": false
+    },
+    {
+      "seed": 17,
+      "variant": "future",
+      "parameters": 29675,
+      "export_logits_metrics_exact": true,
+      "auxiliary_optimizer_updated": true
+    },
+    {
+      "seed": 29,
+      "variant": "control",
+      "parameters": 29675,
+      "export_logits_metrics_exact": true,
+      "auxiliary_optimizer_updated": false
+    },
+    {
+      "seed": 29,
+      "variant": "future",
+      "parameters": 29675,
+      "export_logits_metrics_exact": true,
+      "auxiliary_optimizer_updated": true
+    }
+  ],
+  "replays": [
+    {
+      "seed": 17,
+      "variant": "control",
+      "old_roster": 0,
+      "exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "control",
+      "old_roster": 10,
+      "exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "control",
+      "old_roster": 20,
+      "exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "future",
+      "old_roster": 0,
+      "exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "future",
+      "old_roster": 10,
+      "exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "future",
+      "old_roster": 20,
+      "exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "control",
+      "old_roster": 0,
+      "exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "control",
+      "old_roster": 10,
+      "exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "control",
+      "old_roster": 20,
+      "exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "future",
+      "old_roster": 0,
+      "exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "future",
+      "old_roster": 10,
+      "exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "future",
+      "old_roster": 20,
+      "exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "control",
+      "reserved_roster": 0,
+      "attacks": 32,
+      "exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "control",
+      "reserved_roster": 15,
+      "attacks": 32,
+      "exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "control",
+      "reserved_roster": 29,
+      "attacks": 32,
+      "exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "control",
+      "reserved_roster": 0,
+      "attacks": 96,
+      "exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "control",
+      "reserved_roster": 15,
+      "attacks": 96,
+      "exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "control",
+      "reserved_roster": 29,
+      "attacks": 96,
+      "exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "future",
+      "reserved_roster": 0,
+      "attacks": 32,
+      "exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "future",
+      "reserved_roster": 15,
+      "attacks": 32,
+      "exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "future",
+      "reserved_roster": 29,
+      "attacks": 32,
+      "exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "future",
+      "reserved_roster": 0,
+      "attacks": 96,
+      "exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "future",
+      "reserved_roster": 15,
+      "attacks": 96,
+      "exact": true
+    },
+    {
+      "seed": 17,
+      "variant": "future",
+      "reserved_roster": 29,
+      "attacks": 96,
+      "exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "control",
+      "reserved_roster": 0,
+      "attacks": 32,
+      "exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "control",
+      "reserved_roster": 15,
+      "attacks": 32,
+      "exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "control",
+      "reserved_roster": 29,
+      "attacks": 32,
+      "exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "control",
+      "reserved_roster": 0,
+      "attacks": 96,
+      "exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "control",
+      "reserved_roster": 15,
+      "attacks": 96,
+      "exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "control",
+      "reserved_roster": 29,
+      "attacks": 96,
+      "exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "future",
+      "reserved_roster": 0,
+      "attacks": 32,
+      "exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "future",
+      "reserved_roster": 15,
+      "attacks": 32,
+      "exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "future",
+      "reserved_roster": 29,
+      "attacks": 32,
+      "exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "future",
+      "reserved_roster": 0,
+      "attacks": 96,
+      "exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "future",
+      "reserved_roster": 15,
+      "attacks": 96,
+      "exact": true
+    },
+    {
+      "seed": 29,
+      "variant": "future",
+      "reserved_roster": 29,
+      "attacks": 96,
+      "exact": true
+    }
+  ],
+  "replay_count": 36,
+  "installed": false
+}
