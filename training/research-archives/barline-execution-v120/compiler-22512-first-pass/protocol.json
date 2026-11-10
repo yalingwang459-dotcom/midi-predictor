@@ -1,0 +1,46 @@
+{
+  "revision": "2144afd6f52d56c5b6995b8b589ef1268b3139f0",
+  "sources": [
+    {
+      "slug": "quantz-allegro",
+      "work": "QuantzJJ:Allegro:GieddesI17",
+      "group": "QuantzJJ:GieddesI17:mu6310.0860",
+      "directory": "ftp/QuantzJJ/Allegro/",
+      "entry": "Allegro.ly",
+      "files": [
+        "Allegro.ly"
+      ],
+      "definition_file": "Allegro.ly",
+      "variables": [
+        "staffFlute",
+        "staffCello"
+      ],
+      "train_voice": "staffFlute",
+      "domain": "flute_with_basso_continuo",
+      "staff_expression": true
+    },
+    {
+      "slug": "devienne-op71",
+      "work": "DevienneF:Op71:Sonata5:Allegro",
+      "group": "DevienneF:Op71:Sonata5:all-editions",
+      "directory": "ftp/DevienneF/O71/Sonata5-1-Allegro/Sonata5-1-Allegro-lys/",
+      "entry": "Sonata5-1-Allegro.ly",
+      "files": [
+        "Sonata5-1-Allegro.ly",
+        "common.ly"
+      ],
+      "definition_file": "common.ly",
+      "variables": [
+        "oboe",
+        "bassoon"
+      ],
+      "train_voice": "oboe",
+      "domain": "oboe_with_bassoon",
+      "staff_expression": false
+    }
+  ],
+  "rule": "Only one initial implicit-start repeated section, one literal double-repeat boundary(:..:or:|:), one final closing repeat(:|.or:|), no other repeat/alternative/return commands or music after final marker. Standard two passes each. Insert-only complete original relative-body segments, including marker strings; explicit LilyPondvolta2andunfoldRepeats execute them. All original notes/rests/graces/ties remain. Require independent original-section S1S1S2S2witness, exact clocks, full-score/isolated-voice identity. Never infer DaCapo/Fine order.",
+  "partition": "Both works TRAINcandidate only; all v112/BoismortierOp40reserved identities excluded. Original named primary flute/oboe only train, companion roles retained for evidence. No highest-note extraction or cropped good fragments. All editions of each canonical work/group stay together.",
+  "optimizer_updates": 0,
+  "installed": false
+}

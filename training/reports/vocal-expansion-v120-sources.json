@@ -1,0 +1,49 @@
+{
+  "status": "SOURCE_ONLY_REVIEW_NOT_TRAINED",
+  "protocol_sha256": "b2b9a56232b16e1251d88f80be759778e961005194524d00465e14deeb0b64d8",
+  "sources": [
+    {
+      "slug": "grieg-op5-no3",
+      "work": "GriegE:Op5:No3",
+      "group": "GriegE:Op5:collection",
+      "path": "ftp/GriegE/O5/grieg-ich-liebe-dich/grieg-ich-liebe-dich.ly",
+      "variable": "sopNotes",
+      "domain": "accompanied_romantic_vocal_line",
+      "source_sha256": "e90442062f5915fbca7f3bc787ce6e1824c0650ca53e8f4dc3522adbf706ab73",
+      "converted_sha256": "fca48160c0dab3237391f07d59f5105b6add6c459ed3e006807df5d103645618",
+      "eligible": true,
+      "error": null,
+      "original_midi_pairs": 1,
+      "original_score_blocks": 1,
+      "unfolded_midi_pairs": 1,
+      "original_zero_layout_anchors": [],
+      "line": "grieg-op5-no3:sopNotes",
+      "records": 119,
+      "attack_count": 120,
+      "ties": 0,
+      "observed_phase_resets": 0
+    },
+    {
+      "slug": "foster-hardtimes",
+      "work": "FosterSC:HardTimesComeAgainNoMore",
+      "group": "FosterSC:HardTimes:all-arrangements",
+      "path": "ftp/FosterSC/hardtimes/hardtimes.ly",
+      "variable": "MEL",
+      "domain": "accompanied_song_vocal_line",
+      "source_sha256": "8b7c3a06b6272a0ce552fe14124c867fa7f076c79190eb984b618a635fd813c6",
+      "converted_sha256": "9bc6fbe458b3d5fbd25c4866b3df38d7f8dad8a3af4944a36d1f2ca0f7f54860",
+      "eligible": false,
+      "error": "Whole source lead voice not unique/full-match",
+      "original_midi_pairs": 2,
+      "original_score_blocks": 2,
+      "unfolded_midi_pairs": 2,
+      "original_zero_layout_anchors": []
+    }
+  ],
+  "records": 119,
+  "source_record_sha256": "50721e444907561c022b95f90f3093e92098cb081851db6158df8779475362c9",
+  "notation_sha256": "2d92b4fa032bc6744db99fb4c55b2dfc7f662d3fa9959c32bf186889125fa063",
+  "models_loaded": false,
+  "optimizer_updates": 0,
+  "installed": false
+}

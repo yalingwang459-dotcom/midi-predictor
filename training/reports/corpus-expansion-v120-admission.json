@@ -1,0 +1,61 @@
+{
+  "status": "VERIFIED_TRAIN_CANDIDATES_NOT_TRAINED",
+  "optimizer_updates": 0,
+  "studio_updated": false,
+  "candidate_rows": 751,
+  "eligible": [
+    {
+      "work": "QuantzJJ:Allegro:GieddesI17",
+      "group": "QuantzJJ:GieddesI17:mu6310.0860",
+      "domain": "flute_with_basso_continuo",
+      "eligible": true,
+      "rows": 525
+    },
+    {
+      "work": "GriegE:Op5:No3",
+      "group": "GriegE:Op5:collection",
+      "domain": "accompanied_romantic_vocal_line",
+      "eligible": true,
+      "rows": 119
+    },
+    {
+      "work": "FosterSC:SlumberMyDarling",
+      "group": "FosterSC:SlumberMyDarling:all-arrangements",
+      "domain": "accompanied_song_vocal_line",
+      "eligible": true,
+      "rows": 107
+    }
+  ],
+  "quarantined": [
+    {
+      "work": "DevienneF:Op71:Sonata5:Allegro",
+      "group": "DevienneF:Op71:Sonata5:all-editions",
+      "domain": "oboe_with_bassoon",
+      "eligible": false,
+      "rows": 0,
+      "error": "Unresolved main-clock gap or overlap"
+    },
+    {
+      "work": "FosterSC:HardTimesComeAgainNoMore",
+      "group": "FosterSC:HardTimes:all-arrangements",
+      "domain": "accompanied_song_vocal_line",
+      "eligible": false,
+      "rows": 0,
+      "error": "Whole source lead voice not unique/full-match"
+    }
+  ],
+  "evidence_sha256": {
+    "training/reports/barline-execution-v120-sources.json": "59204f2e06d77b6dda5752684d38749766a175a14e920b084425f84ea39c4e9f",
+    "training/research-archives/barline-execution-v120/compiler-evidence.tar.gz": "175ffa3a3723bb579933d00d0a3378ec30b7a3716a84490534d4704caffe04fc",
+    "training/reports/vocal-expansion-v120-sources.json": "3249fd8a9e00db3aff3851a5beb3c36961a8eff85352e17b5ea1c4d1fbbf0439",
+    "training/research-archives/vocal-expansion-v120/compiler-evidence.tar.gz": "330d04bb7fbd7fb786ad910843f434eef641f5e4115e09b62c1a1d0057c54ac2",
+    "training/reports/vocal-expansion-v120-additional-sources.json": "cea1b8268d5bf4d3cebe19f897ee3b140771ab5073e04a4a9ec0e09534fa8d20",
+    "training/research-archives/vocal-expansion-v120-additional/compiler-evidence.tar.gz": "fdd7dc0332d06eaa75a04470cf6d87dc15f475c855f6c6d5990772545339cc7b",
+    "training/reports/corpus-expansion-v120-verification.json": "d1e7e045d56b61574b1a1beac6288025a396ee8ed48a8843eaa7c02d49fb7701"
+  },
+  "v119_candidate_rows_separate": 3782,
+  "combined_prospective_rows": 4533,
+  "timing_vocabulary_policy": "TRAIN-only admission, identically applied to matched arms; three waits absent from frozen v106 vocabulary. Never derive classes from reserved evaluation.",
+  "protected_evaluation": "All old/v112 heldout works and entire Boismortier Op40 collection remain reserved.",
+  "tests_passed": 469
+}

@@ -1,0 +1,299 @@
+{
+  "status": "SOURCE_ONLY_RESEARCH_ADMISSION_PENDING_INDEPENDENT_VERIFICATION",
+  "protocol_sha256": "b6d0c92fbe5bad1758220e3c1d36f3b22d788cc704b1f74a574c8228c0c24dec",
+  "sources": [
+    {
+      "slug": "quantz-allegro",
+      "work": "QuantzJJ:Allegro:GieddesI17",
+      "group": "QuantzJJ:GieddesI17:mu6310.0860",
+      "directory": "ftp/QuantzJJ/Allegro/",
+      "entry": "Allegro.ly",
+      "definition_file": "Allegro.ly",
+      "variables": [
+        "staffFlute",
+        "staffCello"
+      ],
+      "train_voice": "staffFlute",
+      "domain": "flute_with_basso_continuo",
+      "staff_expression": true,
+      "source_filenames": [
+        "Allegro.ly"
+      ],
+      "files": [
+        {
+          "path": "ftp/QuantzJJ/Allegro/Allegro.ly",
+          "source_sha256": "0db62ade67870400334fdc70bbc3b3cad644c240c64073e90226e5991de79c09",
+          "converted_sha256": "141d0bbe0d9ab27c44c1959b42d1ba574d72205711ebd10ce97b38657c9fbacf"
+        }
+      ],
+      "execution": [
+        {
+          "variable": "staffFlute",
+          "body_start": 1633,
+          "body_end": 2635,
+          "source_body_sha256": "a5782d49a5e2d9553d6eb69cc0131017315041a0242074094fb427539663871c",
+          "section_sha256": [
+            "5f13ec949b0b2e73ecc9c36be0e8470e3e218aba6f4022007a7f45f1cb35f8d2",
+            "78617c17c6c526085bb6fd18b05b977d50e77eedfb7d7b5688d8b5ce7e1a93ac"
+          ],
+          "bar_glyphs": [
+            ":..:",
+            ":|."
+          ],
+          "execution": [
+            "section1",
+            "section1",
+            "section2",
+            "section2"
+          ],
+          "repeat_count_per_section": 2,
+          "notes_rewritten": false
+        },
+        {
+          "variable": "staffCello",
+          "body_start": 2828,
+          "body_end": 3442,
+          "source_body_sha256": "ca70596a997166abfeda6af75a2760c8005201fcc30296445ee956f6f9d74a80",
+          "section_sha256": [
+            "a5c9b930fbf850cc54b4dbc50c24c2138a1beaaa78120087a6786576a3c8770b",
+            "6ee580bce6730b38f016a1c69afeb105f3b1e396ed9f05193983a9c1aa3520f7"
+          ],
+          "bar_glyphs": [
+            ":..:",
+            ":|."
+          ],
+          "execution": [
+            "section1",
+            "section1",
+            "section2",
+            "section2"
+          ],
+          "repeat_count_per_section": 2,
+          "notes_rewritten": false
+        }
+      ],
+      "eligible": true,
+      "error": null,
+      "compiler_version": "GNU LilyPond 2.25.12 (running Guile 3.0)",
+      "original_zero_layout_anchors": [],
+      "executed_zero_layout_anchors": [],
+      "whole_voice_section_witnesses": [
+        {
+          "original_stream": 0,
+          "executed_stream": 0,
+          "sections": [
+            {
+              "section_index": 1,
+              "start_quarters": "0",
+              "end_quarters": "36",
+              "duration_quarters": "36",
+              "boundary_mark": ":..:",
+              "main_notes": 68,
+              "main_rests": 0,
+              "grace_notes": 1,
+              "meaning": "Source-marked repeated section, not an independently annotated formal phrase or cadence."
+            },
+            {
+              "section_index": 2,
+              "start_quarters": "36",
+              "end_quarters": "271/2",
+              "duration_quarters": "199/2",
+              "boundary_mark": ":|.",
+              "main_notes": 190,
+              "main_rests": 2,
+              "grace_notes": 4,
+              "meaning": "Source-marked repeated section, not an independently annotated formal phrase or cadence."
+            }
+          ],
+          "all_music_events_accounted": true
+        },
+        {
+          "original_stream": 1,
+          "executed_stream": 1,
+          "sections": [
+            {
+              "section_index": 1,
+              "start_quarters": "0",
+              "end_quarters": "36",
+              "duration_quarters": "36",
+              "boundary_mark": ":..:",
+              "main_notes": 39,
+              "main_rests": 3,
+              "grace_notes": 0,
+              "meaning": "Source-marked repeated section, not an independently annotated formal phrase or cadence."
+            },
+            {
+              "section_index": 2,
+              "start_quarters": "36",
+              "end_quarters": "271/2",
+              "duration_quarters": "199/2",
+              "boundary_mark": ":|.",
+              "main_notes": 105,
+              "main_rests": 9,
+              "grace_notes": 0,
+              "meaning": "Source-marked repeated section, not an independently annotated formal phrase or cadence."
+            }
+          ],
+          "all_music_events_accounted": true
+        }
+      ],
+      "records": 525,
+      "principal_voice": "quantz-allegro:staffFlute",
+      "attack_count": 526,
+      "ties": 0,
+      "observed_phase_resets": 0
+    },
+    {
+      "slug": "devienne-op71",
+      "work": "DevienneF:Op71:Sonata5:Allegro",
+      "group": "DevienneF:Op71:Sonata5:all-editions",
+      "directory": "ftp/DevienneF/O71/Sonata5-1-Allegro/Sonata5-1-Allegro-lys/",
+      "entry": "Sonata5-1-Allegro.ly",
+      "definition_file": "common.ly",
+      "variables": [
+        "oboe",
+        "bassoon"
+      ],
+      "train_voice": "oboe",
+      "domain": "oboe_with_bassoon",
+      "staff_expression": false,
+      "source_filenames": [
+        "Sonata5-1-Allegro.ly",
+        "common.ly"
+      ],
+      "files": [
+        {
+          "path": "ftp/DevienneF/O71/Sonata5-1-Allegro/Sonata5-1-Allegro-lys/Sonata5-1-Allegro.ly",
+          "source_sha256": "299ccbe4de578bbe9acafe1399615e7a9f1cc784b084c6146b15d31f3bf85cb1",
+          "converted_sha256": "1b9388fe36ba68ef13f1c48fb93bdce2c665c919b98a7f3fa03c4b0425d3f3b3"
+        },
+        {
+          "path": "ftp/DevienneF/O71/Sonata5-1-Allegro/Sonata5-1-Allegro-lys/common.ly",
+          "source_sha256": "8f74347ad5b71751959ccbabdb2258137dde32b986730cf24d7432c656c7dc53",
+          "converted_sha256": "3b80e5b4cdbda2aa02ee7d4ef79a230930ed02cac29052439a3a5209e29bd369"
+        }
+      ],
+      "execution": [
+        {
+          "variable": "oboe",
+          "body_start": 1563,
+          "body_end": 7900,
+          "source_body_sha256": "9d6f33299527d063bc28d190be947cc858135b48343edf272eeb718bc78d110c",
+          "section_sha256": [
+            "7f151e5a02fb7501b83c45c8fa24755da6a3584bf54a6754d1960788710b7fd6",
+            "a41a07615ec2950f58d29f2c7cb5b38067ea9aab25047ff4f84625bf634a4fe8"
+          ],
+          "bar_glyphs": [
+            ":..:",
+            ":|."
+          ],
+          "execution": [
+            "section1",
+            "section1",
+            "section2",
+            "section2"
+          ],
+          "repeat_count_per_section": 2,
+          "notes_rewritten": false
+        },
+        {
+          "variable": "bassoon",
+          "body_start": 7969,
+          "body_end": 11070,
+          "source_body_sha256": "6361188219047393a13b01b8be9821f02447245fa1ab96a54114f8ce47084c35",
+          "section_sha256": [
+            "49462025239f69cf937504d6ad1f0b8365e6ae0a9fafb833d6d83d33873db0be",
+            "8da0d29b23f2e8cc413d524144588f0450b1b37de5e3c9702038fef14613d4f6"
+          ],
+          "bar_glyphs": [
+            ":..:",
+            ":|."
+          ],
+          "execution": [
+            "section1",
+            "section1",
+            "section2",
+            "section2"
+          ],
+          "repeat_count_per_section": 2,
+          "notes_rewritten": false
+        }
+      ],
+      "eligible": false,
+      "error": "Unresolved main-clock gap or overlap",
+      "compiler_version": "GNU LilyPond 2.24.3 (running Guile 2.2)",
+      "original_zero_layout_anchors": [],
+      "executed_zero_layout_anchors": [],
+      "whole_voice_section_witnesses": [
+        {
+          "original_stream": 0,
+          "executed_stream": 0,
+          "sections": [
+            {
+              "section_index": 1,
+              "start_quarters": "0",
+              "end_quarters": "154",
+              "duration_quarters": "154",
+              "boundary_mark": ":..:",
+              "main_notes": 514,
+              "main_rests": 11,
+              "grace_notes": 10,
+              "meaning": "Source-marked repeated section, not an independently annotated formal phrase or cadence."
+            },
+            {
+              "section_index": 2,
+              "start_quarters": "154",
+              "end_quarters": "282",
+              "duration_quarters": "128",
+              "boundary_mark": ":|.",
+              "main_notes": 492,
+              "main_rests": 8,
+              "grace_notes": 27,
+              "meaning": "Source-marked repeated section, not an independently annotated formal phrase or cadence."
+            }
+          ],
+          "all_music_events_accounted": true
+        },
+        {
+          "original_stream": 1,
+          "executed_stream": 1,
+          "sections": [
+            {
+              "section_index": 1,
+              "start_quarters": "0",
+              "end_quarters": "154",
+              "duration_quarters": "154",
+              "boundary_mark": ":..:",
+              "main_notes": 262,
+              "main_rests": 48,
+              "grace_notes": 0,
+              "meaning": "Source-marked repeated section, not an independently annotated formal phrase or cadence."
+            },
+            {
+              "section_index": 2,
+              "start_quarters": "154",
+              "end_quarters": "282",
+              "duration_quarters": "128",
+              "boundary_mark": ":|.",
+              "main_notes": 218,
+              "main_rests": 31,
+              "grace_notes": 0,
+              "meaning": "Source-marked repeated section, not an independently annotated formal phrase or cadence."
+            }
+          ],
+          "all_music_events_accounted": true
+        }
+      ]
+    }
+  ],
+  "records": 525,
+  "eligible_works": [
+    "QuantzJJ:Allegro:GieddesI17"
+  ],
+  "source_record_sha256": "79c41d86dd6e6d7366632eabb54d81d279549c052504f4f79f289a7a6713ee3a",
+  "notation_sha256": "1470d3e61efbf5e1073a6a97654d6ede87a54f9f9d1662987bedc928aa6f2e00",
+  "models_loaded": false,
+  "optimizer_updates": 0,
+  "training_admitted": false,
+  "installed": false
+}

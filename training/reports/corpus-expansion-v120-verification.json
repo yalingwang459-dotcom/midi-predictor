@@ -1,0 +1,65 @@
+{
+  "all_checks_passed": true,
+  "datasets": {
+    "barline-execution-v120": {
+      "records": 525,
+      "source_record_sha256": "79c41d86dd6e6d7366632eabb54d81d279549c052504f4f79f289a7a6713ee3a",
+      "eligible_works": [
+        "QuantzJJ:Allegro:GieddesI17"
+      ]
+    },
+    "vocal-expansion-v120": {
+      "records": 119,
+      "source_record_sha256": "50721e444907561c022b95f90f3093e92098cb081851db6158df8779475362c9",
+      "eligible_works": [
+        "GriegE:Op5:No3"
+      ]
+    },
+    "vocal-expansion-v120-additional": {
+      "records": 107,
+      "source_record_sha256": "89e4c4befa059fc683e089331626a1f701557bc172e100e23c6a8b5f950fdfe7",
+      "eligible_works": [
+        "FosterSC:SlumberMyDarling"
+      ]
+    }
+  },
+  "source_section_witnesses": [
+    {
+      "work": "QuantzJJ:Allegro:GieddesI17",
+      "original_stream": 0,
+      "source_executed_stream": 0,
+      "all_source_events_in_two_exact_passes": true
+    },
+    {
+      "work": "QuantzJJ:Allegro:GieddesI17",
+      "original_stream": 1,
+      "source_executed_stream": 1,
+      "all_source_events_in_two_exact_passes": true
+    },
+    {
+      "work": "DevienneF:Op71:Sonata5:Allegro",
+      "original_stream": 0,
+      "source_executed_stream": 0,
+      "all_source_events_in_two_exact_passes": true
+    },
+    {
+      "work": "DevienneF:Op71:Sonata5:Allegro",
+      "original_stream": 1,
+      "source_executed_stream": 1,
+      "all_source_events_in_two_exact_passes": true
+    }
+  ],
+  "observer_midi_pairs": 15,
+  "whole_primary_voice_recompiles": 3,
+  "official_conversions_repeated": 6,
+  "timing_vocabulary_coverage": {
+    "n": 751,
+    "unknown_duration": 0,
+    "unknown_wait": 3
+  },
+  "new_works_disjoint_from_current_train_and_reserved": true,
+  "boismortier_collection_untouched": true,
+  "models_loaded": false,
+  "optimizer_updates": 0,
+  "installed": false
+}

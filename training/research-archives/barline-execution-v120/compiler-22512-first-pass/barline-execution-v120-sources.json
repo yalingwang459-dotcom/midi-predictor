@@ -1,0 +1,190 @@
+{
+  "status": "SOURCE_ONLY_RESEARCH_ADMISSION_PENDING_INDEPENDENT_VERIFICATION",
+  "protocol_sha256": "c5c78533c963f964cbe45bdc13d7bf0ab6e0e0d91ab4b1864376767d0130b43f",
+  "sources": [
+    {
+      "slug": "quantz-allegro",
+      "work": "QuantzJJ:Allegro:GieddesI17",
+      "group": "QuantzJJ:GieddesI17:mu6310.0860",
+      "directory": "ftp/QuantzJJ/Allegro/",
+      "entry": "Allegro.ly",
+      "definition_file": "Allegro.ly",
+      "variables": [
+        "staffFlute",
+        "staffCello"
+      ],
+      "train_voice": "staffFlute",
+      "domain": "flute_with_basso_continuo",
+      "staff_expression": true,
+      "source_filenames": [
+        "Allegro.ly"
+      ],
+      "files": [
+        {
+          "path": "ftp/QuantzJJ/Allegro/Allegro.ly",
+          "source_sha256": "0db62ade67870400334fdc70bbc3b3cad644c240c64073e90226e5991de79c09",
+          "converted_sha256": "141d0bbe0d9ab27c44c1959b42d1ba574d72205711ebd10ce97b38657c9fbacf"
+        }
+      ],
+      "execution": [
+        {
+          "variable": "staffFlute",
+          "body_start": 1633,
+          "body_end": 2635,
+          "source_body_sha256": "a5782d49a5e2d9553d6eb69cc0131017315041a0242074094fb427539663871c",
+          "section_sha256": [
+            "5f13ec949b0b2e73ecc9c36be0e8470e3e218aba6f4022007a7f45f1cb35f8d2",
+            "78617c17c6c526085bb6fd18b05b977d50e77eedfb7d7b5688d8b5ce7e1a93ac"
+          ],
+          "bar_glyphs": [
+            ":..:",
+            ":|."
+          ],
+          "execution": [
+            "section1",
+            "section1",
+            "section2",
+            "section2"
+          ],
+          "repeat_count_per_section": 2,
+          "notes_rewritten": false
+        },
+        {
+          "variable": "staffCello",
+          "body_start": 2828,
+          "body_end": 3442,
+          "source_body_sha256": "ca70596a997166abfeda6af75a2760c8005201fcc30296445ee956f6f9d74a80",
+          "section_sha256": [
+            "a5c9b930fbf850cc54b4dbc50c24c2138a1beaaa78120087a6786576a3c8770b",
+            "6ee580bce6730b38f016a1c69afeb105f3b1e396ed9f05193983a9c1aa3520f7"
+          ],
+          "bar_glyphs": [
+            ":..:",
+            ":|."
+          ],
+          "execution": [
+            "section1",
+            "section1",
+            "section2",
+            "section2"
+          ],
+          "repeat_count_per_section": 2,
+          "notes_rewritten": false
+        }
+      ],
+      "eligible": true,
+      "error": null,
+      "original_zero_layout_anchors": [],
+      "executed_zero_layout_anchors": [],
+      "whole_voice_section_witnesses": [
+        {
+          "original_stream": 0,
+          "executed_stream": 0,
+          "sections": [
+            {
+              "section_index": 1,
+              "start_quarters": "0",
+              "end_quarters": "36",
+              "duration_quarters": "36",
+              "boundary_mark": ":..:",
+              "main_notes": 68,
+              "main_rests": 0,
+              "grace_notes": 1,
+              "meaning": "Source-marked repeated section, not an independently annotated formal phrase or cadence."
+            },
+            {
+              "section_index": 2,
+              "start_quarters": "36",
+              "end_quarters": "271/2",
+              "duration_quarters": "199/2",
+              "boundary_mark": ":|.",
+              "main_notes": 190,
+              "main_rests": 2,
+              "grace_notes": 4,
+              "meaning": "Source-marked repeated section, not an independently annotated formal phrase or cadence."
+            }
+          ],
+          "all_music_events_accounted": true
+        },
+        {
+          "original_stream": 1,
+          "executed_stream": 1,
+          "sections": [
+            {
+              "section_index": 1,
+              "start_quarters": "0",
+              "end_quarters": "36",
+              "duration_quarters": "36",
+              "boundary_mark": ":..:",
+              "main_notes": 39,
+              "main_rests": 3,
+              "grace_notes": 0,
+              "meaning": "Source-marked repeated section, not an independently annotated formal phrase or cadence."
+            },
+            {
+              "section_index": 2,
+              "start_quarters": "36",
+              "end_quarters": "271/2",
+              "duration_quarters": "199/2",
+              "boundary_mark": ":|.",
+              "main_notes": 105,
+              "main_rests": 9,
+              "grace_notes": 0,
+              "meaning": "Source-marked repeated section, not an independently annotated formal phrase or cadence."
+            }
+          ],
+          "all_music_events_accounted": true
+        }
+      ],
+      "records": 525,
+      "principal_voice": "quantz-allegro:staffFlute",
+      "attack_count": 526,
+      "ties": 0,
+      "observed_phase_resets": 0
+    },
+    {
+      "slug": "devienne-op71",
+      "work": "DevienneF:Op71:Sonata5:Allegro",
+      "group": "DevienneF:Op71:Sonata5:all-editions",
+      "directory": "ftp/DevienneF/O71/Sonata5-1-Allegro/Sonata5-1-Allegro-lys/",
+      "entry": "Sonata5-1-Allegro.ly",
+      "definition_file": "common.ly",
+      "variables": [
+        "oboe",
+        "bassoon"
+      ],
+      "train_voice": "oboe",
+      "domain": "oboe_with_bassoon",
+      "staff_expression": false,
+      "source_filenames": [
+        "Sonata5-1-Allegro.ly",
+        "common.ly"
+      ],
+      "files": [
+        {
+          "path": "ftp/DevienneF/O71/Sonata5-1-Allegro/Sonata5-1-Allegro-lys/Sonata5-1-Allegro.ly",
+          "source_sha256": "299ccbe4de578bbe9acafe1399615e7a9f1cc784b084c6146b15d31f3bf85cb1",
+          "converted_sha256": "3f51280a329b6b321124322d0afb0f03b403ac2d66947df5a9bff6116479696b"
+        },
+        {
+          "path": "ftp/DevienneF/O71/Sonata5-1-Allegro/Sonata5-1-Allegro-lys/common.ly",
+          "source_sha256": "8f74347ad5b71751959ccbabdb2258137dde32b986730cf24d7432c656c7dc53",
+          "converted_sha256": "3aca766bbb032809355b0f2419493c1bb1bf155398aa65722ee75a1b13aaeac0"
+        }
+      ],
+      "execution": [],
+      "eligible": false,
+      "error": "Compile failed: /workspace/midi-predictor/training/runs/barline-execution-v120/devienne-op71/original-baseline.log"
+    }
+  ],
+  "records": 525,
+  "eligible_works": [
+    "QuantzJJ:Allegro:GieddesI17"
+  ],
+  "source_record_sha256": "79c41d86dd6e6d7366632eabb54d81d279549c052504f4f79f289a7a6713ee3a",
+  "notation_sha256": "1470d3e61efbf5e1073a6a97654d6ede87a54f9f9d1662987bedc928aa6f2e00",
+  "models_loaded": false,
+  "optimizer_updates": 0,
+  "training_admitted": false,
+  "installed": false
+}
