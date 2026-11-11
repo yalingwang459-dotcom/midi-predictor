@@ -1,0 +1,53 @@
+{
+  "experiment": "v126 all fixed-final residual onset and genuine TRAIN support",
+  "training_report_sha256": "6941c46d89ae42026e874c64abc7bf79f60bfec87d315f8f2717c19f40651311",
+  "models": [
+    {
+      "seed": 17,
+      "variant": "uniform_old",
+      "weight_path": "training/weights/research/repeat-replay-v125-uniform_old-seed17-step512.safetensors",
+      "weight_sha256": "7db8225227da6b1f5b1f80b5d486f0c1e842a3901bb74204e948a8a856a3a899"
+    },
+    {
+      "seed": 17,
+      "variant": "repeat_tail",
+      "weight_path": "training/weights/research/repeat-replay-v125-repeat_tail-seed17-step512.safetensors",
+      "weight_sha256": "5cbebaf800ae1db405cc31f0cb58bcb4cb3103cf62a1da113b8df4f1696216f5"
+    },
+    {
+      "seed": 29,
+      "variant": "uniform_old",
+      "weight_path": "training/weights/research/repeat-replay-v125-uniform_old-seed29-step512.safetensors",
+      "weight_sha256": "eb31ca4bb800093c06fb308dd6af11f32e7e5ca7eecd647c76762fbf922f9d3c"
+    },
+    {
+      "seed": 29,
+      "variant": "repeat_tail",
+      "weight_path": "training/weights/research/repeat-replay-v125-repeat_tail-seed29-step512.safetensors",
+      "weight_sha256": "dec6bd0f55f1e0719f58d538effda4088f2a508e8fbfa40eb6d149b820a709b8"
+    }
+  ],
+  "source_hashes": {
+    "training/research-archives/complete-lines-v119/train-candidate-records.jsonl.gz": "1d4e065442d60d855f00aa2d702470f2c9aa11f3277e9e4d89410e1ad50ebb7c",
+    "training/research-archives/barline-execution-v120/train-candidate-records.jsonl.gz": "79c41d86dd6e6d7366632eabb54d81d279549c052504f4f79f289a7a6713ee3a",
+    "training/research-archives/vocal-expansion-v120/train-candidate-records.jsonl.gz": "50721e444907561c022b95f90f3093e92098cb081851db6158df8779475362c9",
+    "training/research-archives/vocal-expansion-v120-additional/train-candidate-records.jsonl.gz": "89e4c4befa059fc683e089331626a1f701557bc172e100e23c6a8b5f950fdfe7"
+  },
+  "source_positions": 21933,
+  "cases_per_model": 30,
+  "native_attacks": 96,
+  "source_fed_attacks": 32,
+  "suffix_lengths": [
+    4,
+    8,
+    16
+  ],
+  "projections": {
+    "full9": "all9model features",
+    "clock8": "adjacent/role/duration/clock, no register",
+    "motion3": "adjacent/role/duration, no clock/register"
+  },
+  "scope": "All120native cases, allsteps and all3840source-fed decisions. Reused v112regression read only; no Boismortier outputs. Suffix matches are partial input component equality, NOT equivalent64event model inputs or inferred valid successor labels for generated music. No target donated, source retrieval or training.",
+  "optimizer_updates": 0,
+  "installed": false
+}

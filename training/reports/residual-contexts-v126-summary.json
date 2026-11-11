@@ -1,0 +1,2409 @@
+{
+  "results": [
+    {
+      "seed": 17,
+      "variant": "uniform_old",
+      "same24_cases": 4,
+      "first_source_pitch_wrong_at_step1": 17,
+      "residuals": [
+        {
+          "roster_index": 5,
+          "work": "TelemannGP:CanonicSonata:1",
+          "same24": {
+            "start_step": 5,
+            "confirmed_step": 28,
+            "pitch": 59
+          },
+          "first_pitch_mismatch_within32": 1,
+          "first_rhythm_mismatch_within32": 1,
+          "markers": [
+            {
+              "step": 1,
+              "observed_motion": {
+                "anchor": 67,
+                "direction": 1,
+                "step_intervals": 1,
+                "equal_attacks": 1
+              },
+              "repeat_probability": 0.07361466437578201,
+              "best_nonrepeat_delta": -1,
+              "best_nonrepeat_probability": 0.21922560036182404,
+              "mode_delta": -1,
+              "full_input_support": {
+                "positions": 0,
+                "target_repeat": 0,
+                "target_exit": 0
+              },
+              "suffix_support": {
+                "4:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                }
+              }
+            },
+            {
+              "step": 5,
+              "observed_motion": {
+                "anchor": 64,
+                "direction": 1,
+                "step_intervals": 1,
+                "equal_attacks": 1
+              },
+              "repeat_probability": 0.0605652891099453,
+              "best_nonrepeat_delta": -5,
+              "best_nonrepeat_probability": 0.23014657199382782,
+              "mode_delta": -5,
+              "full_input_support": {
+                "positions": 0,
+                "target_repeat": 0,
+                "target_exit": 0
+              },
+              "suffix_support": {
+                "4:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                }
+              }
+            },
+            {
+              "step": 28,
+              "observed_motion": {
+                "anchor": 59,
+                "direction": 0,
+                "step_intervals": 0,
+                "equal_attacks": 23
+              },
+              "repeat_probability": 0.43637990951538086,
+              "best_nonrepeat_delta": -1,
+              "best_nonrepeat_probability": 0.13077589869499207,
+              "mode_delta": 0,
+              "full_input_support": {
+                "positions": 0,
+                "target_repeat": 0,
+                "target_exit": 0
+              },
+              "suffix_support": {
+                "4:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                }
+              }
+            }
+          ]
+        },
+        {
+          "roster_index": 23,
+          "work": "MozartWA:KV523",
+          "same24": {
+            "start_step": 1,
+            "confirmed_step": 24,
+            "pitch": 72
+          },
+          "first_pitch_mismatch_within32": 5,
+          "first_rhythm_mismatch_within32": 2,
+          "markers": [
+            {
+              "step": 1,
+              "observed_motion": {
+                "anchor": 72,
+                "direction": 1,
+                "step_intervals": 0,
+                "equal_attacks": 1
+              },
+              "repeat_probability": 0.3060245215892792,
+              "best_nonrepeat_delta": -5,
+              "best_nonrepeat_probability": 0.19757729768753052,
+              "mode_delta": 0,
+              "full_input_support": {
+                "positions": 0,
+                "target_repeat": 0,
+                "target_exit": 0
+              },
+              "suffix_support": {
+                "4:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                }
+              }
+            },
+            {
+              "step": 24,
+              "observed_motion": {
+                "anchor": 72,
+                "direction": 0,
+                "step_intervals": 0,
+                "equal_attacks": 24
+              },
+              "repeat_probability": 0.510565459728241,
+              "best_nonrepeat_delta": 2,
+              "best_nonrepeat_probability": 0.10277563333511353,
+              "mode_delta": 0,
+              "full_input_support": {
+                "positions": 0,
+                "target_repeat": 0,
+                "target_exit": 0
+              },
+              "suffix_support": {
+                "4:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:3": {
+                  "positions": 32,
+                  "target_repeat": 10,
+                  "target_exit": 22,
+                  "target_pool_positions": 0
+                },
+                "8:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:3": {
+                  "positions": 3,
+                  "target_repeat": 3,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                }
+              }
+            }
+          ]
+        },
+        {
+          "roster_index": 25,
+          "work": "SchubertF:D257",
+          "same24": {
+            "start_step": 1,
+            "confirmed_step": 24,
+            "pitch": 71
+          },
+          "first_pitch_mismatch_within32": 2,
+          "first_rhythm_mismatch_within32": 2,
+          "markers": [
+            {
+              "step": 1,
+              "observed_motion": {
+                "anchor": 71,
+                "direction": 0,
+                "step_intervals": 0,
+                "equal_attacks": 3
+              },
+              "repeat_probability": 0.24808934330940247,
+              "best_nonrepeat_delta": 3,
+              "best_nonrepeat_probability": 0.12041160464286804,
+              "mode_delta": 0,
+              "full_input_support": {
+                "positions": 0,
+                "target_repeat": 0,
+                "target_exit": 0
+              },
+              "suffix_support": {
+                "4:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                }
+              }
+            },
+            {
+              "step": 24,
+              "observed_motion": {
+                "anchor": 71,
+                "direction": 0,
+                "step_intervals": 0,
+                "equal_attacks": 26
+              },
+              "repeat_probability": 0.4783909320831299,
+              "best_nonrepeat_delta": 2,
+              "best_nonrepeat_probability": 0.17330707609653473,
+              "mode_delta": 0,
+              "full_input_support": {
+                "positions": 0,
+                "target_repeat": 0,
+                "target_exit": 0
+              },
+              "suffix_support": {
+                "4:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:3": {
+                  "positions": 32,
+                  "target_repeat": 10,
+                  "target_exit": 22,
+                  "target_pool_positions": 0
+                },
+                "8:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:3": {
+                  "positions": 3,
+                  "target_repeat": 3,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                }
+              }
+            }
+          ]
+        },
+        {
+          "roster_index": 26,
+          "work": "SchubertF:D257",
+          "same24": {
+            "start_step": 2,
+            "confirmed_step": 25,
+            "pitch": 71
+          },
+          "first_pitch_mismatch_within32": 1,
+          "first_rhythm_mismatch_within32": 1,
+          "markers": [
+            {
+              "step": 1,
+              "observed_motion": {
+                "anchor": 71,
+                "direction": -1,
+                "step_intervals": 1,
+                "equal_attacks": 1
+              },
+              "repeat_probability": 0.293750137090683,
+              "best_nonrepeat_delta": -1,
+              "best_nonrepeat_probability": 0.3220811188220978,
+              "mode_delta": -1,
+              "full_input_support": {
+                "positions": 0,
+                "target_repeat": 0,
+                "target_exit": 0
+              },
+              "suffix_support": {
+                "4:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                }
+              }
+            },
+            {
+              "step": 2,
+              "observed_motion": {
+                "anchor": 70,
+                "direction": -1,
+                "step_intervals": 2,
+                "equal_attacks": 1
+              },
+              "repeat_probability": 0.15693137049674988,
+              "best_nonrepeat_delta": 1,
+              "best_nonrepeat_probability": 0.41413310170173645,
+              "mode_delta": 1,
+              "full_input_support": {
+                "positions": 0,
+                "target_repeat": 0,
+                "target_exit": 0
+              },
+              "suffix_support": {
+                "4:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                }
+              }
+            },
+            {
+              "step": 25,
+              "observed_motion": {
+                "anchor": 71,
+                "direction": 0,
+                "step_intervals": 0,
+                "equal_attacks": 23
+              },
+              "repeat_probability": 0.41556447744369507,
+              "best_nonrepeat_delta": 2,
+              "best_nonrepeat_probability": 0.16777901351451874,
+              "mode_delta": 0,
+              "full_input_support": {
+                "positions": 0,
+                "target_repeat": 0,
+                "target_exit": 0
+              },
+              "suffix_support": {
+                "4:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:3": {
+                  "positions": 32,
+                  "target_repeat": 10,
+                  "target_exit": 22,
+                  "target_pool_positions": 0
+                },
+                "8:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:3": {
+                  "positions": 3,
+                  "target_repeat": 3,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 17,
+      "variant": "repeat_tail",
+      "same24_cases": 4,
+      "first_source_pitch_wrong_at_step1": 16,
+      "residuals": [
+        {
+          "roster_index": 5,
+          "work": "TelemannGP:CanonicSonata:1",
+          "same24": {
+            "start_step": 47,
+            "confirmed_step": 70,
+            "pitch": 46
+          },
+          "first_pitch_mismatch_within32": 1,
+          "first_rhythm_mismatch_within32": 1,
+          "markers": [
+            {
+              "step": 1,
+              "observed_motion": {
+                "anchor": 67,
+                "direction": 1,
+                "step_intervals": 1,
+                "equal_attacks": 1
+              },
+              "repeat_probability": 0.14511634409427643,
+              "best_nonrepeat_delta": -1,
+              "best_nonrepeat_probability": 0.23958976566791534,
+              "mode_delta": -1,
+              "full_input_support": {
+                "positions": 0,
+                "target_repeat": 0,
+                "target_exit": 0
+              },
+              "suffix_support": {
+                "4:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                }
+              }
+            },
+            {
+              "step": 47,
+              "observed_motion": {
+                "anchor": 48,
+                "direction": 0,
+                "step_intervals": 0,
+                "equal_attacks": 5
+              },
+              "repeat_probability": 0.271343857049942,
+              "best_nonrepeat_delta": -2,
+              "best_nonrepeat_probability": 0.28383690118789673,
+              "mode_delta": -2,
+              "full_input_support": {
+                "positions": 0,
+                "target_repeat": 0,
+                "target_exit": 0
+              },
+              "suffix_support": {
+                "4:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                }
+              }
+            },
+            {
+              "step": 70,
+              "observed_motion": {
+                "anchor": 46,
+                "direction": 0,
+                "step_intervals": 0,
+                "equal_attacks": 23
+              },
+              "repeat_probability": 0.6179149150848389,
+              "best_nonrepeat_delta": 5,
+              "best_nonrepeat_probability": 0.14299194514751434,
+              "mode_delta": 0,
+              "full_input_support": {
+                "positions": 0,
+                "target_repeat": 0,
+                "target_exit": 0
+              },
+              "suffix_support": {
+                "4:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:3": {
+                  "positions": 12,
+                  "target_repeat": 8,
+                  "target_exit": 4,
+                  "target_pool_positions": 12
+                },
+                "8:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                }
+              }
+            }
+          ]
+        },
+        {
+          "roster_index": 23,
+          "work": "MozartWA:KV523",
+          "same24": {
+            "start_step": 11,
+            "confirmed_step": 34,
+            "pitch": 78
+          },
+          "first_pitch_mismatch_within32": 5,
+          "first_rhythm_mismatch_within32": 2,
+          "markers": [
+            {
+              "step": 1,
+              "observed_motion": {
+                "anchor": 72,
+                "direction": 1,
+                "step_intervals": 0,
+                "equal_attacks": 1
+              },
+              "repeat_probability": 0.3554939031600952,
+              "best_nonrepeat_delta": -5,
+              "best_nonrepeat_probability": 0.1793537437915802,
+              "mode_delta": 0,
+              "full_input_support": {
+                "positions": 0,
+                "target_repeat": 0,
+                "target_exit": 0
+              },
+              "suffix_support": {
+                "4:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                }
+              }
+            },
+            {
+              "step": 11,
+              "observed_motion": {
+                "anchor": 76,
+                "direction": 1,
+                "step_intervals": 1,
+                "equal_attacks": 1
+              },
+              "repeat_probability": 0.3952030837535858,
+              "best_nonrepeat_delta": 2,
+              "best_nonrepeat_probability": 0.4392804205417633,
+              "mode_delta": 2,
+              "full_input_support": {
+                "positions": 0,
+                "target_repeat": 0,
+                "target_exit": 0
+              },
+              "suffix_support": {
+                "4:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                }
+              }
+            },
+            {
+              "step": 34,
+              "observed_motion": {
+                "anchor": 78,
+                "direction": 0,
+                "step_intervals": 0,
+                "equal_attacks": 23
+              },
+              "repeat_probability": 0.6020787358283997,
+              "best_nonrepeat_delta": 2,
+              "best_nonrepeat_probability": 0.20355944335460663,
+              "mode_delta": 0,
+              "full_input_support": {
+                "positions": 0,
+                "target_repeat": 0,
+                "target_exit": 0
+              },
+              "suffix_support": {
+                "4:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:3": {
+                  "positions": 32,
+                  "target_repeat": 10,
+                  "target_exit": 22,
+                  "target_pool_positions": 0
+                },
+                "8:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:3": {
+                  "positions": 3,
+                  "target_repeat": 3,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                }
+              }
+            }
+          ]
+        },
+        {
+          "roster_index": 26,
+          "work": "SchubertF:D257",
+          "same24": {
+            "start_step": 4,
+            "confirmed_step": 27,
+            "pitch": 69
+          },
+          "first_pitch_mismatch_within32": 1,
+          "first_rhythm_mismatch_within32": 1,
+          "markers": [
+            {
+              "step": 1,
+              "observed_motion": {
+                "anchor": 71,
+                "direction": -1,
+                "step_intervals": 1,
+                "equal_attacks": 1
+              },
+              "repeat_probability": 0.4573800563812256,
+              "best_nonrepeat_delta": -2,
+              "best_nonrepeat_probability": 0.28644654154777527,
+              "mode_delta": 0,
+              "full_input_support": {
+                "positions": 0,
+                "target_repeat": 0,
+                "target_exit": 0
+              },
+              "suffix_support": {
+                "4:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                }
+              }
+            },
+            {
+              "step": 4,
+              "observed_motion": {
+                "anchor": 71,
+                "direction": 0,
+                "step_intervals": 0,
+                "equal_attacks": 4
+              },
+              "repeat_probability": 0.23843413591384888,
+              "best_nonrepeat_delta": -2,
+              "best_nonrepeat_probability": 0.289775550365448,
+              "mode_delta": -2,
+              "full_input_support": {
+                "positions": 0,
+                "target_repeat": 0,
+                "target_exit": 0
+              },
+              "suffix_support": {
+                "4:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                }
+              }
+            },
+            {
+              "step": 27,
+              "observed_motion": {
+                "anchor": 69,
+                "direction": 0,
+                "step_intervals": 0,
+                "equal_attacks": 23
+              },
+              "repeat_probability": 0.6268925070762634,
+              "best_nonrepeat_delta": 2,
+              "best_nonrepeat_probability": 0.20648622512817383,
+              "mode_delta": 0,
+              "full_input_support": {
+                "positions": 0,
+                "target_repeat": 0,
+                "target_exit": 0
+              },
+              "suffix_support": {
+                "4:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:3": {
+                  "positions": 32,
+                  "target_repeat": 10,
+                  "target_exit": 22,
+                  "target_pool_positions": 0
+                },
+                "8:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:3": {
+                  "positions": 3,
+                  "target_repeat": 3,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                }
+              }
+            }
+          ]
+        },
+        {
+          "roster_index": 29,
+          "work": "SchubertF:D498",
+          "same24": {
+            "start_step": 1,
+            "confirmed_step": 24,
+            "pitch": 72
+          },
+          "first_pitch_mismatch_within32": 1,
+          "first_rhythm_mismatch_within32": 1,
+          "markers": [
+            {
+              "step": 1,
+              "observed_motion": {
+                "anchor": 72,
+                "direction": 1,
+                "step_intervals": 0,
+                "equal_attacks": 1
+              },
+              "repeat_probability": 0.5975953340530396,
+              "best_nonrepeat_delta": -2,
+              "best_nonrepeat_probability": 0.15176904201507568,
+              "mode_delta": 0,
+              "full_input_support": {
+                "positions": 0,
+                "target_repeat": 0,
+                "target_exit": 0
+              },
+              "suffix_support": {
+                "4:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                }
+              }
+            },
+            {
+              "step": 24,
+              "observed_motion": {
+                "anchor": 72,
+                "direction": 0,
+                "step_intervals": 0,
+                "equal_attacks": 24
+              },
+              "repeat_probability": 0.5685641765594482,
+              "best_nonrepeat_delta": 2,
+              "best_nonrepeat_probability": 0.24915122985839844,
+              "mode_delta": 0,
+              "full_input_support": {
+                "positions": 0,
+                "target_repeat": 0,
+                "target_exit": 0
+              },
+              "suffix_support": {
+                "4:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:3": {
+                  "positions": 32,
+                  "target_repeat": 10,
+                  "target_exit": 22,
+                  "target_pool_positions": 0
+                },
+                "8:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:3": {
+                  "positions": 3,
+                  "target_repeat": 3,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 29,
+      "variant": "uniform_old",
+      "same24_cases": 4,
+      "first_source_pitch_wrong_at_step1": 20,
+      "residuals": [
+        {
+          "roster_index": 12,
+          "work": "TelemannGP:CanonicSonata:2",
+          "same24": {
+            "start_step": 1,
+            "confirmed_step": 24,
+            "pitch": 58
+          },
+          "first_pitch_mismatch_within32": 1,
+          "first_rhythm_mismatch_within32": 6,
+          "markers": [
+            {
+              "step": 1,
+              "observed_motion": {
+                "anchor": 58,
+                "direction": 1,
+                "step_intervals": 0,
+                "equal_attacks": 1
+              },
+              "repeat_probability": 0.29319489002227783,
+              "best_nonrepeat_delta": 4,
+              "best_nonrepeat_probability": 0.19443276524543762,
+              "mode_delta": 0,
+              "full_input_support": {
+                "positions": 0,
+                "target_repeat": 0,
+                "target_exit": 0
+              },
+              "suffix_support": {
+                "4:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                }
+              }
+            },
+            {
+              "step": 24,
+              "observed_motion": {
+                "anchor": 58,
+                "direction": 0,
+                "step_intervals": 0,
+                "equal_attacks": 24
+              },
+              "repeat_probability": 0.4518727958202362,
+              "best_nonrepeat_delta": 4,
+              "best_nonrepeat_probability": 0.10187340527772903,
+              "mode_delta": 0,
+              "full_input_support": {
+                "positions": 0,
+                "target_repeat": 0,
+                "target_exit": 0
+              },
+              "suffix_support": {
+                "4:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:3": {
+                  "positions": 12,
+                  "target_repeat": 8,
+                  "target_exit": 4,
+                  "target_pool_positions": 12
+                },
+                "8:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                }
+              }
+            }
+          ]
+        },
+        {
+          "roster_index": 24,
+          "work": "SchubertF:D257",
+          "same24": {
+            "start_step": 1,
+            "confirmed_step": 24,
+            "pitch": 72
+          },
+          "first_pitch_mismatch_within32": 1,
+          "first_rhythm_mismatch_within32": 1,
+          "markers": [
+            {
+              "step": 1,
+              "observed_motion": {
+                "anchor": 72,
+                "direction": 1,
+                "step_intervals": 2,
+                "equal_attacks": 1
+              },
+              "repeat_probability": 0.43146172165870667,
+              "best_nonrepeat_delta": 2,
+              "best_nonrepeat_probability": 0.09908129274845123,
+              "mode_delta": 0,
+              "full_input_support": {
+                "positions": 0,
+                "target_repeat": 0,
+                "target_exit": 0
+              },
+              "suffix_support": {
+                "4:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:3": {
+                  "positions": 2,
+                  "target_repeat": 0,
+                  "target_exit": 2,
+                  "target_pool_positions": 0
+                },
+                "8:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                }
+              }
+            },
+            {
+              "step": 24,
+              "observed_motion": {
+                "anchor": 72,
+                "direction": 0,
+                "step_intervals": 0,
+                "equal_attacks": 24
+              },
+              "repeat_probability": 0.5814058780670166,
+              "best_nonrepeat_delta": 5,
+              "best_nonrepeat_probability": 0.11704565584659576,
+              "mode_delta": 0,
+              "full_input_support": {
+                "positions": 0,
+                "target_repeat": 0,
+                "target_exit": 0
+              },
+              "suffix_support": {
+                "4:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:3": {
+                  "positions": 12,
+                  "target_repeat": 8,
+                  "target_exit": 4,
+                  "target_pool_positions": 12
+                },
+                "8:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                }
+              }
+            }
+          ]
+        },
+        {
+          "roster_index": 25,
+          "work": "SchubertF:D257",
+          "same24": {
+            "start_step": 1,
+            "confirmed_step": 24,
+            "pitch": 71
+          },
+          "first_pitch_mismatch_within32": 2,
+          "first_rhythm_mismatch_within32": 1,
+          "markers": [
+            {
+              "step": 1,
+              "observed_motion": {
+                "anchor": 71,
+                "direction": 0,
+                "step_intervals": 0,
+                "equal_attacks": 3
+              },
+              "repeat_probability": 0.2390264868736267,
+              "best_nonrepeat_delta": 8,
+              "best_nonrepeat_probability": 0.15459327399730682,
+              "mode_delta": 0,
+              "full_input_support": {
+                "positions": 0,
+                "target_repeat": 0,
+                "target_exit": 0
+              },
+              "suffix_support": {
+                "4:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                }
+              }
+            },
+            {
+              "step": 24,
+              "observed_motion": {
+                "anchor": 71,
+                "direction": 0,
+                "step_intervals": 0,
+                "equal_attacks": 26
+              },
+              "repeat_probability": 0.531699001789093,
+              "best_nonrepeat_delta": 7,
+              "best_nonrepeat_probability": 0.08843483775854111,
+              "mode_delta": 0,
+              "full_input_support": {
+                "positions": 0,
+                "target_repeat": 0,
+                "target_exit": 0
+              },
+              "suffix_support": {
+                "4:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:3": {
+                  "positions": 12,
+                  "target_repeat": 8,
+                  "target_exit": 4,
+                  "target_pool_positions": 12
+                },
+                "8:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                }
+              }
+            }
+          ]
+        },
+        {
+          "roster_index": 26,
+          "work": "SchubertF:D257",
+          "same24": {
+            "start_step": 1,
+            "confirmed_step": 24,
+            "pitch": 71
+          },
+          "first_pitch_mismatch_within32": 1,
+          "first_rhythm_mismatch_within32": 1,
+          "markers": [
+            {
+              "step": 1,
+              "observed_motion": {
+                "anchor": 71,
+                "direction": -1,
+                "step_intervals": 1,
+                "equal_attacks": 1
+              },
+              "repeat_probability": 0.4060245156288147,
+              "best_nonrepeat_delta": -2,
+              "best_nonrepeat_probability": 0.3043290972709656,
+              "mode_delta": 0,
+              "full_input_support": {
+                "positions": 0,
+                "target_repeat": 0,
+                "target_exit": 0
+              },
+              "suffix_support": {
+                "4:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                }
+              }
+            },
+            {
+              "step": 24,
+              "observed_motion": {
+                "anchor": 71,
+                "direction": 0,
+                "step_intervals": 0,
+                "equal_attacks": 24
+              },
+              "repeat_probability": 0.6373122334480286,
+              "best_nonrepeat_delta": 5,
+              "best_nonrepeat_probability": 0.0913957953453064,
+              "mode_delta": 0,
+              "full_input_support": {
+                "positions": 0,
+                "target_repeat": 0,
+                "target_exit": 0
+              },
+              "suffix_support": {
+                "4:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "4:3": {
+                  "positions": 12,
+                  "target_repeat": 8,
+                  "target_exit": 4,
+                  "target_pool_positions": 12
+                },
+                "8:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "8:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:9": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:8": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                },
+                "16:3": {
+                  "positions": 0,
+                  "target_repeat": 0,
+                  "target_exit": 0,
+                  "target_pool_positions": 0
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 29,
+      "variant": "repeat_tail",
+      "same24_cases": 0,
+      "first_source_pitch_wrong_at_step1": 20,
+      "residuals": []
+    }
+  ],
+  "confirmed_targeted8event_witnesses": [
+    {
+      "seed": 17,
+      "roster_index": 5,
+      "step": 70,
+      "projection": "8event motion3, no clock/register, not equivalent model input",
+      "source_positions": []
+    },
+    {
+      "seed": 17,
+      "roster_index": 23,
+      "step": 34,
+      "projection": "8event motion3, no clock/register, not equivalent model input",
+      "source_positions": [
+        {
+          "record_index": 14513,
+          "work": "KoppraschG:Op6:40",
+          "line": "kopprasch-op6:study40",
+          "source_previous_event_index": 294,
+          "actual_next_delta": 0,
+          "in_old_targeted_pool": false
+        },
+        {
+          "record_index": 14514,
+          "work": "KoppraschG:Op6:40",
+          "line": "kopprasch-op6:study40",
+          "source_previous_event_index": 295,
+          "actual_next_delta": 0,
+          "in_old_targeted_pool": false
+        },
+        {
+          "record_index": 14515,
+          "work": "KoppraschG:Op6:40",
+          "line": "kopprasch-op6:study40",
+          "source_previous_event_index": 296,
+          "actual_next_delta": 0,
+          "in_old_targeted_pool": false
+        }
+      ]
+    },
+    {
+      "seed": 17,
+      "roster_index": 26,
+      "step": 27,
+      "projection": "8event motion3, no clock/register, not equivalent model input",
+      "source_positions": [
+        {
+          "record_index": 14513,
+          "work": "KoppraschG:Op6:40",
+          "line": "kopprasch-op6:study40",
+          "source_previous_event_index": 294,
+          "actual_next_delta": 0,
+          "in_old_targeted_pool": false
+        },
+        {
+          "record_index": 14514,
+          "work": "KoppraschG:Op6:40",
+          "line": "kopprasch-op6:study40",
+          "source_previous_event_index": 295,
+          "actual_next_delta": 0,
+          "in_old_targeted_pool": false
+        },
+        {
+          "record_index": 14515,
+          "work": "KoppraschG:Op6:40",
+          "line": "kopprasch-op6:study40",
+          "source_previous_event_index": 296,
+          "actual_next_delta": 0,
+          "in_old_targeted_pool": false
+        }
+      ]
+    },
+    {
+      "seed": 17,
+      "roster_index": 29,
+      "step": 24,
+      "projection": "8event motion3, no clock/register, not equivalent model input",
+      "source_positions": [
+        {
+          "record_index": 14513,
+          "work": "KoppraschG:Op6:40",
+          "line": "kopprasch-op6:study40",
+          "source_previous_event_index": 294,
+          "actual_next_delta": 0,
+          "in_old_targeted_pool": false
+        },
+        {
+          "record_index": 14514,
+          "work": "KoppraschG:Op6:40",
+          "line": "kopprasch-op6:study40",
+          "source_previous_event_index": 295,
+          "actual_next_delta": 0,
+          "in_old_targeted_pool": false
+        },
+        {
+          "record_index": 14515,
+          "work": "KoppraschG:Op6:40",
+          "line": "kopprasch-op6:study40",
+          "source_previous_event_index": 296,
+          "actual_next_delta": 0,
+          "in_old_targeted_pool": false
+        }
+      ]
+    }
+  ],
+  "scope": "Read-only reused regression. Matching partial feature components does not authorize copying source successors into a generated context; no new training labels. First source mismatch limited to guaranteed32actual source attacks; later source targets not invented.",
+  "optimizer_updates": 0,
+  "installed": false
+}

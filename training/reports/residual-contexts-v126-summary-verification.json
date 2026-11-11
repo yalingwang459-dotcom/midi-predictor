@@ -1,0 +1,57 @@
+{
+  "all_checks_passed": true,
+  "replay_candidate_rows_verified": 249,
+  "summary_sha256": "1048a7243b463b6ef15634a76d8817507e17f34dbcee2368086c4ecbff99d4d2",
+  "native_motion_states_verified": 11520,
+  "source_mismatch_pairs_verified": 120,
+  "train_equal_tail_coverage": {
+    "old": {
+      "2": {
+        "exit": 219,
+        "repeat": 141
+      },
+      "3": {
+        "repeat": 70,
+        "exit": 71
+      },
+      "4": {
+        "repeat": 18,
+        "exit": 52
+      },
+      "8": {},
+      "16": {}
+    },
+    "horn": {
+      "2": {
+        "exit": 247,
+        "repeat": 103
+      },
+      "3": {
+        "exit": 37,
+        "repeat": 65
+      },
+      "4": {
+        "repeat": 34,
+        "exit": 30
+      },
+      "8": {
+        "repeat": 4
+      },
+      "16": {}
+    },
+    "complete": {
+      "2": {
+        "repeat": 6,
+        "exit": 91
+      },
+      "3": {
+        "exit": 6
+      },
+      "4": {},
+      "8": {},
+      "16": {}
+    }
+  },
+  "optimizer_updates": 0,
+  "installed": false
+}

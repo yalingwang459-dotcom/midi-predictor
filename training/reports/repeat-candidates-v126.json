@@ -1,0 +1,32 @@
+{
+  "status": "SOURCE_REPLAY_CANDIDATES_NOT_A_NEW_TRAINING_RUN",
+  "selection": "All currently TRAIN-union source positions with at least3equal observed attacks, fixed threshold inherited from v123/v124; no generated suffix, heldout target, composer preference or class quota used in selection.",
+  "positions": 249,
+  "cohort_counts": {
+    "old": {
+      "repeat": 70,
+      "exit": 71
+    },
+    "horn": {
+      "exit": 37,
+      "repeat": 65
+    },
+    "complete": {
+      "exit": 6
+    }
+  },
+  "observed_at_least8": {
+    "repeat": 4
+  },
+  "source_hashes": {
+    "training/research-archives/complete-lines-v119/train-candidate-records.jsonl.gz": "1d4e065442d60d855f00aa2d702470f2c9aa11f3277e9e4d89410e1ad50ebb7c",
+    "training/research-archives/barline-execution-v120/train-candidate-records.jsonl.gz": "79c41d86dd6e6d7366632eabb54d81d279549c052504f4f79f289a7a6713ee3a",
+    "training/research-archives/vocal-expansion-v120/train-candidate-records.jsonl.gz": "50721e444907561c022b95f90f3093e92098cb081851db6158df8779475362c9",
+    "training/research-archives/vocal-expansion-v120-additional/train-candidate-records.jsonl.gz": "89e4c4befa059fc683e089331626a1f701557bc172e100e23c6a8b5f950fdfe7"
+  },
+  "archive_path": "training/research-archives/residual-contexts-v126/whole-train-repeat-candidates.jsonl.gz",
+  "uncompressed_sha256": "976fecf818410328b64e8b6569e35830bda264ccd03866b1a5dd60c89764ae03",
+  "scope": "249existing verified source positions, not249new works or new source notes. Old141+horn102+complete6; all legitimate repeats retained. Does not fill missing long-tail exit examples or address first-source-decision regressions. No replay weighting/budget/experiment outcome chosen here.",
+  "optimizer_updates": 0,
+  "installed": false
+}
