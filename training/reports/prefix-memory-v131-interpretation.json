@@ -1,0 +1,6 @@
+{
+  "kind": "CONNECTIVITY_INTERPRETATION_NO_COMPUTATION_CHANGE",
+  "frozen_protocol_sha256": "5346c5c5b34b49c8d114eb250da98f4c5250b0205554c4a51b269391128030af",
+  "interpretation": "Equal tensor/parameter counts, identical initial values and output functions. Effective functional capacity differs inherently with connectivity: diagonal-token attention has one allowed key, so its Q/K scoring parameters cannot alter active attention probabilities (weight decay may still change tensors). This is a direct-history-access package comparison, not isolated universal causal proof of attention independent of effective capacity.",
+  "installed": false
+}

@@ -1,0 +1,79 @@
+{
+  "all_checks_passed": true,
+  "training_report_sha256": "296de4635aa401d74dfde76628004596c5dd4d6d217a4c2830d4f50aa08a966f",
+  "results": [
+    {
+      "seed": 17,
+      "variant": "token",
+      "all_counters_archives_and_schedules": true,
+      "all_final_source_metrics": true
+    },
+    {
+      "seed": 17,
+      "variant": "history",
+      "all_counters_archives_and_schedules": true,
+      "all_final_source_metrics": true
+    },
+    {
+      "seed": 29,
+      "variant": "token",
+      "all_counters_archives_and_schedules": true,
+      "all_final_source_metrics": true
+    },
+    {
+      "seed": 29,
+      "variant": "history",
+      "all_counters_archives_and_schedules": true,
+      "all_final_source_metrics": true
+    }
+  ],
+  "native96_cold_replays": 36,
+  "native32_cold_replays": 12,
+  "optimizer_counters_verified": 2048,
+  "optimizer_updates_replayed": 0,
+  "limits": "No complete or partial optimizer-training replay in this architecture audit. All checkpoint/counter/hash/schedule checks, source metrics and stated raw replays performed. Warm timings are Linux single-thread tensor only, not full request or minimum Mac certification.",
+  "timing": {
+    "machine": "x86_64",
+    "torch_version": "2.9.1+cpu",
+    "threads": 1,
+    "results": [
+      {
+        "seed": 17,
+        "variant": "token",
+        "context_events": 64,
+        "median_ms": 1.7016825004247949,
+        "p95_ms": 2.092144000926055,
+        "parameter_bytes": 842752,
+        "weight_file_bytes": 871728
+      },
+      {
+        "seed": 17,
+        "variant": "history",
+        "context_events": 64,
+        "median_ms": 1.633455503906589,
+        "p95_ms": 1.9520839996403083,
+        "parameter_bytes": 842752,
+        "weight_file_bytes": 871728
+      },
+      {
+        "seed": 29,
+        "variant": "token",
+        "context_events": 64,
+        "median_ms": 1.7029445007210597,
+        "p95_ms": 2.2046829981263727,
+        "parameter_bytes": 842752,
+        "weight_file_bytes": 871728
+      },
+      {
+        "seed": 29,
+        "variant": "history",
+        "context_events": 64,
+        "median_ms": 1.5914415052975528,
+        "p95_ms": 1.8524339975556359,
+        "parameter_bytes": 842752,
+        "weight_file_bytes": 871728
+      }
+    ]
+  },
+  "installed": false
+}
