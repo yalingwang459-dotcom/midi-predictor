@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/midi-predictor/scripts/verify-complete-expansion-v121.py", line 42, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/midi-predictor/scripts/verify-complete-expansion-v121.py", line 38, in main
+    assert all(abs(result[k]-expected[k])<1e-6 for k in result)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/midi-predictor/scripts/verify-complete-expansion-v121.py", line 38, in <genexpr>
+    assert all(abs(result[k]-expected[k])<1e-6 for k in result)
+                   ~~~~~~~~~^~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'dict' and 'dict'
