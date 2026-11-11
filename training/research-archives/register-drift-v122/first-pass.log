@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/midi-predictor/scripts/diagnose-register-drift-v122.py", line 52, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/midi-predictor/scripts/diagnose-register-drift-v122.py", line 48, in main
+    assert scaffold[0]['pitch']==native['events'][0]['pitch'];cases.append(dict(roster_index=k,work=a['work'],native=native,source_timing_scaffold=scaffold,scaffold_diagnostics=diagnose(scaffold),source_future=truth,source_future_diagnostics=diagnose(truth),source_fed_pointwise_modes=pointwise));
+                                                                                                                                                                                                                                                  ^^^^^^^^^^^^^^^
+  File "/workspace/midi-predictor/training/attack_rollout_diagnostics.py", line 17, in diagnose
+    full=[(e['pitch'],e['role'],e['written_duration_quarters'],e['wait_quarters']) for e in events]
+                                                               ~^^^^^^^^^^^^^^^^^
+KeyError: 'wait_quarters'

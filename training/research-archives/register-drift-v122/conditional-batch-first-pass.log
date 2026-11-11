@@ -1,0 +1,12 @@
+VERIFIED 17 control
+Traceback (most recent call last):
+  File "/workspace/midi-predictor/scripts/verify-register-drift-v122.py", line 68, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/midi-predictor/scripts/verify-register-drift-v122.py", line 50, in main
+    conditionals+=verify_conditionals(m,rows[info['record_index']],timings[info['record_index']],states[info['record_index']],events,steps,ds,ws)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/midi-predictor/scripts/verify-register-drift-v122.py", line 35, in verify_conditionals
+    assert abs(float((masked.softmax(-1)*(classes-127)).sum())-step['expected_delta'])<1e-5
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

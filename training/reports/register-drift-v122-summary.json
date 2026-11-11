@@ -1,0 +1,288 @@
+{
+  "traces_sha256": "c4b230fc9fe0408f7c982b2ac70cfd6ace4e7f20b7d8a47b44afb7cdf4d301ec",
+  "results": [
+    {
+      "seed": 17,
+      "variant": "control",
+      "n": 30,
+      "native96": {
+        "same24": 5,
+        "cycles24": 7,
+        "stepwise24": 11
+      },
+      "native32": {
+        "same24": 5,
+        "cycles24": 5,
+        "stepwise24": 8
+      },
+      "pre_boundary": {
+        "same24": 5,
+        "cycles24": 7,
+        "stepwise24": 11
+      },
+      "source_timing_scaffold32": {
+        "same24": 5,
+        "cycles24": 6,
+        "stepwise24": 6
+      },
+      "true_source32": {
+        "same24": 0,
+        "cycles24": 0,
+        "stepwise24": 0
+      },
+      "native_bound_cases": 6,
+      "native_outside_train_cases": 12,
+      "physical_mask_changed_mode_cases": 10,
+      "physical_mask_changed_mode_steps": 11,
+      "scaffold_bound_cases": 0,
+      "native32_scaffold_pitch_sequences_differ": 25,
+      "source_fed_correct": 254,
+      "source_fed_total": 960,
+      "case_boundary_steps": [
+        null,
+        null,
+        null,
+        49,
+        36,
+        null,
+        37,
+        null,
+        51,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        39,
+        55,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "seed": 17,
+      "variant": "expanded",
+      "n": 30,
+      "native96": {
+        "same24": 4,
+        "cycles24": 5,
+        "stepwise24": 22
+      },
+      "native32": {
+        "same24": 4,
+        "cycles24": 5,
+        "stepwise24": 11
+      },
+      "pre_boundary": {
+        "same24": 4,
+        "cycles24": 5,
+        "stepwise24": 22
+      },
+      "source_timing_scaffold32": {
+        "same24": 3,
+        "cycles24": 3,
+        "stepwise24": 11
+      },
+      "true_source32": {
+        "same24": 0,
+        "cycles24": 0,
+        "stepwise24": 0
+      },
+      "native_bound_cases": 15,
+      "native_outside_train_cases": 25,
+      "physical_mask_changed_mode_cases": 23,
+      "physical_mask_changed_mode_steps": 56,
+      "scaffold_bound_cases": 0,
+      "native32_scaffold_pitch_sequences_differ": 25,
+      "source_fed_correct": 269,
+      "source_fed_total": 960,
+      "case_boundary_steps": [
+        43,
+        51,
+        39,
+        null,
+        70,
+        null,
+        37,
+        null,
+        null,
+        69,
+        79,
+        null,
+        57,
+        48,
+        43,
+        39,
+        47,
+        null,
+        35,
+        null,
+        null,
+        66,
+        null,
+        null,
+        null,
+        null,
+        null,
+        41,
+        null,
+        null
+      ]
+    },
+    {
+      "seed": 29,
+      "variant": "control",
+      "n": 30,
+      "native96": {
+        "same24": 4,
+        "cycles24": 8,
+        "stepwise24": 22
+      },
+      "native32": {
+        "same24": 4,
+        "cycles24": 5,
+        "stepwise24": 12
+      },
+      "pre_boundary": {
+        "same24": 4,
+        "cycles24": 5,
+        "stepwise24": 22
+      },
+      "source_timing_scaffold32": {
+        "same24": 4,
+        "cycles24": 4,
+        "stepwise24": 9
+      },
+      "true_source32": {
+        "same24": 0,
+        "cycles24": 0,
+        "stepwise24": 0
+      },
+      "native_bound_cases": 18,
+      "native_outside_train_cases": 25,
+      "physical_mask_changed_mode_cases": 21,
+      "physical_mask_changed_mode_steps": 88,
+      "scaffold_bound_cases": 0,
+      "native32_scaffold_pitch_sequences_differ": 26,
+      "source_fed_correct": 241,
+      "source_fed_total": 960,
+      "case_boundary_steps": [
+        83,
+        null,
+        95,
+        null,
+        null,
+        85,
+        null,
+        null,
+        null,
+        85,
+        75,
+        86,
+        null,
+        null,
+        null,
+        39,
+        59,
+        60,
+        54,
+        91,
+        85,
+        41,
+        40,
+        80,
+        null,
+        null,
+        null,
+        39,
+        49,
+        72
+      ]
+    },
+    {
+      "seed": 29,
+      "variant": "expanded",
+      "n": 30,
+      "native96": {
+        "same24": 3,
+        "cycles24": 7,
+        "stepwise24": 26
+      },
+      "native32": {
+        "same24": 3,
+        "cycles24": 3,
+        "stepwise24": 20
+      },
+      "pre_boundary": {
+        "same24": 3,
+        "cycles24": 4,
+        "stepwise24": 26
+      },
+      "source_timing_scaffold32": {
+        "same24": 3,
+        "cycles24": 3,
+        "stepwise24": 16
+      },
+      "true_source32": {
+        "same24": 0,
+        "cycles24": 0,
+        "stepwise24": 0
+      },
+      "native_bound_cases": 21,
+      "native_outside_train_cases": 26,
+      "physical_mask_changed_mode_cases": 22,
+      "physical_mask_changed_mode_steps": 91,
+      "scaffold_bound_cases": 0,
+      "native32_scaffold_pitch_sequences_differ": 24,
+      "source_fed_correct": 268,
+      "source_fed_total": 960,
+      "case_boundary_steps": [
+        41,
+        35,
+        71,
+        null,
+        40,
+        null,
+        37,
+        37,
+        37,
+        null,
+        69,
+        null,
+        null,
+        40,
+        52,
+        39,
+        47,
+        42,
+        null,
+        78,
+        35,
+        40,
+        40,
+        43,
+        null,
+        null,
+        null,
+        39,
+        67,
+        42
+      ]
+    }
+  ],
+  "limits": "Read-only reused regression. Privileged source rhythm is not deployable prediction; source-fed modes are not free continuations. Truncation before first physical boundary is diagnostic, never runtime stopping. No fitted thresholds, training or model promotion.",
+  "optimizer_updates": 0,
+  "installed": false
+}
