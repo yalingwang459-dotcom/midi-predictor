@@ -1,0 +1,29 @@
+{
+  "kind": "DESCRIPTIVE_METADATA_CLARIFICATION_NO_COMPUTATION_CHANGE",
+  "frozen_protocol_sha256": "075a339850a717732332903fe04b80a9825e757628fea3da5283fef697182fea",
+  "reason": "The sampling/optimizer strings quote the v128baseline text verbatim. v130uses only its plus_purcell data branch for both CEcache and ranking, as specified by control_scope and verified schedule identities. The ranking auxiliary is explicit in rank_loss/rank_coefficient; old optimizer text describes the unchanged baseline CE component.",
+  "actual_sampler": {
+    "common": {
+      "old": 32,
+      "horn": 32,
+      "complete": 32,
+      "old_repeat_pool": 16
+    },
+    "supplement_both_arms": {
+      "purcell": 16
+    }
+  },
+  "actual_objectives": {
+    "ce_cached": "Original four-head CE from immutable v128plus_purcell control",
+    "ce_rank": "Same CE +0.2mean softplus(0.5+max_wrong_pitch_logit-target_pitch_logit)"
+  },
+  "unchanged": [
+    "all frozen checkpoint and protocol bytes",
+    "data and schedules",
+    "parents",
+    "optimizer hyperparameters",
+    "rank coefficient and margin",
+    "update budget",
+    "decoder"
+  ]
+}
