@@ -1,0 +1,49 @@
+{
+  "status": "SOURCE_ONLY_REVIEW_NOT_TRAINED",
+  "protocol_sha256": "5b3895f703864fe05108b4089b06944806b5ea60aca2217a0935c319587ac4f3",
+  "sources": [
+    {
+      "slug": "purcell-cold-song",
+      "work": "PurcellH:Z628:ColdSong",
+      "group": "PurcellH:Z628:complete-opera-all-editions",
+      "path": "ftp/PurcellH/Z628/WhatPowerArtThou/WhatPowerArtThou.ly",
+      "variable": "voice",
+      "domain": "accompanied_bass_vocal_line",
+      "source_sha256": "79ab4ad4c8daaf170432629653cbd8b1d3b840a8ecf5cbf6369b2a700953e8b4",
+      "converted_sha256": "50b5115ada428faec15416bd3f017a00adf444763adfce6c508b3f2e8f6710b2",
+      "eligible": true,
+      "error": null,
+      "original_midi_pairs": 1,
+      "original_score_blocks": 1,
+      "unfolded_midi_pairs": 1,
+      "original_zero_layout_anchors": [],
+      "line": "purcell-cold-song:voice",
+      "records": 168,
+      "attack_count": 169,
+      "ties": 0,
+      "observed_phase_resets": 1
+    },
+    {
+      "slug": "purcell-fairest-isle",
+      "work": "PurcellH:Z628:FairestIsle",
+      "group": "PurcellH:Z628:complete-opera-all-editions",
+      "path": "ftp/PurcellH/FairestIsle/FairestIsle.ly",
+      "variable": "sopranoMelody",
+      "domain": "choral_soprano_line",
+      "source_sha256": "3d0530f724ef1b34cdf83018218bb604ef4299e510b0f638b9cd2ae3d75d5b5c",
+      "converted_sha256": "90c9e1b2435ac0f614d511471cb6505d512a3e8681722ace202090730bf3fd50",
+      "eligible": false,
+      "error": "Whole source lead voice not unique/full-match",
+      "original_midi_pairs": 1,
+      "original_score_blocks": 1,
+      "unfolded_midi_pairs": 1,
+      "original_zero_layout_anchors": []
+    }
+  ],
+  "records": 168,
+  "source_record_sha256": "ca1447f5f7069669ddd080e9927c5b4967a7be9ae6fe49c7ce1d695ea27e0c54",
+  "notation_sha256": "86ca9817a2cf89be4ecf5fc29131baa0727f3d5e5cf849f1393aa0c479c532a7",
+  "models_loaded": false,
+  "optimizer_updates": 0,
+  "installed": false
+}

@@ -1,0 +1,36 @@
+{
+  "status": "VERIFIED_SOURCE_CANDIDATES_NOT_TRAINED",
+  "candidate_positions": 168,
+  "new_work": "PurcellH:Z628:ColdSong",
+  "collection_group": "PurcellH:Z628:complete-opera-all-editions",
+  "new_independent_collections": 1,
+  "domain": "accompanied_bass_vocal_line",
+  "edition_license": "Public Domain as declared in pinned source header; not blanket clearance of historical checkpoints",
+  "source_report_sha256": "f941aeba7a4a9857fa32b01271ae7502e933adb2767fc45d6f52039f4ea85cc8",
+  "verification_sha256": "df90637128bdc44813985224f779121347d81c6bdd4f7d3677b295817f8c477d",
+  "compiler_evidence_sha256": "f5cf7fc268a44ca1918d0380845afd7ebd6cf29f5b50a4b42d2c6e5994f99894",
+  "quarantined_works": [
+    "PurcellH:Z628:FairestIsle"
+  ],
+  "protected_families": [
+    "BoismortierJBd:Op40:*",
+    "SchubertF:ReservedLieder",
+    "TelemannGP:CanonicSonatas:collection",
+    "MozartWA:Lieder:TomasiEdition"
+  ],
+  "unknown_wait_labels_train_only": [
+    "5",
+    "8"
+  ],
+  "future_vocabulary_policy": "Derive only from TRAIN candidates and expand every matched arm identically. Keep real waits, do not trim or map to UNKNOWN.",
+  "source_at_least8_counts": {
+    "repeat": 2,
+    "exit": 4
+  },
+  "uninterrupted_at_least8_exit_positions": 2,
+  "limitations": "One piece, correlated positions. Four long-tail exits include two with intervening real rests. No examples at16equal attacks. Genuine repeats retained. No independent musicality, raw generation or first-decision improvement established.",
+  "optimizer_updates": 0,
+  "models_loaded": false,
+  "installed": false,
+  "tests_passed": 478
+}
