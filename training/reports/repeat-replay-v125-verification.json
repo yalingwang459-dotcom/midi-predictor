@@ -1,0 +1,52 @@
+{
+  "all_checks_passed": true,
+  "training_report_sha256": "6941c46d89ae42026e874c64abc7bf79f60bfec87d315f8f2717c19f40651311",
+  "results": [
+    {
+      "seed": 17,
+      "variant": "uniform_old",
+      "exact_updates_replayed_from256": 256,
+      "cohort_exposures": {
+        "old": 32768,
+        "horn": 16384,
+        "complete": 16384
+      }
+    },
+    {
+      "seed": 17,
+      "variant": "repeat_tail",
+      "exact_updates_replayed_from256": 256,
+      "cohort_exposures": {
+        "old": 32768,
+        "horn": 16384,
+        "complete": 16384
+      }
+    },
+    {
+      "seed": 29,
+      "variant": "uniform_old",
+      "exact_updates_replayed_from256": 256,
+      "cohort_exposures": {
+        "old": 32768,
+        "horn": 16384,
+        "complete": 16384
+      }
+    },
+    {
+      "seed": 29,
+      "variant": "repeat_tail",
+      "exact_updates_replayed_from256": 256,
+      "cohort_exposures": {
+        "old": 32768,
+        "horn": 16384,
+        "complete": 16384
+      }
+    }
+  ],
+  "native96_cold_replays": 36,
+  "native32_cold_replays": 12,
+  "all_source_metrics_and_pool_modes_checked": true,
+  "all_fixed_checkpoints_preserved": true,
+  "optimizer_updates_in_trial": 2048,
+  "installed": false
+}
