@@ -1,0 +1,1444 @@
+{
+  "scope": "All3frozen same24residuals and all10introduced directional24cases, not a favorable witness subset. source32labels belong to actual source histories only. Markers preserve whole-input hashes/motion/probabilities/exact TRAIN support; no source successor is donated to a generated context.",
+  "archive_uncompressed_sha256": "a9a18a4c3ad32ed906214d1b586b69fcbf510cc83028bc5200914d814d2f36b6",
+  "results": [
+    {
+      "seed": 17,
+      "residual_same24": [],
+      "introduced_directional24": [
+        {
+          "roster_index": 3,
+          "work": "TelemannGP:CanonicSonata:1",
+          "run": {
+            "confirmed_step": 34,
+            "direction": -1,
+            "pitch": 17,
+            "start_step": 11
+          },
+          "first_pitch_mismatch": 1,
+          "first_rhythm_mismatch": 1,
+          "markers": [
+            {
+              "best_nonrepeat_delta": -2,
+              "best_nonrepeat_probability": 0.3291441798210144,
+              "direction_mass": {
+                "opposite_direction": 0.6408433318138123,
+                "same_direction_larger_interval": 0.17162702977657318,
+                "same_direction_step": 0.18345504999160767,
+                "same_pitch": 0.004074722994118929
+              },
+              "equal_mass": {
+                "exit": 0.99592524766922,
+                "repeat": 0.004074722994118929
+              },
+              "exact_train_matches": [],
+              "input_sha256": "ebac12757e6be72fb17d9f2625324ff55aad11ac9ed2b6bcb7427035dcc2ad99",
+              "mode_delta": -2,
+              "mode_probability": 0.3291441798210144,
+              "observed_motion": {
+                "anchor": 66,
+                "direction": 1,
+                "equal_attacks": 1,
+                "step_intervals": 1
+              },
+              "repeat_probability": 0.004074722994118929,
+              "step": 1,
+              "top2_logit_margin": 1.0336835384368896
+            },
+            {
+              "best_nonrepeat_delta": -3,
+              "best_nonrepeat_probability": 0.160966157913208,
+              "direction_mass": {
+                "opposite_direction": 0.8622130751609802,
+                "same_direction_larger_interval": 0.07316938787698746,
+                "same_direction_step": 0.053774598985910416,
+                "same_pitch": 0.010843063704669476
+              },
+              "equal_mass": {
+                "exit": 0.98915696144104,
+                "repeat": 0.010843063704669476
+              },
+              "exact_train_matches": [],
+              "input_sha256": "7d2b32b96c34fe601d338452455fe61e8791f5419f5e98731707593896922b33",
+              "mode_delta": -3,
+              "mode_probability": 0.160966157913208,
+              "observed_motion": {
+                "anchor": 59,
+                "direction": 1,
+                "equal_attacks": 1,
+                "step_intervals": 0
+              },
+              "repeat_probability": 0.010843063704669476,
+              "step": 11,
+              "top2_logit_margin": 0.2737002372741699
+            },
+            {
+              "best_nonrepeat_delta": -2,
+              "best_nonrepeat_probability": 0.6894626617431641,
+              "direction_mass": {
+                "opposite_direction": 0.19517599046230316,
+                "same_direction_larger_interval": 0.033927030861377716,
+                "same_direction_step": 0.758236289024353,
+                "same_pitch": 0.012660603038966656
+              },
+              "equal_mass": {
+                "exit": 0.9873393774032593,
+                "repeat": 0.012660603038966656
+              },
+              "exact_train_matches": [],
+              "input_sha256": "4cc394118163ef39e5aae0543ce247cc5e94c5be4817c0ab2ab24771ee2422f9",
+              "mode_delta": -2,
+              "mode_probability": 0.6894626617431641,
+              "observed_motion": {
+                "anchor": 19,
+                "direction": -1,
+                "equal_attacks": 1,
+                "step_intervals": 22
+              },
+              "repeat_probability": 0.012660603038966656,
+              "step": 34,
+              "top2_logit_margin": 2.3050920963287354
+            }
+          ]
+        },
+        {
+          "roster_index": 7,
+          "work": "TelemannGP:CanonicSonata:1",
+          "run": {
+            "confirmed_step": 84,
+            "direction": 1,
+            "pitch": 66,
+            "start_step": 61
+          },
+          "first_pitch_mismatch": 1,
+          "first_rhythm_mismatch": 2,
+          "markers": [
+            {
+              "best_nonrepeat_delta": 1,
+              "best_nonrepeat_probability": 0.6847203373908997,
+              "direction_mass": {
+                "opposite_direction": 0.7747576236724854,
+                "same_direction_larger_interval": 0.08580180257558823,
+                "same_direction_step": 0.1348409801721573,
+                "same_pitch": 0.004599597305059433
+              },
+              "equal_mass": {
+                "exit": 0.9954004287719727,
+                "repeat": 0.004599597305059433
+              },
+              "exact_train_matches": [],
+              "input_sha256": "02b747864794a8f9179d4f98060fcbd44d61f9a2515149b47900bca17c817dfc",
+              "mode_delta": 1,
+              "mode_probability": 0.6847203373908997,
+              "observed_motion": {
+                "anchor": 66,
+                "direction": -1,
+                "equal_attacks": 1,
+                "step_intervals": 1
+              },
+              "repeat_probability": 0.004599597305059433,
+              "step": 1,
+              "top2_logit_margin": 1.888608455657959
+            },
+            {
+              "best_nonrepeat_delta": -1,
+              "best_nonrepeat_probability": 0.5593782663345337,
+              "direction_mass": {
+                "opposite_direction": 0.24709564447402954,
+                "same_direction_larger_interval": 0.053993016481399536,
+                "same_direction_step": 0.6904702186584473,
+                "same_pitch": 0.008441097103059292
+              },
+              "equal_mass": {
+                "exit": 0.9915589094161987,
+                "repeat": 0.008441097103059292
+              },
+              "exact_train_matches": [],
+              "input_sha256": "3ef5d10258fbf12881a73c005c66c33261fa5c5d4e8f748e9800881109d8ad25",
+              "mode_delta": -1,
+              "mode_probability": 0.5593782663345337,
+              "observed_motion": {
+                "anchor": 29,
+                "direction": -1,
+                "equal_attacks": 1,
+                "step_intervals": 12
+              },
+              "repeat_probability": 0.008441097103059292,
+              "step": 61,
+              "top2_logit_margin": 1.4509267807006836
+            },
+            {
+              "best_nonrepeat_delta": 2,
+              "best_nonrepeat_probability": 0.45160597562789917,
+              "direction_mass": {
+                "opposite_direction": 0.4767439365386963,
+                "same_direction_larger_interval": 0.054561395198106766,
+                "same_direction_step": 0.46430185437202454,
+                "same_pitch": 0.004392788279801607
+              },
+              "equal_mass": {
+                "exit": 0.9956071972846985,
+                "repeat": 0.004392788279801607
+              },
+              "exact_train_matches": [],
+              "input_sha256": "42122428f5afd59778f7c3d93966ac85c915caa150e7124fe8433d7e48c8cbdb",
+              "mode_delta": 2,
+              "mode_probability": 0.45160597562789917,
+              "observed_motion": {
+                "anchor": 64,
+                "direction": 1,
+                "equal_attacks": 1,
+                "step_intervals": 22
+              },
+              "repeat_probability": 0.004392788279801607,
+              "step": 84,
+              "top2_logit_margin": 0.28228139877319336
+            }
+          ]
+        },
+        {
+          "roster_index": 10,
+          "work": "TelemannGP:CanonicSonata:2",
+          "run": {
+            "confirmed_step": 61,
+            "direction": 1,
+            "pitch": 107,
+            "start_step": 38
+          },
+          "first_pitch_mismatch": 2,
+          "first_rhythm_mismatch": 3,
+          "markers": [
+            {
+              "best_nonrepeat_delta": 2,
+              "best_nonrepeat_probability": 0.37122848629951477,
+              "direction_mass": {
+                "opposite_direction": 0.3567237854003906,
+                "same_direction_larger_interval": 0.2681156098842621,
+                "same_direction_step": 0.3731638491153717,
+                "same_pitch": 0.001996742095798254
+              },
+              "equal_mass": {
+                "exit": 0.9980032444000244,
+                "repeat": 0.001996742095798254
+              },
+              "exact_train_matches": [],
+              "input_sha256": "5b8011eed7caf2a0bff0a027ace1ea11d133604d8dad3f0ff3caf3966a63dfe6",
+              "mode_delta": 2,
+              "mode_probability": 0.37122848629951477,
+              "observed_motion": {
+                "anchor": 60,
+                "direction": 1,
+                "equal_attacks": 1,
+                "step_intervals": 1
+              },
+              "repeat_probability": 0.001996742095798254,
+              "step": 1,
+              "top2_logit_margin": 1.222773551940918
+            },
+            {
+              "best_nonrepeat_delta": -1,
+              "best_nonrepeat_probability": 0.33802396059036255,
+              "direction_mass": {
+                "opposite_direction": 0.3653327524662018,
+                "same_direction_larger_interval": 0.06221196800470352,
+                "same_direction_step": 0.5694620609283447,
+                "same_pitch": 0.002993155736476183
+              },
+              "equal_mass": {
+                "exit": 0.9970068335533142,
+                "repeat": 0.002993155736476183
+              },
+              "exact_train_matches": [],
+              "input_sha256": "7e7dae81d900a992691896bd803a2e62ab7165c46ecac00cb371886eaed0090c",
+              "mode_delta": -1,
+              "mode_probability": 0.33802396059036255,
+              "observed_motion": {
+                "anchor": 70,
+                "direction": -1,
+                "equal_attacks": 1,
+                "step_intervals": 14
+              },
+              "repeat_probability": 0.002993155736476183,
+              "step": 38,
+              "top2_logit_margin": 0.37880420684814453
+            },
+            {
+              "best_nonrepeat_delta": 2,
+              "best_nonrepeat_probability": 0.5828470587730408,
+              "direction_mass": {
+                "opposite_direction": 0.35133734345436096,
+                "same_direction_larger_interval": 0.04576556757092476,
+                "same_direction_step": 0.5989714860916138,
+                "same_pitch": 0.003925455268472433
+              },
+              "equal_mass": {
+                "exit": 0.9960745573043823,
+                "repeat": 0.003925455268472433
+              },
+              "exact_train_matches": [],
+              "input_sha256": "5dccad49cfead8d25da4f7eb60b9cf2ed6c1486bafe4a7c6ba3e124cb7ee5cf2",
+              "mode_delta": 2,
+              "mode_probability": 0.5828470587730408,
+              "observed_motion": {
+                "anchor": 105,
+                "direction": 1,
+                "equal_attacks": 1,
+                "step_intervals": 22
+              },
+              "repeat_probability": 0.003925455268472433,
+              "step": 61,
+              "top2_logit_margin": 1.2155003547668457
+            }
+          ]
+        },
+        {
+          "roster_index": 24,
+          "work": "SchubertF:D257",
+          "run": {
+            "confirmed_step": 40,
+            "direction": -1,
+            "pitch": 57,
+            "start_step": 17
+          },
+          "first_pitch_mismatch": 1,
+          "first_rhythm_mismatch": 1,
+          "markers": [
+            {
+              "best_nonrepeat_delta": -1,
+              "best_nonrepeat_probability": 0.12482389807701111,
+              "direction_mass": {
+                "opposite_direction": 0.2426358312368393,
+                "same_direction_larger_interval": 0.02978397160768509,
+                "same_direction_step": 0.15202447772026062,
+                "same_pitch": 0.5755557417869568
+              },
+              "equal_mass": {
+                "exit": 0.4244442582130432,
+                "repeat": 0.5755557417869568
+              },
+              "exact_train_matches": [],
+              "input_sha256": "b27d9fc0ecaf8d2513f3f391852de0ad76a0108989eb5f958081fde8cd42255e",
+              "mode_delta": 0,
+              "mode_probability": 0.5755557417869568,
+              "observed_motion": {
+                "anchor": 72,
+                "direction": 1,
+                "equal_attacks": 1,
+                "step_intervals": 2
+              },
+              "repeat_probability": 0.5755557417869568,
+              "step": 1,
+              "top2_logit_margin": 1.5284321308135986
+            },
+            {
+              "best_nonrepeat_delta": 2,
+              "best_nonrepeat_probability": 0.5834784507751465,
+              "direction_mass": {
+                "opposite_direction": 0.2880500853061676,
+                "same_direction_larger_interval": 0.02522033080458641,
+                "same_direction_step": 0.6377681493759155,
+                "same_pitch": 0.04896147921681404
+              },
+              "equal_mass": {
+                "exit": 0.9510385394096375,
+                "repeat": 0.04896147921681404
+              },
+              "exact_train_matches": [],
+              "input_sha256": "cf3ac17ebc62a665fdd1203f9bd4cf4599ed5f6cc39f84d77a926ee9916d67a7",
+              "mode_delta": 2,
+              "mode_probability": 0.5834784507751465,
+              "observed_motion": {
+                "anchor": 94,
+                "direction": 1,
+                "equal_attacks": 1,
+                "step_intervals": 7
+              },
+              "repeat_probability": 0.04896147921681404,
+              "step": 17,
+              "top2_logit_margin": 1.1547651290893555
+            },
+            {
+              "best_nonrepeat_delta": -2,
+              "best_nonrepeat_probability": 0.566829264163971,
+              "direction_mass": {
+                "opposite_direction": 0.19681072235107422,
+                "same_direction_larger_interval": 0.015143080614507198,
+                "same_direction_step": 0.786437451839447,
+                "same_pitch": 0.0016087552066892385
+              },
+              "equal_mass": {
+                "exit": 0.9983912706375122,
+                "repeat": 0.0016087552066892385
+              },
+              "exact_train_matches": [],
+              "input_sha256": "8ebd9071f4cdeb31f872be63a990fcdd889acaead6884409f182507f7a3bf450",
+              "mode_delta": -2,
+              "mode_probability": 0.566829264163971,
+              "observed_motion": {
+                "anchor": 59,
+                "direction": -1,
+                "equal_attacks": 1,
+                "step_intervals": 22
+              },
+              "repeat_probability": 0.0016087552066892385,
+              "step": 40,
+              "top2_logit_margin": 0.9482131004333496
+            }
+          ]
+        },
+        {
+          "roster_index": 25,
+          "work": "SchubertF:D257",
+          "run": {
+            "confirmed_step": 88,
+            "direction": -1,
+            "pitch": 32,
+            "start_step": 65
+          },
+          "first_pitch_mismatch": 1,
+          "first_rhythm_mismatch": 1,
+          "markers": [
+            {
+              "best_nonrepeat_delta": 1,
+              "best_nonrepeat_probability": 0.4356086552143097,
+              "direction_mass": {},
+              "equal_mass": {
+                "exit": 0.6856745481491089,
+                "repeat": 0.3143254220485687
+              },
+              "exact_train_matches": [],
+              "input_sha256": "3e67120a9071d513c021bd35efdc64215813781743c3d2d35c6f702ca1c9873e",
+              "mode_delta": 1,
+              "mode_probability": 0.4356086552143097,
+              "observed_motion": {
+                "anchor": 71,
+                "direction": 0,
+                "equal_attacks": 3,
+                "step_intervals": 0
+              },
+              "repeat_probability": 0.3143254220485687,
+              "step": 1,
+              "top2_logit_margin": 0.32631540298461914
+            },
+            {
+              "best_nonrepeat_delta": -1,
+              "best_nonrepeat_probability": 0.1440381556749344,
+              "direction_mass": {
+                "opposite_direction": 0.033564869314432144,
+                "same_direction_larger_interval": 0.015490483492612839,
+                "same_direction_step": 0.27992895245552063,
+                "same_pitch": 0.671015739440918
+              },
+              "equal_mass": {
+                "exit": 0.32898426055908203,
+                "repeat": 0.671015739440918
+              },
+              "exact_train_matches": [],
+              "input_sha256": "027e07458c3d934a1898763453a2c36b8e3e92756aa62c319c03c06cde925f00",
+              "mode_delta": 0,
+              "mode_probability": 0.671015739440918,
+              "observed_motion": {
+                "anchor": 55,
+                "direction": -1,
+                "equal_attacks": 1,
+                "step_intervals": 2
+              },
+              "repeat_probability": 0.671015739440918,
+              "step": 65,
+              "top2_logit_margin": 1.5387144088745117
+            },
+            {
+              "best_nonrepeat_delta": -1,
+              "best_nonrepeat_probability": 0.8175910711288452,
+              "direction_mass": {
+                "opposite_direction": 0.08459445834159851,
+                "same_direction_larger_interval": 0.050992731004953384,
+                "same_direction_step": 0.8523268699645996,
+                "same_pitch": 0.012085914611816406
+              },
+              "equal_mass": {
+                "exit": 0.9879140853881836,
+                "repeat": 0.012085914611816406
+              },
+              "exact_train_matches": [],
+              "input_sha256": "1728536858fabc2454fde3f2f686c7965b3ef85df54c66dc0dfcbc20f2b2960b",
+              "mode_delta": -1,
+              "mode_probability": 0.8175910711288452,
+              "observed_motion": {
+                "anchor": 33,
+                "direction": -1,
+                "equal_attacks": 1,
+                "step_intervals": 22
+              },
+              "repeat_probability": 0.012085914611816406,
+              "step": 88,
+              "top2_logit_margin": 3.1254773139953613
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 29,
+      "residual_same24": [
+        {
+          "roster_index": 12,
+          "work": "TelemannGP:CanonicSonata:2",
+          "run": {
+            "confirmed_step": 38,
+            "direction": 0,
+            "pitch": 60,
+            "start_step": 15
+          },
+          "joint_run": null,
+          "source_first": {
+            "best_nonrepeat_delta": -5,
+            "best_nonrepeat_probability": 0.22673891484737396,
+            "direction_mass": {
+              "opposite_direction": 0.5716260075569153,
+              "same_direction_larger_interval": 0.26000115275382996,
+              "same_direction_step": 0.01852555200457573,
+              "same_pitch": 0.1498473733663559
+            },
+            "equal_mass": {
+              "exit": 0.8501526117324829,
+              "repeat": 0.1498473733663559
+            },
+            "line": "telemann-canon2:LargoSII",
+            "mode_delta": -5,
+            "mode_probability": 0.22673891484737396,
+            "motion": {
+              "anchor": 58,
+              "direction": 1,
+              "equal_attacks": 1,
+              "step_intervals": 0
+            },
+            "record_index": 1060,
+            "repeat_probability": 0.1498473733663559,
+            "source_target_event_index": 24,
+            "target_delta": -5,
+            "top2_logit_margin": 0.4141819477081299,
+            "work": "TelemannGP:CanonicSonata:2"
+          },
+          "first_pitch_mismatch": 2,
+          "first_rhythm_mismatch": 6,
+          "markers": [
+            {
+              "best_nonrepeat_delta": -5,
+              "best_nonrepeat_probability": 0.226738840341568,
+              "direction_mass": {
+                "opposite_direction": 0.5716260671615601,
+                "same_direction_larger_interval": 0.2600010931491852,
+                "same_direction_step": 0.018525555729866028,
+                "same_pitch": 0.14984740316867828
+              },
+              "equal_mass": {
+                "exit": 0.8501526117324829,
+                "repeat": 0.14984740316867828
+              },
+              "exact_train_matches": [],
+              "input_sha256": "f31254acd16cab7133b6cb5f3dd32c06e3079839d492dab295f5002a8525f55d",
+              "mode_delta": -5,
+              "mode_probability": 0.226738840341568,
+              "observed_motion": {
+                "anchor": 58,
+                "direction": 1,
+                "equal_attacks": 1,
+                "step_intervals": 0
+              },
+              "repeat_probability": 0.14984740316867828,
+              "step": 1,
+              "top2_logit_margin": 0.4141814708709717
+            },
+            {
+              "best_nonrepeat_delta": 3,
+              "best_nonrepeat_probability": 0.2713586688041687,
+              "direction_mass": {},
+              "equal_mass": {
+                "exit": 0.794176459312439,
+                "repeat": 0.20582354068756104
+              },
+              "exact_train_matches": [],
+              "input_sha256": "6edf8b205c9c6b11a2b2ca893147dfb118e76a8683844999b4d4a80e34a00df4",
+              "mode_delta": 3,
+              "mode_probability": 0.2713586688041687,
+              "observed_motion": {
+                "anchor": 57,
+                "direction": 0,
+                "equal_attacks": 9,
+                "step_intervals": 0
+              },
+              "repeat_probability": 0.20582354068756104,
+              "step": 15,
+              "top2_logit_margin": 0.27642226219177246
+            },
+            {
+              "best_nonrepeat_delta": 5,
+              "best_nonrepeat_probability": 0.02994522638618946,
+              "direction_mass": {},
+              "equal_mass": {
+                "exit": 0.08156973123550415,
+                "repeat": 0.9184302687644958
+              },
+              "exact_train_matches": [],
+              "input_sha256": "0969b074a529ae20d7719ab294466475c2e220518f7b346edd29a644a237fb1a",
+              "mode_delta": 0,
+              "mode_probability": 0.9184302687644958,
+              "observed_motion": {
+                "anchor": 60,
+                "direction": 0,
+                "equal_attacks": 23,
+                "step_intervals": 0
+              },
+              "repeat_probability": 0.9184302687644958,
+              "step": 38,
+              "top2_logit_margin": 3.4232959747314453
+            }
+          ],
+          "source32_modes": [
+            -5,
+            0,
+            -5,
+            5,
+            -4,
+            -3,
+            -7,
+            1,
+            -5,
+            -2,
+            -2,
+            -5,
+            8,
+            -5,
+            -1,
+            8,
+            -12,
+            -3,
+            -2,
+            -5,
+            -2,
+            3,
+            -3,
+            -3,
+            -1,
+            -5,
+            -2,
+            1,
+            2,
+            -4,
+            -3,
+            -5
+          ],
+          "source32_targets": [
+            -5,
+            5,
+            -5,
+            9,
+            -4,
+            7,
+            -1,
+            1,
+            0,
+            -1,
+            1,
+            -8,
+            5,
+            -2,
+            -3,
+            1,
+            -3,
+            2,
+            5,
+            -2,
+            -3,
+            1,
+            -3,
+            -2,
+            5,
+            -1,
+            -4,
+            2,
+            -3,
+            1,
+            5,
+            -1
+          ]
+        },
+        {
+          "roster_index": 25,
+          "work": "SchubertF:D257",
+          "run": {
+            "confirmed_step": 24,
+            "direction": 0,
+            "pitch": 71,
+            "start_step": 1
+          },
+          "joint_run": {
+            "confirmed_step": 26,
+            "direction": 0,
+            "pitch": 69,
+            "start_step": 3
+          },
+          "source_first": {
+            "best_nonrepeat_delta": 9,
+            "best_nonrepeat_probability": 0.0675426796078682,
+            "direction_mass": {},
+            "equal_mass": {
+              "exit": 0.30237293243408203,
+              "repeat": 0.697627067565918
+            },
+            "line": "schubert-d257:notePartChant",
+            "mode_delta": 0,
+            "mode_probability": 0.697627067565918,
+            "motion": {
+              "anchor": 71,
+              "direction": 0,
+              "equal_attacks": 3,
+              "step_intervals": 0
+            },
+            "record_index": 1837,
+            "repeat_probability": 0.697627067565918,
+            "source_target_event_index": 19,
+            "target_delta": 0,
+            "top2_logit_margin": 2.3349249362945557,
+            "work": "SchubertF:D257"
+          },
+          "first_pitch_mismatch": 2,
+          "first_rhythm_mismatch": 2,
+          "markers": [
+            {
+              "best_nonrepeat_delta": 9,
+              "best_nonrepeat_probability": 0.0675426572561264,
+              "direction_mass": {},
+              "equal_mass": {
+                "exit": 0.3023729920387268,
+                "repeat": 0.6976270079612732
+              },
+              "exact_train_matches": [],
+              "input_sha256": "3e67120a9071d513c021bd35efdc64215813781743c3d2d35c6f702ca1c9873e",
+              "mode_delta": 0,
+              "mode_probability": 0.6976270079612732,
+              "observed_motion": {
+                "anchor": 71,
+                "direction": 0,
+                "equal_attacks": 3,
+                "step_intervals": 0
+              },
+              "repeat_probability": 0.6976270079612732,
+              "step": 1,
+              "top2_logit_margin": 2.3349251747131348
+            },
+            {
+              "best_nonrepeat_delta": 2,
+              "best_nonrepeat_probability": 0.0908936932682991,
+              "direction_mass": {},
+              "equal_mass": {
+                "exit": 0.19685518741607666,
+                "repeat": 0.8031448125839233
+              },
+              "exact_train_matches": [],
+              "input_sha256": "208af5fdcf456a2d615c5ecf706cd3485e163fa89ad9d7c174d4b7310b7e2cd8",
+              "mode_delta": 0,
+              "mode_probability": 0.8031448125839233,
+              "observed_motion": {
+                "anchor": 71,
+                "direction": 0,
+                "equal_attacks": 26,
+                "step_intervals": 0
+              },
+              "repeat_probability": 0.8031448125839233,
+              "step": 24,
+              "top2_logit_margin": 2.178844451904297
+            }
+          ],
+          "source32_modes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            2,
+            2,
+            -2,
+            -2,
+            1,
+            2,
+            0,
+            1,
+            -1,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "source32_targets": [
+            0,
+            3,
+            -1,
+            0,
+            -2,
+            -2,
+            5,
+            0,
+            2,
+            -2,
+            -1,
+            1,
+            2,
+            2,
+            -4,
+            0,
+            4,
+            -2,
+            -2,
+            -1,
+            -2,
+            -1,
+            1,
+            8,
+            -6,
+            1,
+            -5,
+            0,
+            2,
+            1,
+            2,
+            2
+          ]
+        },
+        {
+          "roster_index": 26,
+          "work": "SchubertF:D257",
+          "run": {
+            "confirmed_step": 24,
+            "direction": 0,
+            "pitch": 71,
+            "start_step": 1
+          },
+          "joint_run": {
+            "confirmed_step": 36,
+            "direction": 0,
+            "pitch": 67,
+            "start_step": 13
+          },
+          "source_first": {
+            "best_nonrepeat_delta": 2,
+            "best_nonrepeat_probability": 0.28207749128341675,
+            "direction_mass": {
+              "opposite_direction": 0.3026694357395172,
+              "same_direction_larger_interval": 0.007508608512580395,
+              "same_direction_step": 0.04571832716464996,
+              "same_pitch": 0.6441036462783813
+            },
+            "equal_mass": {
+              "exit": 0.35589635372161865,
+              "repeat": 0.6441036462783813
+            },
+            "line": "schubert-d257:notePartChant",
+            "mode_delta": 0,
+            "mode_probability": 0.6441036462783813,
+            "motion": {
+              "anchor": 71,
+              "direction": -1,
+              "equal_attacks": 1,
+              "step_intervals": 1
+            },
+            "record_index": 1842,
+            "repeat_probability": 0.6441036462783813,
+            "source_target_event_index": 24,
+            "target_delta": -2,
+            "top2_logit_margin": 0.8256778717041016,
+            "work": "SchubertF:D257"
+          },
+          "first_pitch_mismatch": 1,
+          "first_rhythm_mismatch": 1,
+          "markers": [
+            {
+              "best_nonrepeat_delta": 2,
+              "best_nonrepeat_probability": 0.2820775806903839,
+              "direction_mass": {
+                "opposite_direction": 0.30266955494880676,
+                "same_direction_larger_interval": 0.007508612237870693,
+                "same_direction_step": 0.04571830481290817,
+                "same_pitch": 0.6441035866737366
+              },
+              "equal_mass": {
+                "exit": 0.3558964133262634,
+                "repeat": 0.6441035866737366
+              },
+              "exact_train_matches": [],
+              "input_sha256": "d50f39db24fbd03e99ae7d1f64b75718c78b2013d858397285fb6779f0513508",
+              "mode_delta": 0,
+              "mode_probability": 0.6441035866737366,
+              "observed_motion": {
+                "anchor": 71,
+                "direction": -1,
+                "equal_attacks": 1,
+                "step_intervals": 1
+              },
+              "repeat_probability": 0.6441035866737366,
+              "step": 1,
+              "top2_logit_margin": 0.8256773948669434
+            },
+            {
+              "best_nonrepeat_delta": 2,
+              "best_nonrepeat_probability": 0.17669862508773804,
+              "direction_mass": {},
+              "equal_mass": {
+                "exit": 0.25040286779403687,
+                "repeat": 0.7495971322059631
+              },
+              "exact_train_matches": [],
+              "input_sha256": "a1c1a308e7505ee3f00ca0c5d83def3014264b4f1bdd1a3d1a72aa576fce22b9",
+              "mode_delta": 0,
+              "mode_probability": 0.7495971322059631,
+              "observed_motion": {
+                "anchor": 71,
+                "direction": 0,
+                "equal_attacks": 24,
+                "step_intervals": 0
+              },
+              "repeat_probability": 0.7495971322059631,
+              "step": 24,
+              "top2_logit_margin": 1.4450902938842773
+            }
+          ],
+          "source32_modes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            2,
+            2,
+            -2,
+            -2,
+            1,
+            2,
+            0,
+            1,
+            -1,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "source32_targets": [
+            -2,
+            5,
+            0,
+            2,
+            -2,
+            -1,
+            1,
+            2,
+            2,
+            -4,
+            0,
+            4,
+            -2,
+            -2,
+            -1,
+            -2,
+            -1,
+            1,
+            8,
+            -6,
+            1,
+            -5,
+            0,
+            2,
+            1,
+            2,
+            2,
+            2,
+            1,
+            -3,
+            3,
+            -7
+          ]
+        }
+      ],
+      "introduced_directional24": [
+        {
+          "roster_index": 5,
+          "work": "TelemannGP:CanonicSonata:1",
+          "run": {
+            "confirmed_step": 48,
+            "direction": -1,
+            "pitch": 3,
+            "start_step": 25
+          },
+          "first_pitch_mismatch": 1,
+          "first_rhythm_mismatch": 1,
+          "markers": [
+            {
+              "best_nonrepeat_delta": -1,
+              "best_nonrepeat_probability": 0.46971970796585083,
+              "direction_mass": {
+                "opposite_direction": 0.7362041473388672,
+                "same_direction_larger_interval": 0.09179054200649261,
+                "same_direction_step": 0.11299645155668259,
+                "same_pitch": 0.05900883302092552
+              },
+              "equal_mass": {
+                "exit": 0.9409911632537842,
+                "repeat": 0.05900883302092552
+              },
+              "exact_train_matches": [],
+              "input_sha256": "54d6399bf22827b3b6c9ca401b97ee91b08846fd94c7de32b50006e847ad2910",
+              "mode_delta": -1,
+              "mode_probability": 0.46971970796585083,
+              "observed_motion": {
+                "anchor": 67,
+                "direction": 1,
+                "equal_attacks": 1,
+                "step_intervals": 1
+              },
+              "repeat_probability": 0.05900883302092552,
+              "step": 1,
+              "top2_logit_margin": 1.4954679012298584
+            },
+            {
+              "best_nonrepeat_delta": 1,
+              "best_nonrepeat_probability": 0.33298516273498535,
+              "direction_mass": {
+                "opposite_direction": 0.5280131101608276,
+                "same_direction_larger_interval": 0.05887764319777489,
+                "same_direction_step": 0.35510486364364624,
+                "same_pitch": 0.05800437182188034
+              },
+              "equal_mass": {
+                "exit": 0.9419956207275391,
+                "repeat": 0.05800437182188034
+              },
+              "exact_train_matches": [],
+              "input_sha256": "eb2211da07eb461b5a3fb05b4eab42ecbc38e2de0c12d85c8fa4371e4d6420b9",
+              "mode_delta": 1,
+              "mode_probability": 0.33298516273498535,
+              "observed_motion": {
+                "anchor": 41,
+                "direction": -1,
+                "equal_attacks": 1,
+                "step_intervals": 4
+              },
+              "repeat_probability": 0.05800437182188034,
+              "step": 25,
+              "top2_logit_margin": 0.33710289001464844
+            },
+            {
+              "best_nonrepeat_delta": -2,
+              "best_nonrepeat_probability": 0.8268569707870483,
+              "direction_mass": {
+                "opposite_direction": 0.0758909285068512,
+                "same_direction_larger_interval": 0.005514197051525116,
+                "same_direction_step": 0.9150358438491821,
+                "same_pitch": 0.0035590443294495344
+              },
+              "equal_mass": {
+                "exit": 0.9964409470558167,
+                "repeat": 0.0035590443294495344
+              },
+              "exact_train_matches": [],
+              "input_sha256": "8ef7e3649ab0488498445b7c2ac1d0c390ce6bb0171a5540723a54417887c1ce",
+              "mode_delta": -2,
+              "mode_probability": 0.8268569707870483,
+              "observed_motion": {
+                "anchor": 5,
+                "direction": -1,
+                "equal_attacks": 1,
+                "step_intervals": 22
+              },
+              "repeat_probability": 0.0035590443294495344,
+              "step": 48,
+              "top2_logit_margin": 2.238264560699463
+            }
+          ]
+        },
+        {
+          "roster_index": 9,
+          "work": "TelemannGP:CanonicSonata:2",
+          "run": {
+            "confirmed_step": 28,
+            "direction": -1,
+            "pitch": 23,
+            "start_step": 5
+          },
+          "first_pitch_mismatch": 1,
+          "first_rhythm_mismatch": 1,
+          "markers": [
+            {
+              "best_nonrepeat_delta": 2,
+              "best_nonrepeat_probability": 0.4993857443332672,
+              "direction_mass": {
+                "opposite_direction": 0.9143619537353516,
+                "same_direction_larger_interval": 0.031643036752939224,
+                "same_direction_step": 0.037144288420677185,
+                "same_pitch": 0.0168505497276783
+              },
+              "equal_mass": {
+                "exit": 0.9831494688987732,
+                "repeat": 0.0168505497276783
+              },
+              "exact_train_matches": [],
+              "input_sha256": "eddf747da81ed4071c61a4e2759c0baaf56f803ee09f03d02e90e7d707756313",
+              "mode_delta": 2,
+              "mode_probability": 0.4993857443332672,
+              "observed_motion": {
+                "anchor": 53,
+                "direction": -1,
+                "equal_attacks": 1,
+                "step_intervals": 0
+              },
+              "repeat_probability": 0.0168505497276783,
+              "step": 1,
+              "top2_logit_margin": 1.5907490253448486
+            },
+            {
+              "best_nonrepeat_delta": 2,
+              "best_nonrepeat_probability": 0.34310248494148254,
+              "direction_mass": {
+                "opposite_direction": 0.5005578994750977,
+                "same_direction_larger_interval": 0.05396793410181999,
+                "same_direction_step": 0.43126380443573,
+                "same_pitch": 0.014210437424480915
+              },
+              "equal_mass": {
+                "exit": 0.9857895374298096,
+                "repeat": 0.014210437424480915
+              },
+              "exact_train_matches": [],
+              "input_sha256": "dcf9baf95b7acac86208c84b145172567466ce212063641290647547780c35d1",
+              "mode_delta": 2,
+              "mode_probability": 0.34310248494148254,
+              "observed_motion": {
+                "anchor": 60,
+                "direction": 1,
+                "equal_attacks": 1,
+                "step_intervals": 4
+              },
+              "repeat_probability": 0.014210437424480915,
+              "step": 5,
+              "top2_logit_margin": 0.745722770690918
+            },
+            {
+              "best_nonrepeat_delta": -1,
+              "best_nonrepeat_probability": 0.478483110666275,
+              "direction_mass": {
+                "opposite_direction": 0.29918256402015686,
+                "same_direction_larger_interval": 0.022858526557683945,
+                "same_direction_step": 0.6755889654159546,
+                "same_pitch": 0.002369821071624756
+              },
+              "equal_mass": {
+                "exit": 0.9976301789283752,
+                "repeat": 0.002369821071624756
+              },
+              "exact_train_matches": [],
+              "input_sha256": "376b28d637ba85df938e51e1d1b885a28db13d37fc7b72a0c10903e6e00f4516",
+              "mode_delta": -1,
+              "mode_probability": 0.478483110666275,
+              "observed_motion": {
+                "anchor": 24,
+                "direction": -1,
+                "equal_attacks": 1,
+                "step_intervals": 22
+              },
+              "repeat_probability": 0.002369821071624756,
+              "step": 28,
+              "top2_logit_margin": 0.8868799209594727
+            }
+          ]
+        },
+        {
+          "roster_index": 15,
+          "work": "TelemannGP:CanonicSonata:2",
+          "run": {
+            "confirmed_step": 44,
+            "direction": -1,
+            "pitch": 4,
+            "start_step": 21
+          },
+          "first_pitch_mismatch": 4,
+          "first_rhythm_mismatch": 1,
+          "markers": [
+            {
+              "best_nonrepeat_delta": -2,
+              "best_nonrepeat_probability": 0.620719313621521,
+              "direction_mass": {
+                "opposite_direction": 0.33040493726730347,
+                "same_direction_larger_interval": 0.0255277156829834,
+                "same_direction_step": 0.6430001854896545,
+                "same_pitch": 0.0010671793716028333
+              },
+              "equal_mass": {
+                "exit": 0.9989328384399414,
+                "repeat": 0.0010671793716028333
+              },
+              "exact_train_matches": [],
+              "input_sha256": "eff14be63951d698a674ee4766f163a6c1e858816e458c1e0711e543254ad571",
+              "mode_delta": -2,
+              "mode_probability": 0.620719313621521,
+              "observed_motion": {
+                "anchor": 62,
+                "direction": -1,
+                "equal_attacks": 1,
+                "step_intervals": 1
+              },
+              "repeat_probability": 0.0010671793716028333,
+              "step": 1,
+              "top2_logit_margin": 0.9990472793579102
+            },
+            {
+              "best_nonrepeat_delta": 1,
+              "best_nonrepeat_probability": 0.5102806091308594,
+              "direction_mass": {
+                "opposite_direction": 0.5768768191337585,
+                "same_direction_larger_interval": 0.018794316798448563,
+                "same_direction_step": 0.40332236886024475,
+                "same_pitch": 0.0010065606329590082
+              },
+              "equal_mass": {
+                "exit": 0.998993456363678,
+                "repeat": 0.0010065606329590082
+              },
+              "exact_train_matches": [],
+              "input_sha256": "282548cbe413b584ebfcaca966d73e4dafd446694bd6ba179be6c62ce2bf36c3",
+              "mode_delta": 1,
+              "mode_probability": 0.5102806091308594,
+              "observed_motion": {
+                "anchor": 42,
+                "direction": -1,
+                "equal_attacks": 1,
+                "step_intervals": 4
+              },
+              "repeat_probability": 0.0010065606329590082,
+              "step": 21,
+              "top2_logit_margin": 0.29698705673217773
+            },
+            {
+              "best_nonrepeat_delta": -2,
+              "best_nonrepeat_probability": 0.6919727325439453,
+              "direction_mass": {
+                "opposite_direction": 0.1823693960905075,
+                "same_direction_larger_interval": 0.011534525081515312,
+                "same_direction_step": 0.8033338785171509,
+                "same_pitch": 0.0027622501365840435
+              },
+              "equal_mass": {
+                "exit": 0.9972377419471741,
+                "repeat": 0.0027622501365840435
+              },
+              "exact_train_matches": [],
+              "input_sha256": "f0be7a911a2bd9ed8302e4b0b9c689a313f3bd5a3bafb01ce4bd0b2f735868e1",
+              "mode_delta": -2,
+              "mode_probability": 0.6919727325439453,
+              "observed_motion": {
+                "anchor": 6,
+                "direction": -1,
+                "equal_attacks": 1,
+                "step_intervals": 22
+              },
+              "repeat_probability": 0.0027622501365840435,
+              "step": 44,
+              "top2_logit_margin": 1.826767921447754
+            }
+          ]
+        },
+        {
+          "roster_index": 22,
+          "work": "MozartWA:KV523",
+          "run": {
+            "confirmed_step": 24,
+            "direction": -1,
+            "pitch": 28,
+            "start_step": 1
+          },
+          "first_pitch_mismatch": 1,
+          "first_rhythm_mismatch": 1,
+          "markers": [
+            {
+              "best_nonrepeat_delta": -2,
+              "best_nonrepeat_probability": 0.5261656045913696,
+              "direction_mass": {
+                "opposite_direction": 0.18669579923152924,
+                "same_direction_larger_interval": 0.04728605970740318,
+                "same_direction_step": 0.5342881679534912,
+                "same_pitch": 0.23172999918460846
+              },
+              "equal_mass": {
+                "exit": 0.7682700157165527,
+                "repeat": 0.23172999918460846
+              },
+              "exact_train_matches": [],
+              "input_sha256": "3c4bb748895432e05c2a160258810c7fd87157d2268d333733ca4722e7f54547",
+              "mode_delta": -2,
+              "mode_probability": 0.5261656045913696,
+              "observed_motion": {
+                "anchor": 69,
+                "direction": -1,
+                "equal_attacks": 1,
+                "step_intervals": 1
+              },
+              "repeat_probability": 0.23172999918460846,
+              "step": 1,
+              "top2_logit_margin": 0.8200430870056152
+            },
+            {
+              "best_nonrepeat_delta": -1,
+              "best_nonrepeat_probability": 0.40451472997665405,
+              "direction_mass": {
+                "opposite_direction": 0.25357356667518616,
+                "same_direction_larger_interval": 0.022366276010870934,
+                "same_direction_step": 0.7187846899032593,
+                "same_pitch": 0.005275521893054247
+              },
+              "equal_mass": {
+                "exit": 0.994724452495575,
+                "repeat": 0.005275521893054247
+              },
+              "exact_train_matches": [],
+              "input_sha256": "19444b45ab620944ac7898731b0c289c00a4f5746778f48f9389a2430b247884",
+              "mode_delta": -1,
+              "mode_probability": 0.40451472997665405,
+              "observed_motion": {
+                "anchor": 29,
+                "direction": -1,
+                "equal_attacks": 1,
+                "step_intervals": 24
+              },
+              "repeat_probability": 0.005275521893054247,
+              "step": 24,
+              "top2_logit_margin": 0.25243568420410156
+            }
+          ]
+        },
+        {
+          "roster_index": 29,
+          "work": "SchubertF:D498",
+          "run": {
+            "confirmed_step": 73,
+            "direction": -1,
+            "pitch": 19,
+            "start_step": 50
+          },
+          "first_pitch_mismatch": 1,
+          "first_rhythm_mismatch": 1,
+          "markers": [
+            {
+              "best_nonrepeat_delta": -2,
+              "best_nonrepeat_probability": 0.4173068106174469,
+              "direction_mass": {
+                "opposite_direction": 0.6246234178543091,
+                "same_direction_larger_interval": 0.07422258704900742,
+                "same_direction_step": 0.19058619439601898,
+                "same_pitch": 0.11056775599718094
+              },
+              "equal_mass": {
+                "exit": 0.8894322514533997,
+                "repeat": 0.11056775599718094
+              },
+              "exact_train_matches": [],
+              "input_sha256": "eadd9db34c97ef4e6e78d2a958c97a2a1ac5fb646a1802ab6bd027628029e7db",
+              "mode_delta": -2,
+              "mode_probability": 0.4173068106174469,
+              "observed_motion": {
+                "anchor": 72,
+                "direction": 1,
+                "equal_attacks": 1,
+                "step_intervals": 0
+              },
+              "repeat_probability": 0.11056775599718094,
+              "step": 1,
+              "top2_logit_margin": 1.0465819835662842
+            },
+            {
+              "best_nonrepeat_delta": 2,
+              "best_nonrepeat_probability": 0.5633279085159302,
+              "direction_mass": {
+                "opposite_direction": 0.35530149936676025,
+                "same_direction_larger_interval": 0.0232124961912632,
+                "same_direction_step": 0.6163403987884521,
+                "same_pitch": 0.005145610775798559
+              },
+              "equal_mass": {
+                "exit": 0.9948543906211853,
+                "repeat": 0.005145610775798559
+              },
+              "exact_train_matches": [],
+              "input_sha256": "eb7a6fde10fbedf36ffa60a51f1436795a26797a9e64385acb346a527ea9dd25",
+              "mode_delta": 2,
+              "mode_probability": 0.5633279085159302,
+              "observed_motion": {
+                "anchor": 56,
+                "direction": 1,
+                "equal_attacks": 1,
+                "step_intervals": 5
+              },
+              "repeat_probability": 0.005145610775798559,
+              "step": 50,
+              "top2_logit_margin": 1.0129666328430176
+            },
+            {
+              "best_nonrepeat_delta": -1,
+              "best_nonrepeat_probability": 0.5452641248703003,
+              "direction_mass": {
+                "opposite_direction": 0.3207709789276123,
+                "same_direction_larger_interval": 0.013115264475345612,
+                "same_direction_step": 0.6578412652015686,
+                "same_pitch": 0.008272594772279263
+              },
+              "equal_mass": {
+                "exit": 0.9917274117469788,
+                "repeat": 0.008272594772279263
+              },
+              "exact_train_matches": [],
+              "input_sha256": "09b739b03884df058ca2eaee8ecaede87c0fcd6383d24edd8cbdf393fc07757d",
+              "mode_delta": -1,
+              "mode_probability": 0.5452641248703003,
+              "observed_motion": {
+                "anchor": 20,
+                "direction": -1,
+                "equal_attacks": 1,
+                "step_intervals": 22
+              },
+              "repeat_probability": 0.008272594772279263,
+              "step": 73,
+              "top2_logit_margin": 0.8265280723571777
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "optimizer_updates": 0,
+  "installed": false
+}

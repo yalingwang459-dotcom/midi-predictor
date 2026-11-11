@@ -1,0 +1,4183 @@
+{
+  "protocol": {
+    "experiment": "v134 all fixed joint/frozen source-feed and residual histories audit",
+    "source_hashes": {
+      "training/research-archives/complete-lines-v119/train-candidate-records.jsonl.gz": "1d4e065442d60d855f00aa2d702470f2c9aa11f3277e9e4d89410e1ad50ebb7c",
+      "training/research-archives/barline-execution-v120/train-candidate-records.jsonl.gz": "79c41d86dd6e6d7366632eabb54d81d279549c052504f4f79f289a7a6713ee3a",
+      "training/research-archives/vocal-expansion-v120/train-candidate-records.jsonl.gz": "50721e444907561c022b95f90f3093e92098cb081851db6158df8779475362c9",
+      "training/research-archives/vocal-expansion-v120-additional/train-candidate-records.jsonl.gz": "89e4c4befa059fc683e089331626a1f701557bc172e100e23c6a8b5f950fdfe7",
+      "training/research-archives/complete-vocal-v127/train-candidate-records.jsonl.gz": "ca1447f5f7069669ddd080e9927c5b4967a7be9ae6fe49c7ce1d695ea27e0c54"
+    },
+    "training_reports": {
+      "training/reports/frozen-prefix-v133-training.json": "ff73be807cffea86e659590078800e3b3715d0148833c9481c385cbbd507546f",
+      "training/reports/prefix-memory-v131-training.json": "296de4635aa401d74dfde76628004596c5dd4d6d217a4c2830d4f50aa08a966f"
+    },
+    "seeds": [
+      17,
+      29
+    ],
+    "variants": [
+      "joint",
+      "frozen"
+    ],
+    "source_positions": 22101,
+    "reused_reserved_positions": 1927,
+    "native_attacks": 96,
+    "cases_per_model": 30,
+    "source_reference_attacks": 32,
+    "source_summary_thresholds": {
+      "equal": [
+        2,
+        3,
+        4,
+        8,
+        16
+      ],
+      "direction": [
+        2,
+        4,
+        8,
+        16
+      ]
+    },
+    "scope": "Read only all four fixed512models. Actual source labels only on actual source-fed histories. No source-future targets attached to generated contexts; alignment comparisons are descriptions of divergence, not correctness labels. Full9channel float32 window equality is distinct from partial suffix matching. No new reserved sources, optimizer updates, inference correction or promotion.",
+    "installed": false
+  },
+  "results": [
+    {
+      "seed": 17,
+      "variant": "joint",
+      "weight_path": "training/weights/research/prefix-memory-v131-history-seed17-step512.safetensors",
+      "weight_sha256": "b7a6f1561651ddd73d336d03c200e4f8d33e5e5d2f29630eea202c95b819f035",
+      "source_summaries": {
+        "old": {
+          "direction": {
+            "2": {
+              "n": 1272,
+              "actual": {
+                "opposite_direction": 500,
+                "same_pitch": 23,
+                "same_direction_step": 684,
+                "same_direction_larger_interval": 65
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 1013,
+                "opposite_direction": 252,
+                "same_pitch": 6,
+                "same_direction_larger_interval": 1
+              },
+              "confusion": {
+                "opposite_direction -> same_direction_step": 322,
+                "same_pitch -> same_direction_step": 18,
+                "opposite_direction -> opposite_direction": 176,
+                "same_direction_step -> same_direction_step": 619,
+                "same_direction_larger_interval -> same_direction_step": 54,
+                "same_direction_step -> opposite_direction": 63,
+                "same_direction_larger_interval -> opposite_direction": 9,
+                "same_pitch -> opposite_direction": 4,
+                "same_direction_step -> same_pitch": 2,
+                "same_direction_larger_interval -> same_pitch": 2,
+                "opposite_direction -> same_direction_larger_interval": 1,
+                "opposite_direction -> same_pitch": 1,
+                "same_pitch -> same_pitch": 1
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.014141977851485644,
+                "opposite_direction": 0.3802140083635495,
+                "same_direction_step": 0.5526210684504993,
+                "same_direction_larger_interval": 0.05302295275508432
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 878,
+                "opposite_direction": 387,
+                "same_pitch": 6,
+                "same_direction_larger_interval": 1
+              },
+              "single_pitch_mode_differs_from_largest_group": 140
+            },
+            "4": {
+              "n": 377,
+              "actual": {
+                "same_direction_larger_interval": 12,
+                "same_direction_step": 210,
+                "opposite_direction": 147,
+                "same_pitch": 8
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 325,
+                "opposite_direction": 50,
+                "same_direction_larger_interval": 1,
+                "same_pitch": 1
+              },
+              "confusion": {
+                "same_direction_larger_interval -> same_direction_step": 11,
+                "same_direction_step -> same_direction_step": 201,
+                "opposite_direction -> opposite_direction": 38,
+                "opposite_direction -> same_direction_step": 108,
+                "same_direction_step -> opposite_direction": 9,
+                "same_pitch -> opposite_direction": 2,
+                "opposite_direction -> same_direction_larger_interval": 1,
+                "same_pitch -> same_direction_step": 5,
+                "same_direction_larger_interval -> opposite_direction": 1,
+                "same_pitch -> same_pitch": 1
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.012717062355354502,
+                "opposite_direction": 0.34101311316521005,
+                "same_direction_step": 0.6009544488487256,
+                "same_direction_larger_interval": 0.04531537622475221
+              },
+              "largest_probability_group_counts": {
+                "opposite_direction": 71,
+                "same_direction_step": 305,
+                "same_pitch": 1
+              },
+              "single_pitch_mode_differs_from_largest_group": 21
+            },
+            "8": {
+              "n": 13,
+              "actual": {
+                "opposite_direction": 7,
+                "same_direction_step": 6
+              },
+              "pitch_mode_categories": {
+                "opposite_direction": 4,
+                "same_direction_step": 9
+              },
+              "confusion": {
+                "opposite_direction -> opposite_direction": 4,
+                "same_direction_step -> same_direction_step": 6,
+                "opposite_direction -> same_direction_step": 3
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.006997238683442657,
+                "opposite_direction": 0.3951884639950899,
+                "same_direction_step": 0.5488047989515158,
+                "same_direction_larger_interval": 0.04900952378431192
+              },
+              "largest_probability_group_counts": {
+                "opposite_direction": 6,
+                "same_direction_step": 7
+              },
+              "single_pitch_mode_differs_from_largest_group": 2
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          },
+          "equal": {
+            "2": {
+              "n": 360,
+              "actual": {
+                "exit": 219,
+                "repeat": 141
+              },
+              "pitch_mode_categories": {
+                "exit": 212,
+                "repeat": 148
+              },
+              "confusion": {
+                "exit -> exit": 202,
+                "exit -> repeat": 17,
+                "repeat -> repeat": 131,
+                "repeat -> exit": 10
+              },
+              "mean_category_probability": {
+                "repeat": 0.3920091481956964,
+                "exit": 0.6079908519983291
+              },
+              "largest_probability_group_counts": {
+                "exit": 224,
+                "repeat": 136
+              },
+              "single_pitch_mode_differs_from_largest_group": 12
+            },
+            "3": {
+              "n": 141,
+              "actual": {
+                "repeat": 70,
+                "exit": 71
+              },
+              "pitch_mode_categories": {
+                "repeat": 71,
+                "exit": 70
+              },
+              "confusion": {
+                "repeat -> repeat": 70,
+                "exit -> exit": 70,
+                "exit -> repeat": 1
+              },
+              "mean_category_probability": {
+                "repeat": 0.503502921108817,
+                "exit": 0.4964970789902599
+              },
+              "largest_probability_group_counts": {
+                "repeat": 71,
+                "exit": 70
+              },
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "4": {
+              "n": 70,
+              "actual": {
+                "repeat": 18,
+                "exit": 52
+              },
+              "pitch_mode_categories": {
+                "repeat": 19,
+                "exit": 51
+              },
+              "confusion": {
+                "repeat -> repeat": 18,
+                "exit -> exit": 51,
+                "exit -> repeat": 1
+              },
+              "mean_category_probability": {
+                "repeat": 0.3049421336834452,
+                "exit": 0.6950578664030348
+              },
+              "largest_probability_group_counts": {
+                "repeat": 19,
+                "exit": 51
+              },
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "8": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          }
+        },
+        "horn": {
+          "direction": {
+            "2": {
+              "n": 2250,
+              "actual": {
+                "same_direction_step": 1417,
+                "opposite_direction": 694,
+                "same_pitch": 18,
+                "same_direction_larger_interval": 121
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 1915,
+                "opposite_direction": 330,
+                "same_pitch": 2,
+                "same_direction_larger_interval": 3
+              },
+              "confusion": {
+                "same_direction_step -> same_direction_step": 1275,
+                "opposite_direction -> same_direction_step": 524,
+                "same_direction_step -> opposite_direction": 141,
+                "same_pitch -> opposite_direction": 2,
+                "opposite_direction -> opposite_direction": 169,
+                "same_direction_larger_interval -> opposite_direction": 18,
+                "same_pitch -> same_pitch": 1,
+                "same_direction_larger_interval -> same_direction_step": 102,
+                "same_pitch -> same_direction_step": 14,
+                "same_direction_step -> same_direction_larger_interval": 1,
+                "same_pitch -> same_direction_larger_interval": 1,
+                "opposite_direction -> same_direction_larger_interval": 1,
+                "same_direction_larger_interval -> same_pitch": 1
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.007291806945021058,
+                "opposite_direction": 0.3637123338530461,
+                "same_direction_step": 0.5721615884651741,
+                "same_direction_larger_interval": 0.05683428208095332
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 1701,
+                "opposite_direction": 546,
+                "same_pitch": 2,
+                "same_direction_larger_interval": 1
+              },
+              "single_pitch_mode_differs_from_largest_group": 261
+            },
+            "4": {
+              "n": 936,
+              "actual": {
+                "same_direction_step": 689,
+                "opposite_direction": 227,
+                "same_pitch": 10,
+                "same_direction_larger_interval": 10
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 797,
+                "opposite_direction": 139
+              },
+              "confusion": {
+                "same_direction_step -> same_direction_step": 605,
+                "opposite_direction -> same_direction_step": 177,
+                "same_direction_step -> opposite_direction": 84,
+                "same_pitch -> opposite_direction": 2,
+                "opposite_direction -> opposite_direction": 50,
+                "same_pitch -> same_direction_step": 8,
+                "same_direction_larger_interval -> opposite_direction": 3,
+                "same_direction_larger_interval -> same_direction_step": 7
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.006737260037141854,
+                "opposite_direction": 0.3493915333961829,
+                "same_direction_step": 0.6005897027655289,
+                "same_direction_larger_interval": 0.043281515195078224
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 738,
+                "opposite_direction": 198
+              },
+              "single_pitch_mode_differs_from_largest_group": 85
+            },
+            "8": {
+              "n": 232,
+              "actual": {
+                "same_direction_step": 163,
+                "opposite_direction": 65,
+                "same_pitch": 1,
+                "same_direction_larger_interval": 3
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 204,
+                "opposite_direction": 28
+              },
+              "confusion": {
+                "same_direction_step -> same_direction_step": 144,
+                "opposite_direction -> same_direction_step": 58,
+                "same_direction_step -> opposite_direction": 19,
+                "same_pitch -> opposite_direction": 1,
+                "opposite_direction -> opposite_direction": 7,
+                "same_direction_larger_interval -> opposite_direction": 1,
+                "same_direction_larger_interval -> same_direction_step": 2
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.008448020425240774,
+                "opposite_direction": 0.34099378009680015,
+                "same_direction_step": 0.6056680020972572,
+                "same_direction_larger_interval": 0.04489021518083032
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 179,
+                "opposite_direction": 53
+              },
+              "single_pitch_mode_differs_from_largest_group": 27
+            },
+            "16": {
+              "n": 10,
+              "actual": {
+                "opposite_direction": 4,
+                "same_direction_step": 6
+              },
+              "pitch_mode_categories": {
+                "opposite_direction": 1,
+                "same_direction_step": 9
+              },
+              "confusion": {
+                "opposite_direction -> opposite_direction": 1,
+                "opposite_direction -> same_direction_step": 3,
+                "same_direction_step -> same_direction_step": 6
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.009276004903949798,
+                "opposite_direction": 0.22342724353075027,
+                "same_direction_step": 0.7225235611200332,
+                "same_direction_larger_interval": 0.04477324970066547
+              },
+              "largest_probability_group_counts": {
+                "opposite_direction": 1,
+                "same_direction_step": 9
+              },
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          },
+          "equal": {
+            "2": {
+              "n": 350,
+              "actual": {
+                "exit": 247,
+                "repeat": 103
+              },
+              "pitch_mode_categories": {
+                "exit": 208,
+                "repeat": 142
+              },
+              "confusion": {
+                "exit -> exit": 193,
+                "exit -> repeat": 54,
+                "repeat -> repeat": 88,
+                "repeat -> exit": 15
+              },
+              "mean_category_probability": {
+                "repeat": 0.30129987270055736,
+                "exit": 0.6987001279422215
+              },
+              "largest_probability_group_counts": {
+                "exit": 255,
+                "repeat": 95
+              },
+              "single_pitch_mode_differs_from_largest_group": 47
+            },
+            "3": {
+              "n": 102,
+              "actual": {
+                "exit": 37,
+                "repeat": 65
+              },
+              "pitch_mode_categories": {
+                "exit": 27,
+                "repeat": 75
+              },
+              "confusion": {
+                "exit -> exit": 20,
+                "repeat -> repeat": 58,
+                "exit -> repeat": 17,
+                "repeat -> exit": 7
+              },
+              "mean_category_probability": {
+                "repeat": 0.5644506043663212,
+                "exit": 0.43554939475713994
+              },
+              "largest_probability_group_counts": {
+                "exit": 42,
+                "repeat": 60
+              },
+              "single_pitch_mode_differs_from_largest_group": 15
+            },
+            "4": {
+              "n": 64,
+              "actual": {
+                "repeat": 34,
+                "exit": 30
+              },
+              "pitch_mode_categories": {
+                "repeat": 46,
+                "exit": 18
+              },
+              "confusion": {
+                "repeat -> repeat": 30,
+                "exit -> repeat": 16,
+                "exit -> exit": 14,
+                "repeat -> exit": 4
+              },
+              "mean_category_probability": {
+                "repeat": 0.49865567800588906,
+                "exit": 0.501344321295619
+              },
+              "largest_probability_group_counts": {
+                "repeat": 32,
+                "exit": 32
+              },
+              "single_pitch_mode_differs_from_largest_group": 14
+            },
+            "8": {
+              "n": 4,
+              "actual": {
+                "repeat": 4
+              },
+              "pitch_mode_categories": {
+                "repeat": 3,
+                "exit": 1
+              },
+              "confusion": {
+                "repeat -> repeat": 3,
+                "repeat -> exit": 1
+              },
+              "mean_category_probability": {
+                "repeat": 0.5877503827214241,
+                "exit": 0.4122496098279953
+              },
+              "largest_probability_group_counts": {
+                "exit": 2,
+                "repeat": 2
+              },
+              "single_pitch_mode_differs_from_largest_group": 1
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          }
+        },
+        "complete": {
+          "direction": {
+            "2": {
+              "n": 956,
+              "actual": {
+                "same_direction_step": 472,
+                "opposite_direction": 368,
+                "same_direction_larger_interval": 90,
+                "same_pitch": 26
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 737,
+                "opposite_direction": 202,
+                "same_direction_larger_interval": 2,
+                "same_pitch": 15
+              },
+              "confusion": {
+                "same_direction_step -> same_direction_step": 417,
+                "opposite_direction -> same_direction_step": 234,
+                "same_direction_larger_interval -> opposite_direction": 20,
+                "opposite_direction -> opposite_direction": 128,
+                "same_direction_larger_interval -> same_direction_step": 68,
+                "same_direction_step -> opposite_direction": 52,
+                "opposite_direction -> same_direction_larger_interval": 2,
+                "same_pitch -> same_direction_step": 18,
+                "same_pitch -> opposite_direction": 2,
+                "same_pitch -> same_pitch": 6,
+                "same_direction_larger_interval -> same_pitch": 2,
+                "same_direction_step -> same_pitch": 3,
+                "opposite_direction -> same_pitch": 4
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.016957899982440402,
+                "opposite_direction": 0.37658938450668644,
+                "same_direction_step": 0.5374464041019583,
+                "same_direction_larger_interval": 0.06900631537890864
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 625,
+                "opposite_direction": 320,
+                "same_pitch": 11
+              },
+              "single_pitch_mode_differs_from_largest_group": 124
+            },
+            "4": {
+              "n": 256,
+              "actual": {
+                "opposite_direction": 89,
+                "same_direction_step": 153,
+                "same_direction_larger_interval": 12,
+                "same_pitch": 2
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 197,
+                "opposite_direction": 59
+              },
+              "confusion": {
+                "opposite_direction -> same_direction_step": 52,
+                "same_direction_step -> same_direction_step": 133,
+                "same_direction_larger_interval -> same_direction_step": 10,
+                "opposite_direction -> opposite_direction": 37,
+                "same_direction_step -> opposite_direction": 20,
+                "same_direction_larger_interval -> opposite_direction": 2,
+                "same_pitch -> same_direction_step": 2
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.005514925353736544,
+                "opposite_direction": 0.4022082843002863,
+                "same_direction_step": 0.5455639168794733,
+                "same_direction_larger_interval": 0.04671287706878502
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 165,
+                "opposite_direction": 91
+              },
+              "single_pitch_mode_differs_from_largest_group": 32
+            },
+            "8": {
+              "n": 17,
+              "actual": {
+                "same_direction_step": 7,
+                "opposite_direction": 10
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 8,
+                "opposite_direction": 9
+              },
+              "confusion": {
+                "same_direction_step -> same_direction_step": 5,
+                "same_direction_step -> opposite_direction": 2,
+                "opposite_direction -> same_direction_step": 3,
+                "opposite_direction -> opposite_direction": 7
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.005222412682247951,
+                "opposite_direction": 0.5197607493575882,
+                "same_direction_step": 0.43264940468704,
+                "same_direction_larger_interval": 0.04236744377104675
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 7,
+                "opposite_direction": 10
+              },
+              "single_pitch_mode_differs_from_largest_group": 1
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          },
+          "equal": {
+            "2": {
+              "n": 97,
+              "actual": {
+                "repeat": 6,
+                "exit": 91
+              },
+              "pitch_mode_categories": {
+                "exit": 85,
+                "repeat": 12
+              },
+              "confusion": {
+                "repeat -> exit": 2,
+                "exit -> exit": 83,
+                "exit -> repeat": 8,
+                "repeat -> repeat": 4
+              },
+              "mean_category_probability": {
+                "repeat": 0.09667334785281691,
+                "exit": 0.9033266545571003
+              },
+              "largest_probability_group_counts": {
+                "exit": 91,
+                "repeat": 6
+              },
+              "single_pitch_mode_differs_from_largest_group": 6
+            },
+            "3": {
+              "n": 6,
+              "actual": {
+                "exit": 6
+              },
+              "pitch_mode_categories": {
+                "exit": 4,
+                "repeat": 2
+              },
+              "confusion": {
+                "exit -> exit": 4,
+                "exit -> repeat": 2
+              },
+              "mean_category_probability": {
+                "repeat": 0.2810908285512899,
+                "exit": 0.7189091742038727
+              },
+              "largest_probability_group_counts": {
+                "exit": 4,
+                "repeat": 2
+              },
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "4": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "8": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          }
+        },
+        "purcell": {
+          "direction": {
+            "2": {
+              "n": 1,
+              "actual": {
+                "same_pitch": 1
+              },
+              "pitch_mode_categories": {
+                "same_pitch": 1
+              },
+              "confusion": {
+                "same_pitch -> same_pitch": 1
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.9777596592903137,
+                "opposite_direction": 0.003366343444213271,
+                "same_direction_step": 0.016745764762163162,
+                "same_direction_larger_interval": 0.0021283403038978577
+              },
+              "largest_probability_group_counts": {
+                "same_pitch": 1
+              },
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "4": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "8": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          },
+          "equal": {
+            "2": {
+              "n": 125,
+              "actual": {
+                "repeat": 87,
+                "exit": 38
+              },
+              "pitch_mode_categories": {
+                "repeat": 86,
+                "exit": 39
+              },
+              "confusion": {
+                "repeat -> repeat": 82,
+                "exit -> exit": 34,
+                "exit -> repeat": 4,
+                "repeat -> exit": 5
+              },
+              "mean_category_probability": {
+                "repeat": 0.6614619549922645,
+                "exit": 0.3385380430221558
+              },
+              "largest_probability_group_counts": {
+                "repeat": 84,
+                "exit": 41
+              },
+              "single_pitch_mode_differs_from_largest_group": 2
+            },
+            "3": {
+              "n": 87,
+              "actual": {
+                "repeat": 52,
+                "exit": 35
+              },
+              "pitch_mode_categories": {
+                "repeat": 52,
+                "exit": 35
+              },
+              "confusion": {
+                "repeat -> repeat": 48,
+                "exit -> exit": 31,
+                "exit -> repeat": 4,
+                "repeat -> exit": 4
+              },
+              "mean_category_probability": {
+                "repeat": 0.5713388401019419,
+                "exit": 0.42866115734494964
+              },
+              "largest_probability_group_counts": {
+                "repeat": 50,
+                "exit": 37
+              },
+              "single_pitch_mode_differs_from_largest_group": 2
+            },
+            "4": {
+              "n": 52,
+              "actual": {
+                "repeat": 24,
+                "exit": 28
+              },
+              "pitch_mode_categories": {
+                "repeat": 24,
+                "exit": 28
+              },
+              "confusion": {
+                "repeat -> repeat": 21,
+                "exit -> exit": 25,
+                "exit -> repeat": 3,
+                "repeat -> exit": 3
+              },
+              "mean_category_probability": {
+                "repeat": 0.46751604923226225,
+                "exit": 0.5324839456723287
+              },
+              "largest_probability_group_counts": {
+                "repeat": 23,
+                "exit": 29
+              },
+              "single_pitch_mode_differs_from_largest_group": 1
+            },
+            "8": {
+              "n": 6,
+              "actual": {
+                "exit": 4,
+                "repeat": 2
+              },
+              "pitch_mode_categories": {
+                "exit": 4,
+                "repeat": 2
+              },
+              "confusion": {
+                "exit -> exit": 4,
+                "repeat -> repeat": 2
+              },
+              "mean_category_probability": {
+                "repeat": 0.3691791126814981,
+                "exit": 0.6308208803335825
+              },
+              "largest_probability_group_counts": {
+                "exit": 4,
+                "repeat": 2
+              },
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          }
+        },
+        "reused_reserved": {
+          "direction": {
+            "2": {
+              "n": 524,
+              "actual": {
+                "same_direction_step": 243,
+                "opposite_direction": 223,
+                "same_direction_larger_interval": 30,
+                "same_pitch": 28
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 374,
+                "opposite_direction": 122,
+                "same_pitch": 28
+              },
+              "confusion": {
+                "same_direction_step -> same_direction_step": 181,
+                "opposite_direction -> opposite_direction": 62,
+                "opposite_direction -> same_direction_step": 153,
+                "same_direction_step -> opposite_direction": 49,
+                "same_direction_larger_interval -> same_direction_step": 21,
+                "same_direction_larger_interval -> opposite_direction": 7,
+                "same_direction_larger_interval -> same_pitch": 2,
+                "same_pitch -> same_direction_step": 19,
+                "same_pitch -> opposite_direction": 4,
+                "same_direction_step -> same_pitch": 13,
+                "opposite_direction -> same_pitch": 8,
+                "same_pitch -> same_pitch": 5
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.06230552688377415,
+                "opposite_direction": 0.38567496415135233,
+                "same_direction_step": 0.4855491919158638,
+                "same_direction_larger_interval": 0.06647032760847929
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 301,
+                "opposite_direction": 205,
+                "same_pitch": 18
+              },
+              "single_pitch_mode_differs_from_largest_group": 84
+            },
+            "4": {
+              "n": 113,
+              "actual": {
+                "same_direction_step": 45,
+                "opposite_direction": 54,
+                "same_direction_larger_interval": 5,
+                "same_pitch": 9
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 70,
+                "opposite_direction": 40,
+                "same_pitch": 3
+              },
+              "confusion": {
+                "same_direction_step -> same_direction_step": 30,
+                "opposite_direction -> opposite_direction": 21,
+                "opposite_direction -> same_direction_step": 31,
+                "same_direction_step -> opposite_direction": 15,
+                "same_direction_larger_interval -> opposite_direction": 2,
+                "same_direction_larger_interval -> same_direction_step": 3,
+                "same_pitch -> same_direction_step": 6,
+                "same_pitch -> opposite_direction": 2,
+                "opposite_direction -> same_pitch": 2,
+                "same_pitch -> same_pitch": 1
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.03523148601927251,
+                "opposite_direction": 0.4590545752604978,
+                "same_direction_step": 0.4452577449579154,
+                "same_direction_larger_interval": 0.06045620013193219
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 55,
+                "opposite_direction": 57,
+                "same_pitch": 1
+              },
+              "single_pitch_mode_differs_from_largest_group": 17
+            },
+            "8": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          },
+          "equal": {
+            "2": {
+              "n": 166,
+              "actual": {
+                "repeat": 42,
+                "exit": 124
+              },
+              "pitch_mode_categories": {
+                "exit": 112,
+                "repeat": 54
+              },
+              "confusion": {
+                "repeat -> exit": 25,
+                "exit -> repeat": 37,
+                "exit -> exit": 87,
+                "repeat -> repeat": 17
+              },
+              "mean_category_probability": {
+                "repeat": 0.273120869743548,
+                "exit": 0.7268791310040348
+              },
+              "largest_probability_group_counts": {
+                "exit": 123,
+                "repeat": 43
+              },
+              "single_pitch_mode_differs_from_largest_group": 11
+            },
+            "3": {
+              "n": 42,
+              "actual": {
+                "repeat": 18,
+                "exit": 24
+              },
+              "pitch_mode_categories": {
+                "exit": 25,
+                "repeat": 17
+              },
+              "confusion": {
+                "repeat -> exit": 11,
+                "exit -> repeat": 10,
+                "exit -> exit": 14,
+                "repeat -> repeat": 7
+              },
+              "mean_category_probability": {
+                "repeat": 0.3210664255034533,
+                "exit": 0.6789335764589763
+              },
+              "largest_probability_group_counts": {
+                "exit": 29,
+                "repeat": 13
+              },
+              "single_pitch_mode_differs_from_largest_group": 4
+            },
+            "4": {
+              "n": 18,
+              "actual": {
+                "repeat": 8,
+                "exit": 10
+              },
+              "pitch_mode_categories": {
+                "exit": 12,
+                "repeat": 6
+              },
+              "confusion": {
+                "repeat -> exit": 6,
+                "exit -> repeat": 4,
+                "exit -> exit": 6,
+                "repeat -> repeat": 2
+              },
+              "mean_category_probability": {
+                "repeat": 0.2618796646388041,
+                "exit": 0.7381203340159522
+              },
+              "largest_probability_group_counts": {
+                "exit": 14,
+                "repeat": 4
+              },
+              "single_pitch_mode_differs_from_largest_group": 2
+            },
+            "8": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 17,
+      "variant": "frozen",
+      "weight_path": "training/weights/research/frozen-prefix-v133-seed17-step512.safetensors",
+      "weight_sha256": "c2f2f8676c9715cf74c5bd66b3bc8ebc76e952ad7d9eebd74464119c2731743c",
+      "source_summaries": {
+        "old": {
+          "direction": {
+            "2": {
+              "n": 1272,
+              "actual": {
+                "opposite_direction": 500,
+                "same_pitch": 23,
+                "same_direction_step": 684,
+                "same_direction_larger_interval": 65
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 1056,
+                "opposite_direction": 204,
+                "same_pitch": 11,
+                "same_direction_larger_interval": 1
+              },
+              "confusion": {
+                "opposite_direction -> same_direction_step": 347,
+                "same_pitch -> same_direction_step": 17,
+                "opposite_direction -> opposite_direction": 149,
+                "same_direction_step -> same_direction_step": 637,
+                "same_direction_larger_interval -> same_direction_step": 55,
+                "same_direction_larger_interval -> opposite_direction": 9,
+                "same_direction_step -> opposite_direction": 43,
+                "same_pitch -> opposite_direction": 3,
+                "same_direction_step -> same_pitch": 4,
+                "same_pitch -> same_pitch": 3,
+                "opposite_direction -> same_direction_larger_interval": 1,
+                "opposite_direction -> same_pitch": 3,
+                "same_direction_larger_interval -> same_pitch": 1
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.014860850433663317,
+                "opposite_direction": 0.35072651941405386,
+                "same_direction_step": 0.5811916198552171,
+                "same_direction_larger_interval": 0.05322101931823505
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 938,
+                "opposite_direction": 327,
+                "same_pitch": 7
+              },
+              "single_pitch_mode_differs_from_largest_group": 129
+            },
+            "4": {
+              "n": 377,
+              "actual": {
+                "same_direction_larger_interval": 12,
+                "same_direction_step": 210,
+                "opposite_direction": 147,
+                "same_pitch": 8
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 345,
+                "opposite_direction": 29,
+                "same_pitch": 3
+              },
+              "confusion": {
+                "same_direction_larger_interval -> same_direction_step": 12,
+                "same_direction_step -> same_direction_step": 204,
+                "opposite_direction -> opposite_direction": 23,
+                "opposite_direction -> same_direction_step": 124,
+                "same_direction_step -> opposite_direction": 5,
+                "same_pitch -> opposite_direction": 1,
+                "same_pitch -> same_direction_step": 5,
+                "same_direction_step -> same_pitch": 1,
+                "same_pitch -> same_pitch": 2
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.015229599657865299,
+                "opposite_direction": 0.30601683576697536,
+                "same_direction_step": 0.6324769307708551,
+                "same_direction_larger_interval": 0.04627664208310886
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 319,
+                "opposite_direction": 57,
+                "same_pitch": 1
+              },
+              "single_pitch_mode_differs_from_largest_group": 32
+            },
+            "8": {
+              "n": 13,
+              "actual": {
+                "opposite_direction": 7,
+                "same_direction_step": 6
+              },
+              "pitch_mode_categories": {
+                "opposite_direction": 1,
+                "same_direction_step": 12
+              },
+              "confusion": {
+                "opposite_direction -> opposite_direction": 1,
+                "opposite_direction -> same_direction_step": 6,
+                "same_direction_step -> same_direction_step": 6
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.0037428733283797135,
+                "opposite_direction": 0.3210094553919939,
+                "same_direction_step": 0.6367655786184164,
+                "same_direction_larger_interval": 0.03848210227890657
+              },
+              "largest_probability_group_counts": {
+                "opposite_direction": 2,
+                "same_direction_step": 11
+              },
+              "single_pitch_mode_differs_from_largest_group": 1
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          },
+          "equal": {
+            "2": {
+              "n": 360,
+              "actual": {
+                "exit": 219,
+                "repeat": 141
+              },
+              "pitch_mode_categories": {
+                "exit": 221,
+                "repeat": 139
+              },
+              "confusion": {
+                "exit -> exit": 215,
+                "exit -> repeat": 4,
+                "repeat -> repeat": 135,
+                "repeat -> exit": 6
+              },
+              "mean_category_probability": {
+                "repeat": 0.3906180005740478,
+                "exit": 0.609381999903255
+              },
+              "largest_probability_group_counts": {
+                "exit": 226,
+                "repeat": 134
+              },
+              "single_pitch_mode_differs_from_largest_group": 5
+            },
+            "3": {
+              "n": 141,
+              "actual": {
+                "repeat": 70,
+                "exit": 71
+              },
+              "pitch_mode_categories": {
+                "repeat": 71,
+                "exit": 70
+              },
+              "confusion": {
+                "repeat -> repeat": 70,
+                "exit -> exit": 70,
+                "exit -> repeat": 1
+              },
+              "mean_category_probability": {
+                "repeat": 0.505041730633098,
+                "exit": 0.49495826968064544
+              },
+              "largest_probability_group_counts": {
+                "repeat": 71,
+                "exit": 70
+              },
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "4": {
+              "n": 70,
+              "actual": {
+                "repeat": 18,
+                "exit": 52
+              },
+              "pitch_mode_categories": {
+                "repeat": 19,
+                "exit": 51
+              },
+              "confusion": {
+                "repeat -> repeat": 18,
+                "exit -> exit": 51,
+                "exit -> repeat": 1
+              },
+              "mean_category_probability": {
+                "repeat": 0.2804723680884178,
+                "exit": 0.7195276319980621
+              },
+              "largest_probability_group_counts": {
+                "repeat": 19,
+                "exit": 51
+              },
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "8": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          }
+        },
+        "horn": {
+          "direction": {
+            "2": {
+              "n": 2250,
+              "actual": {
+                "same_direction_step": 1417,
+                "opposite_direction": 694,
+                "same_pitch": 18,
+                "same_direction_larger_interval": 121
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 1942,
+                "opposite_direction": 300,
+                "same_pitch": 6,
+                "same_direction_larger_interval": 2
+              },
+              "confusion": {
+                "same_direction_step -> same_direction_step": 1299,
+                "opposite_direction -> same_direction_step": 529,
+                "same_direction_step -> opposite_direction": 115,
+                "same_pitch -> opposite_direction": 4,
+                "opposite_direction -> opposite_direction": 162,
+                "same_direction_larger_interval -> opposite_direction": 19,
+                "same_direction_larger_interval -> same_direction_step": 101,
+                "same_pitch -> same_pitch": 1,
+                "same_pitch -> same_direction_step": 13,
+                "same_direction_step -> same_direction_larger_interval": 1,
+                "opposite_direction -> same_direction_larger_interval": 1,
+                "same_direction_larger_interval -> same_pitch": 1,
+                "opposite_direction -> same_pitch": 2,
+                "same_direction_step -> same_pitch": 2
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.008308246058670596,
+                "opposite_direction": 0.3356743609915591,
+                "same_direction_step": 0.6038124299446742,
+                "same_direction_larger_interval": 0.05220497646099991
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 1775,
+                "opposite_direction": 471,
+                "same_pitch": 3,
+                "same_direction_larger_interval": 1
+              },
+              "single_pitch_mode_differs_from_largest_group": 220
+            },
+            "4": {
+              "n": 936,
+              "actual": {
+                "same_direction_step": 689,
+                "opposite_direction": 227,
+                "same_pitch": 10,
+                "same_direction_larger_interval": 10
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 838,
+                "opposite_direction": 98
+              },
+              "confusion": {
+                "same_direction_step -> same_direction_step": 627,
+                "opposite_direction -> same_direction_step": 196,
+                "same_direction_step -> opposite_direction": 62,
+                "same_pitch -> opposite_direction": 3,
+                "opposite_direction -> opposite_direction": 31,
+                "same_pitch -> same_direction_step": 7,
+                "same_direction_larger_interval -> same_direction_step": 8,
+                "same_direction_larger_interval -> opposite_direction": 2
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.006917706365984642,
+                "opposite_direction": 0.3010812089062081,
+                "same_direction_step": 0.6539691451491199,
+                "same_direction_larger_interval": 0.03803195366506568
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 814,
+                "opposite_direction": 122
+              },
+              "single_pitch_mode_differs_from_largest_group": 56
+            },
+            "8": {
+              "n": 232,
+              "actual": {
+                "same_direction_step": 163,
+                "opposite_direction": 65,
+                "same_pitch": 1,
+                "same_direction_larger_interval": 3
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 208,
+                "opposite_direction": 24
+              },
+              "confusion": {
+                "same_direction_step -> same_direction_step": 148,
+                "opposite_direction -> same_direction_step": 58,
+                "same_direction_step -> opposite_direction": 15,
+                "same_pitch -> opposite_direction": 1,
+                "opposite_direction -> opposite_direction": 7,
+                "same_direction_larger_interval -> same_direction_step": 2,
+                "same_direction_larger_interval -> opposite_direction": 1
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.006070839999101109,
+                "opposite_direction": 0.28729159704505886,
+                "same_direction_step": 0.6701017450541258,
+                "same_direction_larger_interval": 0.03653583334204901
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 200,
+                "opposite_direction": 32
+              },
+              "single_pitch_mode_differs_from_largest_group": 18
+            },
+            "16": {
+              "n": 10,
+              "actual": {
+                "opposite_direction": 4,
+                "same_direction_step": 6
+              },
+              "pitch_mode_categories": {
+                "opposite_direction": 1,
+                "same_direction_step": 9
+              },
+              "confusion": {
+                "opposite_direction -> opposite_direction": 1,
+                "opposite_direction -> same_direction_step": 3,
+                "same_direction_step -> same_direction_step": 6
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.007312588463537395,
+                "opposite_direction": 0.1703915074467659,
+                "same_direction_step": 0.7954041540622712,
+                "same_direction_larger_interval": 0.026891776639968158
+              },
+              "largest_probability_group_counts": {
+                "opposite_direction": 1,
+                "same_direction_step": 9
+              },
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          },
+          "equal": {
+            "2": {
+              "n": 350,
+              "actual": {
+                "exit": 247,
+                "repeat": 103
+              },
+              "pitch_mode_categories": {
+                "exit": 187,
+                "repeat": 163
+              },
+              "confusion": {
+                "exit -> exit": 173,
+                "exit -> repeat": 74,
+                "repeat -> exit": 14,
+                "repeat -> repeat": 89
+              },
+              "mean_category_probability": {
+                "repeat": 0.3634224805881136,
+                "exit": 0.6365775193486894
+              },
+              "largest_probability_group_counts": {
+                "exit": 225,
+                "repeat": 125
+              },
+              "single_pitch_mode_differs_from_largest_group": 38
+            },
+            "3": {
+              "n": 102,
+              "actual": {
+                "exit": 37,
+                "repeat": 65
+              },
+              "pitch_mode_categories": {
+                "exit": 18,
+                "repeat": 84
+              },
+              "confusion": {
+                "exit -> exit": 14,
+                "repeat -> repeat": 61,
+                "exit -> repeat": 23,
+                "repeat -> exit": 4
+              },
+              "mean_category_probability": {
+                "repeat": 0.6666941573368568,
+                "exit": 0.33330584215182885
+              },
+              "largest_probability_group_counts": {
+                "exit": 27,
+                "repeat": 75
+              },
+              "single_pitch_mode_differs_from_largest_group": 9
+            },
+            "4": {
+              "n": 64,
+              "actual": {
+                "repeat": 34,
+                "exit": 30
+              },
+              "pitch_mode_categories": {
+                "repeat": 56,
+                "exit": 8
+              },
+              "confusion": {
+                "repeat -> repeat": 34,
+                "exit -> repeat": 22,
+                "exit -> exit": 8
+              },
+              "mean_category_probability": {
+                "repeat": 0.6634555187192746,
+                "exit": 0.33654448203742504
+              },
+              "largest_probability_group_counts": {
+                "repeat": 47,
+                "exit": 17
+              },
+              "single_pitch_mode_differs_from_largest_group": 9
+            },
+            "8": {
+              "n": 4,
+              "actual": {
+                "repeat": 4
+              },
+              "pitch_mode_categories": {
+                "repeat": 4
+              },
+              "confusion": {
+                "repeat -> repeat": 4
+              },
+              "mean_category_probability": {
+                "repeat": 0.9167384207248688,
+                "exit": 0.08326157927513123
+              },
+              "largest_probability_group_counts": {
+                "repeat": 4
+              },
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          }
+        },
+        "complete": {
+          "direction": {
+            "2": {
+              "n": 956,
+              "actual": {
+                "same_direction_step": 472,
+                "opposite_direction": 368,
+                "same_direction_larger_interval": 90,
+                "same_pitch": 26
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 779,
+                "opposite_direction": 158,
+                "same_pitch": 18,
+                "same_direction_larger_interval": 1
+              },
+              "confusion": {
+                "same_direction_step -> same_direction_step": 437,
+                "opposite_direction -> same_direction_step": 259,
+                "same_direction_larger_interval -> same_direction_step": 73,
+                "opposite_direction -> opposite_direction": 104,
+                "same_direction_step -> opposite_direction": 34,
+                "same_direction_larger_interval -> opposite_direction": 14,
+                "same_pitch -> same_direction_step": 10,
+                "same_pitch -> same_pitch": 10,
+                "same_pitch -> opposite_direction": 6,
+                "same_direction_larger_interval -> same_pitch": 2,
+                "opposite_direction -> same_pitch": 5,
+                "same_direction_step -> same_pitch": 1,
+                "same_direction_larger_interval -> same_direction_larger_interval": 1
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.020204140716209223,
+                "opposite_direction": 0.3568053346509153,
+                "same_direction_step": 0.555498981211241,
+                "same_direction_larger_interval": 0.06749155468046353
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 646,
+                "opposite_direction": 297,
+                "same_pitch": 13
+              },
+              "single_pitch_mode_differs_from_largest_group": 145
+            },
+            "4": {
+              "n": 256,
+              "actual": {
+                "opposite_direction": 89,
+                "same_direction_step": 153,
+                "same_direction_larger_interval": 12,
+                "same_pitch": 2
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 211,
+                "opposite_direction": 45
+              },
+              "confusion": {
+                "opposite_direction -> same_direction_step": 60,
+                "same_direction_step -> same_direction_step": 139,
+                "same_direction_larger_interval -> same_direction_step": 10,
+                "opposite_direction -> opposite_direction": 29,
+                "same_direction_step -> opposite_direction": 14,
+                "same_direction_larger_interval -> opposite_direction": 2,
+                "same_pitch -> same_direction_step": 2
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.008944256228005543,
+                "opposite_direction": 0.3655721748218639,
+                "same_direction_step": 0.5790815185755491,
+                "same_direction_larger_interval": 0.046402055959333666
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 174,
+                "opposite_direction": 82
+              },
+              "single_pitch_mode_differs_from_largest_group": 37
+            },
+            "8": {
+              "n": 17,
+              "actual": {
+                "same_direction_step": 7,
+                "opposite_direction": 10
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 11,
+                "opposite_direction": 6
+              },
+              "confusion": {
+                "same_direction_step -> same_direction_step": 7,
+                "opposite_direction -> same_direction_step": 4,
+                "opposite_direction -> opposite_direction": 6
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.005889908396912848,
+                "opposite_direction": 0.42755133527166705,
+                "same_direction_step": 0.5211592158850502,
+                "same_direction_larger_interval": 0.04539955358075745
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 9,
+                "opposite_direction": 8
+              },
+              "single_pitch_mode_differs_from_largest_group": 2
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          },
+          "equal": {
+            "2": {
+              "n": 97,
+              "actual": {
+                "repeat": 6,
+                "exit": 91
+              },
+              "pitch_mode_categories": {
+                "exit": 80,
+                "repeat": 17
+              },
+              "confusion": {
+                "repeat -> exit": 2,
+                "exit -> exit": 78,
+                "exit -> repeat": 13,
+                "repeat -> repeat": 4
+              },
+              "mean_category_probability": {
+                "repeat": 0.11495397285769511,
+                "exit": 0.8850460304427392
+              },
+              "largest_probability_group_counts": {
+                "exit": 91,
+                "repeat": 6
+              },
+              "single_pitch_mode_differs_from_largest_group": 11
+            },
+            "3": {
+              "n": 6,
+              "actual": {
+                "exit": 6
+              },
+              "pitch_mode_categories": {
+                "exit": 3,
+                "repeat": 3
+              },
+              "confusion": {
+                "exit -> exit": 3,
+                "exit -> repeat": 3
+              },
+              "mean_category_probability": {
+                "repeat": 0.198259471450001,
+                "exit": 0.8017405370871226
+              },
+              "largest_probability_group_counts": {
+                "exit": 5,
+                "repeat": 1
+              },
+              "single_pitch_mode_differs_from_largest_group": 2
+            },
+            "4": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "8": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          }
+        },
+        "purcell": {
+          "direction": {
+            "2": {
+              "n": 1,
+              "actual": {
+                "same_pitch": 1
+              },
+              "pitch_mode_categories": {
+                "same_pitch": 1
+              },
+              "confusion": {
+                "same_pitch -> same_pitch": 1
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.986554741859436,
+                "opposite_direction": 0.0021889496129006147,
+                "same_direction_step": 0.010058333165943623,
+                "same_direction_larger_interval": 0.0011981892166659236
+              },
+              "largest_probability_group_counts": {
+                "same_pitch": 1
+              },
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "4": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "8": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          },
+          "equal": {
+            "2": {
+              "n": 125,
+              "actual": {
+                "repeat": 87,
+                "exit": 38
+              },
+              "pitch_mode_categories": {
+                "repeat": 89,
+                "exit": 36
+              },
+              "confusion": {
+                "repeat -> repeat": 85,
+                "exit -> exit": 34,
+                "exit -> repeat": 4,
+                "repeat -> exit": 2
+              },
+              "mean_category_probability": {
+                "repeat": 0.6990022273212672,
+                "exit": 0.3009977741241455
+              },
+              "largest_probability_group_counts": {
+                "repeat": 86,
+                "exit": 39
+              },
+              "single_pitch_mode_differs_from_largest_group": 3
+            },
+            "3": {
+              "n": 87,
+              "actual": {
+                "repeat": 52,
+                "exit": 35
+              },
+              "pitch_mode_categories": {
+                "repeat": 54,
+                "exit": 33
+              },
+              "confusion": {
+                "repeat -> repeat": 50,
+                "exit -> exit": 31,
+                "exit -> repeat": 4,
+                "repeat -> exit": 2
+              },
+              "mean_category_probability": {
+                "repeat": 0.6171452330917805,
+                "exit": 0.38285476859958695
+              },
+              "largest_probability_group_counts": {
+                "repeat": 52,
+                "exit": 35
+              },
+              "single_pitch_mode_differs_from_largest_group": 2
+            },
+            "4": {
+              "n": 52,
+              "actual": {
+                "repeat": 24,
+                "exit": 28
+              },
+              "pitch_mode_categories": {
+                "repeat": 25,
+                "exit": 27
+              },
+              "confusion": {
+                "repeat -> repeat": 22,
+                "exit -> exit": 25,
+                "exit -> repeat": 3,
+                "repeat -> exit": 2
+              },
+              "mean_category_probability": {
+                "repeat": 0.48751322090482485,
+                "exit": 0.5124867822115238
+              },
+              "largest_probability_group_counts": {
+                "repeat": 24,
+                "exit": 28
+              },
+              "single_pitch_mode_differs_from_largest_group": 1
+            },
+            "8": {
+              "n": 6,
+              "actual": {
+                "exit": 4,
+                "repeat": 2
+              },
+              "pitch_mode_categories": {
+                "exit": 4,
+                "repeat": 2
+              },
+              "confusion": {
+                "exit -> exit": 4,
+                "repeat -> repeat": 2
+              },
+              "mean_category_probability": {
+                "repeat": 0.37647471483796835,
+                "exit": 0.6235252916812897
+              },
+              "largest_probability_group_counts": {
+                "exit": 4,
+                "repeat": 2
+              },
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          }
+        },
+        "reused_reserved": {
+          "direction": {
+            "2": {
+              "n": 524,
+              "actual": {
+                "same_direction_step": 243,
+                "opposite_direction": 223,
+                "same_direction_larger_interval": 30,
+                "same_pitch": 28
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 376,
+                "opposite_direction": 103,
+                "same_pitch": 45
+              },
+              "confusion": {
+                "same_direction_step -> same_direction_step": 174,
+                "same_direction_step -> opposite_direction": 39,
+                "opposite_direction -> opposite_direction": 54,
+                "opposite_direction -> same_direction_step": 161,
+                "same_direction_larger_interval -> same_direction_step": 22,
+                "same_direction_larger_interval -> opposite_direction": 7,
+                "same_pitch -> same_direction_step": 19,
+                "opposite_direction -> same_pitch": 8,
+                "same_direction_step -> same_pitch": 30,
+                "same_pitch -> opposite_direction": 3,
+                "same_pitch -> same_pitch": 6,
+                "same_direction_larger_interval -> same_pitch": 1
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.07473537498293711,
+                "opposite_direction": 0.3675287138574707,
+                "same_direction_step": 0.4850735875870322,
+                "same_direction_larger_interval": 0.0726623360462174
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 307,
+                "opposite_direction": 187,
+                "same_pitch": 30
+              },
+              "single_pitch_mode_differs_from_largest_group": 93
+            },
+            "4": {
+              "n": 113,
+              "actual": {
+                "same_direction_step": 45,
+                "opposite_direction": 54,
+                "same_direction_larger_interval": 5,
+                "same_pitch": 9
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 79,
+                "opposite_direction": 30,
+                "same_pitch": 4
+              },
+              "confusion": {
+                "same_direction_step -> same_direction_step": 38,
+                "opposite_direction -> opposite_direction": 20,
+                "opposite_direction -> same_direction_step": 32,
+                "same_direction_larger_interval -> same_direction_step": 4,
+                "same_direction_step -> opposite_direction": 7,
+                "same_direction_larger_interval -> opposite_direction": 1,
+                "same_pitch -> same_direction_step": 5,
+                "same_pitch -> opposite_direction": 2,
+                "opposite_direction -> same_pitch": 2,
+                "same_pitch -> same_pitch": 2
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.052968810681785265,
+                "opposite_direction": 0.39781293892754915,
+                "same_direction_step": 0.48316869199012236,
+                "same_direction_larger_interval": 0.06604956901442688
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 64,
+                "opposite_direction": 45,
+                "same_pitch": 4
+              },
+              "single_pitch_mode_differs_from_largest_group": 15
+            },
+            "8": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          },
+          "equal": {
+            "2": {
+              "n": 166,
+              "actual": {
+                "repeat": 42,
+                "exit": 124
+              },
+              "pitch_mode_categories": {
+                "exit": 126,
+                "repeat": 40
+              },
+              "confusion": {
+                "repeat -> exit": 26,
+                "repeat -> repeat": 16,
+                "exit -> repeat": 24,
+                "exit -> exit": 100
+              },
+              "mean_category_probability": {
+                "repeat": 0.19097330127646361,
+                "exit": 0.8090266962367368
+              },
+              "largest_probability_group_counts": {
+                "exit": 138,
+                "repeat": 28
+              },
+              "single_pitch_mode_differs_from_largest_group": 12
+            },
+            "3": {
+              "n": 42,
+              "actual": {
+                "repeat": 18,
+                "exit": 24
+              },
+              "pitch_mode_categories": {
+                "repeat": 17,
+                "exit": 25
+              },
+              "confusion": {
+                "repeat -> repeat": 10,
+                "exit -> repeat": 7,
+                "repeat -> exit": 8,
+                "exit -> exit": 17
+              },
+              "mean_category_probability": {
+                "repeat": 0.29991377024201765,
+                "exit": 0.7000862260659536
+              },
+              "largest_probability_group_counts": {
+                "exit": 30,
+                "repeat": 12
+              },
+              "single_pitch_mode_differs_from_largest_group": 5
+            },
+            "4": {
+              "n": 18,
+              "actual": {
+                "repeat": 8,
+                "exit": 10
+              },
+              "pitch_mode_categories": {
+                "repeat": 10,
+                "exit": 8
+              },
+              "confusion": {
+                "repeat -> repeat": 5,
+                "exit -> repeat": 5,
+                "exit -> exit": 5,
+                "repeat -> exit": 3
+              },
+              "mean_category_probability": {
+                "repeat": 0.3412456164757411,
+                "exit": 0.6587543785572052
+              },
+              "largest_probability_group_counts": {
+                "repeat": 8,
+                "exit": 10
+              },
+              "single_pitch_mode_differs_from_largest_group": 2
+            },
+            "8": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 29,
+      "variant": "joint",
+      "weight_path": "training/weights/research/prefix-memory-v131-history-seed29-step512.safetensors",
+      "weight_sha256": "3ee41db426956050786b86181fe51ec60a0f13fd9df2171dcf0688a64e146f97",
+      "source_summaries": {
+        "old": {
+          "direction": {
+            "2": {
+              "n": 1272,
+              "actual": {
+                "opposite_direction": 500,
+                "same_pitch": 23,
+                "same_direction_step": 684,
+                "same_direction_larger_interval": 65
+              },
+              "pitch_mode_categories": {
+                "opposite_direction": 166,
+                "same_direction_step": 1101,
+                "same_direction_larger_interval": 1,
+                "same_pitch": 4
+              },
+              "confusion": {
+                "opposite_direction -> opposite_direction": 115,
+                "same_pitch -> same_direction_step": 18,
+                "same_direction_step -> same_direction_step": 642,
+                "same_direction_larger_interval -> same_direction_step": 58,
+                "opposite_direction -> same_direction_step": 383,
+                "same_direction_larger_interval -> opposite_direction": 7,
+                "same_direction_step -> opposite_direction": 40,
+                "same_pitch -> opposite_direction": 4,
+                "opposite_direction -> same_direction_larger_interval": 1,
+                "same_direction_step -> same_pitch": 2,
+                "opposite_direction -> same_pitch": 1,
+                "same_pitch -> same_pitch": 1
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.011524129540645942,
+                "opposite_direction": 0.35239997124240835,
+                "same_direction_step": 0.5794419168799225,
+                "same_direction_larger_interval": 0.056633994413053605
+              },
+              "largest_probability_group_counts": {
+                "opposite_direction": 285,
+                "same_direction_step": 983,
+                "same_pitch": 4
+              },
+              "single_pitch_mode_differs_from_largest_group": 137
+            },
+            "4": {
+              "n": 377,
+              "actual": {
+                "same_direction_larger_interval": 12,
+                "same_direction_step": 210,
+                "opposite_direction": 147,
+                "same_pitch": 8
+              },
+              "pitch_mode_categories": {
+                "opposite_direction": 36,
+                "same_direction_step": 341
+              },
+              "confusion": {
+                "same_direction_larger_interval -> opposite_direction": 2,
+                "same_direction_step -> same_direction_step": 201,
+                "opposite_direction -> same_direction_step": 123,
+                "opposite_direction -> opposite_direction": 24,
+                "same_direction_step -> opposite_direction": 9,
+                "same_pitch -> opposite_direction": 1,
+                "same_pitch -> same_direction_step": 7,
+                "same_direction_larger_interval -> same_direction_step": 10
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.009001888106475196,
+                "opposite_direction": 0.3138031800344231,
+                "same_direction_step": 0.6299600216809571,
+                "same_direction_larger_interval": 0.04723492006348836
+              },
+              "largest_probability_group_counts": {
+                "opposite_direction": 54,
+                "same_direction_step": 323
+              },
+              "single_pitch_mode_differs_from_largest_group": 28
+            },
+            "8": {
+              "n": 13,
+              "actual": {
+                "opposite_direction": 7,
+                "same_direction_step": 6
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 13
+              },
+              "confusion": {
+                "opposite_direction -> same_direction_step": 7,
+                "same_direction_step -> same_direction_step": 6
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.006282129179453477,
+                "opposite_direction": 0.33909545494959903,
+                "same_direction_step": 0.5992318300100473,
+                "same_direction_larger_interval": 0.05539062031759666
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 11,
+                "opposite_direction": 2
+              },
+              "single_pitch_mode_differs_from_largest_group": 2
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          },
+          "equal": {
+            "2": {
+              "n": 360,
+              "actual": {
+                "exit": 219,
+                "repeat": 141
+              },
+              "pitch_mode_categories": {
+                "exit": 233,
+                "repeat": 127
+              },
+              "confusion": {
+                "exit -> exit": 213,
+                "exit -> repeat": 6,
+                "repeat -> repeat": 121,
+                "repeat -> exit": 20
+              },
+              "mean_category_probability": {
+                "repeat": 0.32548354196880813,
+                "exit": 0.674516457815965
+              },
+              "largest_probability_group_counts": {
+                "exit": 247,
+                "repeat": 113
+              },
+              "single_pitch_mode_differs_from_largest_group": 14
+            },
+            "3": {
+              "n": 141,
+              "actual": {
+                "repeat": 70,
+                "exit": 71
+              },
+              "pitch_mode_categories": {
+                "repeat": 70,
+                "exit": 71
+              },
+              "confusion": {
+                "repeat -> repeat": 70,
+                "exit -> exit": 71
+              },
+              "mean_category_probability": {
+                "repeat": 0.4932876740580636,
+                "exit": 0.5067123250758394
+              },
+              "largest_probability_group_counts": {
+                "repeat": 70,
+                "exit": 71
+              },
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "4": {
+              "n": 70,
+              "actual": {
+                "repeat": 18,
+                "exit": 52
+              },
+              "pitch_mode_categories": {
+                "repeat": 18,
+                "exit": 52
+              },
+              "confusion": {
+                "repeat -> repeat": 18,
+                "exit -> exit": 52
+              },
+              "mean_category_probability": {
+                "repeat": 0.2803120735982832,
+                "exit": 0.7196879250662668
+              },
+              "largest_probability_group_counts": {
+                "repeat": 18,
+                "exit": 52
+              },
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "8": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          }
+        },
+        "horn": {
+          "direction": {
+            "2": {
+              "n": 2250,
+              "actual": {
+                "same_direction_step": 1417,
+                "opposite_direction": 694,
+                "same_pitch": 18,
+                "same_direction_larger_interval": 121
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 1992,
+                "opposite_direction": 230,
+                "same_pitch": 5,
+                "same_direction_larger_interval": 23
+              },
+              "confusion": {
+                "same_direction_step -> same_direction_step": 1327,
+                "opposite_direction -> same_direction_step": 557,
+                "same_pitch -> same_direction_step": 16,
+                "opposite_direction -> opposite_direction": 127,
+                "same_direction_step -> opposite_direction": 80,
+                "same_direction_larger_interval -> opposite_direction": 22,
+                "same_direction_larger_interval -> same_direction_step": 92,
+                "same_pitch -> same_pitch": 1,
+                "opposite_direction -> same_direction_larger_interval": 10,
+                "same_direction_step -> same_direction_larger_interval": 8,
+                "same_pitch -> opposite_direction": 1,
+                "same_direction_larger_interval -> same_direction_larger_interval": 5,
+                "same_direction_larger_interval -> same_pitch": 2,
+                "same_direction_step -> same_pitch": 2
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.009442059691516786,
+                "opposite_direction": 0.33119931057095525,
+                "same_direction_step": 0.5957754483061533,
+                "same_direction_larger_interval": 0.06358319576974544
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 1783,
+                "opposite_direction": 462,
+                "same_pitch": 2,
+                "same_direction_larger_interval": 3
+              },
+              "single_pitch_mode_differs_from_largest_group": 252
+            },
+            "4": {
+              "n": 936,
+              "actual": {
+                "same_direction_step": 689,
+                "opposite_direction": 227,
+                "same_pitch": 10,
+                "same_direction_larger_interval": 10
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 872,
+                "opposite_direction": 59,
+                "same_direction_larger_interval": 3,
+                "same_pitch": 2
+              },
+              "confusion": {
+                "same_direction_step -> same_direction_step": 658,
+                "opposite_direction -> same_direction_step": 195,
+                "same_pitch -> same_direction_step": 10,
+                "opposite_direction -> opposite_direction": 30,
+                "same_direction_step -> opposite_direction": 28,
+                "same_direction_larger_interval -> same_direction_step": 9,
+                "opposite_direction -> same_direction_larger_interval": 2,
+                "same_direction_step -> same_direction_larger_interval": 1,
+                "same_direction_larger_interval -> opposite_direction": 1,
+                "same_direction_step -> same_pitch": 2
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.008872559735077357,
+                "opposite_direction": 0.30075266789326555,
+                "same_direction_step": 0.6450735139381937,
+                "same_direction_larger_interval": 0.045301274771595165
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 818,
+                "opposite_direction": 118
+              },
+              "single_pitch_mode_differs_from_largest_group": 61
+            },
+            "8": {
+              "n": 232,
+              "actual": {
+                "same_direction_step": 163,
+                "opposite_direction": 65,
+                "same_pitch": 1,
+                "same_direction_larger_interval": 3
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 223,
+                "opposite_direction": 9
+              },
+              "confusion": {
+                "same_direction_step -> same_direction_step": 161,
+                "opposite_direction -> same_direction_step": 59,
+                "same_pitch -> same_direction_step": 1,
+                "opposite_direction -> opposite_direction": 6,
+                "same_direction_step -> opposite_direction": 2,
+                "same_direction_larger_interval -> opposite_direction": 1,
+                "same_direction_larger_interval -> same_direction_step": 2
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.007232217285741955,
+                "opposite_direction": 0.27446758886799216,
+                "same_direction_step": 0.6730763433693812,
+                "same_direction_larger_interval": 0.04522387096899208
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 213,
+                "opposite_direction": 19
+              },
+              "single_pitch_mode_differs_from_largest_group": 12
+            },
+            "16": {
+              "n": 10,
+              "actual": {
+                "opposite_direction": 4,
+                "same_direction_step": 6
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 10
+              },
+              "confusion": {
+                "opposite_direction -> same_direction_step": 4,
+                "same_direction_step -> same_direction_step": 6
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.005391418072395027,
+                "opposite_direction": 0.1298319272696972,
+                "same_direction_step": 0.8272516191005707,
+                "same_direction_larger_interval": 0.037525021098554136
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 10
+              },
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          },
+          "equal": {
+            "2": {
+              "n": 350,
+              "actual": {
+                "exit": 247,
+                "repeat": 103
+              },
+              "pitch_mode_categories": {
+                "exit": 227,
+                "repeat": 123
+              },
+              "confusion": {
+                "exit -> exit": 208,
+                "repeat -> exit": 19,
+                "exit -> repeat": 39,
+                "repeat -> repeat": 84
+              },
+              "mean_category_probability": {
+                "repeat": 0.28094889911348997,
+                "exit": 0.7190510998453413
+              },
+              "largest_probability_group_counts": {
+                "exit": 256,
+                "repeat": 94
+              },
+              "single_pitch_mode_differs_from_largest_group": 29
+            },
+            "3": {
+              "n": 102,
+              "actual": {
+                "exit": 37,
+                "repeat": 65
+              },
+              "pitch_mode_categories": {
+                "exit": 38,
+                "repeat": 64
+              },
+              "confusion": {
+                "exit -> exit": 29,
+                "repeat -> repeat": 56,
+                "exit -> repeat": 8,
+                "repeat -> exit": 9
+              },
+              "mean_category_probability": {
+                "repeat": 0.5261169017210383,
+                "exit": 0.47388310000008227
+              },
+              "largest_probability_group_counts": {
+                "exit": 46,
+                "repeat": 56
+              },
+              "single_pitch_mode_differs_from_largest_group": 8
+            },
+            "4": {
+              "n": 64,
+              "actual": {
+                "repeat": 34,
+                "exit": 30
+              },
+              "pitch_mode_categories": {
+                "repeat": 36,
+                "exit": 28
+              },
+              "confusion": {
+                "repeat -> repeat": 29,
+                "exit -> repeat": 7,
+                "exit -> exit": 23,
+                "repeat -> exit": 5
+              },
+              "mean_category_probability": {
+                "repeat": 0.4559495976791368,
+                "exit": 0.5440504048019648
+              },
+              "largest_probability_group_counts": {
+                "repeat": 29,
+                "exit": 35
+              },
+              "single_pitch_mode_differs_from_largest_group": 7
+            },
+            "8": {
+              "n": 4,
+              "actual": {
+                "repeat": 4
+              },
+              "pitch_mode_categories": {
+                "exit": 1,
+                "repeat": 3
+              },
+              "confusion": {
+                "repeat -> exit": 1,
+                "repeat -> repeat": 3
+              },
+              "mean_category_probability": {
+                "repeat": 0.6951006054878235,
+                "exit": 0.3048993945121765
+              },
+              "largest_probability_group_counts": {
+                "exit": 1,
+                "repeat": 3
+              },
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          }
+        },
+        "complete": {
+          "direction": {
+            "2": {
+              "n": 956,
+              "actual": {
+                "same_direction_step": 472,
+                "opposite_direction": 368,
+                "same_direction_larger_interval": 90,
+                "same_pitch": 26
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 831,
+                "opposite_direction": 102,
+                "same_direction_larger_interval": 12,
+                "same_pitch": 11
+              },
+              "confusion": {
+                "same_direction_step -> same_direction_step": 444,
+                "opposite_direction -> same_direction_step": 301,
+                "same_direction_larger_interval -> opposite_direction": 13,
+                "same_direction_larger_interval -> same_direction_step": 66,
+                "same_direction_step -> opposite_direction": 24,
+                "opposite_direction -> opposite_direction": 63,
+                "same_direction_step -> same_direction_larger_interval": 3,
+                "opposite_direction -> same_direction_larger_interval": 2,
+                "same_direction_larger_interval -> same_direction_larger_interval": 7,
+                "same_pitch -> same_direction_step": 20,
+                "same_pitch -> same_pitch": 4,
+                "opposite_direction -> same_pitch": 2,
+                "same_pitch -> opposite_direction": 2,
+                "same_direction_larger_interval -> same_pitch": 4,
+                "same_direction_step -> same_pitch": 1
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.016244006031750562,
+                "opposite_direction": 0.3574419003837278,
+                "same_direction_step": 0.540080179394102,
+                "same_direction_larger_interval": 0.08623392455022642
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 662,
+                "opposite_direction": 285,
+                "same_direction_larger_interval": 7,
+                "same_pitch": 2
+              },
+              "single_pitch_mode_differs_from_largest_group": 194
+            },
+            "4": {
+              "n": 256,
+              "actual": {
+                "opposite_direction": 89,
+                "same_direction_step": 153,
+                "same_direction_larger_interval": 12,
+                "same_pitch": 2
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 229,
+                "opposite_direction": 27
+              },
+              "confusion": {
+                "opposite_direction -> same_direction_step": 71,
+                "same_direction_step -> same_direction_step": 146,
+                "same_direction_larger_interval -> same_direction_step": 10,
+                "opposite_direction -> opposite_direction": 18,
+                "same_direction_step -> opposite_direction": 7,
+                "same_direction_larger_interval -> opposite_direction": 2,
+                "same_pitch -> same_direction_step": 2
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.006698464107898872,
+                "opposite_direction": 0.3588338145054877,
+                "same_direction_step": 0.5693006056244485,
+                "same_direction_larger_interval": 0.06516712428856408
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 181,
+                "opposite_direction": 75
+              },
+              "single_pitch_mode_differs_from_largest_group": 54
+            },
+            "8": {
+              "n": 17,
+              "actual": {
+                "same_direction_step": 7,
+                "opposite_direction": 10
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 17
+              },
+              "confusion": {
+                "same_direction_step -> same_direction_step": 7,
+                "opposite_direction -> same_direction_step": 10
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.004835267191725399,
+                "opposite_direction": 0.3622674074243097,
+                "same_direction_step": 0.5641578286886215,
+                "same_direction_larger_interval": 0.06873950789518216
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 12,
+                "opposite_direction": 5
+              },
+              "single_pitch_mode_differs_from_largest_group": 5
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          },
+          "equal": {
+            "2": {
+              "n": 97,
+              "actual": {
+                "repeat": 6,
+                "exit": 91
+              },
+              "pitch_mode_categories": {
+                "exit": 87,
+                "repeat": 10
+              },
+              "confusion": {
+                "repeat -> exit": 1,
+                "exit -> exit": 86,
+                "exit -> repeat": 5,
+                "repeat -> repeat": 5
+              },
+              "mean_category_probability": {
+                "repeat": 0.06388650661767653,
+                "exit": 0.9361134927297375
+              },
+              "largest_probability_group_counts": {
+                "exit": 95,
+                "repeat": 2
+              },
+              "single_pitch_mode_differs_from_largest_group": 8
+            },
+            "3": {
+              "n": 6,
+              "actual": {
+                "exit": 6
+              },
+              "pitch_mode_categories": {
+                "exit": 6
+              },
+              "confusion": {
+                "exit -> exit": 6
+              },
+              "mean_category_probability": {
+                "repeat": 0.0971705222230715,
+                "exit": 0.9028294682502747
+              },
+              "largest_probability_group_counts": {
+                "exit": 6
+              },
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "4": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "8": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          }
+        },
+        "purcell": {
+          "direction": {
+            "2": {
+              "n": 1,
+              "actual": {
+                "same_pitch": 1
+              },
+              "pitch_mode_categories": {
+                "same_pitch": 1
+              },
+              "confusion": {
+                "same_pitch -> same_pitch": 1
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.9553488492965698,
+                "opposite_direction": 0.018358200788497925,
+                "same_direction_step": 0.024502666667103767,
+                "same_direction_larger_interval": 0.0017902805702760816
+              },
+              "largest_probability_group_counts": {
+                "same_pitch": 1
+              },
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "4": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "8": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          },
+          "equal": {
+            "2": {
+              "n": 125,
+              "actual": {
+                "repeat": 87,
+                "exit": 38
+              },
+              "pitch_mode_categories": {
+                "repeat": 96,
+                "exit": 29
+              },
+              "confusion": {
+                "repeat -> repeat": 86,
+                "exit -> exit": 28,
+                "exit -> repeat": 10,
+                "repeat -> exit": 1
+              },
+              "mean_category_probability": {
+                "repeat": 0.7193075068108737,
+                "exit": 0.28069249296188353
+              },
+              "largest_probability_group_counts": {
+                "repeat": 92,
+                "exit": 33
+              },
+              "single_pitch_mode_differs_from_largest_group": 4
+            },
+            "3": {
+              "n": 87,
+              "actual": {
+                "repeat": 52,
+                "exit": 35
+              },
+              "pitch_mode_categories": {
+                "repeat": 60,
+                "exit": 27
+              },
+              "confusion": {
+                "repeat -> repeat": 51,
+                "exit -> exit": 26,
+                "exit -> repeat": 9,
+                "repeat -> exit": 1
+              },
+              "mean_category_probability": {
+                "repeat": 0.6414256220544292,
+                "exit": 0.3585743773942706
+              },
+              "largest_probability_group_counts": {
+                "repeat": 56,
+                "exit": 31
+              },
+              "single_pitch_mode_differs_from_largest_group": 4
+            },
+            "4": {
+              "n": 52,
+              "actual": {
+                "repeat": 24,
+                "exit": 28
+              },
+              "pitch_mode_categories": {
+                "repeat": 28,
+                "exit": 24
+              },
+              "confusion": {
+                "repeat -> repeat": 23,
+                "exit -> exit": 23,
+                "repeat -> exit": 1,
+                "exit -> repeat": 5
+              },
+              "mean_category_probability": {
+                "repeat": 0.5240288062755448,
+                "exit": 0.47597119212150574
+              },
+              "largest_probability_group_counts": {
+                "repeat": 26,
+                "exit": 26
+              },
+              "single_pitch_mode_differs_from_largest_group": 2
+            },
+            "8": {
+              "n": 6,
+              "actual": {
+                "exit": 4,
+                "repeat": 2
+              },
+              "pitch_mode_categories": {
+                "exit": 4,
+                "repeat": 2
+              },
+              "confusion": {
+                "exit -> exit": 4,
+                "repeat -> repeat": 2
+              },
+              "mean_category_probability": {
+                "repeat": 0.41111695448247093,
+                "exit": 0.5888830423355103
+              },
+              "largest_probability_group_counts": {
+                "exit": 4,
+                "repeat": 2
+              },
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          }
+        },
+        "reused_reserved": {
+          "direction": {
+            "2": {
+              "n": 524,
+              "actual": {
+                "same_direction_step": 243,
+                "opposite_direction": 223,
+                "same_direction_larger_interval": 30,
+                "same_pitch": 28
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 415,
+                "opposite_direction": 77,
+                "same_pitch": 32
+              },
+              "confusion": {
+                "same_direction_step -> same_direction_step": 202,
+                "opposite_direction -> same_direction_step": 171,
+                "same_direction_step -> opposite_direction": 26,
+                "opposite_direction -> opposite_direction": 40,
+                "same_direction_larger_interval -> same_direction_step": 23,
+                "same_pitch -> same_direction_step": 19,
+                "same_direction_step -> same_pitch": 15,
+                "opposite_direction -> same_pitch": 12,
+                "same_direction_larger_interval -> opposite_direction": 6,
+                "same_pitch -> opposite_direction": 5,
+                "same_pitch -> same_pitch": 4,
+                "same_direction_larger_interval -> same_pitch": 1
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.07309003360980486,
+                "opposite_direction": 0.33883518512353644,
+                "same_direction_step": 0.5287581354518286,
+                "same_direction_larger_interval": 0.05931665060974174
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 366,
+                "opposite_direction": 137,
+                "same_pitch": 21
+              },
+              "single_pitch_mode_differs_from_largest_group": 64
+            },
+            "4": {
+              "n": 113,
+              "actual": {
+                "same_direction_step": 45,
+                "opposite_direction": 54,
+                "same_direction_larger_interval": 5,
+                "same_pitch": 9
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 85,
+                "opposite_direction": 25,
+                "same_pitch": 3
+              },
+              "confusion": {
+                "same_direction_step -> same_direction_step": 37,
+                "opposite_direction -> same_direction_step": 37,
+                "opposite_direction -> opposite_direction": 16,
+                "same_direction_larger_interval -> same_direction_step": 4,
+                "same_direction_step -> opposite_direction": 6,
+                "same_direction_larger_interval -> opposite_direction": 1,
+                "same_pitch -> same_direction_step": 7,
+                "same_pitch -> opposite_direction": 2,
+                "same_direction_step -> same_pitch": 2,
+                "opposite_direction -> same_pitch": 1
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.03849686305625859,
+                "opposite_direction": 0.3772480955297968,
+                "same_direction_step": 0.5264674125783211,
+                "same_direction_larger_interval": 0.057787638429585286
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 73,
+                "opposite_direction": 38,
+                "same_pitch": 2
+              },
+              "single_pitch_mode_differs_from_largest_group": 15
+            },
+            "8": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          },
+          "equal": {
+            "2": {
+              "n": 166,
+              "actual": {
+                "repeat": 42,
+                "exit": 124
+              },
+              "pitch_mode_categories": {
+                "exit": 124,
+                "repeat": 42
+              },
+              "confusion": {
+                "repeat -> exit": 26,
+                "exit -> exit": 98,
+                "repeat -> repeat": 16,
+                "exit -> repeat": 26
+              },
+              "mean_category_probability": {
+                "repeat": 0.19152673043949525,
+                "exit": 0.8084732689053179
+              },
+              "largest_probability_group_counts": {
+                "exit": 142,
+                "repeat": 24
+              },
+              "single_pitch_mode_differs_from_largest_group": 18
+            },
+            "3": {
+              "n": 42,
+              "actual": {
+                "repeat": 18,
+                "exit": 24
+              },
+              "pitch_mode_categories": {
+                "exit": 27,
+                "repeat": 15
+              },
+              "confusion": {
+                "repeat -> exit": 11,
+                "exit -> exit": 16,
+                "repeat -> repeat": 7,
+                "exit -> repeat": 8
+              },
+              "mean_category_probability": {
+                "repeat": 0.24644269721050346,
+                "exit": 0.7535572988646371
+              },
+              "largest_probability_group_counts": {
+                "exit": 35,
+                "repeat": 7
+              },
+              "single_pitch_mode_differs_from_largest_group": 8
+            },
+            "4": {
+              "n": 18,
+              "actual": {
+                "repeat": 8,
+                "exit": 10
+              },
+              "pitch_mode_categories": {
+                "exit": 12,
+                "repeat": 6
+              },
+              "confusion": {
+                "repeat -> exit": 6,
+                "exit -> exit": 6,
+                "exit -> repeat": 4,
+                "repeat -> repeat": 2
+              },
+              "mean_category_probability": {
+                "repeat": 0.24227953422814608,
+                "exit": 0.7577204571829902
+              },
+              "largest_probability_group_counts": {
+                "exit": 16,
+                "repeat": 2
+              },
+              "single_pitch_mode_differs_from_largest_group": 4
+            },
+            "8": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 29,
+      "variant": "frozen",
+      "weight_path": "training/weights/research/frozen-prefix-v133-seed29-step512.safetensors",
+      "weight_sha256": "6176e212c697dc3e078b0ae582511e6c24ed82b93563020bfca124924712a7d0",
+      "source_summaries": {
+        "old": {
+          "direction": {
+            "2": {
+              "n": 1272,
+              "actual": {
+                "opposite_direction": 500,
+                "same_pitch": 23,
+                "same_direction_step": 684,
+                "same_direction_larger_interval": 65
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 1055,
+                "opposite_direction": 207,
+                "same_direction_larger_interval": 2,
+                "same_pitch": 8
+              },
+              "confusion": {
+                "opposite_direction -> same_direction_step": 365,
+                "same_pitch -> same_direction_step": 17,
+                "opposite_direction -> opposite_direction": 134,
+                "same_direction_step -> same_direction_step": 615,
+                "same_direction_larger_interval -> same_direction_step": 58,
+                "same_direction_step -> same_direction_larger_interval": 1,
+                "same_pitch -> opposite_direction": 4,
+                "same_direction_step -> opposite_direction": 63,
+                "same_direction_step -> same_pitch": 5,
+                "same_direction_larger_interval -> opposite_direction": 6,
+                "same_direction_larger_interval -> same_direction_larger_interval": 1,
+                "opposite_direction -> same_pitch": 1,
+                "same_pitch -> same_pitch": 2
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.013599596114253695,
+                "opposite_direction": 0.3454781376753799,
+                "same_direction_step": 0.5873645318191756,
+                "same_direction_larger_interval": 0.05355774661479957
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 953,
+                "opposite_direction": 312,
+                "same_pitch": 7
+              },
+              "single_pitch_mode_differs_from_largest_group": 120
+            },
+            "4": {
+              "n": 377,
+              "actual": {
+                "same_direction_larger_interval": 12,
+                "same_direction_step": 210,
+                "opposite_direction": 147,
+                "same_pitch": 8
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 333,
+                "opposite_direction": 44
+              },
+              "confusion": {
+                "same_direction_larger_interval -> same_direction_step": 10,
+                "same_direction_step -> same_direction_step": 195,
+                "opposite_direction -> same_direction_step": 121,
+                "opposite_direction -> opposite_direction": 26,
+                "same_pitch -> opposite_direction": 1,
+                "same_pitch -> same_direction_step": 7,
+                "same_direction_step -> opposite_direction": 15,
+                "same_direction_larger_interval -> opposite_direction": 2
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.009129658440453438,
+                "opposite_direction": 0.30421263350060196,
+                "same_direction_step": 0.6416805951364477,
+                "same_direction_larger_interval": 0.044977129306100726
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 321,
+                "opposite_direction": 56
+              },
+              "single_pitch_mode_differs_from_largest_group": 18
+            },
+            "8": {
+              "n": 13,
+              "actual": {
+                "opposite_direction": 7,
+                "same_direction_step": 6
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 10,
+                "opposite_direction": 3
+              },
+              "confusion": {
+                "opposite_direction -> same_direction_step": 7,
+                "same_direction_step -> same_direction_step": 3,
+                "same_direction_step -> opposite_direction": 3
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.0055618928767776545,
+                "opposite_direction": 0.3635335839711703,
+                "same_direction_step": 0.5707905338360713,
+                "same_direction_larger_interval": 0.06011400357461893
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 9,
+                "opposite_direction": 4
+              },
+              "single_pitch_mode_differs_from_largest_group": 1
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          },
+          "equal": {
+            "2": {
+              "n": 360,
+              "actual": {
+                "exit": 219,
+                "repeat": 141
+              },
+              "pitch_mode_categories": {
+                "exit": 234,
+                "repeat": 126
+              },
+              "confusion": {
+                "exit -> exit": 213,
+                "exit -> repeat": 6,
+                "repeat -> repeat": 120,
+                "repeat -> exit": 21
+              },
+              "mean_category_probability": {
+                "repeat": 0.34550473554423256,
+                "exit": 0.6544952642586496
+              },
+              "largest_probability_group_counts": {
+                "exit": 241,
+                "repeat": 119
+              },
+              "single_pitch_mode_differs_from_largest_group": 7
+            },
+            "3": {
+              "n": 141,
+              "actual": {
+                "repeat": 70,
+                "exit": 71
+              },
+              "pitch_mode_categories": {
+                "repeat": 70,
+                "exit": 71
+              },
+              "confusion": {
+                "repeat -> repeat": 70,
+                "exit -> exit": 71
+              },
+              "mean_category_probability": {
+                "repeat": 0.5032177676945423,
+                "exit": 0.4967822331063291
+              },
+              "largest_probability_group_counts": {
+                "repeat": 69,
+                "exit": 72
+              },
+              "single_pitch_mode_differs_from_largest_group": 1
+            },
+            "4": {
+              "n": 70,
+              "actual": {
+                "repeat": 18,
+                "exit": 52
+              },
+              "pitch_mode_categories": {
+                "repeat": 18,
+                "exit": 52
+              },
+              "confusion": {
+                "repeat -> repeat": 18,
+                "exit -> exit": 52
+              },
+              "mean_category_probability": {
+                "repeat": 0.293245391221717,
+                "exit": 0.7067546086651938
+              },
+              "largest_probability_group_counts": {
+                "repeat": 18,
+                "exit": 52
+              },
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "8": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          }
+        },
+        "horn": {
+          "direction": {
+            "2": {
+              "n": 2250,
+              "actual": {
+                "same_direction_step": 1417,
+                "opposite_direction": 694,
+                "same_pitch": 18,
+                "same_direction_larger_interval": 121
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 1925,
+                "opposite_direction": 293,
+                "same_pitch": 12,
+                "same_direction_larger_interval": 20
+              },
+              "confusion": {
+                "same_direction_step -> same_direction_step": 1267,
+                "opposite_direction -> same_direction_step": 563,
+                "same_pitch -> same_direction_step": 12,
+                "same_direction_step -> opposite_direction": 137,
+                "opposite_direction -> opposite_direction": 122,
+                "same_direction_larger_interval -> opposite_direction": 29,
+                "same_direction_larger_interval -> same_direction_step": 83,
+                "same_pitch -> same_pitch": 1,
+                "same_pitch -> opposite_direction": 5,
+                "opposite_direction -> same_direction_larger_interval": 8,
+                "same_direction_step -> same_direction_larger_interval": 5,
+                "same_direction_larger_interval -> same_direction_larger_interval": 7,
+                "same_direction_larger_interval -> same_pitch": 2,
+                "opposite_direction -> same_pitch": 1,
+                "same_direction_step -> same_pitch": 8
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.009635831525266743,
+                "opposite_direction": 0.3400902127077182,
+                "same_direction_step": 0.5952837725215488,
+                "same_direction_larger_interval": 0.05499019650887284
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 1729,
+                "opposite_direction": 513,
+                "same_pitch": 7,
+                "same_direction_larger_interval": 1
+              },
+              "single_pitch_mode_differs_from_largest_group": 235
+            },
+            "4": {
+              "n": 936,
+              "actual": {
+                "same_direction_step": 689,
+                "opposite_direction": 227,
+                "same_pitch": 10,
+                "same_direction_larger_interval": 10
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 819,
+                "opposite_direction": 109,
+                "same_direction_larger_interval": 4,
+                "same_pitch": 4
+              },
+              "confusion": {
+                "same_direction_step -> same_direction_step": 610,
+                "opposite_direction -> same_direction_step": 193,
+                "same_pitch -> same_direction_step": 10,
+                "same_direction_step -> opposite_direction": 74,
+                "opposite_direction -> opposite_direction": 32,
+                "same_direction_larger_interval -> same_direction_step": 6,
+                "opposite_direction -> same_direction_larger_interval": 2,
+                "same_direction_step -> same_direction_larger_interval": 1,
+                "same_direction_larger_interval -> same_direction_larger_interval": 1,
+                "same_direction_larger_interval -> opposite_direction": 3,
+                "same_direction_step -> same_pitch": 4
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.0076430471000185594,
+                "opposite_direction": 0.32406107830600095,
+                "same_direction_step": 0.630908189003125,
+                "same_direction_larger_interval": 0.03738770008228449
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 775,
+                "opposite_direction": 161
+              },
+              "single_pitch_mode_differs_from_largest_group": 56
+            },
+            "8": {
+              "n": 232,
+              "actual": {
+                "same_direction_step": 163,
+                "opposite_direction": 65,
+                "same_pitch": 1,
+                "same_direction_larger_interval": 3
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 193,
+                "opposite_direction": 39
+              },
+              "confusion": {
+                "same_direction_step -> same_direction_step": 134,
+                "opposite_direction -> same_direction_step": 57,
+                "same_pitch -> same_direction_step": 1,
+                "same_direction_step -> opposite_direction": 29,
+                "opposite_direction -> opposite_direction": 8,
+                "same_direction_larger_interval -> opposite_direction": 2,
+                "same_direction_larger_interval -> same_direction_step": 1
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.005628467248607978,
+                "opposite_direction": 0.3528184803877154,
+                "same_direction_step": 0.6064901892738096,
+                "same_direction_larger_interval": 0.03506287344899992
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 181,
+                "opposite_direction": 51
+              },
+              "single_pitch_mode_differs_from_largest_group": 14
+            },
+            "16": {
+              "n": 10,
+              "actual": {
+                "opposite_direction": 4,
+                "same_direction_step": 6
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 10
+              },
+              "confusion": {
+                "opposite_direction -> same_direction_step": 4,
+                "same_direction_step -> same_direction_step": 6
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.0012923757720272988,
+                "opposite_direction": 0.3349695190787315,
+                "same_direction_step": 0.640881872177124,
+                "same_direction_larger_interval": 0.022856230661273003
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 10
+              },
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          },
+          "equal": {
+            "2": {
+              "n": 350,
+              "actual": {
+                "exit": 247,
+                "repeat": 103
+              },
+              "pitch_mode_categories": {
+                "exit": 207,
+                "repeat": 143
+              },
+              "confusion": {
+                "exit -> exit": 185,
+                "exit -> repeat": 62,
+                "repeat -> repeat": 81,
+                "repeat -> exit": 22
+              },
+              "mean_category_probability": {
+                "repeat": 0.29084449385480576,
+                "exit": 0.7091555064065116
+              },
+              "largest_probability_group_counts": {
+                "exit": 256,
+                "repeat": 94
+              },
+              "single_pitch_mode_differs_from_largest_group": 49
+            },
+            "3": {
+              "n": 102,
+              "actual": {
+                "exit": 37,
+                "repeat": 65
+              },
+              "pitch_mode_categories": {
+                "exit": 24,
+                "repeat": 78
+              },
+              "confusion": {
+                "exit -> exit": 16,
+                "repeat -> repeat": 57,
+                "exit -> repeat": 21,
+                "repeat -> exit": 8
+              },
+              "mean_category_probability": {
+                "repeat": 0.5095282499084943,
+                "exit": 0.4904717499134587
+              },
+              "largest_probability_group_counts": {
+                "exit": 47,
+                "repeat": 55
+              },
+              "single_pitch_mode_differs_from_largest_group": 23
+            },
+            "4": {
+              "n": 64,
+              "actual": {
+                "repeat": 34,
+                "exit": 30
+              },
+              "pitch_mode_categories": {
+                "repeat": 49,
+                "exit": 15
+              },
+              "confusion": {
+                "repeat -> repeat": 29,
+                "exit -> repeat": 20,
+                "exit -> exit": 10,
+                "repeat -> exit": 5
+              },
+              "mean_category_probability": {
+                "repeat": 0.4401405390090076,
+                "exit": 0.5598594611510634
+              },
+              "largest_probability_group_counts": {
+                "repeat": 27,
+                "exit": 37
+              },
+              "single_pitch_mode_differs_from_largest_group": 22
+            },
+            "8": {
+              "n": 4,
+              "actual": {
+                "repeat": 4
+              },
+              "pitch_mode_categories": {
+                "exit": 1,
+                "repeat": 3
+              },
+              "confusion": {
+                "repeat -> exit": 1,
+                "repeat -> repeat": 3
+              },
+              "mean_category_probability": {
+                "repeat": 0.39280978590250015,
+                "exit": 0.6071902215480804
+              },
+              "largest_probability_group_counts": {
+                "exit": 2,
+                "repeat": 2
+              },
+              "single_pitch_mode_differs_from_largest_group": 1
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          }
+        },
+        "complete": {
+          "direction": {
+            "2": {
+              "n": 956,
+              "actual": {
+                "same_direction_step": 472,
+                "opposite_direction": 368,
+                "same_direction_larger_interval": 90,
+                "same_pitch": 26
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 786,
+                "opposite_direction": 143,
+                "same_direction_larger_interval": 8,
+                "same_pitch": 19
+              },
+              "confusion": {
+                "same_direction_step -> same_direction_step": 425,
+                "opposite_direction -> opposite_direction": 72,
+                "opposite_direction -> same_direction_step": 287,
+                "same_direction_larger_interval -> opposite_direction": 25,
+                "same_direction_step -> opposite_direction": 42,
+                "same_direction_larger_interval -> same_direction_step": 59,
+                "same_direction_step -> same_direction_larger_interval": 1,
+                "same_direction_larger_interval -> same_direction_larger_interval": 2,
+                "same_pitch -> same_direction_step": 15,
+                "same_pitch -> same_direction_larger_interval": 2,
+                "opposite_direction -> same_pitch": 6,
+                "opposite_direction -> same_direction_larger_interval": 3,
+                "same_pitch -> same_pitch": 5,
+                "same_pitch -> opposite_direction": 4,
+                "same_direction_larger_interval -> same_pitch": 4,
+                "same_direction_step -> same_pitch": 4
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.02101551561526736,
+                "opposite_direction": 0.3650596681904344,
+                "same_direction_step": 0.5320822553529899,
+                "same_direction_larger_interval": 0.08184257625294343
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 614,
+                "opposite_direction": 337,
+                "same_direction_larger_interval": 1,
+                "same_pitch": 4
+              },
+              "single_pitch_mode_differs_from_largest_group": 205
+            },
+            "4": {
+              "n": 256,
+              "actual": {
+                "opposite_direction": 89,
+                "same_direction_step": 153,
+                "same_direction_larger_interval": 12,
+                "same_pitch": 2
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 226,
+                "opposite_direction": 28,
+                "same_pitch": 2
+              },
+              "confusion": {
+                "opposite_direction -> same_direction_step": 70,
+                "same_direction_step -> same_direction_step": 144,
+                "same_direction_larger_interval -> same_direction_step": 10,
+                "same_direction_step -> opposite_direction": 9,
+                "opposite_direction -> opposite_direction": 17,
+                "opposite_direction -> same_pitch": 2,
+                "same_direction_larger_interval -> opposite_direction": 2,
+                "same_pitch -> same_direction_step": 2
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.00881652733141891,
+                "opposite_direction": 0.357354905718239,
+                "same_direction_step": 0.5721413968130946,
+                "same_direction_larger_interval": 0.061687194094702136
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 179,
+                "opposite_direction": 77
+              },
+              "single_pitch_mode_differs_from_largest_group": 53
+            },
+            "8": {
+              "n": 17,
+              "actual": {
+                "same_direction_step": 7,
+                "opposite_direction": 10
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 16,
+                "opposite_direction": 1
+              },
+              "confusion": {
+                "same_direction_step -> same_direction_step": 7,
+                "opposite_direction -> same_direction_step": 9,
+                "opposite_direction -> opposite_direction": 1
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.007368675638538073,
+                "opposite_direction": 0.3935779569780125,
+                "same_direction_step": 0.5358667058103225,
+                "same_direction_larger_interval": 0.06318669426528846
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 11,
+                "opposite_direction": 6
+              },
+              "single_pitch_mode_differs_from_largest_group": 5
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          },
+          "equal": {
+            "2": {
+              "n": 97,
+              "actual": {
+                "repeat": 6,
+                "exit": 91
+              },
+              "pitch_mode_categories": {
+                "exit": 91,
+                "repeat": 6
+              },
+              "confusion": {
+                "repeat -> exit": 5,
+                "exit -> exit": 86,
+                "exit -> repeat": 5,
+                "repeat -> repeat": 1
+              },
+              "mean_category_probability": {
+                "repeat": 0.05935351228936739,
+                "exit": 0.9406464843405891
+              },
+              "largest_probability_group_counts": {
+                "exit": 97
+              },
+              "single_pitch_mode_differs_from_largest_group": 6
+            },
+            "3": {
+              "n": 6,
+              "actual": {
+                "exit": 6
+              },
+              "pitch_mode_categories": {
+                "exit": 3,
+                "repeat": 3
+              },
+              "confusion": {
+                "exit -> exit": 3,
+                "exit -> repeat": 3
+              },
+              "mean_category_probability": {
+                "repeat": 0.171572563626493,
+                "exit": 0.8284274439016978
+              },
+              "largest_probability_group_counts": {
+                "exit": 6
+              },
+              "single_pitch_mode_differs_from_largest_group": 3
+            },
+            "4": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "8": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          }
+        },
+        "purcell": {
+          "direction": {
+            "2": {
+              "n": 1,
+              "actual": {
+                "same_pitch": 1
+              },
+              "pitch_mode_categories": {
+                "same_pitch": 1
+              },
+              "confusion": {
+                "same_pitch -> same_pitch": 1
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.9842280149459839,
+                "opposite_direction": 0.005072367377579212,
+                "same_direction_step": 0.009918668307363987,
+                "same_direction_larger_interval": 0.0007808551308698952
+              },
+              "largest_probability_group_counts": {
+                "same_pitch": 1
+              },
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "4": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "8": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          },
+          "equal": {
+            "2": {
+              "n": 125,
+              "actual": {
+                "repeat": 87,
+                "exit": 38
+              },
+              "pitch_mode_categories": {
+                "repeat": 87,
+                "exit": 38
+              },
+              "confusion": {
+                "repeat -> repeat": 79,
+                "exit -> repeat": 8,
+                "exit -> exit": 30,
+                "repeat -> exit": 8
+              },
+              "mean_category_probability": {
+                "repeat": 0.6539197900593281,
+                "exit": 0.34608020973205567
+              },
+              "largest_probability_group_counts": {
+                "repeat": 83,
+                "exit": 42
+              },
+              "single_pitch_mode_differs_from_largest_group": 4
+            },
+            "3": {
+              "n": 87,
+              "actual": {
+                "repeat": 52,
+                "exit": 35
+              },
+              "pitch_mode_categories": {
+                "repeat": 52,
+                "exit": 35
+              },
+              "confusion": {
+                "repeat -> repeat": 45,
+                "exit -> repeat": 7,
+                "exit -> exit": 28,
+                "repeat -> exit": 7
+              },
+              "mean_category_probability": {
+                "repeat": 0.5640380632175112,
+                "exit": 0.435961936397114
+              },
+              "largest_probability_group_counts": {
+                "repeat": 49,
+                "exit": 38
+              },
+              "single_pitch_mode_differs_from_largest_group": 3
+            },
+            "4": {
+              "n": 52,
+              "actual": {
+                "repeat": 24,
+                "exit": 28
+              },
+              "pitch_mode_categories": {
+                "repeat": 25,
+                "exit": 27
+              },
+              "confusion": {
+                "repeat -> repeat": 21,
+                "exit -> repeat": 4,
+                "exit -> exit": 24,
+                "repeat -> exit": 3
+              },
+              "mean_category_probability": {
+                "repeat": 0.49733723198565155,
+                "exit": 0.5026627675845072
+              },
+              "largest_probability_group_counts": {
+                "repeat": 24,
+                "exit": 28
+              },
+              "single_pitch_mode_differs_from_largest_group": 1
+            },
+            "8": {
+              "n": 6,
+              "actual": {
+                "exit": 4,
+                "repeat": 2
+              },
+              "pitch_mode_categories": {
+                "exit": 4,
+                "repeat": 2
+              },
+              "confusion": {
+                "exit -> exit": 4,
+                "repeat -> repeat": 2
+              },
+              "mean_category_probability": {
+                "repeat": 0.514034204185009,
+                "exit": 0.4859657982985179
+              },
+              "largest_probability_group_counts": {
+                "exit": 4,
+                "repeat": 2
+              },
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          }
+        },
+        "reused_reserved": {
+          "direction": {
+            "2": {
+              "n": 524,
+              "actual": {
+                "same_direction_step": 243,
+                "opposite_direction": 223,
+                "same_direction_larger_interval": 30,
+                "same_pitch": 28
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 410,
+                "opposite_direction": 70,
+                "same_pitch": 44
+              },
+              "confusion": {
+                "same_direction_step -> same_direction_step": 202,
+                "opposite_direction -> same_direction_step": 171,
+                "opposite_direction -> opposite_direction": 38,
+                "same_direction_larger_interval -> same_direction_step": 22,
+                "same_direction_step -> opposite_direction": 23,
+                "opposite_direction -> same_pitch": 14,
+                "same_direction_larger_interval -> same_pitch": 2,
+                "same_pitch -> same_direction_step": 15,
+                "same_direction_step -> same_pitch": 18,
+                "same_direction_larger_interval -> opposite_direction": 6,
+                "same_pitch -> same_pitch": 10,
+                "same_pitch -> opposite_direction": 3
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.08104635606959101,
+                "opposite_direction": 0.3183535384209755,
+                "same_direction_step": 0.5477204390637974,
+                "same_direction_larger_interval": 0.05287967359501414
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 363,
+                "opposite_direction": 130,
+                "same_pitch": 31
+              },
+              "single_pitch_mode_differs_from_largest_group": 68
+            },
+            "4": {
+              "n": 113,
+              "actual": {
+                "same_direction_step": 45,
+                "opposite_direction": 54,
+                "same_direction_larger_interval": 5,
+                "same_pitch": 9
+              },
+              "pitch_mode_categories": {
+                "same_direction_step": 91,
+                "opposite_direction": 18,
+                "same_pitch": 4
+              },
+              "confusion": {
+                "same_direction_step -> same_direction_step": 42,
+                "opposite_direction -> same_direction_step": 41,
+                "opposite_direction -> opposite_direction": 12,
+                "same_direction_step -> opposite_direction": 2,
+                "same_direction_larger_interval -> opposite_direction": 2,
+                "same_direction_larger_interval -> same_direction_step": 3,
+                "same_pitch -> same_pitch": 2,
+                "same_pitch -> opposite_direction": 2,
+                "same_pitch -> same_direction_step": 5,
+                "same_direction_step -> same_pitch": 1,
+                "opposite_direction -> same_pitch": 1
+              },
+              "mean_category_probability": {
+                "same_pitch": 0.041946330990392994,
+                "opposite_direction": 0.3346305453276212,
+                "same_direction_step": 0.5782650215963346,
+                "same_direction_larger_interval": 0.045158112940864754
+              },
+              "largest_probability_group_counts": {
+                "same_direction_step": 80,
+                "opposite_direction": 32,
+                "same_pitch": 1
+              },
+              "single_pitch_mode_differs_from_largest_group": 16
+            },
+            "8": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          },
+          "equal": {
+            "2": {
+              "n": 166,
+              "actual": {
+                "repeat": 42,
+                "exit": 124
+              },
+              "pitch_mode_categories": {
+                "exit": 129,
+                "repeat": 37
+              },
+              "confusion": {
+                "repeat -> exit": 29,
+                "repeat -> repeat": 13,
+                "exit -> repeat": 24,
+                "exit -> exit": 100
+              },
+              "mean_category_probability": {
+                "repeat": 0.17172775476264868,
+                "exit": 0.8282722471708275
+              },
+              "largest_probability_group_counts": {
+                "exit": 142,
+                "repeat": 24
+              },
+              "single_pitch_mode_differs_from_largest_group": 13
+            },
+            "3": {
+              "n": 42,
+              "actual": {
+                "repeat": 18,
+                "exit": 24
+              },
+              "pitch_mode_categories": {
+                "exit": 25,
+                "repeat": 17
+              },
+              "confusion": {
+                "repeat -> exit": 11,
+                "repeat -> repeat": 7,
+                "exit -> repeat": 10,
+                "exit -> exit": 14
+              },
+              "mean_category_probability": {
+                "repeat": 0.29258133849084733,
+                "exit": 0.7074186659994579
+              },
+              "largest_probability_group_counts": {
+                "exit": 30,
+                "repeat": 12
+              },
+              "single_pitch_mode_differs_from_largest_group": 5
+            },
+            "4": {
+              "n": 18,
+              "actual": {
+                "repeat": 8,
+                "exit": 10
+              },
+              "pitch_mode_categories": {
+                "repeat": 8,
+                "exit": 10
+              },
+              "confusion": {
+                "repeat -> repeat": 4,
+                "exit -> repeat": 4,
+                "exit -> exit": 6,
+                "repeat -> exit": 4
+              },
+              "mean_category_probability": {
+                "repeat": 0.3440300668072369,
+                "exit": 0.6559699409537845
+              },
+              "largest_probability_group_counts": {
+                "exit": 12,
+                "repeat": 6
+              },
+              "single_pitch_mode_differs_from_largest_group": 2
+            },
+            "8": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            },
+            "16": {
+              "n": 0,
+              "actual": {},
+              "pitch_mode_categories": {},
+              "confusion": {},
+              "mean_category_probability": {},
+              "largest_probability_group_counts": {},
+              "single_pitch_mode_differs_from_largest_group": 0
+            }
+          }
+        }
+      }
+    }
+  ],
+  "archive_path": "training/research-archives/frozen-residuals-v134/traces.json.gz",
+  "uncompressed_sha256": "a9a18a4c3ad32ed906214d1b586b69fcbf510cc83028bc5200914d814d2f36b6",
+  "source_conditionals": 96112,
+  "native_conditionals": 11520,
+  "optimizer_updates": 0,
+  "installed": false
+}

@@ -1,0 +1,24 @@
+{
+  "all_checks_passed": true,
+  "training_sha256": "c7b733d1658f8c5d0c0cedf4ec9861e529b137c01cf5d15768c5519eb831cb07",
+  "results": [
+    {
+      "seed": 17,
+      "all_frozen_tensors_exact": true,
+      "half_optimizer_replay_exact": true,
+      "trainable_parameters": 180768
+    },
+    {
+      "seed": 29,
+      "all_frozen_tensors_exact": true,
+      "half_optimizer_replay_exact": true,
+      "trainable_parameters": 180768
+    }
+  ],
+  "optimizer_updates_replayed": 512,
+  "optimizer_updates_new_training": 1024,
+  "native96_cold_replays": 18,
+  "native32_cold_replays": 6,
+  "installed": false,
+  "scope": "All archived models/counters/freeze flags/schedules checked, all final source metrics and selected cold decoder replays. Exact256->512optimizer replay both seeds; first256not replayed. Cached frozen-core controls were already checked in v133. Source target category never determines pool membership; same cohort counts and all104common exposures checked."
+}
