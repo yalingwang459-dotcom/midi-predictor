@@ -1,0 +1,448 @@
+{
+  "result_report_sha256": "66488de4e37826370d8c11f70463a8e69a99a4fb2d12f4296328ecb71c5cfdde",
+  "results": [
+    {
+      "seed": 17,
+      "variant": "existing_source",
+      "before_rare": {
+        "n": 4,
+        "pitch_nll": 2.956017017364502,
+        "pitch_correct": 0,
+        "predicted_repeat": 4
+      },
+      "batch_probes": {
+        "common": {
+          "n": 8,
+          "raw_dot_negative": 2,
+          "rare_mean_nll_increases": 0,
+          "rare_mean_nll_decreases": 8,
+          "mean_rare_nll_delta": -0.009425044059753418,
+          "negative_raw_dot_but_actual_nll_decreases": 2,
+          "positive_raw_dot_but_actual_nll_increases": 0,
+          "after_exact_counts": [
+            0
+          ],
+          "after_repeat_counts": [
+            4
+          ]
+        },
+        "supplement": {
+          "n": 8,
+          "raw_dot_negative": 4,
+          "rare_mean_nll_increases": 0,
+          "rare_mean_nll_decreases": 8,
+          "mean_rare_nll_delta": -0.008953660726547241,
+          "negative_raw_dot_but_actual_nll_decreases": 4,
+          "positive_raw_dot_but_actual_nll_increases": 0,
+          "after_exact_counts": [
+            0
+          ],
+          "after_repeat_counts": [
+            4
+          ]
+        },
+        "full": {
+          "n": 8,
+          "raw_dot_negative": 1,
+          "rare_mean_nll_increases": 0,
+          "rare_mean_nll_decreases": 8,
+          "mean_rare_nll_delta": -0.009685039520263672,
+          "negative_raw_dot_but_actual_nll_decreases": 1,
+          "positive_raw_dot_but_actual_nll_increases": 0,
+          "after_exact_counts": [
+            0
+          ],
+          "after_repeat_counts": [
+            4
+          ]
+        }
+      },
+      "standalone": [
+        {
+          "kind": "rare_pitch_saved_adam",
+          "rare_nll_delta": -0.04693794250488281,
+          "normal_reference_nll_delta": 0.0010170539220175634,
+          "rare_after": {
+            "n": 4,
+            "pitch_nll": 2.909079074859619,
+            "pitch_correct": 0,
+            "predicted_repeat": 4
+          },
+          "legitimate_repeat_after": {
+            "n": 2,
+            "pitch_nll": 0.6449522972106934,
+            "pitch_correct": 2,
+            "predicted_repeat": 2
+          }
+        },
+        {
+          "kind": "momentum_decay_only",
+          "rare_nll_delta": -0.007642984390258789,
+          "normal_reference_nll_delta": 0.0008010069529214014,
+          "rare_after": {
+            "n": 4,
+            "pitch_nll": 2.948374032974243,
+            "pitch_correct": 0,
+            "predicted_repeat": 4
+          },
+          "legitimate_repeat_after": {
+            "n": 2,
+            "pitch_nll": 0.6289856433868408,
+            "pitch_correct": 2,
+            "predicted_repeat": 2
+          }
+        },
+        {
+          "kind": "rare_pitch_fresh_adam",
+          "rare_nll_delta": -0.19655799865722656,
+          "normal_reference_nll_delta": 0.004044453303019058,
+          "rare_after": {
+            "n": 4,
+            "pitch_nll": 2.7594590187072754,
+            "pitch_correct": 0,
+            "predicted_repeat": 4
+          },
+          "legitimate_repeat_after": {
+            "n": 2,
+            "pitch_nll": 0.6981253623962402,
+            "pitch_correct": 2,
+            "predicted_repeat": 2
+          }
+        }
+      ]
+    },
+    {
+      "seed": 17,
+      "variant": "plus_purcell",
+      "before_rare": {
+        "n": 4,
+        "pitch_nll": 2.675018787384033,
+        "pitch_correct": 0,
+        "predicted_repeat": 4
+      },
+      "batch_probes": {
+        "common": {
+          "n": 8,
+          "raw_dot_negative": 3,
+          "rare_mean_nll_increases": 0,
+          "rare_mean_nll_decreases": 8,
+          "mean_rare_nll_delta": -0.004155606031417847,
+          "negative_raw_dot_but_actual_nll_decreases": 3,
+          "positive_raw_dot_but_actual_nll_increases": 0,
+          "after_exact_counts": [
+            0
+          ],
+          "after_repeat_counts": [
+            4
+          ]
+        },
+        "supplement": {
+          "n": 8,
+          "raw_dot_negative": 4,
+          "rare_mean_nll_increases": 4,
+          "rare_mean_nll_decreases": 4,
+          "mean_rare_nll_delta": -0.001539379358291626,
+          "negative_raw_dot_but_actual_nll_decreases": 0,
+          "positive_raw_dot_but_actual_nll_increases": 0,
+          "after_exact_counts": [
+            0
+          ],
+          "after_repeat_counts": [
+            4
+          ]
+        },
+        "full": {
+          "n": 8,
+          "raw_dot_negative": 3,
+          "rare_mean_nll_increases": 1,
+          "rare_mean_nll_decreases": 7,
+          "mean_rare_nll_delta": -0.004034847021102905,
+          "negative_raw_dot_but_actual_nll_decreases": 2,
+          "positive_raw_dot_but_actual_nll_increases": 0,
+          "after_exact_counts": [
+            0
+          ],
+          "after_repeat_counts": [
+            4
+          ]
+        }
+      },
+      "standalone": [
+        {
+          "kind": "rare_pitch_saved_adam",
+          "rare_nll_delta": -0.0384218692779541,
+          "normal_reference_nll_delta": -0.0005721648534140478,
+          "rare_after": {
+            "n": 4,
+            "pitch_nll": 2.636596918106079,
+            "pitch_correct": 0,
+            "predicted_repeat": 4
+          },
+          "legitimate_repeat_after": {
+            "n": 2,
+            "pitch_nll": 0.5305579900741577,
+            "pitch_correct": 2,
+            "predicted_repeat": 2
+          }
+        },
+        {
+          "kind": "momentum_decay_only",
+          "rare_nll_delta": -0.0030198097229003906,
+          "normal_reference_nll_delta": -0.000370939572652329,
+          "rare_after": {
+            "n": 4,
+            "pitch_nll": 2.671998977661133,
+            "pitch_correct": 0,
+            "predicted_repeat": 4
+          },
+          "legitimate_repeat_after": {
+            "n": 2,
+            "pitch_nll": 0.5142913460731506,
+            "pitch_correct": 2,
+            "predicted_repeat": 2
+          }
+        },
+        {
+          "kind": "rare_pitch_fresh_adam",
+          "rare_nll_delta": -0.19250273704528809,
+          "normal_reference_nll_delta": 0.0009667873382568359,
+          "rare_after": {
+            "n": 4,
+            "pitch_nll": 2.482516050338745,
+            "pitch_correct": 0,
+            "predicted_repeat": 4
+          },
+          "legitimate_repeat_after": {
+            "n": 2,
+            "pitch_nll": 0.6007365584373474,
+            "pitch_correct": 2,
+            "predicted_repeat": 2
+          }
+        }
+      ]
+    },
+    {
+      "seed": 29,
+      "variant": "existing_source",
+      "before_rare": {
+        "n": 4,
+        "pitch_nll": 2.8399200439453125,
+        "pitch_correct": 1,
+        "predicted_repeat": 0
+      },
+      "batch_probes": {
+        "common": {
+          "n": 8,
+          "raw_dot_negative": 4,
+          "rare_mean_nll_increases": 4,
+          "rare_mean_nll_decreases": 4,
+          "mean_rare_nll_delta": -0.001996338367462158,
+          "negative_raw_dot_but_actual_nll_decreases": 1,
+          "positive_raw_dot_but_actual_nll_increases": 1,
+          "after_exact_counts": [
+            1
+          ],
+          "after_repeat_counts": [
+            0
+          ]
+        },
+        "supplement": {
+          "n": 8,
+          "raw_dot_negative": 3,
+          "rare_mean_nll_increases": 3,
+          "rare_mean_nll_decreases": 5,
+          "mean_rare_nll_delta": -0.002488762140274048,
+          "negative_raw_dot_but_actual_nll_decreases": 0,
+          "positive_raw_dot_but_actual_nll_increases": 0,
+          "after_exact_counts": [
+            1
+          ],
+          "after_repeat_counts": [
+            0
+          ]
+        },
+        "full": {
+          "n": 8,
+          "raw_dot_negative": 2,
+          "rare_mean_nll_increases": 3,
+          "rare_mean_nll_decreases": 5,
+          "mean_rare_nll_delta": -0.0024984776973724365,
+          "negative_raw_dot_but_actual_nll_decreases": 0,
+          "positive_raw_dot_but_actual_nll_increases": 1,
+          "after_exact_counts": [
+            1
+          ],
+          "after_repeat_counts": [
+            0
+          ]
+        }
+      },
+      "standalone": [
+        {
+          "kind": "rare_pitch_saved_adam",
+          "rare_nll_delta": -0.051697492599487305,
+          "normal_reference_nll_delta": -0.0005222558975219727,
+          "rare_after": {
+            "n": 4,
+            "pitch_nll": 2.788222551345825,
+            "pitch_correct": 1,
+            "predicted_repeat": 0
+          },
+          "legitimate_repeat_after": {
+            "n": 2,
+            "pitch_nll": 1.7679364681243896,
+            "pitch_correct": 0,
+            "predicted_repeat": 0
+          }
+        },
+        {
+          "kind": "momentum_decay_only",
+          "rare_nll_delta": -0.0006837844848632812,
+          "normal_reference_nll_delta": -0.00029349327087402344,
+          "rare_after": {
+            "n": 4,
+            "pitch_nll": 2.839236259460449,
+            "pitch_correct": 1,
+            "predicted_repeat": 0
+          },
+          "legitimate_repeat_after": {
+            "n": 2,
+            "pitch_nll": 1.7077441215515137,
+            "pitch_correct": 0,
+            "predicted_repeat": 0
+          }
+        },
+        {
+          "kind": "rare_pitch_fresh_adam",
+          "rare_nll_delta": -0.2225956916809082,
+          "normal_reference_nll_delta": 0.0021566152572631836,
+          "rare_after": {
+            "n": 4,
+            "pitch_nll": 2.6173243522644043,
+            "pitch_correct": 1,
+            "predicted_repeat": 0
+          },
+          "legitimate_repeat_after": {
+            "n": 2,
+            "pitch_nll": 1.9809608459472656,
+            "pitch_correct": 0,
+            "predicted_repeat": 0
+          }
+        }
+      ]
+    },
+    {
+      "seed": 29,
+      "variant": "plus_purcell",
+      "before_rare": {
+        "n": 4,
+        "pitch_nll": 2.2562642097473145,
+        "pitch_correct": 0,
+        "predicted_repeat": 4
+      },
+      "batch_probes": {
+        "common": {
+          "n": 8,
+          "raw_dot_negative": 5,
+          "rare_mean_nll_increases": 0,
+          "rare_mean_nll_decreases": 8,
+          "mean_rare_nll_delta": -0.021004021167755127,
+          "negative_raw_dot_but_actual_nll_decreases": 5,
+          "positive_raw_dot_but_actual_nll_increases": 0,
+          "after_exact_counts": [
+            0
+          ],
+          "after_repeat_counts": [
+            4
+          ]
+        },
+        "supplement": {
+          "n": 8,
+          "raw_dot_negative": 6,
+          "rare_mean_nll_increases": 2,
+          "rare_mean_nll_decreases": 6,
+          "mean_rare_nll_delta": -0.008901476860046387,
+          "negative_raw_dot_but_actual_nll_decreases": 4,
+          "positive_raw_dot_but_actual_nll_increases": 0,
+          "after_exact_counts": [
+            0
+          ],
+          "after_repeat_counts": [
+            4
+          ]
+        },
+        "full": {
+          "n": 8,
+          "raw_dot_negative": 4,
+          "rare_mean_nll_increases": 0,
+          "rare_mean_nll_decreases": 8,
+          "mean_rare_nll_delta": -0.01869434118270874,
+          "negative_raw_dot_but_actual_nll_decreases": 4,
+          "positive_raw_dot_but_actual_nll_increases": 0,
+          "after_exact_counts": [
+            0
+          ],
+          "after_repeat_counts": [
+            4
+          ]
+        }
+      },
+      "standalone": [
+        {
+          "kind": "rare_pitch_saved_adam",
+          "rare_nll_delta": -0.096527099609375,
+          "normal_reference_nll_delta": 0.0005115270614624023,
+          "rare_after": {
+            "n": 4,
+            "pitch_nll": 2.1597371101379395,
+            "pitch_correct": 0,
+            "predicted_repeat": 4
+          },
+          "legitimate_repeat_after": {
+            "n": 2,
+            "pitch_nll": 0.6126774549484253,
+            "pitch_correct": 2,
+            "predicted_repeat": 2
+          }
+        },
+        {
+          "kind": "momentum_decay_only",
+          "rare_nll_delta": -0.022472858428955078,
+          "normal_reference_nll_delta": 0.0005308787027997752,
+          "rare_after": {
+            "n": 4,
+            "pitch_nll": 2.2337913513183594,
+            "pitch_correct": 0,
+            "predicted_repeat": 4
+          },
+          "legitimate_repeat_after": {
+            "n": 2,
+            "pitch_nll": 0.5619497299194336,
+            "pitch_correct": 2,
+            "predicted_repeat": 2
+          }
+        },
+        {
+          "kind": "rare_pitch_fresh_adam",
+          "rare_nll_delta": -0.31595921516418457,
+          "normal_reference_nll_delta": -0.0006433725357055664,
+          "rare_after": {
+            "n": 4,
+            "pitch_nll": 1.9403049945831299,
+            "pitch_correct": 0,
+            "predicted_repeat": 4
+          },
+          "legitimate_repeat_after": {
+            "n": 2,
+            "pitch_nll": 0.8045854568481445,
+            "pitch_correct": 2,
+            "predicted_repeat": 2
+          }
+        }
+      ]
+    }
+  ],
+  "limits": "Four real rare-exit positions, one work, final checkpoints and8independent next-batch updates only. Mean loss reduction is not per-example improvement or changed argmax. No whole-training causal diagnosis, independent test musicality, continued training or useful-model claim.",
+  "permanent_training_updates": 0,
+  "installed": false
+}

@@ -1,0 +1,2348 @@
+{
+  "scope": "Posthoc descriptive TRAIN-source ranks, all pre-existing0/256/512points and both seeds/arms. Not preregistered independent evidence, no checkpoint selection or training. Target is used after inference only to identify its rank.",
+  "training_report_sha256": "2cb2c0d226f13c1d95b4748790114d4ed53a75bdcb98c22f005d1a4da089b38b",
+  "results": [
+    {
+      "seed": 17,
+      "variant": "existing_source",
+      "updates": 0,
+      "weight_path": "training/weights/research/vocal-expansion-v128-existing_source-seed17-step0.safetensors",
+      "weight_sha256": "4e7270c37d6e5cf5a50e72acb02dcb4ed996726c728bb5acd1add624578d37f2",
+      "details": [
+        {
+          "record_index": 23619,
+          "target_delta": 1,
+          "mode_delta": 0,
+          "target_rank": 5,
+          "target_probability": 0.06844858825206757,
+          "repeat_probability": 0.3660593032836914,
+          "target_minus_repeat_logit": -1.6767125129699707,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.3660593032836914
+            },
+            {
+              "delta": 2,
+              "probability": 0.1527741253376007
+            },
+            {
+              "delta": -2,
+              "probability": 0.10110738128423691
+            },
+            {
+              "delta": -1,
+              "probability": 0.08858026564121246
+            },
+            {
+              "delta": 1,
+              "probability": 0.06844858825206757
+            }
+          ]
+        },
+        {
+          "record_index": 23664,
+          "target_delta": -2,
+          "mode_delta": 0,
+          "target_rank": 4,
+          "target_probability": 0.0734497681260109,
+          "repeat_probability": 0.3975341022014618,
+          "target_minus_repeat_logit": -1.6886789798736572,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.3975341022014618
+            },
+            {
+              "delta": 2,
+              "probability": 0.1911722719669342
+            },
+            {
+              "delta": -1,
+              "probability": 0.09242550283670425
+            },
+            {
+              "delta": -2,
+              "probability": 0.0734497681260109
+            },
+            {
+              "delta": 1,
+              "probability": 0.05295290797948837
+            }
+          ]
+        },
+        {
+          "record_index": 23672,
+          "target_delta": -1,
+          "mode_delta": 0,
+          "target_rank": 3,
+          "target_probability": 0.1114475354552269,
+          "repeat_probability": 0.3959890305995941,
+          "target_minus_repeat_logit": -1.2678325176239014,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.3959890305995941
+            },
+            {
+              "delta": 2,
+              "probability": 0.19304679334163666
+            },
+            {
+              "delta": -1,
+              "probability": 0.1114475354552269
+            },
+            {
+              "delta": -2,
+              "probability": 0.09105048328638077
+            },
+            {
+              "delta": 12,
+              "probability": 0.05186818167567253
+            }
+          ]
+        },
+        {
+          "record_index": 23709,
+          "target_delta": 2,
+          "mode_delta": 0,
+          "target_rank": 2,
+          "target_probability": 0.11147880554199219,
+          "repeat_probability": 0.4562506377696991,
+          "target_minus_repeat_logit": -1.409207820892334,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.4562506377696991
+            },
+            {
+              "delta": 2,
+              "probability": 0.11147880554199219
+            },
+            {
+              "delta": -1,
+              "probability": 0.08671312034130096
+            },
+            {
+              "delta": 1,
+              "probability": 0.0658954381942749
+            },
+            {
+              "delta": -2,
+              "probability": 0.06580330431461334
+            }
+          ]
+        },
+        {
+          "record_index": 23707,
+          "target_delta": 0,
+          "mode_delta": 0,
+          "target_rank": 1,
+          "target_probability": 0.4038529396057129,
+          "repeat_probability": 0.4038529396057129,
+          "target_minus_repeat_logit": 0.0,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.4038529396057129
+            },
+            {
+              "delta": 2,
+              "probability": 0.12745344638824463
+            },
+            {
+              "delta": -1,
+              "probability": 0.11152730882167816
+            },
+            {
+              "delta": -2,
+              "probability": 0.10266940295696259
+            },
+            {
+              "delta": 1,
+              "probability": 0.08519447594881058
+            }
+          ]
+        },
+        {
+          "record_index": 23708,
+          "target_delta": 0,
+          "mode_delta": 0,
+          "target_rank": 1,
+          "target_probability": 0.4359171688556671,
+          "repeat_probability": 0.4359171688556671,
+          "target_minus_repeat_logit": 0.0,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.4359171688556671
+            },
+            {
+              "delta": 2,
+              "probability": 0.11615877598524094
+            },
+            {
+              "delta": -1,
+              "probability": 0.09690854698419571
+            },
+            {
+              "delta": -2,
+              "probability": 0.08515611290931702
+            },
+            {
+              "delta": 1,
+              "probability": 0.07845278084278107
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 17,
+      "variant": "existing_source",
+      "updates": 256,
+      "weight_path": "training/weights/research/vocal-expansion-v128-existing_source-seed17-step256.safetensors",
+      "weight_sha256": "4b0d378cd7197338ab27f7e83aaab4ac0a9dfc7fd504f60a4f746bfe7133dd37",
+      "details": [
+        {
+          "record_index": 23619,
+          "target_delta": 1,
+          "mode_delta": 0,
+          "target_rank": 7,
+          "target_probability": 0.03326384350657463,
+          "repeat_probability": 0.49971911311149597,
+          "target_minus_repeat_logit": -2.7095751762390137,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.49971911311149597
+            },
+            {
+              "delta": 2,
+              "probability": 0.17331773042678833
+            },
+            {
+              "delta": -2,
+              "probability": 0.06917557120323181
+            },
+            {
+              "delta": -1,
+              "probability": 0.039887044578790665
+            },
+            {
+              "delta": 12,
+              "probability": 0.037217531353235245
+            }
+          ]
+        },
+        {
+          "record_index": 23664,
+          "target_delta": -2,
+          "mode_delta": 0,
+          "target_rank": 3,
+          "target_probability": 0.05163648724555969,
+          "repeat_probability": 0.4523637592792511,
+          "target_minus_repeat_logit": -2.170258045196533,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.4523637592792511
+            },
+            {
+              "delta": 2,
+              "probability": 0.2566526532173157
+            },
+            {
+              "delta": -2,
+              "probability": 0.05163648724555969
+            },
+            {
+              "delta": -1,
+              "probability": 0.04227059334516525
+            },
+            {
+              "delta": 12,
+              "probability": 0.038085319101810455
+            }
+          ]
+        },
+        {
+          "record_index": 23672,
+          "target_delta": -1,
+          "mode_delta": 0,
+          "target_rank": 4,
+          "target_probability": 0.05600851774215698,
+          "repeat_probability": 0.5116032361984253,
+          "target_minus_repeat_logit": -2.212045669555664,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.5116032361984253
+            },
+            {
+              "delta": 2,
+              "probability": 0.21673047542572021
+            },
+            {
+              "delta": -2,
+              "probability": 0.06708112359046936
+            },
+            {
+              "delta": -1,
+              "probability": 0.05600851774215698
+            },
+            {
+              "delta": 12,
+              "probability": 0.037943579256534576
+            }
+          ]
+        },
+        {
+          "record_index": 23709,
+          "target_delta": 2,
+          "mode_delta": 0,
+          "target_rank": 2,
+          "target_probability": 0.12039865553379059,
+          "repeat_probability": 0.5166637897491455,
+          "target_minus_repeat_logit": -1.4565839767456055,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.5166637897491455
+            },
+            {
+              "delta": 2,
+              "probability": 0.12039865553379059
+            },
+            {
+              "delta": -2,
+              "probability": 0.051441945135593414
+            },
+            {
+              "delta": 12,
+              "probability": 0.04996354505419731
+            },
+            {
+              "delta": -1,
+              "probability": 0.04959286376833916
+            }
+          ]
+        },
+        {
+          "record_index": 23707,
+          "target_delta": 0,
+          "mode_delta": 0,
+          "target_rank": 1,
+          "target_probability": 0.5085720419883728,
+          "repeat_probability": 0.5085720419883728,
+          "target_minus_repeat_logit": 0.0,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.5085720419883728
+            },
+            {
+              "delta": 2,
+              "probability": 0.13100731372833252
+            },
+            {
+              "delta": -2,
+              "probability": 0.07669167220592499
+            },
+            {
+              "delta": -1,
+              "probability": 0.05966876447200775
+            },
+            {
+              "delta": 1,
+              "probability": 0.04742530733346939
+            }
+          ]
+        },
+        {
+          "record_index": 23708,
+          "target_delta": 0,
+          "mode_delta": 0,
+          "target_rank": 1,
+          "target_probability": 0.511854887008667,
+          "repeat_probability": 0.511854887008667,
+          "target_minus_repeat_logit": 0.0,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.511854887008667
+            },
+            {
+              "delta": 2,
+              "probability": 0.1222357228398323
+            },
+            {
+              "delta": -2,
+              "probability": 0.06596310436725616
+            },
+            {
+              "delta": -1,
+              "probability": 0.0550168976187706
+            },
+            {
+              "delta": 1,
+              "probability": 0.046956323087215424
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 17,
+      "variant": "existing_source",
+      "updates": 512,
+      "weight_path": "training/weights/research/vocal-expansion-v128-existing_source-seed17-step512.safetensors",
+      "weight_sha256": "cc1b396b7f41b780592170bb8e2441c1681e09dbcf89091c3b29c9495abee08d",
+      "details": [
+        {
+          "record_index": 23619,
+          "target_delta": 1,
+          "mode_delta": 0,
+          "target_rank": 7,
+          "target_probability": 0.02672831527888775,
+          "repeat_probability": 0.5205367207527161,
+          "target_minus_repeat_logit": -2.969136953353882,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.5205367207527161
+            },
+            {
+              "delta": 2,
+              "probability": 0.22743374109268188
+            },
+            {
+              "delta": -2,
+              "probability": 0.060760073363780975
+            },
+            {
+              "delta": -1,
+              "probability": 0.03061755932867527
+            },
+            {
+              "delta": 12,
+              "probability": 0.029922569170594215
+            }
+          ]
+        },
+        {
+          "record_index": 23664,
+          "target_delta": -2,
+          "mode_delta": 0,
+          "target_rank": 3,
+          "target_probability": 0.04103969782590866,
+          "repeat_probability": 0.4851576089859009,
+          "target_minus_repeat_logit": -2.4699339866638184,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.4851576089859009
+            },
+            {
+              "delta": 2,
+              "probability": 0.27525514364242554
+            },
+            {
+              "delta": -2,
+              "probability": 0.04103969782590866
+            },
+            {
+              "delta": 12,
+              "probability": 0.038657546043395996
+            },
+            {
+              "delta": -1,
+              "probability": 0.03143459931015968
+            }
+          ]
+        },
+        {
+          "record_index": 23672,
+          "target_delta": -1,
+          "mode_delta": 0,
+          "target_rank": 4,
+          "target_probability": 0.04229259863495827,
+          "repeat_probability": 0.54905104637146,
+          "target_minus_repeat_logit": -2.5635793209075928,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.54905104637146
+            },
+            {
+              "delta": 2,
+              "probability": 0.24309219419956207
+            },
+            {
+              "delta": -2,
+              "probability": 0.05155593529343605
+            },
+            {
+              "delta": -1,
+              "probability": 0.04229259863495827
+            },
+            {
+              "delta": 12,
+              "probability": 0.03000904805958271
+            }
+          ]
+        },
+        {
+          "record_index": 23709,
+          "target_delta": 2,
+          "mode_delta": 0,
+          "target_rank": 2,
+          "target_probability": 0.15791843831539154,
+          "repeat_probability": 0.5233926177024841,
+          "target_minus_repeat_logit": -1.1982531547546387,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.5233926177024841
+            },
+            {
+              "delta": 2,
+              "probability": 0.15791843831539154
+            },
+            {
+              "delta": 12,
+              "probability": 0.054005105048418045
+            },
+            {
+              "delta": -2,
+              "probability": 0.04809900373220444
+            },
+            {
+              "delta": -1,
+              "probability": 0.04270103573799133
+            }
+          ]
+        },
+        {
+          "record_index": 23707,
+          "target_delta": 0,
+          "mode_delta": 0,
+          "target_rank": 1,
+          "target_probability": 0.5403997898101807,
+          "repeat_probability": 0.5403997898101807,
+          "target_minus_repeat_logit": 0.0,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.5403997898101807
+            },
+            {
+              "delta": 2,
+              "probability": 0.155414879322052
+            },
+            {
+              "delta": -2,
+              "probability": 0.06475605815649033
+            },
+            {
+              "delta": -1,
+              "probability": 0.048514049500226974
+            },
+            {
+              "delta": 1,
+              "probability": 0.03571105748414993
+            }
+          ]
+        },
+        {
+          "record_index": 23708,
+          "target_delta": 0,
+          "mode_delta": 0,
+          "target_rank": 1,
+          "target_probability": 0.5289440155029297,
+          "repeat_probability": 0.5289440155029297,
+          "target_minus_repeat_logit": 0.0,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.5289440155029297
+            },
+            {
+              "delta": 2,
+              "probability": 0.15201832354068756
+            },
+            {
+              "delta": -2,
+              "probability": 0.05881606042385101
+            },
+            {
+              "delta": -1,
+              "probability": 0.04606522619724274
+            },
+            {
+              "delta": 12,
+              "probability": 0.03707157075405121
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 17,
+      "variant": "plus_purcell",
+      "updates": 0,
+      "weight_path": "training/weights/research/vocal-expansion-v128-plus_purcell-seed17-step0.safetensors",
+      "weight_sha256": "4e7270c37d6e5cf5a50e72acb02dcb4ed996726c728bb5acd1add624578d37f2",
+      "details": [
+        {
+          "record_index": 23619,
+          "target_delta": 1,
+          "mode_delta": 0,
+          "target_rank": 5,
+          "target_probability": 0.06844858825206757,
+          "repeat_probability": 0.3660593032836914,
+          "target_minus_repeat_logit": -1.6767125129699707,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.3660593032836914
+            },
+            {
+              "delta": 2,
+              "probability": 0.1527741253376007
+            },
+            {
+              "delta": -2,
+              "probability": 0.10110738128423691
+            },
+            {
+              "delta": -1,
+              "probability": 0.08858026564121246
+            },
+            {
+              "delta": 1,
+              "probability": 0.06844858825206757
+            }
+          ]
+        },
+        {
+          "record_index": 23664,
+          "target_delta": -2,
+          "mode_delta": 0,
+          "target_rank": 4,
+          "target_probability": 0.0734497681260109,
+          "repeat_probability": 0.3975341022014618,
+          "target_minus_repeat_logit": -1.6886789798736572,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.3975341022014618
+            },
+            {
+              "delta": 2,
+              "probability": 0.1911722719669342
+            },
+            {
+              "delta": -1,
+              "probability": 0.09242550283670425
+            },
+            {
+              "delta": -2,
+              "probability": 0.0734497681260109
+            },
+            {
+              "delta": 1,
+              "probability": 0.05295290797948837
+            }
+          ]
+        },
+        {
+          "record_index": 23672,
+          "target_delta": -1,
+          "mode_delta": 0,
+          "target_rank": 3,
+          "target_probability": 0.1114475354552269,
+          "repeat_probability": 0.3959890305995941,
+          "target_minus_repeat_logit": -1.2678325176239014,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.3959890305995941
+            },
+            {
+              "delta": 2,
+              "probability": 0.19304679334163666
+            },
+            {
+              "delta": -1,
+              "probability": 0.1114475354552269
+            },
+            {
+              "delta": -2,
+              "probability": 0.09105048328638077
+            },
+            {
+              "delta": 12,
+              "probability": 0.05186818167567253
+            }
+          ]
+        },
+        {
+          "record_index": 23709,
+          "target_delta": 2,
+          "mode_delta": 0,
+          "target_rank": 2,
+          "target_probability": 0.11147880554199219,
+          "repeat_probability": 0.4562506377696991,
+          "target_minus_repeat_logit": -1.409207820892334,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.4562506377696991
+            },
+            {
+              "delta": 2,
+              "probability": 0.11147880554199219
+            },
+            {
+              "delta": -1,
+              "probability": 0.08671312034130096
+            },
+            {
+              "delta": 1,
+              "probability": 0.0658954381942749
+            },
+            {
+              "delta": -2,
+              "probability": 0.06580330431461334
+            }
+          ]
+        },
+        {
+          "record_index": 23707,
+          "target_delta": 0,
+          "mode_delta": 0,
+          "target_rank": 1,
+          "target_probability": 0.4038529396057129,
+          "repeat_probability": 0.4038529396057129,
+          "target_minus_repeat_logit": 0.0,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.4038529396057129
+            },
+            {
+              "delta": 2,
+              "probability": 0.12745344638824463
+            },
+            {
+              "delta": -1,
+              "probability": 0.11152730882167816
+            },
+            {
+              "delta": -2,
+              "probability": 0.10266940295696259
+            },
+            {
+              "delta": 1,
+              "probability": 0.08519447594881058
+            }
+          ]
+        },
+        {
+          "record_index": 23708,
+          "target_delta": 0,
+          "mode_delta": 0,
+          "target_rank": 1,
+          "target_probability": 0.4359171688556671,
+          "repeat_probability": 0.4359171688556671,
+          "target_minus_repeat_logit": 0.0,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.4359171688556671
+            },
+            {
+              "delta": 2,
+              "probability": 0.11615877598524094
+            },
+            {
+              "delta": -1,
+              "probability": 0.09690854698419571
+            },
+            {
+              "delta": -2,
+              "probability": 0.08515611290931702
+            },
+            {
+              "delta": 1,
+              "probability": 0.07845278084278107
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 17,
+      "variant": "plus_purcell",
+      "updates": 256,
+      "weight_path": "training/weights/research/vocal-expansion-v128-plus_purcell-seed17-step256.safetensors",
+      "weight_sha256": "6c44a2db68ed2a2a54fba154a462e0c68806b1c64565cfa6efd5381702ccc35c",
+      "details": [
+        {
+          "record_index": 23619,
+          "target_delta": 1,
+          "mode_delta": 0,
+          "target_rank": 3,
+          "target_probability": 0.07940065115690231,
+          "repeat_probability": 0.6965342164039612,
+          "target_minus_repeat_logit": -2.1716103553771973,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.6965342164039612
+            },
+            {
+              "delta": 2,
+              "probability": 0.08083593100309372
+            },
+            {
+              "delta": 1,
+              "probability": 0.07940065115690231
+            },
+            {
+              "delta": -2,
+              "probability": 0.0380721390247345
+            },
+            {
+              "delta": -1,
+              "probability": 0.0341634601354599
+            }
+          ]
+        },
+        {
+          "record_index": 23664,
+          "target_delta": -2,
+          "mode_delta": 0,
+          "target_rank": 5,
+          "target_probability": 0.030078677460551262,
+          "repeat_probability": 0.6855064034461975,
+          "target_minus_repeat_logit": -3.1263413429260254,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.6855064034461975
+            },
+            {
+              "delta": 2,
+              "probability": 0.07813939452171326
+            },
+            {
+              "delta": 1,
+              "probability": 0.061621032655239105
+            },
+            {
+              "delta": -1,
+              "probability": 0.03571588173508644
+            },
+            {
+              "delta": -2,
+              "probability": 0.030078677460551262
+            }
+          ]
+        },
+        {
+          "record_index": 23672,
+          "target_delta": -1,
+          "mode_delta": 0,
+          "target_rank": 4,
+          "target_probability": 0.04242809861898422,
+          "repeat_probability": 0.7157038450241089,
+          "target_minus_repeat_logit": -2.825455665588379,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.7157038450241089
+            },
+            {
+              "delta": 2,
+              "probability": 0.0703541561961174
+            },
+            {
+              "delta": 1,
+              "probability": 0.0594334751367569
+            },
+            {
+              "delta": -1,
+              "probability": 0.04242809861898422
+            },
+            {
+              "delta": -2,
+              "probability": 0.03556064888834953
+            }
+          ]
+        },
+        {
+          "record_index": 23709,
+          "target_delta": 2,
+          "mode_delta": 0,
+          "target_rank": 3,
+          "target_probability": 0.04661937057971954,
+          "repeat_probability": 0.7012507915496826,
+          "target_minus_repeat_logit": -2.7108495235443115,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.7012507915496826
+            },
+            {
+              "delta": 1,
+              "probability": 0.07120298594236374
+            },
+            {
+              "delta": 2,
+              "probability": 0.04661937057971954
+            },
+            {
+              "delta": -1,
+              "probability": 0.037627555429935455
+            },
+            {
+              "delta": -2,
+              "probability": 0.02904718555510044
+            }
+          ]
+        },
+        {
+          "record_index": 23707,
+          "target_delta": 0,
+          "mode_delta": 0,
+          "target_rank": 1,
+          "target_probability": 0.6989216804504395,
+          "repeat_probability": 0.6989216804504395,
+          "target_minus_repeat_logit": 0.0,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.6989216804504395
+            },
+            {
+              "delta": 1,
+              "probability": 0.07482696324586868
+            },
+            {
+              "delta": -1,
+              "probability": 0.04520246386528015
+            },
+            {
+              "delta": -2,
+              "probability": 0.04074938967823982
+            },
+            {
+              "delta": 2,
+              "probability": 0.04040658846497536
+            }
+          ]
+        },
+        {
+          "record_index": 23708,
+          "target_delta": 0,
+          "mode_delta": 0,
+          "target_rank": 1,
+          "target_probability": 0.6984851360321045,
+          "repeat_probability": 0.6984851360321045,
+          "target_minus_repeat_logit": 0.0,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.6984851360321045
+            },
+            {
+              "delta": 1,
+              "probability": 0.07671058177947998
+            },
+            {
+              "delta": 2,
+              "probability": 0.04219338670372963
+            },
+            {
+              "delta": -1,
+              "probability": 0.04059986025094986
+            },
+            {
+              "delta": -2,
+              "probability": 0.03498435765504837
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 17,
+      "variant": "plus_purcell",
+      "updates": 512,
+      "weight_path": "training/weights/research/vocal-expansion-v128-plus_purcell-seed17-step512.safetensors",
+      "weight_sha256": "6e9595bdb89f7c6e3cacd5ac6c7fca5a18960ca2ffb5c8069873b6f5b73e9d92",
+      "details": [
+        {
+          "record_index": 23619,
+          "target_delta": 1,
+          "mode_delta": 0,
+          "target_rank": 2,
+          "target_probability": 0.14441224932670593,
+          "repeat_probability": 0.5914301872253418,
+          "target_minus_repeat_logit": -1.4098715782165527,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.5914301872253418
+            },
+            {
+              "delta": 1,
+              "probability": 0.14441224932670593
+            },
+            {
+              "delta": 2,
+              "probability": 0.10995303094387054
+            },
+            {
+              "delta": -2,
+              "probability": 0.04256134107708931
+            },
+            {
+              "delta": -1,
+              "probability": 0.037481639534235
+            }
+          ]
+        },
+        {
+          "record_index": 23664,
+          "target_delta": -2,
+          "mode_delta": 0,
+          "target_rank": 5,
+          "target_probability": 0.03570086136460304,
+          "repeat_probability": 0.5837720632553101,
+          "target_minus_repeat_logit": -2.7943358421325684,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.5837720632553101
+            },
+            {
+              "delta": 1,
+              "probability": 0.10742593556642532
+            },
+            {
+              "delta": 2,
+              "probability": 0.09837726503610611
+            },
+            {
+              "delta": -1,
+              "probability": 0.04386072978377342
+            },
+            {
+              "delta": -2,
+              "probability": 0.03570086136460304
+            }
+          ]
+        },
+        {
+          "record_index": 23672,
+          "target_delta": -1,
+          "mode_delta": 0,
+          "target_rank": 4,
+          "target_probability": 0.05542832985520363,
+          "repeat_probability": 0.6038872003555298,
+          "target_minus_repeat_logit": -2.388296604156494,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.6038872003555298
+            },
+            {
+              "delta": 1,
+              "probability": 0.10008762776851654
+            },
+            {
+              "delta": 2,
+              "probability": 0.094934843480587
+            },
+            {
+              "delta": -1,
+              "probability": 0.05542832985520363
+            },
+            {
+              "delta": -2,
+              "probability": 0.04584021493792534
+            }
+          ]
+        },
+        {
+          "record_index": 23709,
+          "target_delta": 2,
+          "mode_delta": 0,
+          "target_rank": 3,
+          "target_probability": 0.07888645678758621,
+          "repeat_probability": 0.5658807754516602,
+          "target_minus_repeat_logit": -1.9703738689422607,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.5658807754516602
+            },
+            {
+              "delta": 1,
+              "probability": 0.13442647457122803
+            },
+            {
+              "delta": 2,
+              "probability": 0.07888645678758621
+            },
+            {
+              "delta": -1,
+              "probability": 0.053574226796627045
+            },
+            {
+              "delta": -2,
+              "probability": 0.04139203205704689
+            }
+          ]
+        },
+        {
+          "record_index": 23707,
+          "target_delta": 0,
+          "mode_delta": 0,
+          "target_rank": 1,
+          "target_probability": 0.6139993071556091,
+          "repeat_probability": 0.6139993071556091,
+          "target_minus_repeat_logit": 0.0,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.6139993071556091
+            },
+            {
+              "delta": 1,
+              "probability": 0.12614178657531738
+            },
+            {
+              "delta": -1,
+              "probability": 0.060474131256341934
+            },
+            {
+              "delta": 2,
+              "probability": 0.0573931559920311
+            },
+            {
+              "delta": -2,
+              "probability": 0.050870660692453384
+            }
+          ]
+        },
+        {
+          "record_index": 23708,
+          "target_delta": 0,
+          "mode_delta": 0,
+          "target_rank": 1,
+          "target_probability": 0.5815677046775818,
+          "repeat_probability": 0.5815677046775818,
+          "target_minus_repeat_logit": 0.0,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.5815677046775818
+            },
+            {
+              "delta": 1,
+              "probability": 0.13846158981323242
+            },
+            {
+              "delta": 2,
+              "probability": 0.06693580746650696
+            },
+            {
+              "delta": -1,
+              "probability": 0.057301413267850876
+            },
+            {
+              "delta": -2,
+              "probability": 0.04729430004954338
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 29,
+      "variant": "existing_source",
+      "updates": 0,
+      "weight_path": "training/weights/research/vocal-expansion-v128-existing_source-seed29-step0.safetensors",
+      "weight_sha256": "9071e76eb532b51101a2d47a3547a53ba0af290a37a57f8af1a184dcb1d7853f",
+      "details": [
+        {
+          "record_index": 23619,
+          "target_delta": 1,
+          "mode_delta": 0,
+          "target_rank": 12,
+          "target_probability": 0.008330665528774261,
+          "repeat_probability": 0.396325021982193,
+          "target_minus_repeat_logit": -3.8622913360595703,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.396325021982193
+            },
+            {
+              "delta": -1,
+              "probability": 0.17771238088607788
+            },
+            {
+              "delta": 2,
+              "probability": 0.1361803263425827
+            },
+            {
+              "delta": -2,
+              "probability": 0.13526615500450134
+            },
+            {
+              "delta": 4,
+              "probability": 0.019825411960482597
+            }
+          ]
+        },
+        {
+          "record_index": 23664,
+          "target_delta": -2,
+          "mode_delta": 0,
+          "target_rank": 3,
+          "target_probability": 0.1440219283103943,
+          "repeat_probability": 0.4338013231754303,
+          "target_minus_repeat_logit": -1.102621078491211,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.4338013231754303
+            },
+            {
+              "delta": -1,
+              "probability": 0.1523604840040207
+            },
+            {
+              "delta": -2,
+              "probability": 0.1440219283103943
+            },
+            {
+              "delta": 2,
+              "probability": 0.07293763011693954
+            },
+            {
+              "delta": 4,
+              "probability": 0.038792431354522705
+            }
+          ]
+        },
+        {
+          "record_index": 23672,
+          "target_delta": -1,
+          "mode_delta": 0,
+          "target_rank": 3,
+          "target_probability": 0.08559013158082962,
+          "repeat_probability": 0.47957462072372437,
+          "target_minus_repeat_logit": -1.7233295440673828,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.47957462072372437
+            },
+            {
+              "delta": -2,
+              "probability": 0.11448534578084946
+            },
+            {
+              "delta": -1,
+              "probability": 0.08559013158082962
+            },
+            {
+              "delta": 2,
+              "probability": 0.07265466451644897
+            },
+            {
+              "delta": 4,
+              "probability": 0.05711155757308006
+            }
+          ]
+        },
+        {
+          "record_index": 23709,
+          "target_delta": 2,
+          "mode_delta": 0,
+          "target_rank": 4,
+          "target_probability": 0.05412805452942848,
+          "repeat_probability": 0.5789603590965271,
+          "target_minus_repeat_logit": -2.3698813915252686,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.5789603590965271
+            },
+            {
+              "delta": -2,
+              "probability": 0.13118693232536316
+            },
+            {
+              "delta": -1,
+              "probability": 0.07777257263660431
+            },
+            {
+              "delta": 2,
+              "probability": 0.05412805452942848
+            },
+            {
+              "delta": 4,
+              "probability": 0.026637103408575058
+            }
+          ]
+        },
+        {
+          "record_index": 23707,
+          "target_delta": 0,
+          "mode_delta": 0,
+          "target_rank": 1,
+          "target_probability": 0.5807044506072998,
+          "repeat_probability": 0.5807044506072998,
+          "target_minus_repeat_logit": 0.0,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.5807044506072998
+            },
+            {
+              "delta": -2,
+              "probability": 0.1341581791639328
+            },
+            {
+              "delta": -1,
+              "probability": 0.06817179918289185
+            },
+            {
+              "delta": 2,
+              "probability": 0.04549771174788475
+            },
+            {
+              "delta": 4,
+              "probability": 0.02637655660510063
+            }
+          ]
+        },
+        {
+          "record_index": 23708,
+          "target_delta": 0,
+          "mode_delta": 0,
+          "target_rank": 1,
+          "target_probability": 0.5961260795593262,
+          "repeat_probability": 0.5961260795593262,
+          "target_minus_repeat_logit": 0.0,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.5961260795593262
+            },
+            {
+              "delta": -2,
+              "probability": 0.1348113715648651
+            },
+            {
+              "delta": -1,
+              "probability": 0.07098072022199631
+            },
+            {
+              "delta": 2,
+              "probability": 0.044764194637537
+            },
+            {
+              "delta": 4,
+              "probability": 0.02329276129603386
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 29,
+      "variant": "existing_source",
+      "updates": 256,
+      "weight_path": "training/weights/research/vocal-expansion-v128-existing_source-seed29-step256.safetensors",
+      "weight_sha256": "e450a689549ba4b1651e0b453317c00ec38eb7a50601755c9f7ec8372dfc779f",
+      "details": [
+        {
+          "record_index": 23619,
+          "target_delta": 1,
+          "mode_delta": 0,
+          "target_rank": 12,
+          "target_probability": 0.009566853754222393,
+          "repeat_probability": 0.28156155347824097,
+          "target_minus_repeat_logit": -3.382046699523926,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.28156155347824097
+            },
+            {
+              "delta": -2,
+              "probability": 0.21198271214962006
+            },
+            {
+              "delta": -1,
+              "probability": 0.1748003363609314
+            },
+            {
+              "delta": 2,
+              "probability": 0.13043701648712158
+            },
+            {
+              "delta": 5,
+              "probability": 0.03897381201386452
+            }
+          ]
+        },
+        {
+          "record_index": 23664,
+          "target_delta": -2,
+          "mode_delta": 0,
+          "target_rank": 2,
+          "target_probability": 0.20181728899478912,
+          "repeat_probability": 0.3087197244167328,
+          "target_minus_repeat_logit": -0.42507100105285645,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.3087197244167328
+            },
+            {
+              "delta": -2,
+              "probability": 0.20181728899478912
+            },
+            {
+              "delta": -1,
+              "probability": 0.14766152203083038
+            },
+            {
+              "delta": 2,
+              "probability": 0.05877203494310379
+            },
+            {
+              "delta": 4,
+              "probability": 0.05585281178355217
+            }
+          ]
+        },
+        {
+          "record_index": 23672,
+          "target_delta": -1,
+          "mode_delta": 0,
+          "target_rank": 3,
+          "target_probability": 0.09416348487138748,
+          "repeat_probability": 0.36327776312828064,
+          "target_minus_repeat_logit": -1.350135326385498,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.36327776312828064
+            },
+            {
+              "delta": -2,
+              "probability": 0.10304001718759537
+            },
+            {
+              "delta": -1,
+              "probability": 0.09416348487138748
+            },
+            {
+              "delta": 4,
+              "probability": 0.08977563679218292
+            },
+            {
+              "delta": 2,
+              "probability": 0.0679376944899559
+            }
+          ]
+        },
+        {
+          "record_index": 23709,
+          "target_delta": 2,
+          "mode_delta": 0,
+          "target_rank": 4,
+          "target_probability": 0.05747131630778313,
+          "repeat_probability": 0.302390456199646,
+          "target_minus_repeat_logit": -1.660433053970337,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.302390456199646
+            },
+            {
+              "delta": -2,
+              "probability": 0.22187621891498566
+            },
+            {
+              "delta": -1,
+              "probability": 0.1620120406150818
+            },
+            {
+              "delta": 2,
+              "probability": 0.05747131630778313
+            },
+            {
+              "delta": 4,
+              "probability": 0.04920796677470207
+            }
+          ]
+        },
+        {
+          "record_index": 23707,
+          "target_delta": 0,
+          "mode_delta": 0,
+          "target_rank": 1,
+          "target_probability": 0.289973646402359,
+          "repeat_probability": 0.289973646402359,
+          "target_minus_repeat_logit": 0.0,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.289973646402359
+            },
+            {
+              "delta": -2,
+              "probability": 0.2619656026363373
+            },
+            {
+              "delta": -1,
+              "probability": 0.12960180640220642
+            },
+            {
+              "delta": -12,
+              "probability": 0.06021568179130554
+            },
+            {
+              "delta": 4,
+              "probability": 0.045285664498806
+            }
+          ]
+        },
+        {
+          "record_index": 23708,
+          "target_delta": 0,
+          "mode_delta": 0,
+          "target_rank": 1,
+          "target_probability": 0.28882545232772827,
+          "repeat_probability": 0.28882545232772827,
+          "target_minus_repeat_logit": 0.0,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.28882545232772827
+            },
+            {
+              "delta": -2,
+              "probability": 0.25093746185302734
+            },
+            {
+              "delta": -1,
+              "probability": 0.15365102887153625
+            },
+            {
+              "delta": -12,
+              "probability": 0.05229031667113304
+            },
+            {
+              "delta": 2,
+              "probability": 0.0457405261695385
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 29,
+      "variant": "existing_source",
+      "updates": 512,
+      "weight_path": "training/weights/research/vocal-expansion-v128-existing_source-seed29-step512.safetensors",
+      "weight_sha256": "ac747326c8e5af36303073b7678f940958fecddaa44d03b6a4d7919906a4c9b9",
+      "details": [
+        {
+          "record_index": 23619,
+          "target_delta": 1,
+          "mode_delta": -1,
+          "target_rank": 16,
+          "target_probability": 0.004346358124166727,
+          "repeat_probability": 0.1433403342962265,
+          "target_minus_repeat_logit": -3.4958834648132324,
+          "top5": [
+            {
+              "delta": -1,
+              "probability": 0.27199283242225647
+            },
+            {
+              "delta": -2,
+              "probability": 0.2407018542289734
+            },
+            {
+              "delta": 0,
+              "probability": 0.1433403342962265
+            },
+            {
+              "delta": 2,
+              "probability": 0.12448357790708542
+            },
+            {
+              "delta": 5,
+              "probability": 0.037454813718795776
+            }
+          ]
+        },
+        {
+          "record_index": 23664,
+          "target_delta": -2,
+          "mode_delta": -1,
+          "target_rank": 2,
+          "target_probability": 0.21817804872989655,
+          "repeat_probability": 0.1662479192018509,
+          "target_minus_repeat_logit": 0.2718312740325928,
+          "top5": [
+            {
+              "delta": -1,
+              "probability": 0.3107812702655792
+            },
+            {
+              "delta": -2,
+              "probability": 0.21817804872989655
+            },
+            {
+              "delta": 0,
+              "probability": 0.1662479192018509
+            },
+            {
+              "delta": -12,
+              "probability": 0.06400807946920395
+            },
+            {
+              "delta": 4,
+              "probability": 0.051478300243616104
+            }
+          ]
+        },
+        {
+          "record_index": 23672,
+          "target_delta": -1,
+          "mode_delta": -1,
+          "target_rank": 1,
+          "target_probability": 0.26579272747039795,
+          "repeat_probability": 0.21701844036579132,
+          "target_minus_repeat_logit": 0.20273447036743164,
+          "top5": [
+            {
+              "delta": -1,
+              "probability": 0.26579272747039795
+            },
+            {
+              "delta": 0,
+              "probability": 0.21701844036579132
+            },
+            {
+              "delta": -2,
+              "probability": 0.10875397175550461
+            },
+            {
+              "delta": 4,
+              "probability": 0.1042286679148674
+            },
+            {
+              "delta": -12,
+              "probability": 0.04757695272564888
+            }
+          ]
+        },
+        {
+          "record_index": 23709,
+          "target_delta": 2,
+          "mode_delta": -1,
+          "target_rank": 6,
+          "target_probability": 0.046245966106653214,
+          "repeat_probability": 0.1663692444562912,
+          "target_minus_repeat_logit": -1.2802355289459229,
+          "top5": [
+            {
+              "delta": -1,
+              "probability": 0.2742207944393158
+            },
+            {
+              "delta": -2,
+              "probability": 0.24145852029323578
+            },
+            {
+              "delta": 0,
+              "probability": 0.1663692444562912
+            },
+            {
+              "delta": -12,
+              "probability": 0.06440334022045135
+            },
+            {
+              "delta": 4,
+              "probability": 0.04721337556838989
+            }
+          ]
+        },
+        {
+          "record_index": 23707,
+          "target_delta": 0,
+          "mode_delta": -2,
+          "target_rank": 3,
+          "target_probability": 0.18944332003593445,
+          "repeat_probability": 0.18944332003593445,
+          "target_minus_repeat_logit": 0.0,
+          "top5": [
+            {
+              "delta": -2,
+              "probability": 0.2746661901473999
+            },
+            {
+              "delta": -1,
+              "probability": 0.206848606467247
+            },
+            {
+              "delta": 0,
+              "probability": 0.18944332003593445
+            },
+            {
+              "delta": -12,
+              "probability": 0.08883241564035416
+            },
+            {
+              "delta": -10,
+              "probability": 0.04344061017036438
+            }
+          ]
+        },
+        {
+          "record_index": 23708,
+          "target_delta": 0,
+          "mode_delta": -2,
+          "target_rank": 3,
+          "target_probability": 0.1722135692834854,
+          "repeat_probability": 0.1722135692834854,
+          "target_minus_repeat_logit": 0.0,
+          "top5": [
+            {
+              "delta": -2,
+              "probability": 0.27064454555511475
+            },
+            {
+              "delta": -1,
+              "probability": 0.2383870631456375
+            },
+            {
+              "delta": 0,
+              "probability": 0.1722135692834854
+            },
+            {
+              "delta": -12,
+              "probability": 0.07743769139051437
+            },
+            {
+              "delta": -10,
+              "probability": 0.04255237430334091
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 29,
+      "variant": "plus_purcell",
+      "updates": 0,
+      "weight_path": "training/weights/research/vocal-expansion-v128-plus_purcell-seed29-step0.safetensors",
+      "weight_sha256": "9071e76eb532b51101a2d47a3547a53ba0af290a37a57f8af1a184dcb1d7853f",
+      "details": [
+        {
+          "record_index": 23619,
+          "target_delta": 1,
+          "mode_delta": 0,
+          "target_rank": 12,
+          "target_probability": 0.008330665528774261,
+          "repeat_probability": 0.396325021982193,
+          "target_minus_repeat_logit": -3.8622913360595703,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.396325021982193
+            },
+            {
+              "delta": -1,
+              "probability": 0.17771238088607788
+            },
+            {
+              "delta": 2,
+              "probability": 0.1361803263425827
+            },
+            {
+              "delta": -2,
+              "probability": 0.13526615500450134
+            },
+            {
+              "delta": 4,
+              "probability": 0.019825411960482597
+            }
+          ]
+        },
+        {
+          "record_index": 23664,
+          "target_delta": -2,
+          "mode_delta": 0,
+          "target_rank": 3,
+          "target_probability": 0.1440219283103943,
+          "repeat_probability": 0.4338013231754303,
+          "target_minus_repeat_logit": -1.102621078491211,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.4338013231754303
+            },
+            {
+              "delta": -1,
+              "probability": 0.1523604840040207
+            },
+            {
+              "delta": -2,
+              "probability": 0.1440219283103943
+            },
+            {
+              "delta": 2,
+              "probability": 0.07293763011693954
+            },
+            {
+              "delta": 4,
+              "probability": 0.038792431354522705
+            }
+          ]
+        },
+        {
+          "record_index": 23672,
+          "target_delta": -1,
+          "mode_delta": 0,
+          "target_rank": 3,
+          "target_probability": 0.08559013158082962,
+          "repeat_probability": 0.47957462072372437,
+          "target_minus_repeat_logit": -1.7233295440673828,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.47957462072372437
+            },
+            {
+              "delta": -2,
+              "probability": 0.11448534578084946
+            },
+            {
+              "delta": -1,
+              "probability": 0.08559013158082962
+            },
+            {
+              "delta": 2,
+              "probability": 0.07265466451644897
+            },
+            {
+              "delta": 4,
+              "probability": 0.05711155757308006
+            }
+          ]
+        },
+        {
+          "record_index": 23709,
+          "target_delta": 2,
+          "mode_delta": 0,
+          "target_rank": 4,
+          "target_probability": 0.05412805452942848,
+          "repeat_probability": 0.5789603590965271,
+          "target_minus_repeat_logit": -2.3698813915252686,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.5789603590965271
+            },
+            {
+              "delta": -2,
+              "probability": 0.13118693232536316
+            },
+            {
+              "delta": -1,
+              "probability": 0.07777257263660431
+            },
+            {
+              "delta": 2,
+              "probability": 0.05412805452942848
+            },
+            {
+              "delta": 4,
+              "probability": 0.026637103408575058
+            }
+          ]
+        },
+        {
+          "record_index": 23707,
+          "target_delta": 0,
+          "mode_delta": 0,
+          "target_rank": 1,
+          "target_probability": 0.5807044506072998,
+          "repeat_probability": 0.5807044506072998,
+          "target_minus_repeat_logit": 0.0,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.5807044506072998
+            },
+            {
+              "delta": -2,
+              "probability": 0.1341581791639328
+            },
+            {
+              "delta": -1,
+              "probability": 0.06817179918289185
+            },
+            {
+              "delta": 2,
+              "probability": 0.04549771174788475
+            },
+            {
+              "delta": 4,
+              "probability": 0.02637655660510063
+            }
+          ]
+        },
+        {
+          "record_index": 23708,
+          "target_delta": 0,
+          "mode_delta": 0,
+          "target_rank": 1,
+          "target_probability": 0.5961260795593262,
+          "repeat_probability": 0.5961260795593262,
+          "target_minus_repeat_logit": 0.0,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.5961260795593262
+            },
+            {
+              "delta": -2,
+              "probability": 0.1348113715648651
+            },
+            {
+              "delta": -1,
+              "probability": 0.07098072022199631
+            },
+            {
+              "delta": 2,
+              "probability": 0.044764194637537
+            },
+            {
+              "delta": 4,
+              "probability": 0.02329276129603386
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 29,
+      "variant": "plus_purcell",
+      "updates": 256,
+      "weight_path": "training/weights/research/vocal-expansion-v128-plus_purcell-seed29-step256.safetensors",
+      "weight_sha256": "b5db4fe45934aaab198fc20f69ce17254600163237aada2ad4620d8ddf6e7d99",
+      "details": [
+        {
+          "record_index": 23619,
+          "target_delta": 1,
+          "mode_delta": 0,
+          "target_rank": 5,
+          "target_probability": 0.057266347110271454,
+          "repeat_probability": 0.5471375584602356,
+          "target_minus_repeat_logit": -2.2569870948791504,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.5471375584602356
+            },
+            {
+              "delta": 2,
+              "probability": 0.11471989750862122
+            },
+            {
+              "delta": -1,
+              "probability": 0.09165158122777939
+            },
+            {
+              "delta": -2,
+              "probability": 0.09057290852069855
+            },
+            {
+              "delta": 1,
+              "probability": 0.057266347110271454
+            }
+          ]
+        },
+        {
+          "record_index": 23664,
+          "target_delta": -2,
+          "mode_delta": 0,
+          "target_rank": 2,
+          "target_probability": 0.08615288138389587,
+          "repeat_probability": 0.5687207579612732,
+          "target_minus_repeat_logit": -1.8872661590576172,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.5687207579612732
+            },
+            {
+              "delta": -2,
+              "probability": 0.08615288138389587
+            },
+            {
+              "delta": -1,
+              "probability": 0.08050613105297089
+            },
+            {
+              "delta": 2,
+              "probability": 0.07912671566009521
+            },
+            {
+              "delta": 1,
+              "probability": 0.07281126827001572
+            }
+          ]
+        },
+        {
+          "record_index": 23672,
+          "target_delta": -1,
+          "mode_delta": 0,
+          "target_rank": 2,
+          "target_probability": 0.16691748797893524,
+          "repeat_probability": 0.5179403424263,
+          "target_minus_repeat_logit": -1.1323604583740234,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.5179403424263
+            },
+            {
+              "delta": -1,
+              "probability": 0.16691748797893524
+            },
+            {
+              "delta": -2,
+              "probability": 0.08197585493326187
+            },
+            {
+              "delta": 2,
+              "probability": 0.06564261019229889
+            },
+            {
+              "delta": 1,
+              "probability": 0.03707212954759598
+            }
+          ]
+        },
+        {
+          "record_index": 23709,
+          "target_delta": 2,
+          "mode_delta": 0,
+          "target_rank": 4,
+          "target_probability": 0.08752242475748062,
+          "repeat_probability": 0.5184053778648376,
+          "target_minus_repeat_logit": -1.778862476348877,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.5184053778648376
+            },
+            {
+              "delta": -1,
+              "probability": 0.13332971930503845
+            },
+            {
+              "delta": -2,
+              "probability": 0.0895843505859375
+            },
+            {
+              "delta": 2,
+              "probability": 0.08752242475748062
+            },
+            {
+              "delta": 1,
+              "probability": 0.05210244655609131
+            }
+          ]
+        },
+        {
+          "record_index": 23707,
+          "target_delta": 0,
+          "mode_delta": 0,
+          "target_rank": 1,
+          "target_probability": 0.5792168974876404,
+          "repeat_probability": 0.5792168974876404,
+          "target_minus_repeat_logit": 0.0,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.5792168974876404
+            },
+            {
+              "delta": -1,
+              "probability": 0.10325674712657928
+            },
+            {
+              "delta": -2,
+              "probability": 0.09934189170598984
+            },
+            {
+              "delta": 2,
+              "probability": 0.0587899349629879
+            },
+            {
+              "delta": 1,
+              "probability": 0.041351549327373505
+            }
+          ]
+        },
+        {
+          "record_index": 23708,
+          "target_delta": 0,
+          "mode_delta": 0,
+          "target_rank": 1,
+          "target_probability": 0.5443846583366394,
+          "repeat_probability": 0.5443846583366394,
+          "target_minus_repeat_logit": 0.0,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.5443846583366394
+            },
+            {
+              "delta": -1,
+              "probability": 0.1281411498785019
+            },
+            {
+              "delta": -2,
+              "probability": 0.09520415216684341
+            },
+            {
+              "delta": 2,
+              "probability": 0.07118085771799088
+            },
+            {
+              "delta": 1,
+              "probability": 0.04368530958890915
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 29,
+      "variant": "plus_purcell",
+      "updates": 512,
+      "weight_path": "training/weights/research/vocal-expansion-v128-plus_purcell-seed29-step512.safetensors",
+      "weight_sha256": "2c7e6d04733e82a14936b9e7f57f59287b1149a9b9e45dd7d4dc58635234591e",
+      "details": [
+        {
+          "record_index": 23619,
+          "target_delta": 1,
+          "mode_delta": 0,
+          "target_rank": 5,
+          "target_probability": 0.06647969782352448,
+          "repeat_probability": 0.4791263937950134,
+          "target_minus_repeat_logit": -1.9750678539276123,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.4791263937950134
+            },
+            {
+              "delta": -1,
+              "probability": 0.14151301980018616
+            },
+            {
+              "delta": 2,
+              "probability": 0.1229250356554985
+            },
+            {
+              "delta": -2,
+              "probability": 0.08928699791431427
+            },
+            {
+              "delta": 1,
+              "probability": 0.06647969782352448
+            }
+          ]
+        },
+        {
+          "record_index": 23664,
+          "target_delta": -2,
+          "mode_delta": 0,
+          "target_rank": 3,
+          "target_probability": 0.08926473557949066,
+          "repeat_probability": 0.6194469928741455,
+          "target_minus_repeat_logit": -1.937220573425293,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.6194469928741455
+            },
+            {
+              "delta": -1,
+              "probability": 0.09034378081560135
+            },
+            {
+              "delta": -2,
+              "probability": 0.08926473557949066
+            },
+            {
+              "delta": 2,
+              "probability": 0.06768970936536789
+            },
+            {
+              "delta": 1,
+              "probability": 0.054531823843717575
+            }
+          ]
+        },
+        {
+          "record_index": 23672,
+          "target_delta": -1,
+          "mode_delta": 0,
+          "target_rank": 2,
+          "target_probability": 0.2525002062320709,
+          "repeat_probability": 0.48297592997550964,
+          "target_minus_repeat_logit": -0.648554801940918,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.48297592997550964
+            },
+            {
+              "delta": -1,
+              "probability": 0.2525002062320709
+            },
+            {
+              "delta": -2,
+              "probability": 0.06910644471645355
+            },
+            {
+              "delta": 2,
+              "probability": 0.049799203872680664
+            },
+            {
+              "delta": 1,
+              "probability": 0.026268575340509415
+            }
+          ]
+        },
+        {
+          "record_index": 23709,
+          "target_delta": 2,
+          "mode_delta": 0,
+          "target_rank": 4,
+          "target_probability": 0.08032254129648209,
+          "repeat_probability": 0.4686594605445862,
+          "target_minus_repeat_logit": -1.7638261318206787,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.4686594605445862
+            },
+            {
+              "delta": -1,
+              "probability": 0.20818346738815308
+            },
+            {
+              "delta": -2,
+              "probability": 0.09353660047054291
+            },
+            {
+              "delta": 2,
+              "probability": 0.08032254129648209
+            },
+            {
+              "delta": 1,
+              "probability": 0.04373395815491676
+            }
+          ]
+        },
+        {
+          "record_index": 23707,
+          "target_delta": 0,
+          "mode_delta": 0,
+          "target_rank": 1,
+          "target_probability": 0.6276031136512756,
+          "repeat_probability": 0.6276031136512756,
+          "target_minus_repeat_logit": 0.0,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.6276031136512756
+            },
+            {
+              "delta": -1,
+              "probability": 0.1436375230550766
+            },
+            {
+              "delta": -2,
+              "probability": 0.09437330812215805
+            },
+            {
+              "delta": 2,
+              "probability": 0.040841639041900635
+            },
+            {
+              "delta": 1,
+              "probability": 0.025679342448711395
+            }
+          ]
+        },
+        {
+          "record_index": 23708,
+          "target_delta": 0,
+          "mode_delta": 0,
+          "target_rank": 1,
+          "target_probability": 0.5378690361976624,
+          "repeat_probability": 0.5378690361976624,
+          "target_minus_repeat_logit": 0.0,
+          "top5": [
+            {
+              "delta": 0,
+              "probability": 0.5378690361976624
+            },
+            {
+              "delta": -1,
+              "probability": 0.19537721574306488
+            },
+            {
+              "delta": -2,
+              "probability": 0.09601127356290817
+            },
+            {
+              "delta": 2,
+              "probability": 0.05638914555311203
+            },
+            {
+              "delta": 1,
+              "probability": 0.03136932849884033
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "permanent_training_updates": 0,
+  "installed": false
+}
