@@ -1,0 +1,60 @@
+{
+  "all_checks_passed": true,
+  "training_report_sha256": "2cb2c0d226f13c1d95b4748790114d4ed53a75bdcb98c22f005d1a4da089b38b",
+  "results": [
+    {
+      "seed": 17,
+      "variant": "existing_source",
+      "exact_updates_replayed_from256": 256,
+      "cohort_exposures": {
+        "old": 24576,
+        "horn": 16384,
+        "complete": 16384,
+        "supplement_horn": 4343,
+        "supplement_old": 2206,
+        "supplement_complete": 1643
+      }
+    },
+    {
+      "seed": 17,
+      "variant": "plus_purcell",
+      "exact_updates_replayed_from256": 256,
+      "cohort_exposures": {
+        "old": 24576,
+        "horn": 16384,
+        "complete": 16384,
+        "supplement_purcell": 8192
+      }
+    },
+    {
+      "seed": 29,
+      "variant": "existing_source",
+      "exact_updates_replayed_from256": 256,
+      "cohort_exposures": {
+        "old": 24576,
+        "horn": 16384,
+        "complete": 16384,
+        "supplement_old": 2266,
+        "supplement_complete": 1663,
+        "supplement_horn": 4263
+      }
+    },
+    {
+      "seed": 29,
+      "variant": "plus_purcell",
+      "exact_updates_replayed_from256": 256,
+      "cohort_exposures": {
+        "old": 24576,
+        "horn": 16384,
+        "complete": 16384,
+        "supplement_purcell": 8192
+      }
+    }
+  ],
+  "native96_cold_replays": 36,
+  "native32_cold_replays": 12,
+  "all_source_metrics_and_pool_modes_checked": true,
+  "all_fixed_checkpoints_preserved": true,
+  "optimizer_updates_in_trial": 2048,
+  "installed": false
+}
