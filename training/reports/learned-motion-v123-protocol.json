@@ -1,0 +1,60 @@
+{
+  "experiment": "v123 TRAIN-pool source-fed motion/exit learning audit",
+  "training_report_sha256": "cf8af96c1bb7901aef7e96cb1d61f6442abe26a3083978f4f70e7cdf28064c14",
+  "models": [
+    {
+      "seed": 17,
+      "variant": "control",
+      "weight_path": "training/weights/research/complete-expansion-v121-control-seed17-step512.safetensors",
+      "weight_sha256": "8c5680801199e319bf3440de47e311a97d46ca736562f6ac4f8da372b1f241ce"
+    },
+    {
+      "seed": 17,
+      "variant": "expanded",
+      "weight_path": "training/weights/research/complete-expansion-v121-expanded-seed17-step512.safetensors",
+      "weight_sha256": "3ab5a8218e8b4b1409a4889125ac95e5d7937054ac0542b09b198526354cfe1e"
+    },
+    {
+      "seed": 29,
+      "variant": "control",
+      "weight_path": "training/weights/research/complete-expansion-v121-control-seed29-step512.safetensors",
+      "weight_sha256": "94e0a0439a92579f29025e91a2504445375938b82f1526d2ebb25ca05cba8e83"
+    },
+    {
+      "seed": 29,
+      "variant": "expanded",
+      "weight_path": "training/weights/research/complete-expansion-v121-expanded-seed29-step512.safetensors",
+      "weight_sha256": "2d8d8cf93b3fc9bcd6111df46fb828fb84ee54f81489e92f3b457b3dcf4e4d94"
+    }
+  ],
+  "source_hashes": {
+    "training/research-archives/complete-lines-v119/train-candidate-records.jsonl.gz": "1d4e065442d60d855f00aa2d702470f2c9aa11f3277e9e4d89410e1ad50ebb7c",
+    "training/research-archives/barline-execution-v120/train-candidate-records.jsonl.gz": "79c41d86dd6e6d7366632eabb54d81d279549c052504f4f79f289a7a6713ee3a",
+    "training/research-archives/vocal-expansion-v120/train-candidate-records.jsonl.gz": "50721e444907561c022b95f90f3093e92098cb081851db6158df8779475362c9",
+    "training/research-archives/vocal-expansion-v120-additional/train-candidate-records.jsonl.gz": "89e4c4befa059fc683e089331626a1f701557bc172e100e23c6a8b5f950fdfe7"
+  },
+  "source_positions": {
+    "old": 5984,
+    "horn": 11416,
+    "complete": 4533
+  },
+  "step_tail_thresholds": [
+    2,
+    4,
+    8,
+    16
+  ],
+  "equal_attack_thresholds": [
+    2,
+    3,
+    4,
+    8,
+    16
+  ],
+  "input": "Only actual observed source events, true observed clock, adjacent/register features. Targets used for diagnostic labels after inference only.",
+  "categories": "Direction: opposite sign; same pitch; same-direction1/2semitones; same-directionlarger. Equal-tail: repeat vs exit. Exhaustive probability sums over original physical-MIDI-masked pitch softmax; argmax unchanged.",
+  "scope": "Old/horn cohorts consumed by both v121 arms; complete cohort consumed by expanded only and is source-candidate transfer for control, not control training fit. No validation/reserved rows used.",
+  "decision": "Diagnostic probability groups are never an alternate decoder, reranker or forced turn. No cutoff fitting, training, heldout reweighting or model promotion.",
+  "optimizer_updates": 0,
+  "installed": false
+}
