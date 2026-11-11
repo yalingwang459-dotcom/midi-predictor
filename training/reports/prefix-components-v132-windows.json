@@ -1,0 +1,247 @@
+{
+  "scope": "Posthoc descriptive first qualifying24event windows. Generated events only, no claim this is first onset including observed prefix. Other-model decisions are on original trajectory contexts, not ablation rollouts or musical targets. No training or candidate selection.",
+  "archive_uncompressed_sha256": "4282b9675ecc5844273835635772dcb4e3d487b530f88b6c5c218bfd9f013029",
+  "results": [
+    {
+      "seed": 17,
+      "mode": "token",
+      "windows": {
+        "same24": {
+          "cases": 3,
+          "first_generated_attack_in_first_qualifying_run": {
+            "components_disagree": 3,
+            "contexts": 3,
+            "core_agrees_joint": 0,
+            "core_negative_winner_margin": 2,
+            "core_same_sign_joint": 0,
+            "joint_differs_both": 3,
+            "residual_agrees_joint": 0,
+            "residual_negative_winner_margin": 1,
+            "residual_same_sign_joint": 0
+          },
+          "all24contexts": {
+            "components_disagree": 42,
+            "contexts": 72,
+            "core_agrees_joint": 68,
+            "core_negative_winner_margin": 3,
+            "core_same_sign_joint": 68,
+            "joint_differs_both": 3,
+            "residual_agrees_joint": 31,
+            "residual_negative_winner_margin": 20,
+            "residual_same_sign_joint": 31
+          },
+          "other_model_breaks_at_following23_contexts": 32,
+          "comparison_contexts": 69
+        },
+        "directional24": {
+          "cases": 7,
+          "first_generated_attack_in_first_qualifying_run": {
+            "components_disagree": 7,
+            "contexts": 7,
+            "core_agrees_joint": 5,
+            "core_negative_winner_margin": 2,
+            "core_same_sign_joint": 5,
+            "joint_differs_both": 2,
+            "residual_agrees_joint": 0,
+            "residual_negative_winner_margin": 4,
+            "residual_same_sign_joint": 2
+          },
+          "all24contexts": {
+            "components_disagree": 168,
+            "contexts": 168,
+            "core_agrees_joint": 162,
+            "core_negative_winner_margin": 5,
+            "core_same_sign_joint": 166,
+            "joint_differs_both": 6,
+            "residual_agrees_joint": 0,
+            "residual_negative_winner_margin": 141,
+            "residual_same_sign_joint": 24
+          },
+          "other_model_breaks_at_following23_contexts": 18,
+          "comparison_contexts": 161
+        }
+      }
+    },
+    {
+      "seed": 17,
+      "mode": "history",
+      "windows": {
+        "same24": {
+          "cases": 1,
+          "first_generated_attack_in_first_qualifying_run": {
+            "components_disagree": 1,
+            "contexts": 1,
+            "core_agrees_joint": 0,
+            "core_negative_winner_margin": 1,
+            "core_same_sign_joint": 0,
+            "joint_differs_both": 1,
+            "residual_agrees_joint": 0,
+            "residual_negative_winner_margin": 0,
+            "residual_same_sign_joint": 1
+          },
+          "all24contexts": {
+            "components_disagree": 11,
+            "contexts": 24,
+            "core_agrees_joint": 23,
+            "core_negative_winner_margin": 1,
+            "core_same_sign_joint": 23,
+            "joint_differs_both": 1,
+            "residual_agrees_joint": 13,
+            "residual_negative_winner_margin": 7,
+            "residual_same_sign_joint": 14
+          },
+          "other_model_breaks_at_following23_contexts": 2,
+          "comparison_contexts": 23
+        },
+        "directional24": {
+          "cases": 18,
+          "first_generated_attack_in_first_qualifying_run": {
+            "components_disagree": 18,
+            "contexts": 18,
+            "core_agrees_joint": 16,
+            "core_negative_winner_margin": 2,
+            "core_same_sign_joint": 16,
+            "joint_differs_both": 2,
+            "residual_agrees_joint": 0,
+            "residual_negative_winner_margin": 11,
+            "residual_same_sign_joint": 9
+          },
+          "all24contexts": {
+            "components_disagree": 421,
+            "contexts": 432,
+            "core_agrees_joint": 416,
+            "core_negative_winner_margin": 14,
+            "core_same_sign_joint": 422,
+            "joint_differs_both": 11,
+            "residual_agrees_joint": 16,
+            "residual_negative_winner_margin": 302,
+            "residual_same_sign_joint": 238
+          },
+          "other_model_breaks_at_following23_contexts": 39,
+          "comparison_contexts": 414
+        }
+      }
+    },
+    {
+      "seed": 29,
+      "mode": "token",
+      "windows": {
+        "same24": {
+          "cases": 1,
+          "first_generated_attack_in_first_qualifying_run": {
+            "components_disagree": 1,
+            "contexts": 1,
+            "core_agrees_joint": 0,
+            "core_negative_winner_margin": 0,
+            "core_same_sign_joint": 0,
+            "joint_differs_both": 1,
+            "residual_agrees_joint": 0,
+            "residual_negative_winner_margin": 1,
+            "residual_same_sign_joint": 1
+          },
+          "all24contexts": {
+            "components_disagree": 17,
+            "contexts": 24,
+            "core_agrees_joint": 23,
+            "core_negative_winner_margin": 0,
+            "core_same_sign_joint": 23,
+            "joint_differs_both": 1,
+            "residual_agrees_joint": 7,
+            "residual_negative_winner_margin": 11,
+            "residual_same_sign_joint": 8
+          },
+          "other_model_breaks_at_following23_contexts": 0,
+          "comparison_contexts": 23
+        },
+        "directional24": {
+          "cases": 15,
+          "first_generated_attack_in_first_qualifying_run": {
+            "components_disagree": 15,
+            "contexts": 15,
+            "core_agrees_joint": 13,
+            "core_negative_winner_margin": 2,
+            "core_same_sign_joint": 14,
+            "joint_differs_both": 2,
+            "residual_agrees_joint": 0,
+            "residual_negative_winner_margin": 11,
+            "residual_same_sign_joint": 2
+          },
+          "all24contexts": {
+            "components_disagree": 360,
+            "contexts": 360,
+            "core_agrees_joint": 305,
+            "core_negative_winner_margin": 55,
+            "core_same_sign_joint": 315,
+            "joint_differs_both": 55,
+            "residual_agrees_joint": 0,
+            "residual_negative_winner_margin": 139,
+            "residual_same_sign_joint": 95
+          },
+          "other_model_breaks_at_following23_contexts": 20,
+          "comparison_contexts": 345
+        }
+      }
+    },
+    {
+      "seed": 29,
+      "mode": "history",
+      "windows": {
+        "same24": {
+          "cases": 3,
+          "first_generated_attack_in_first_qualifying_run": {
+            "components_disagree": 3,
+            "contexts": 3,
+            "core_agrees_joint": 0,
+            "core_negative_winner_margin": 3,
+            "core_same_sign_joint": 0,
+            "joint_differs_both": 1,
+            "residual_agrees_joint": 2,
+            "residual_negative_winner_margin": 0,
+            "residual_same_sign_joint": 2
+          },
+          "all24contexts": {
+            "components_disagree": 16,
+            "contexts": 72,
+            "core_agrees_joint": 69,
+            "core_negative_winner_margin": 3,
+            "core_same_sign_joint": 69,
+            "joint_differs_both": 1,
+            "residual_agrees_joint": 58,
+            "residual_negative_winner_margin": 9,
+            "residual_same_sign_joint": 58
+          },
+          "other_model_breaks_at_following23_contexts": 17,
+          "comparison_contexts": 69
+        },
+        "directional24": {
+          "cases": 20,
+          "first_generated_attack_in_first_qualifying_run": {
+            "components_disagree": 20,
+            "contexts": 20,
+            "core_agrees_joint": 14,
+            "core_negative_winner_margin": 5,
+            "core_same_sign_joint": 14,
+            "joint_differs_both": 5,
+            "residual_agrees_joint": 1,
+            "residual_negative_winner_margin": 9,
+            "residual_same_sign_joint": 8
+          },
+          "all24contexts": {
+            "components_disagree": 438,
+            "contexts": 480,
+            "core_agrees_joint": 356,
+            "core_negative_winner_margin": 121,
+            "core_same_sign_joint": 406,
+            "joint_differs_both": 104,
+            "residual_agrees_joint": 62,
+            "residual_negative_winner_margin": 149,
+            "residual_same_sign_joint": 228
+          },
+          "other_model_breaks_at_following23_contexts": 29,
+          "comparison_contexts": 460
+        }
+      }
+    }
+  ],
+  "installed": false
+}
