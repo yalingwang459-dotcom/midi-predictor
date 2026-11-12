@@ -1,0 +1,84 @@
+{
+  "all_checks_passed": true,
+  "training_sha256": "83a30ac2c19c8577c47c5a0efc6ee07174b6c285c939803c9b57f4918ad989da",
+  "results": [
+    {
+      "seed": 17,
+      "encoding": "wide",
+      "all_frozen_tensors_exact": true,
+      "half_optimizer_replay_exact": true,
+      "trainable_parameters": 180960
+    },
+    {
+      "seed": 17,
+      "encoding": "octave",
+      "all_frozen_tensors_exact": true,
+      "half_optimizer_replay_exact": true,
+      "trainable_parameters": 180960
+    },
+    {
+      "seed": 29,
+      "encoding": "wide",
+      "all_frozen_tensors_exact": true,
+      "half_optimizer_replay_exact": true,
+      "trainable_parameters": 180960
+    },
+    {
+      "seed": 29,
+      "encoding": "octave",
+      "all_frozen_tensors_exact": true,
+      "half_optimizer_replay_exact": true,
+      "trainable_parameters": 180960
+    }
+  ],
+  "optimizer_updates_replayed": 1024,
+  "optimizer_updates_new_training": 2048,
+  "native96_cold_replays": 36,
+  "native32_cold_replays": 12,
+  "timing": {
+    "machine": "x86_64",
+    "threads": 1,
+    "torch_version": "2.9.1+cpu",
+    "results": [
+      {
+        "seed": 17,
+        "encoding": "wide",
+        "median_ms": 1.8153535056626424,
+        "p95_ms": 2.622933010570705,
+        "context_events": 64,
+        "parameter_bytes": 843520,
+        "weight_file_bytes": 872584
+      },
+      {
+        "seed": 17,
+        "encoding": "octave",
+        "median_ms": 1.7862750100903213,
+        "p95_ms": 2.184423996368423,
+        "context_events": 64,
+        "parameter_bytes": 843520,
+        "weight_file_bytes": 872584
+      },
+      {
+        "seed": 29,
+        "encoding": "wide",
+        "median_ms": 1.7643070023041219,
+        "p95_ms": 2.1155689901206642,
+        "context_events": 64,
+        "parameter_bytes": 843520,
+        "weight_file_bytes": 872584
+      },
+      {
+        "seed": 29,
+        "encoding": "octave",
+        "median_ms": 1.8950434896396473,
+        "p95_ms": 2.5190669985022396,
+        "context_events": 64,
+        "parameter_bytes": 843520,
+        "weight_file_bytes": 872584
+      }
+    ],
+    "scope": "Warm Linux fixed64event tensor forward incl pitch-code computation; excludes original feature building,IPC,startup,audio,userMac; no full-request500mscertification."
+  },
+  "installed": false,
+  "scope": "All archived models/counters/freeze flags/schedules checked, all final source metrics and selected cold decoder replays. Exact256->512optimizer replay all four arms/both seeds; first256not replayed. Both new encoding arms fully retained. Original source schedules checked against cached v133, not a cached equal-parameter comparison."
+}

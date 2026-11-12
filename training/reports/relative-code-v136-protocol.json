@@ -1,0 +1,96 @@
+{
+  "experiment": "v136 observed per-event relative pitch coordinate geometry",
+  "seeds": [
+    17,
+    29
+  ],
+  "variants": [
+    "wide",
+    "octave"
+  ],
+  "updates": 512,
+  "checkpoints": [
+    0,
+    256,
+    512
+  ],
+  "batch_size": 128,
+  "reference_path": "training/reports/frozen-prefix-v133-training.json",
+  "reference_sha256": "ff73be807cffea86e659590078800e3b3715d0148833c9481c385cbbd507546f",
+  "reference_scope": "Cached v133initial metrics and same schedule only; main comparison is four NEW equal-parameter wide/octave runs, not a cached no-feature control.",
+  "frozen_parameter_names": [
+    "pitch.weight",
+    "role.weight",
+    "rnn.weight_ih_l0",
+    "rnn.weight_hh_l0",
+    "rnn.bias_ih_l0",
+    "rnn.bias_hh_l0",
+    "heads.0.weight",
+    "heads.0.bias",
+    "heads.1.weight",
+    "heads.1.bias",
+    "heads.2.weight",
+    "heads.2.bias",
+    "heads.3.weight",
+    "heads.3.bias"
+  ],
+  "source_hashes": {
+    "training/research-archives/complete-lines-v119/train-candidate-records.jsonl.gz": "1d4e065442d60d855f00aa2d702470f2c9aa11f3277e9e4d89410e1ad50ebb7c",
+    "training/research-archives/barline-execution-v120/train-candidate-records.jsonl.gz": "79c41d86dd6e6d7366632eabb54d81d279549c052504f4f79f289a7a6713ee3a",
+    "training/research-archives/vocal-expansion-v120/train-candidate-records.jsonl.gz": "50721e444907561c022b95f90f3093e92098cb081851db6158df8779475362c9",
+    "training/research-archives/vocal-expansion-v120-additional/train-candidate-records.jsonl.gz": "89e4c4befa059fc683e089331626a1f701557bc172e100e23c6a8b5f950fdfe7",
+    "training/research-archives/complete-vocal-v127/train-candidate-records.jsonl.gz": "ca1447f5f7069669ddd080e9927c5b4967a7be9ae6fe49c7ce1d695ea27e0c54"
+  },
+  "durations": [
+    "UNKNOWN",
+    "1/8",
+    "1/6",
+    "1/4",
+    "1/3",
+    "1/2",
+    "3/4",
+    "1",
+    "5/4",
+    "3/2",
+    "2",
+    "3",
+    "4"
+  ],
+  "waits": [
+    "UNKNOWN",
+    "0",
+    "1/6",
+    "1/4",
+    "1/3",
+    "1/2",
+    "2/3",
+    "3/4",
+    "1",
+    "3/2",
+    "2",
+    "3",
+    "7/2",
+    "4",
+    "5",
+    "11/2",
+    "8",
+    "17/2"
+  ],
+  "register_audit": {
+    "rows": 23774,
+    "pitched_token_exposures": 1360533,
+    "silent_token_exposures": 31382,
+    "exact_pitch_roundtrip": true
+  },
+  "architecture": "Original prefix model plus zero-initialized2->96bias-free memory_code projection,192extra parameters;210880total/180960trainable, same in both variants. Original29920parameters frozen.",
+  "input": "Reconstruct actual observed MIDI integer from register scalar, subtract last observed attack for every prefix event. Wide:sin/cos of difference mod256; octave:sin/cos mod12. Rest/skip/multirest/padding code zero. Same2channels and norms, period/connectivity geometry is the intervention; not equal information capacity of auxiliary code. Original adjacent/register/clock/role channels remain.",
+  "causality": "Whole observed prefix only, <=64events; all prior events anchored to its last OBSERVED attack, no source target/future/key. Recompute on edits; not a streaming cache contract.",
+  "initialization": "Both v131common initial states upgraded with exactly zero192new weights. All original tensors copied; both encoding tensors identical per seed. All23774source-row logits and3raw96prefix checks per model must equal the original initial model before optimization.",
+  "optimizer": "Fresh AdamW lr.001 decay.01 clip1 on memory_ parameters only; same original pitch CE+.3other heads. No v135contour replay, ranking loss or decoder intervention.",
+  "source_schedule": "Exactly v13332old+32horn+32complete+16old141repeat-tail+16Purcell, same full shuffled streams/carried tails/seeds,65536exposures per model. All cached full/common hashes checked.",
+  "evaluation": "All seeds/fixed0,256,512source fit/retention, real Purcell exits/repeats, old/reused validation, all30raw32/96prefixes and same24/cycles/directional24/bounds/coverage. No best seed/checkpoint; BoismortierOp40unused.",
+  "prior_art": "v104numeric register remains, data roundtrip shows no loss of raw pitch. v122source-rhythm scaffold did not solve older-model loops. v67duration-weighted relative-chroma profile harmed retrieval pair matching; this is ordered per-event geometry in direct one-note prediction, not proof chroma universally works. v118transposition augmentation failed; no augmentation repeated here.",
+  "hardware": "Pretraining total-parameter storage cap2MiB, bounded64events; warm Linux-only tensor timing planned, not Mac/full request500mscertification.",
+  "production": "Research only, no Studio/backend/installer or source rewrite. No key assumption, allowed-scale filter, repetition cap, forced turn, output reweighting/reranking/retrieval/resampling or background scheduler.",
+  "installed": false
+}
