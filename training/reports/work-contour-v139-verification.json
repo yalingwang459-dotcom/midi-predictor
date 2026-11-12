@@ -1,0 +1,64 @@
+{
+  "all_checks_passed": true,
+  "training_sha256": "c6ad04590cac42c22533d754c4fb819c4f9c9b969d2b93dd8bbb08f6f4fba5af",
+  "results": [
+    {
+      "seed": 17,
+      "variant": "position_contour",
+      "complete_exposures": {
+        "BachJS:BWV1013": 14355,
+        "QuantzJJ:Allegro:GieddesI17": 1411,
+        "GriegE:Op5:No3": 315,
+        "FosterSC:SlumberMyDarling": 303
+      },
+      "all_frozen_tensors_exact": true,
+      "half_optimizer_replay_exact": true,
+      "trainable_parameters": 180960
+    },
+    {
+      "seed": 17,
+      "variant": "balanced_contour",
+      "complete_exposures": {
+        "QuantzJJ:Allegro:GieddesI17": 3072,
+        "GriegE:Op5:No3": 3072,
+        "BachJS:BWV1013": 7168,
+        "FosterSC:SlumberMyDarling": 3072
+      },
+      "all_frozen_tensors_exact": true,
+      "half_optimizer_replay_exact": true,
+      "trainable_parameters": 180960
+    },
+    {
+      "seed": 29,
+      "variant": "position_contour",
+      "complete_exposures": {
+        "QuantzJJ:Allegro:GieddesI17": 1415,
+        "BachJS:BWV1013": 14357,
+        "GriegE:Op5:No3": 313,
+        "FosterSC:SlumberMyDarling": 299
+      },
+      "all_frozen_tensors_exact": true,
+      "half_optimizer_replay_exact": true,
+      "trainable_parameters": 180960
+    },
+    {
+      "seed": 29,
+      "variant": "balanced_contour",
+      "complete_exposures": {
+        "BachJS:BWV1013": 7168,
+        "GriegE:Op5:No3": 3072,
+        "FosterSC:SlumberMyDarling": 3072,
+        "QuantzJJ:Allegro:GieddesI17": 3072
+      },
+      "all_frozen_tensors_exact": true,
+      "half_optimizer_replay_exact": true,
+      "trainable_parameters": 180960
+    }
+  ],
+  "optimizer_updates_replayed": 1024,
+  "optimizer_updates_new_training": 2048,
+  "native96_cold_replays": 36,
+  "native32_cold_replays": 12,
+  "installed": false,
+  "scope": "All archived models/counters/freeze flags/schedules checked, all final source metrics and selected cold decoder replays. Exact256->512optimizer replay all four new arms; first256not replayed. Both cached no-contour cells unchanged. Source work background independently reconstructed via deque/RNG, all104common slots/cohort counts checked. Complete work quota intentionally differs after contour replay (14/6/6/6per balanced-contour batch)."
+}

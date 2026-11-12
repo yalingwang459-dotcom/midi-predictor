@@ -1,0 +1,81 @@
+{
+  "experiment": "v139 supplementary single-note cold-start diagnostic",
+  "models": [
+    {
+      "seed": 17,
+      "cell": "position",
+      "weight_path": "training/weights/research/relative-code-v136-wide-seed17-step512.safetensors",
+      "weight_sha256": "cb7bc720292fa53013d1bb2cd1951c4cd1f6e03a577b66453372e7d6b6a6e05b"
+    },
+    {
+      "seed": 17,
+      "cell": "balanced",
+      "weight_path": "training/weights/research/work-balance-v138-seed17-step512.safetensors",
+      "weight_sha256": "ac7e9633bebfe440ce0e49f20c49d22bcd5828ac26441b0c5d02c297a7d850b5"
+    },
+    {
+      "seed": 17,
+      "cell": "position_contour",
+      "weight_path": "training/weights/research/work-contour-v139-position_contour-seed17-step512.safetensors",
+      "weight_sha256": "457e2553ad23dc9f040796bacad7a6706c116d38a0d83d91d445e1cc32a44efd"
+    },
+    {
+      "seed": 17,
+      "cell": "balanced_contour",
+      "weight_path": "training/weights/research/work-contour-v139-balanced_contour-seed17-step512.safetensors",
+      "weight_sha256": "9d5c2835e7a9a8f080c0d5e7b15409885ba18fdd4555761a10fdd02a781c758e"
+    },
+    {
+      "seed": 29,
+      "cell": "position",
+      "weight_path": "training/weights/research/relative-code-v136-wide-seed29-step512.safetensors",
+      "weight_sha256": "fc1255a54bf78eca68d4f772232fe24f24ef99712e8fb727fae7ed53f66b3753"
+    },
+    {
+      "seed": 29,
+      "cell": "balanced",
+      "weight_path": "training/weights/research/work-balance-v138-seed29-step512.safetensors",
+      "weight_sha256": "0d4b77c55945683aeb96030178da4953207c043d8233747390675433a2f36a8f"
+    },
+    {
+      "seed": 29,
+      "cell": "position_contour",
+      "weight_path": "training/weights/research/work-contour-v139-position_contour-seed29-step512.safetensors",
+      "weight_sha256": "8e35054ba42916c77629d19ad7538b600fe3482f934dd5601c74354d19f1dd37"
+    },
+    {
+      "seed": 29,
+      "cell": "balanced_contour",
+      "weight_path": "training/weights/research/work-contour-v139-balanced_contour-seed29-step512.safetensors",
+      "weight_sha256": "cfaa25a2a85e1f1192a0ceeca4ec4893f9eb9bf036dbb05c4eb879e8c5e5e00d"
+    }
+  ],
+  "pitches": [
+    48,
+    51,
+    54,
+    57,
+    60,
+    63,
+    66,
+    69,
+    72,
+    75,
+    76,
+    77,
+    78,
+    81,
+    84
+  ],
+  "observed_role": "note",
+  "observed_duration_quarters": "1/2",
+  "meter": [
+    4,
+    4
+  ],
+  "observed_phase_quarters": "0",
+  "attacks": 96,
+  "limits": "Synthetic15starts,13regular MIDI48..84step3plus76/77(E5/F5underC4=60). Not actual user-project replay, new heldout music or a unique correct-next-note test. No key/style/future target supplied. Same all-four-head argmax/physical mask; report coverage/stops with loop flags. No sampling knob, optimization or promotion.",
+  "source_training_sha256": "c6ad04590cac42c22533d754c4fb819c4f9c9b969d2b93dd8bbb08f6f4fba5af",
+  "installed": false
+}

@@ -1,0 +1,25 @@
+{
+  "all_checks_passed": true,
+  "training_sha256": "55b6d3419475106b89b8e6c9bc97d5f6f1cc4e1aaaa57c85d1519166bedf1a22",
+  "results": [
+    {
+      "seed": 17,
+      "all_frozen_tensors_exact": true,
+      "half_optimizer_replay_exact": true,
+      "trainable_parameters": 180960
+    },
+    {
+      "seed": 29,
+      "all_frozen_tensors_exact": true,
+      "half_optimizer_replay_exact": true,
+      "trainable_parameters": 180960
+    }
+  ],
+  "optimizer_updates_replayed": 512,
+  "optimizer_updates_new_training": 1024,
+  "native96_cold_replays": 18,
+  "native32_cold_replays": 6,
+  "synthetic_single_note96_cold_replays": 24,
+  "installed": false,
+  "scope": "All archived models/counters/freeze flags/schedules checked, all final source metrics and selected cold decoder replays. Exact256->512optimizer replay both seeds; first256not replayed. Cached v136wide source-ID controls checked. Short request queue and suffix first-attack intervals independently reconstructed; source labels/anchors unchanged. No source future attached to changed generated pitches."
+}
