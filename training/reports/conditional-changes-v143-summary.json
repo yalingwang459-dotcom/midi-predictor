@@ -1,0 +1,776 @@
+{
+  "scope": "All seeds/context lengths. Exact source agreement is not aesthetic accuracy. Reused-source timing includes UNKNOWN labels (explicit counts); do not call unsupported durations supported. Old-validation groups have no unknown timing labels. Change categories use original source history even when visible input is truncated; labels do not enter model input.",
+  "source_report_sha256": "52125aa98b19446e6b151c3b943bbc7b455237e12450d33da54954e20d19ca02",
+  "results": [
+    {
+      "arm": "suffix_control",
+      "seed": 17,
+      "cohort": "old_validation",
+      "length": 1,
+      "groups": {
+        "duration_changed": {
+          "n": 306,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 18,
+          "exact_match_fraction_including_unknown": 0.058823529411764705,
+          "mean_probability_of_source_label": 0.22947927856562184,
+          "predicted_change_category_count": 46
+        },
+        "positive_wait": {
+          "n": 47,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 0,
+          "exact_match_fraction_including_unknown": 0.0,
+          "mean_probability_of_source_label": 0.011203277076500408,
+          "predicted_change_category_count": 0
+        },
+        "direction_reverse": {
+          "n": 815,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 53,
+          "exact_match_fraction_including_unknown": 0.06503067484662577,
+          "mean_probability_of_source_label": 0.05159799847431357,
+          "predicted_change_category_count": 406
+        }
+      }
+    },
+    {
+      "arm": "suffix_control",
+      "seed": 17,
+      "cohort": "old_validation",
+      "length": 8,
+      "groups": {
+        "duration_changed": {
+          "n": 306,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 114,
+          "exact_match_fraction_including_unknown": 0.37254901960784315,
+          "mean_probability_of_source_label": 0.34539507927658536,
+          "predicted_change_category_count": 145
+        },
+        "positive_wait": {
+          "n": 47,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 0,
+          "exact_match_fraction_including_unknown": 0.0,
+          "mean_probability_of_source_label": 0.012472473637280154,
+          "predicted_change_category_count": 0
+        },
+        "direction_reverse": {
+          "n": 815,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 152,
+          "exact_match_fraction_including_unknown": 0.18650306748466258,
+          "mean_probability_of_source_label": 0.12263945034849215,
+          "predicted_change_category_count": 490
+        }
+      }
+    },
+    {
+      "arm": "suffix_control",
+      "seed": 17,
+      "cohort": "old_validation",
+      "length": 64,
+      "groups": {
+        "duration_changed": {
+          "n": 306,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 119,
+          "exact_match_fraction_including_unknown": 0.3888888888888889,
+          "mean_probability_of_source_label": 0.36234428213888914,
+          "predicted_change_category_count": 162
+        },
+        "positive_wait": {
+          "n": 47,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 0,
+          "exact_match_fraction_including_unknown": 0.0,
+          "mean_probability_of_source_label": 0.008288169290608494,
+          "predicted_change_category_count": 0
+        },
+        "direction_reverse": {
+          "n": 815,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 137,
+          "exact_match_fraction_including_unknown": 0.16809815950920245,
+          "mean_probability_of_source_label": 0.1199566653183932,
+          "predicted_change_category_count": 516
+        }
+      }
+    },
+    {
+      "arm": "suffix_control",
+      "seed": 17,
+      "cohort": "reused_source",
+      "length": 1,
+      "groups": {
+        "duration_changed": {
+          "n": 847,
+          "unknown_target_count": 31,
+          "exact_source_label_matches": 168,
+          "exact_match_fraction_including_unknown": 0.19834710743801653,
+          "mean_probability_of_source_label": 0.19727695902306813,
+          "predicted_change_category_count": 407
+        },
+        "positive_wait": {
+          "n": 103,
+          "unknown_target_count": 5,
+          "exact_source_label_matches": 0,
+          "exact_match_fraction_including_unknown": 0.0,
+          "mean_probability_of_source_label": 0.01931031457482639,
+          "predicted_change_category_count": 0
+        },
+        "direction_reverse": {
+          "n": 872,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 101,
+          "exact_match_fraction_including_unknown": 0.1158256880733945,
+          "mean_probability_of_source_label": 0.07024710115799339,
+          "predicted_change_category_count": 423
+        }
+      }
+    },
+    {
+      "arm": "suffix_control",
+      "seed": 17,
+      "cohort": "reused_source",
+      "length": 8,
+      "groups": {
+        "duration_changed": {
+          "n": 847,
+          "unknown_target_count": 31,
+          "exact_source_label_matches": 282,
+          "exact_match_fraction_including_unknown": 0.33293978748524206,
+          "mean_probability_of_source_label": 0.2979754305010864,
+          "predicted_change_category_count": 502
+        },
+        "positive_wait": {
+          "n": 103,
+          "unknown_target_count": 5,
+          "exact_source_label_matches": 0,
+          "exact_match_fraction_including_unknown": 0.0,
+          "mean_probability_of_source_label": 0.020300252935208343,
+          "predicted_change_category_count": 0
+        },
+        "direction_reverse": {
+          "n": 872,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 132,
+          "exact_match_fraction_including_unknown": 0.15137614678899083,
+          "mean_probability_of_source_label": 0.14136008869150962,
+          "predicted_change_category_count": 408
+        }
+      }
+    },
+    {
+      "arm": "suffix_control",
+      "seed": 17,
+      "cohort": "reused_source",
+      "length": 64,
+      "groups": {
+        "duration_changed": {
+          "n": 847,
+          "unknown_target_count": 31,
+          "exact_source_label_matches": 281,
+          "exact_match_fraction_including_unknown": 0.3317591499409681,
+          "mean_probability_of_source_label": 0.3040495201858658,
+          "predicted_change_category_count": 522
+        },
+        "positive_wait": {
+          "n": 103,
+          "unknown_target_count": 5,
+          "exact_source_label_matches": 0,
+          "exact_match_fraction_including_unknown": 0.0,
+          "mean_probability_of_source_label": 0.016549302990438917,
+          "predicted_change_category_count": 0
+        },
+        "direction_reverse": {
+          "n": 872,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 154,
+          "exact_match_fraction_including_unknown": 0.17660550458715596,
+          "mean_probability_of_source_label": 0.14632963814173885,
+          "predicted_change_category_count": 444
+        }
+      }
+    },
+    {
+      "arm": "suffix_control",
+      "seed": 29,
+      "cohort": "old_validation",
+      "length": 1,
+      "groups": {
+        "duration_changed": {
+          "n": 306,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 18,
+          "exact_match_fraction_including_unknown": 0.058823529411764705,
+          "mean_probability_of_source_label": 0.1788272182346821,
+          "predicted_change_category_count": 44
+        },
+        "positive_wait": {
+          "n": 47,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 0,
+          "exact_match_fraction_including_unknown": 0.0,
+          "mean_probability_of_source_label": 0.00497262048152829,
+          "predicted_change_category_count": 0
+        },
+        "direction_reverse": {
+          "n": 815,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 55,
+          "exact_match_fraction_including_unknown": 0.06748466257668712,
+          "mean_probability_of_source_label": 0.048198006358719,
+          "predicted_change_category_count": 345
+        }
+      }
+    },
+    {
+      "arm": "suffix_control",
+      "seed": 29,
+      "cohort": "old_validation",
+      "length": 8,
+      "groups": {
+        "duration_changed": {
+          "n": 306,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 106,
+          "exact_match_fraction_including_unknown": 0.3464052287581699,
+          "mean_probability_of_source_label": 0.34771041111378426,
+          "predicted_change_category_count": 147
+        },
+        "positive_wait": {
+          "n": 47,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 0,
+          "exact_match_fraction_including_unknown": 0.0,
+          "mean_probability_of_source_label": 0.013116327616599132,
+          "predicted_change_category_count": 0
+        },
+        "direction_reverse": {
+          "n": 815,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 120,
+          "exact_match_fraction_including_unknown": 0.147239263803681,
+          "mean_probability_of_source_label": 0.11948130915790084,
+          "predicted_change_category_count": 483
+        }
+      }
+    },
+    {
+      "arm": "suffix_control",
+      "seed": 29,
+      "cohort": "old_validation",
+      "length": 64,
+      "groups": {
+        "duration_changed": {
+          "n": 306,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 119,
+          "exact_match_fraction_including_unknown": 0.3888888888888889,
+          "mean_probability_of_source_label": 0.3644336748754118,
+          "predicted_change_category_count": 162
+        },
+        "positive_wait": {
+          "n": 47,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 0,
+          "exact_match_fraction_including_unknown": 0.0,
+          "mean_probability_of_source_label": 0.0062561418187428025,
+          "predicted_change_category_count": 0
+        },
+        "direction_reverse": {
+          "n": 815,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 140,
+          "exact_match_fraction_including_unknown": 0.17177914110429449,
+          "mean_probability_of_source_label": 0.12189390270157037,
+          "predicted_change_category_count": 503
+        }
+      }
+    },
+    {
+      "arm": "suffix_control",
+      "seed": 29,
+      "cohort": "reused_source",
+      "length": 1,
+      "groups": {
+        "duration_changed": {
+          "n": 847,
+          "unknown_target_count": 31,
+          "exact_source_label_matches": 184,
+          "exact_match_fraction_including_unknown": 0.21723730814639905,
+          "mean_probability_of_source_label": 0.19632364994527576,
+          "predicted_change_category_count": 417
+        },
+        "positive_wait": {
+          "n": 103,
+          "unknown_target_count": 5,
+          "exact_source_label_matches": 0,
+          "exact_match_fraction_including_unknown": 0.0,
+          "mean_probability_of_source_label": 0.010940193480242335,
+          "predicted_change_category_count": 0
+        },
+        "direction_reverse": {
+          "n": 872,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 63,
+          "exact_match_fraction_including_unknown": 0.07224770642201835,
+          "mean_probability_of_source_label": 0.06585110107608595,
+          "predicted_change_category_count": 278
+        }
+      }
+    },
+    {
+      "arm": "suffix_control",
+      "seed": 29,
+      "cohort": "reused_source",
+      "length": 8,
+      "groups": {
+        "duration_changed": {
+          "n": 847,
+          "unknown_target_count": 31,
+          "exact_source_label_matches": 245,
+          "exact_match_fraction_including_unknown": 0.2892561983471074,
+          "mean_probability_of_source_label": 0.26655341575348557,
+          "predicted_change_category_count": 504
+        },
+        "positive_wait": {
+          "n": 103,
+          "unknown_target_count": 5,
+          "exact_source_label_matches": 0,
+          "exact_match_fraction_including_unknown": 0.0,
+          "mean_probability_of_source_label": 0.01879431101729523,
+          "predicted_change_category_count": 0
+        },
+        "direction_reverse": {
+          "n": 872,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 113,
+          "exact_match_fraction_including_unknown": 0.12958715596330275,
+          "mean_probability_of_source_label": 0.12628332587045316,
+          "predicted_change_category_count": 377
+        }
+      }
+    },
+    {
+      "arm": "suffix_control",
+      "seed": 29,
+      "cohort": "reused_source",
+      "length": 64,
+      "groups": {
+        "duration_changed": {
+          "n": 847,
+          "unknown_target_count": 31,
+          "exact_source_label_matches": 272,
+          "exact_match_fraction_including_unknown": 0.32113341204250295,
+          "mean_probability_of_source_label": 0.27428787214382944,
+          "predicted_change_category_count": 548
+        },
+        "positive_wait": {
+          "n": 103,
+          "unknown_target_count": 5,
+          "exact_source_label_matches": 0,
+          "exact_match_fraction_including_unknown": 0.0,
+          "mean_probability_of_source_label": 0.018196952078312182,
+          "predicted_change_category_count": 0
+        },
+        "direction_reverse": {
+          "n": 872,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 126,
+          "exact_match_fraction_including_unknown": 0.1444954128440367,
+          "mean_probability_of_source_label": 0.1305055141897397,
+          "predicted_change_category_count": 388
+        }
+      }
+    },
+    {
+      "arm": "timing_weight",
+      "seed": 17,
+      "cohort": "old_validation",
+      "length": 1,
+      "groups": {
+        "duration_changed": {
+          "n": 306,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 48,
+          "exact_match_fraction_including_unknown": 0.1568627450980392,
+          "mean_probability_of_source_label": 0.2088154335268484,
+          "predicted_change_category_count": 112
+        },
+        "positive_wait": {
+          "n": 47,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 0,
+          "exact_match_fraction_including_unknown": 0.0,
+          "mean_probability_of_source_label": 0.0032209141444330637,
+          "predicted_change_category_count": 0
+        },
+        "direction_reverse": {
+          "n": 815,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 46,
+          "exact_match_fraction_including_unknown": 0.05644171779141104,
+          "mean_probability_of_source_label": 0.047501797381159276,
+          "predicted_change_category_count": 452
+        }
+      }
+    },
+    {
+      "arm": "timing_weight",
+      "seed": 17,
+      "cohort": "old_validation",
+      "length": 8,
+      "groups": {
+        "duration_changed": {
+          "n": 306,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 108,
+          "exact_match_fraction_including_unknown": 0.35294117647058826,
+          "mean_probability_of_source_label": 0.3426581714033584,
+          "predicted_change_category_count": 140
+        },
+        "positive_wait": {
+          "n": 47,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 0,
+          "exact_match_fraction_including_unknown": 0.0,
+          "mean_probability_of_source_label": 0.011202545565693266,
+          "predicted_change_category_count": 0
+        },
+        "direction_reverse": {
+          "n": 815,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 139,
+          "exact_match_fraction_including_unknown": 0.1705521472392638,
+          "mean_probability_of_source_label": 0.11748727870401539,
+          "predicted_change_category_count": 472
+        }
+      }
+    },
+    {
+      "arm": "timing_weight",
+      "seed": 17,
+      "cohort": "old_validation",
+      "length": 64,
+      "groups": {
+        "duration_changed": {
+          "n": 306,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 126,
+          "exact_match_fraction_including_unknown": 0.4117647058823529,
+          "mean_probability_of_source_label": 0.37786848990482197,
+          "predicted_change_category_count": 155
+        },
+        "positive_wait": {
+          "n": 47,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 0,
+          "exact_match_fraction_including_unknown": 0.0,
+          "mean_probability_of_source_label": 0.004654550629214661,
+          "predicted_change_category_count": 0
+        },
+        "direction_reverse": {
+          "n": 815,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 135,
+          "exact_match_fraction_including_unknown": 0.1656441717791411,
+          "mean_probability_of_source_label": 0.11574486081437074,
+          "predicted_change_category_count": 490
+        }
+      }
+    },
+    {
+      "arm": "timing_weight",
+      "seed": 17,
+      "cohort": "reused_source",
+      "length": 1,
+      "groups": {
+        "duration_changed": {
+          "n": 847,
+          "unknown_target_count": 31,
+          "exact_source_label_matches": 208,
+          "exact_match_fraction_including_unknown": 0.24557260920897284,
+          "mean_probability_of_source_label": 0.20294153808130597,
+          "predicted_change_category_count": 483
+        },
+        "positive_wait": {
+          "n": 103,
+          "unknown_target_count": 5,
+          "exact_source_label_matches": 0,
+          "exact_match_fraction_including_unknown": 0.0,
+          "mean_probability_of_source_label": 0.006004963137743774,
+          "predicted_change_category_count": 0
+        },
+        "direction_reverse": {
+          "n": 872,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 86,
+          "exact_match_fraction_including_unknown": 0.09862385321100918,
+          "mean_probability_of_source_label": 0.06417238907196314,
+          "predicted_change_category_count": 494
+        }
+      }
+    },
+    {
+      "arm": "timing_weight",
+      "seed": 17,
+      "cohort": "reused_source",
+      "length": 8,
+      "groups": {
+        "duration_changed": {
+          "n": 847,
+          "unknown_target_count": 31,
+          "exact_source_label_matches": 278,
+          "exact_match_fraction_including_unknown": 0.3282172373081464,
+          "mean_probability_of_source_label": 0.3072073571595473,
+          "predicted_change_category_count": 505
+        },
+        "positive_wait": {
+          "n": 103,
+          "unknown_target_count": 5,
+          "exact_source_label_matches": 0,
+          "exact_match_fraction_including_unknown": 0.0,
+          "mean_probability_of_source_label": 0.01915835122170011,
+          "predicted_change_category_count": 0
+        },
+        "direction_reverse": {
+          "n": 872,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 135,
+          "exact_match_fraction_including_unknown": 0.15481651376146788,
+          "mean_probability_of_source_label": 0.14047598821451074,
+          "predicted_change_category_count": 370
+        }
+      }
+    },
+    {
+      "arm": "timing_weight",
+      "seed": 17,
+      "cohort": "reused_source",
+      "length": 64,
+      "groups": {
+        "duration_changed": {
+          "n": 847,
+          "unknown_target_count": 31,
+          "exact_source_label_matches": 278,
+          "exact_match_fraction_including_unknown": 0.3282172373081464,
+          "mean_probability_of_source_label": 0.3152893790943359,
+          "predicted_change_category_count": 524
+        },
+        "positive_wait": {
+          "n": 103,
+          "unknown_target_count": 5,
+          "exact_source_label_matches": 0,
+          "exact_match_fraction_including_unknown": 0.0,
+          "mean_probability_of_source_label": 0.014810865248334094,
+          "predicted_change_category_count": 0
+        },
+        "direction_reverse": {
+          "n": 872,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 155,
+          "exact_match_fraction_including_unknown": 0.17775229357798164,
+          "mean_probability_of_source_label": 0.1493495325692768,
+          "predicted_change_category_count": 400
+        }
+      }
+    },
+    {
+      "arm": "timing_weight",
+      "seed": 29,
+      "cohort": "old_validation",
+      "length": 1,
+      "groups": {
+        "duration_changed": {
+          "n": 306,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 18,
+          "exact_match_fraction_including_unknown": 0.058823529411764705,
+          "mean_probability_of_source_label": 0.1701966018208266,
+          "predicted_change_category_count": 45
+        },
+        "positive_wait": {
+          "n": 47,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 0,
+          "exact_match_fraction_including_unknown": 0.0,
+          "mean_probability_of_source_label": 0.004239339729773495,
+          "predicted_change_category_count": 0
+        },
+        "direction_reverse": {
+          "n": 815,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 50,
+          "exact_match_fraction_including_unknown": 0.06134969325153374,
+          "mean_probability_of_source_label": 0.046340931149466004,
+          "predicted_change_category_count": 315
+        }
+      }
+    },
+    {
+      "arm": "timing_weight",
+      "seed": 29,
+      "cohort": "old_validation",
+      "length": 8,
+      "groups": {
+        "duration_changed": {
+          "n": 306,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 125,
+          "exact_match_fraction_including_unknown": 0.4084967320261438,
+          "mean_probability_of_source_label": 0.3694440777777535,
+          "predicted_change_category_count": 159
+        },
+        "positive_wait": {
+          "n": 47,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 0,
+          "exact_match_fraction_including_unknown": 0.0,
+          "mean_probability_of_source_label": 0.009922594962305045,
+          "predicted_change_category_count": 0
+        },
+        "direction_reverse": {
+          "n": 815,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 127,
+          "exact_match_fraction_including_unknown": 0.1558282208588957,
+          "mean_probability_of_source_label": 0.1139075806121052,
+          "predicted_change_category_count": 455
+        }
+      }
+    },
+    {
+      "arm": "timing_weight",
+      "seed": 29,
+      "cohort": "old_validation",
+      "length": 64,
+      "groups": {
+        "duration_changed": {
+          "n": 306,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 130,
+          "exact_match_fraction_including_unknown": 0.42483660130718953,
+          "mean_probability_of_source_label": 0.3854632353431002,
+          "predicted_change_category_count": 165
+        },
+        "positive_wait": {
+          "n": 47,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 0,
+          "exact_match_fraction_including_unknown": 0.0,
+          "mean_probability_of_source_label": 0.008712583895401698,
+          "predicted_change_category_count": 0
+        },
+        "direction_reverse": {
+          "n": 815,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 142,
+          "exact_match_fraction_including_unknown": 0.17423312883435582,
+          "mean_probability_of_source_label": 0.11650747858568941,
+          "predicted_change_category_count": 488
+        }
+      }
+    },
+    {
+      "arm": "timing_weight",
+      "seed": 29,
+      "cohort": "reused_source",
+      "length": 1,
+      "groups": {
+        "duration_changed": {
+          "n": 847,
+          "unknown_target_count": 31,
+          "exact_source_label_matches": 197,
+          "exact_match_fraction_including_unknown": 0.23258559622195984,
+          "mean_probability_of_source_label": 0.19284840837177628,
+          "predicted_change_category_count": 419
+        },
+        "positive_wait": {
+          "n": 103,
+          "unknown_target_count": 5,
+          "exact_source_label_matches": 0,
+          "exact_match_fraction_including_unknown": 0.0,
+          "mean_probability_of_source_label": 0.008024971334051972,
+          "predicted_change_category_count": 0
+        },
+        "direction_reverse": {
+          "n": 872,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 26,
+          "exact_match_fraction_including_unknown": 0.02981651376146789,
+          "mean_probability_of_source_label": 0.056304538003007464,
+          "predicted_change_category_count": 100
+        }
+      }
+    },
+    {
+      "arm": "timing_weight",
+      "seed": 29,
+      "cohort": "reused_source",
+      "length": 8,
+      "groups": {
+        "duration_changed": {
+          "n": 847,
+          "unknown_target_count": 31,
+          "exact_source_label_matches": 238,
+          "exact_match_fraction_including_unknown": 0.2809917355371901,
+          "mean_probability_of_source_label": 0.2612665256859782,
+          "predicted_change_category_count": 503
+        },
+        "positive_wait": {
+          "n": 103,
+          "unknown_target_count": 5,
+          "exact_source_label_matches": 0,
+          "exact_match_fraction_including_unknown": 0.0,
+          "mean_probability_of_source_label": 0.020157182295973963,
+          "predicted_change_category_count": 0
+        },
+        "direction_reverse": {
+          "n": 872,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 112,
+          "exact_match_fraction_including_unknown": 0.12844036697247707,
+          "mean_probability_of_source_label": 0.12385555334931435,
+          "predicted_change_category_count": 339
+        }
+      }
+    },
+    {
+      "arm": "timing_weight",
+      "seed": 29,
+      "cohort": "reused_source",
+      "length": 64,
+      "groups": {
+        "duration_changed": {
+          "n": 847,
+          "unknown_target_count": 31,
+          "exact_source_label_matches": 247,
+          "exact_match_fraction_including_unknown": 0.29161747343565525,
+          "mean_probability_of_source_label": 0.27334459948185363,
+          "predicted_change_category_count": 523
+        },
+        "positive_wait": {
+          "n": 103,
+          "unknown_target_count": 5,
+          "exact_source_label_matches": 0,
+          "exact_match_fraction_including_unknown": 0.0,
+          "mean_probability_of_source_label": 0.01775600093250059,
+          "predicted_change_category_count": 0
+        },
+        "direction_reverse": {
+          "n": 872,
+          "unknown_target_count": 0,
+          "exact_source_label_matches": 123,
+          "exact_match_fraction_including_unknown": 0.14105504587155962,
+          "mean_probability_of_source_label": 0.13026603076552185,
+          "predicted_change_category_count": 350
+        }
+      }
+    }
+  ],
+  "decision": "No optimizer update or model promotion. Real-context rare-transition failures precede self-fed rollout; visible history helps duration/turn recognition but does not recover validation pauses. Do not blame only generated-context drift or assume more uniform epochs fix it.",
+  "installed": false
+}

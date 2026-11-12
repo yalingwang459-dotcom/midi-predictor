@@ -1,0 +1,57 @@
+{
+  "experiment": "v143 real-source conditional change and visible-history audit",
+  "models": [
+    {
+      "arm": "suffix_control",
+      "seed": 17,
+      "weight_path": "training/weights/research/context-suffix-v140-seed17-step512.safetensors",
+      "weight_sha256": "d71b5bb5b4d23550801217431d468ffe98747f594d16e6c1ed5a9b036128786f"
+    },
+    {
+      "arm": "suffix_control",
+      "seed": 29,
+      "weight_path": "training/weights/research/context-suffix-v140-seed29-step512.safetensors",
+      "weight_sha256": "a43772e126196a8472561359fcd40d13e38d2df186d280a89dd3866a54139958"
+    },
+    {
+      "arm": "timing_weight",
+      "seed": 17,
+      "weight_path": "training/weights/research/timing-loss-v142-seed17-step512.safetensors",
+      "weight_sha256": "93e7f9497541c5bdbbd30b65a6f5e119628769125106ff730c5e913dc078a100"
+    },
+    {
+      "arm": "timing_weight",
+      "seed": 29,
+      "weight_path": "training/weights/research/timing-loss-v142-seed29-step512.safetensors",
+      "weight_sha256": "30bfe1931cd11ffd1187d05f71b83fe73cf3615be036a4cdbb758b761f5dda44"
+    }
+  ],
+  "lengths": [
+    1,
+    8,
+    64
+  ],
+  "source_hashes": {
+    "training/research-archives/complete-lines-v119/train-candidate-records.jsonl.gz": "1d4e065442d60d855f00aa2d702470f2c9aa11f3277e9e4d89410e1ad50ebb7c",
+    "training/research-archives/barline-execution-v120/train-candidate-records.jsonl.gz": "79c41d86dd6e6d7366632eabb54d81d279549c052504f4f79f289a7a6713ee3a",
+    "training/research-archives/vocal-expansion-v120/train-candidate-records.jsonl.gz": "50721e444907561c022b95f90f3093e92098cb081851db6158df8779475362c9",
+    "training/research-archives/vocal-expansion-v120-additional/train-candidate-records.jsonl.gz": "89e4c4befa059fc683e089331626a1f701557bc172e100e23c6a8b5f950fdfe7",
+    "training/research-archives/complete-vocal-v127/train-candidate-records.jsonl.gz": "ca1447f5f7069669ddd080e9927c5b4967a7be9ae6fe49c7ce1d695ea27e0c54"
+  },
+  "report_hashes": {
+    "training/reports/context-suffix-v140-training.json": "55b6d3419475106b89b8e6c9bc97d5f6f1cc4e1aaaa57c85d1519166bedf1a22",
+    "training/reports/timing-loss-v142-training.json": "2ef42bdc886bd8fe3f0311bb10157c97e4c3e530d079b3031da23f7aed5cce0d"
+  },
+  "cohorts": {
+    "train_old": 5984,
+    "train_horn": 11416,
+    "train_complete": 4533,
+    "train_purcell": 168,
+    "old_validation": 1673,
+    "reused_source": 1927
+  },
+  "scope": "Read-only all final seeds of two prior arms on all TRAIN/old validation/reused source positions. Real unchanged source suffixes ending at same observed anchor and preserving known clock. Truncation with same genuine future label is a conditional diagnostic, not a unique artistic answer. Categories describe actual source transitions, not phrase/cadence/quality labels. No generated context receives a source future. No optimizer, new source, runtime policy or installed model changes.",
+  "limits": "TRAIN fit, reused validation, overlapping positions and accompanied lines are not independent solo-phrase or cross-style evaluation. True next labels only enter metrics. Context ablation does not prove sole cause of rollout collapse. No desired quota for leaps, rests or rhythm diversity.",
+  "installed": false,
+  "optimizer_updates": 0
+}
