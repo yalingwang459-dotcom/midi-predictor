@@ -1,0 +1,264 @@
+{
+  "scope": "All models and cases; onset indices zero-based. Original source agreement is not aesthetic quality. Last-duration/next-silence association is observational, not proof of an exclusive causal shortcut. No optimization or output rule.",
+  "audit_sha256": "5c60688a0182d291d08e4cceab7b631f4766ed8859b2ee8410c9aa03b6ae4601",
+  "results": [
+    {
+      "arm": "control",
+      "seed": 17,
+      "kinds": {
+        "real": {
+          "n": 30,
+          "boundaries": 2,
+          "directional": 14,
+          "direction_onset_histogram": {
+            "55": 1,
+            "68": 1,
+            "0": 3,
+            "8": 1,
+            "37": 1,
+            "48": 1,
+            "1": 1,
+            "12": 1,
+            "40": 1,
+            "59": 1,
+            "4": 1,
+            "57": 1
+          },
+          "direction_before_full_context": 2,
+          "direction_starts_at_seen_anchor": 12,
+          "unseen_anchor_cases": 19
+        },
+        "cold": {
+          "n": 15,
+          "boundaries": 0,
+          "directional": 0,
+          "direction_onset_histogram": {},
+          "direction_before_full_context": 0,
+          "direction_starts_at_seen_anchor": 0,
+          "unseen_anchor_cases": 1
+        }
+      },
+      "pause_groups": {
+        "TP": {
+          "n": 0,
+          "last_duration_histogram": {},
+          "per_work": {},
+          "last8contains_silence": 0,
+          "mean_pause_mass": null
+        },
+        "FP": {
+          "n": 0,
+          "last_duration_histogram": {},
+          "per_work": {},
+          "last8contains_silence": 0,
+          "mean_pause_mass": null
+        },
+        "FN": {
+          "n": 47,
+          "last_duration_histogram": {
+            "1/2": 41,
+            "1": 6
+          },
+          "per_work": {
+            "BachCPE:Wq132-H562": 46,
+            "BachJS:BWV1006-family": 1
+          },
+          "last8contains_silence": 5,
+          "mean_pause_mass": 0.03133853785495492
+        }
+      }
+    },
+    {
+      "arm": "control",
+      "seed": 29,
+      "kinds": {
+        "real": {
+          "n": 30,
+          "boundaries": 0,
+          "directional": 1,
+          "direction_onset_histogram": {
+            "21": 1
+          },
+          "direction_before_full_context": 1,
+          "direction_starts_at_seen_anchor": 0,
+          "unseen_anchor_cases": 4
+        },
+        "cold": {
+          "n": 15,
+          "boundaries": 0,
+          "directional": 0,
+          "direction_onset_histogram": {},
+          "direction_before_full_context": 0,
+          "direction_starts_at_seen_anchor": 0,
+          "unseen_anchor_cases": 6
+        }
+      },
+      "pause_groups": {
+        "TP": {
+          "n": 0,
+          "last_duration_histogram": {},
+          "per_work": {},
+          "last8contains_silence": 0,
+          "mean_pause_mass": null
+        },
+        "FP": {
+          "n": 0,
+          "last_duration_histogram": {},
+          "per_work": {},
+          "last8contains_silence": 0,
+          "mean_pause_mass": null
+        },
+        "FN": {
+          "n": 47,
+          "last_duration_histogram": {
+            "1/2": 41,
+            "1": 6
+          },
+          "per_work": {
+            "BachCPE:Wq132-H562": 46,
+            "BachJS:BWV1006-family": 1
+          },
+          "last8contains_silence": 5,
+          "mean_pause_mass": 0.020955853732649556
+        }
+      }
+    },
+    {
+      "arm": "replay",
+      "seed": 17,
+      "kinds": {
+        "real": {
+          "n": 30,
+          "boundaries": 2,
+          "directional": 6,
+          "direction_onset_histogram": {
+            "58": 1,
+            "4": 1,
+            "23": 1,
+            "3": 1,
+            "0": 1,
+            "35": 1
+          },
+          "direction_before_full_context": 2,
+          "direction_starts_at_seen_anchor": 6,
+          "unseen_anchor_cases": 17
+        },
+        "cold": {
+          "n": 15,
+          "boundaries": 10,
+          "directional": 11,
+          "direction_onset_histogram": {
+            "4": 8,
+            "12": 3
+          },
+          "direction_before_full_context": 11,
+          "direction_starts_at_seen_anchor": 11,
+          "unseen_anchor_cases": 14
+        }
+      },
+      "pause_groups": {
+        "TP": {
+          "n": 4,
+          "last_duration_histogram": {
+            "1": 4
+          },
+          "per_work": {
+            "BachCPE:Wq132-H562": 3,
+            "BachJS:BWV1006-family": 1
+          },
+          "last8contains_silence": 0,
+          "mean_pause_mass": 0.8127484619617462
+        },
+        "FP": {
+          "n": 10,
+          "last_duration_histogram": {
+            "1": 9,
+            "3/4": 1
+          },
+          "per_work": {
+            "BachCPE:Wq132-H562": 8,
+            "BachJS:BWV1006-family": 2
+          },
+          "last8contains_silence": 1,
+          "mean_pause_mass": 0.8157276153564453
+        },
+        "FN": {
+          "n": 43,
+          "last_duration_histogram": {
+            "1/2": 41,
+            "1": 2
+          },
+          "per_work": {
+            "BachCPE:Wq132-H562": 43
+          },
+          "last8contains_silence": 5,
+          "mean_pause_mass": 0.0635578447281448
+        }
+      }
+    },
+    {
+      "arm": "replay",
+      "seed": 29,
+      "kinds": {
+        "real": {
+          "n": 30,
+          "boundaries": 0,
+          "directional": 0,
+          "direction_onset_histogram": {},
+          "direction_before_full_context": 0,
+          "direction_starts_at_seen_anchor": 0,
+          "unseen_anchor_cases": 2
+        },
+        "cold": {
+          "n": 15,
+          "boundaries": 0,
+          "directional": 0,
+          "direction_onset_histogram": {},
+          "direction_before_full_context": 0,
+          "direction_starts_at_seen_anchor": 0,
+          "unseen_anchor_cases": 7
+        }
+      },
+      "pause_groups": {
+        "TP": {
+          "n": 3,
+          "last_duration_histogram": {
+            "1": 3
+          },
+          "per_work": {
+            "BachCPE:Wq132-H562": 2,
+            "BachJS:BWV1006-family": 1
+          },
+          "last8contains_silence": 0,
+          "mean_pause_mass": 0.8373046716054281
+        },
+        "FP": {
+          "n": 9,
+          "last_duration_histogram": {
+            "1": 7,
+            "1/2": 2
+          },
+          "per_work": {
+            "BachCPE:Wq132-H562": 8,
+            "BachJS:BWV1006-family": 1
+          },
+          "last8contains_silence": 2,
+          "mean_pause_mass": 0.8186485966046652
+        },
+        "FN": {
+          "n": 44,
+          "last_duration_histogram": {
+            "1/2": 41,
+            "1": 3
+          },
+          "per_work": {
+            "BachCPE:Wq132-H562": 44
+          },
+          "last8contains_silence": 5,
+          "mean_pause_mass": 0.08336984104244038
+        }
+      }
+    }
+  ],
+  "installed": false
+}

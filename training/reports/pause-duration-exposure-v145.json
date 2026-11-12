@@ -1,0 +1,509 @@
+{
+  "scope": "Posthoc TRAIN/old-validation factual last-duration and next-silence contingency. Actual source schedules hash-checked. This diagnoses a possible cue/domain-prior shortcut, not a causal intervention or desired rhythm rule. No source targets assigned to altered histories. No optimizer, inference changes or new source.",
+  "source_hashes": {
+    "training/research-archives/complete-lines-v119/train-candidate-records.jsonl.gz": "1d4e065442d60d855f00aa2d702470f2c9aa11f3277e9e4d89410e1ad50ebb7c",
+    "training/research-archives/barline-execution-v120/train-candidate-records.jsonl.gz": "79c41d86dd6e6d7366632eabb54d81d279549c052504f4f79f289a7a6713ee3a",
+    "training/research-archives/vocal-expansion-v120/train-candidate-records.jsonl.gz": "50721e444907561c022b95f90f3093e92098cb081851db6158df8779475362c9",
+    "training/research-archives/vocal-expansion-v120-additional/train-candidate-records.jsonl.gz": "89e4c4befa059fc683e089331626a1f701557bc172e100e23c6a8b5f950fdfe7",
+    "training/research-archives/complete-vocal-v127/train-candidate-records.jsonl.gz": "ca1447f5f7069669ddd080e9927c5b4967a7be9ae6fe49c7ce1d695ea27e0c54"
+  },
+  "training_report_sha256": "27248b918770257d0cf9fed333429115e57480c970a73e2bbce43d74aefe4ee6",
+  "unique_train": {
+    "1": {
+      "n": 1281,
+      "positive_wait": 208,
+      "positive_wait_fraction": 0.16237314597970337,
+      "work_count": 43,
+      "pause_work_count": 36
+    },
+    "1/2": {
+      "n": 5924,
+      "positive_wait": 244,
+      "positive_wait_fraction": 0.041188386225523295,
+      "work_count": 42,
+      "pause_work_count": 24
+    },
+    "3": {
+      "n": 36,
+      "positive_wait": 0,
+      "positive_wait_fraction": 0.0,
+      "work_count": 6,
+      "pause_work_count": 0
+    },
+    "3/2": {
+      "n": 85,
+      "positive_wait": 0,
+      "positive_wait_fraction": 0.0,
+      "work_count": 12,
+      "pause_work_count": 0
+    },
+    "1/4": {
+      "n": 11789,
+      "positive_wait": 9,
+      "positive_wait_fraction": 0.000763423530409704,
+      "work_count": 29,
+      "pause_work_count": 7
+    },
+    "2": {
+      "n": 185,
+      "positive_wait": 15,
+      "positive_wait_fraction": 0.08108108108108109,
+      "work_count": 12,
+      "pause_work_count": 4
+    },
+    "3/4": {
+      "n": 187,
+      "positive_wait": 0,
+      "positive_wait_fraction": 0.0,
+      "work_count": 7,
+      "pause_work_count": 0
+    },
+    "1/8": {
+      "n": 440,
+      "positive_wait": 0,
+      "positive_wait_fraction": 0.0,
+      "work_count": 3,
+      "pause_work_count": 0
+    },
+    "1/3": {
+      "n": 1407,
+      "positive_wait": 0,
+      "positive_wait_fraction": 0.0,
+      "work_count": 6,
+      "pause_work_count": 0
+    },
+    "4": {
+      "n": 5,
+      "positive_wait": 0,
+      "positive_wait_fraction": 0.0,
+      "work_count": 1,
+      "pause_work_count": 0
+    },
+    "1/6": {
+      "n": 756,
+      "positive_wait": 4,
+      "positive_wait_fraction": 0.005291005291005291,
+      "work_count": 2,
+      "pause_work_count": 1
+    },
+    "5/4": {
+      "n": 6,
+      "positive_wait": 0,
+      "positive_wait_fraction": 0.0,
+      "work_count": 1,
+      "pause_work_count": 0
+    }
+  },
+  "old_validation": {
+    "1/2": {
+      "n": 406,
+      "positive_wait": 41,
+      "positive_wait_fraction": 0.10098522167487685,
+      "work_count": 2,
+      "pause_work_count": 1
+    },
+    "1/4": {
+      "n": 1223,
+      "positive_wait": 0,
+      "positive_wait_fraction": 0.0,
+      "work_count": 2,
+      "pause_work_count": 0
+    },
+    "1": {
+      "n": 23,
+      "positive_wait": 6,
+      "positive_wait_fraction": 0.2608695652173913,
+      "work_count": 2,
+      "pause_work_count": 2
+    },
+    "3/4": {
+      "n": 5,
+      "positive_wait": 0,
+      "positive_wait_fraction": 0.0,
+      "work_count": 2,
+      "pause_work_count": 0
+    },
+    "1/8": {
+      "n": 7,
+      "positive_wait": 0,
+      "positive_wait_fraction": 0.0,
+      "work_count": 1,
+      "pause_work_count": 0
+    },
+    "1/6": {
+      "n": 9,
+      "positive_wait": 0,
+      "positive_wait_fraction": 0.0,
+      "work_count": 1,
+      "pause_work_count": 0
+    }
+  },
+  "actual_training_exposures": [
+    {
+      "arm": "control",
+      "seed": 17,
+      "schedule_sha256": "84efee5d7f809212c0dfcf28b257a324791e6b46c640aad030053789ffe0f56e",
+      "last_duration": {
+        "1/3": {
+          "n": 2491,
+          "positive_wait": 0,
+          "positive_wait_fraction": 0.0,
+          "work_count": 6,
+          "pause_work_count": 0
+        },
+        "1/4": {
+          "n": 34657,
+          "positive_wait": 14,
+          "positive_wait_fraction": 0.0004039587962027873,
+          "work_count": 29,
+          "pause_work_count": 7
+        },
+        "1/2": {
+          "n": 22154,
+          "positive_wait": 503,
+          "positive_wait_fraction": 0.022704703439559448,
+          "work_count": 42,
+          "pause_work_count": 24
+        },
+        "1": {
+          "n": 3084,
+          "positive_wait": 468,
+          "positive_wait_fraction": 0.1517509727626459,
+          "work_count": 43,
+          "pause_work_count": 36
+        },
+        "3/4": {
+          "n": 387,
+          "positive_wait": 0,
+          "positive_wait_fraction": 0.0,
+          "work_count": 7,
+          "pause_work_count": 0
+        },
+        "1/8": {
+          "n": 639,
+          "positive_wait": 0,
+          "positive_wait_fraction": 0.0,
+          "work_count": 3,
+          "pause_work_count": 0
+        },
+        "1/6": {
+          "n": 1084,
+          "positive_wait": 7,
+          "positive_wait_fraction": 0.006457564575645757,
+          "work_count": 2,
+          "pause_work_count": 1
+        },
+        "3/2": {
+          "n": 528,
+          "positive_wait": 0,
+          "positive_wait_fraction": 0.0,
+          "work_count": 12,
+          "pause_work_count": 0
+        },
+        "2": {
+          "n": 381,
+          "positive_wait": 27,
+          "positive_wait_fraction": 0.07086614173228346,
+          "work_count": 12,
+          "pause_work_count": 4
+        },
+        "3": {
+          "n": 103,
+          "positive_wait": 0,
+          "positive_wait_fraction": 0.0,
+          "work_count": 6,
+          "pause_work_count": 0
+        },
+        "5/4": {
+          "n": 20,
+          "positive_wait": 0,
+          "positive_wait_fraction": 0.0,
+          "work_count": 1,
+          "pause_work_count": 0
+        },
+        "4": {
+          "n": 8,
+          "positive_wait": 0,
+          "positive_wait_fraction": 0.0,
+          "work_count": 1,
+          "pause_work_count": 0
+        }
+      }
+    },
+    {
+      "arm": "replay",
+      "seed": 17,
+      "schedule_sha256": "e5a0c055f15fe6cfb89e8392e8aeab3b7d0b80933c0d35e9aaeb15e2e714d3df",
+      "last_duration": {
+        "1/3": {
+          "n": 1702,
+          "positive_wait": 0,
+          "positive_wait_fraction": 0.0,
+          "work_count": 6,
+          "pause_work_count": 0
+        },
+        "1/4": {
+          "n": 28421,
+          "positive_wait": 167,
+          "positive_wait_fraction": 0.005875936807290384,
+          "work_count": 29,
+          "pause_work_count": 7
+        },
+        "1/2": {
+          "n": 24450,
+          "positive_wait": 5106,
+          "positive_wait_fraction": 0.20883435582822085,
+          "work_count": 42,
+          "pause_work_count": 24
+        },
+        "1": {
+          "n": 7213,
+          "positive_wait": 4368,
+          "positive_wait_fraction": 0.6055732704838486,
+          "work_count": 43,
+          "pause_work_count": 36
+        },
+        "1/6": {
+          "n": 795,
+          "positive_wait": 72,
+          "positive_wait_fraction": 0.09056603773584905,
+          "work_count": 2,
+          "pause_work_count": 1
+        },
+        "3/4": {
+          "n": 700,
+          "positive_wait": 0,
+          "positive_wait_fraction": 0.0,
+          "work_count": 7,
+          "pause_work_count": 0
+        },
+        "1/8": {
+          "n": 681,
+          "positive_wait": 0,
+          "positive_wait_fraction": 0.0,
+          "work_count": 3,
+          "pause_work_count": 0
+        },
+        "2": {
+          "n": 715,
+          "positive_wait": 302,
+          "positive_wait_fraction": 0.4223776223776224,
+          "work_count": 12,
+          "pause_work_count": 4
+        },
+        "3/2": {
+          "n": 662,
+          "positive_wait": 0,
+          "positive_wait_fraction": 0.0,
+          "work_count": 12,
+          "pause_work_count": 0
+        },
+        "3": {
+          "n": 155,
+          "positive_wait": 0,
+          "positive_wait_fraction": 0.0,
+          "work_count": 6,
+          "pause_work_count": 0
+        },
+        "4": {
+          "n": 15,
+          "positive_wait": 0,
+          "positive_wait_fraction": 0.0,
+          "work_count": 1,
+          "pause_work_count": 0
+        },
+        "5/4": {
+          "n": 27,
+          "positive_wait": 0,
+          "positive_wait_fraction": 0.0,
+          "work_count": 1,
+          "pause_work_count": 0
+        }
+      }
+    },
+    {
+      "arm": "control",
+      "seed": 29,
+      "schedule_sha256": "2e82e9e77a67f5f65d1c0679cac2915ad302ca735b20133976a7eb7c1aadbf8b",
+      "last_duration": {
+        "1/4": {
+          "n": 34665,
+          "positive_wait": 14,
+          "positive_wait_fraction": 0.00040386557046011827,
+          "work_count": 29,
+          "pause_work_count": 7
+        },
+        "1/2": {
+          "n": 22157,
+          "positive_wait": 499,
+          "positive_wait_fraction": 0.02252109942681771,
+          "work_count": 42,
+          "pause_work_count": 24
+        },
+        "1": {
+          "n": 3064,
+          "positive_wait": 453,
+          "positive_wait_fraction": 0.14784595300261097,
+          "work_count": 43,
+          "pause_work_count": 36
+        },
+        "1/3": {
+          "n": 2492,
+          "positive_wait": 0,
+          "positive_wait_fraction": 0.0,
+          "work_count": 6,
+          "pause_work_count": 0
+        },
+        "1/8": {
+          "n": 654,
+          "positive_wait": 0,
+          "positive_wait_fraction": 0.0,
+          "work_count": 3,
+          "pause_work_count": 0
+        },
+        "1/6": {
+          "n": 1064,
+          "positive_wait": 5,
+          "positive_wait_fraction": 0.004699248120300752,
+          "work_count": 2,
+          "pause_work_count": 1
+        },
+        "3/4": {
+          "n": 393,
+          "positive_wait": 0,
+          "positive_wait_fraction": 0.0,
+          "work_count": 7,
+          "pause_work_count": 0
+        },
+        "2": {
+          "n": 389,
+          "positive_wait": 25,
+          "positive_wait_fraction": 0.06426735218508997,
+          "work_count": 12,
+          "pause_work_count": 4
+        },
+        "3/2": {
+          "n": 528,
+          "positive_wait": 0,
+          "positive_wait_fraction": 0.0,
+          "work_count": 12,
+          "pause_work_count": 0
+        },
+        "5/4": {
+          "n": 23,
+          "positive_wait": 0,
+          "positive_wait_fraction": 0.0,
+          "work_count": 1,
+          "pause_work_count": 0
+        },
+        "3": {
+          "n": 101,
+          "positive_wait": 0,
+          "positive_wait_fraction": 0.0,
+          "work_count": 6,
+          "pause_work_count": 0
+        },
+        "4": {
+          "n": 6,
+          "positive_wait": 0,
+          "positive_wait_fraction": 0.0,
+          "work_count": 1,
+          "pause_work_count": 0
+        }
+      }
+    },
+    {
+      "arm": "replay",
+      "seed": 29,
+      "schedule_sha256": "faca2231199fe36479240d310e7ef0687dc8559812663954a05dbaab5705925d",
+      "last_duration": {
+        "1/4": {
+          "n": 28457,
+          "positive_wait": 166,
+          "positive_wait_fraction": 0.005833362617282215,
+          "work_count": 29,
+          "pause_work_count": 7
+        },
+        "1/2": {
+          "n": 24452,
+          "positive_wait": 5097,
+          "positive_wait_fraction": 0.20844920660886634,
+          "work_count": 42,
+          "pause_work_count": 24
+        },
+        "1": {
+          "n": 7179,
+          "positive_wait": 4328,
+          "positive_wait_fraction": 0.6028694804290291,
+          "work_count": 43,
+          "pause_work_count": 36
+        },
+        "2": {
+          "n": 705,
+          "positive_wait": 305,
+          "positive_wait_fraction": 0.4326241134751773,
+          "work_count": 12,
+          "pause_work_count": 4
+        },
+        "1/6": {
+          "n": 784,
+          "positive_wait": 73,
+          "positive_wait_fraction": 0.09311224489795919,
+          "work_count": 2,
+          "pause_work_count": 1
+        },
+        "1/3": {
+          "n": 1718,
+          "positive_wait": 0,
+          "positive_wait_fraction": 0.0,
+          "work_count": 6,
+          "pause_work_count": 0
+        },
+        "1/8": {
+          "n": 656,
+          "positive_wait": 0,
+          "positive_wait_fraction": 0.0,
+          "work_count": 3,
+          "pause_work_count": 0
+        },
+        "3/4": {
+          "n": 719,
+          "positive_wait": 0,
+          "positive_wait_fraction": 0.0,
+          "work_count": 7,
+          "pause_work_count": 0
+        },
+        "3/2": {
+          "n": 658,
+          "positive_wait": 0,
+          "positive_wait_fraction": 0.0,
+          "work_count": 12,
+          "pause_work_count": 0
+        },
+        "5/4": {
+          "n": 31,
+          "positive_wait": 0,
+          "positive_wait_fraction": 0.0,
+          "work_count": 1,
+          "pause_work_count": 0
+        },
+        "3": {
+          "n": 158,
+          "positive_wait": 0,
+          "positive_wait_fraction": 0.0,
+          "work_count": 6,
+          "pause_work_count": 0
+        },
+        "4": {
+          "n": 19,
+          "positive_wait": 0,
+          "positive_wait_fraction": 0.0,
+          "work_count": 1,
+          "pause_work_count": 0
+        }
+      }
+    }
+  ],
+  "optimizer_updates": 0,
+  "installed": false
+}

@@ -1,0 +1,46 @@
+{
+  "experiment": "v145 read-only native failure onsets and source pause probes",
+  "models": [
+    {
+      "arm": "control",
+      "seed": 17,
+      "weight_path": "training/weights/research/context-suffix-v140-seed17-step512.safetensors",
+      "weight_sha256": "d71b5bb5b4d23550801217431d468ffe98747f594d16e6c1ed5a9b036128786f"
+    },
+    {
+      "arm": "control",
+      "seed": 29,
+      "weight_path": "training/weights/research/context-suffix-v140-seed29-step512.safetensors",
+      "weight_sha256": "a43772e126196a8472561359fcd40d13e38d2df186d280a89dd3866a54139958"
+    },
+    {
+      "arm": "replay",
+      "seed": 17,
+      "weight_path": "training/weights/research/transition-replay-v144-seed17-step512.safetensors",
+      "weight_sha256": "d4ef1029cce0fd8d8a57a56d1f20a0f1a2ab7b01554a4c7af48b89a34b45ad1a"
+    },
+    {
+      "arm": "replay",
+      "seed": 29,
+      "weight_path": "training/weights/research/transition-replay-v144-seed29-step512.safetensors",
+      "weight_sha256": "2e3a66602a61668b82255e93b085070234a1e99ad945846112aa16999556b82c"
+    }
+  ],
+  "source_hashes": {
+    "training/research-archives/complete-lines-v119/train-candidate-records.jsonl.gz": "1d4e065442d60d855f00aa2d702470f2c9aa11f3277e9e4d89410e1ad50ebb7c",
+    "training/research-archives/barline-execution-v120/train-candidate-records.jsonl.gz": "79c41d86dd6e6d7366632eabb54d81d279549c052504f4f79f289a7a6713ee3a",
+    "training/research-archives/vocal-expansion-v120/train-candidate-records.jsonl.gz": "50721e444907561c022b95f90f3093e92098cb081851db6158df8779475362c9",
+    "training/research-archives/vocal-expansion-v120-additional/train-candidate-records.jsonl.gz": "89e4c4befa059fc683e089331626a1f701557bc172e100e23c6a8b5f950fdfe7",
+    "training/research-archives/complete-vocal-v127/train-candidate-records.jsonl.gz": "ca1447f5f7069669ddd080e9927c5b4967a7be9ae6fe49c7ce1d695ea27e0c54"
+  },
+  "training_report_hashes": {
+    "training/reports/context-suffix-v140-training.json": "55b6d3419475106b89b8e6c9bc97d5f6f1cc4e1aaaa57c85d1519166bedf1a22",
+    "training/reports/transition-replay-v144-training.json": "27248b918770257d0cf9fed333429115e57480c970a73e2bbce43d74aefe4ee6"
+  },
+  "selection": "All4fixed finals, all30real prefixes and15synthetic single-note starts per model. Observe native96 unchanged. For real prefixes compare actual next32source contexts from the same initial position; source labels are not attached to divergent generated histories. Also all1673old validation rows, retaining all47actual pauses and every predicted pause.",
+  "onsets": "First24note stepwise directional window, first0/127note, first anchor outside actual TRAINanchor support. Descriptive, not runtime triggers or musicality rules.",
+  "alignment": "Source/self ordinal steps are not the same musical time after divergence; original future is not a unique answer for changed generated context. Synthetic one-note histories have no gold future.",
+  "support": "TRAIN-only current-anchor histogram, unique source positions, no target/style retrieval in inference. Unseen anchor is not synonymous with bad music or a sole-cause proof.",
+  "optimizer_updates": 0,
+  "installed": false
+}

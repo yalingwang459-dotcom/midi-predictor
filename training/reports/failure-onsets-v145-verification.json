@@ -1,0 +1,10 @@
+{
+  "all_checks_passed": true,
+  "audit_sha256": "5c60688a0182d291d08e4cceab7b631f4766ed8859b2ee8410c9aa03b6ae4601",
+  "independently_reconstructed_self_input_queries": 827,
+  "source_context_queries": 360,
+  "all_causal_anchor_clock_states_checked": 17280,
+  "scope": "Native audit itself replays all180unchanged96trajectories. This independent verifier reconstructs features/clock from raw source or archived generated events at fixed/onset queries, checks every anchor/clock/length and independent onset detection, source-chain work/line/adjacency and selected source queries. Generated events used only to reconstruct their own causal history, never assigned original-source targets.",
+  "optimizer_updates": 0,
+  "installed": false
+}
