@@ -1,0 +1,25 @@
+{
+  "all_checks_passed": true,
+  "training_sha256": "27248b918770257d0cf9fed333429115e57480c970a73e2bbce43d74aefe4ee6",
+  "results": [
+    {
+      "seed": 17,
+      "all_frozen_tensors_exact": true,
+      "half_optimizer_replay_exact": true,
+      "trainable_parameters": 180960
+    },
+    {
+      "seed": 29,
+      "all_frozen_tensors_exact": true,
+      "half_optimizer_replay_exact": true,
+      "trainable_parameters": 180960
+    }
+  ],
+  "optimizer_updates_replayed": 512,
+  "optimizer_updates_new_training": 1024,
+  "native96_cold_replays": 18,
+  "native32_cold_replays": 6,
+  "synthetic_single_note96_cold_replays": 24,
+  "installed": false,
+  "scope": "All archived models/counters/freeze flags/schedules checked, all final source metrics and selected cold decoder replays. Exact256->512optimizer replay both seeds; first256not replayed. Original v136/v140background source-ID controls checked,96retained source slots and all32repeat/Purcellslots exact. Rare pools independently selected from TRAINonly, rare shuffled-pass queues independently reconstructed. Changed event/work/domain exposures and all actual input hashes checked. Short request queue and suffix first-attack intervals independently reconstructed; source labels/anchors unchanged. No source future attached to changed generated pitches."
+}

@@ -1,0 +1,15 @@
+INITIAL VERIFIED 17 23774 trainable 180960
+POINT 17 0 {'exit -> repeat': 4, 'repeat -> repeat': 2} {'n': 30, 'same24': 4, 'cycles': 6, 'bounds': 22, 'unknown_stops': 0, 'full96': 30, 'directional24': 25} COLD {'n': 15, 'same24': 0, 'cycles': 15, 'bounds': 0, 'unknown_stops': 0, 'full96': 15, 'directional24': 0}
+Traceback (most recent call last):
+  File "/workspace/midi-predictor/scripts/train-transition-replay-v144.py", line 115, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/midi-predictor/scripts/train-transition-replay-v144.py", line 105, in main
+    (_,a),(_,b),(_,c),(_,d)=common[step];_,e=supp[step];background=a+b+c+d+e;control_digest.update(json.dumps(background,separators=(',',':')).encode()+b'\n');ids=replay_batch(background,rare_wait[step][1],rare_duration[step][1]);retained_digest.update(json.dumps([ids[i] for i in protocol['retained_slots']],separators=(',',':')).encode()+b'\n');work_exposures.update(rows[i]['canonical_work'] for i in ids);domain_exposures.update(rows[i]['domain'] for i in ids);transition_exposures.update(positive_wait=sum(i in silence_set for i in ids),duration_changed=sum(i in duration_set for i in ids))
+                                                                                                                                                                                                                                                                                                                                                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/collections/__init__.py", line 699, in update
+    _count_elements(self, iterable)
+  File "/workspace/midi-predictor/scripts/train-transition-replay-v144.py", line 105, in <genexpr>
+    (_,a),(_,b),(_,c),(_,d)=common[step];_,e=supp[step];background=a+b+c+d+e;control_digest.update(json.dumps(background,separators=(',',':')).encode()+b'\n');ids=replay_batch(background,rare_wait[step][1],rare_duration[step][1]);retained_digest.update(json.dumps([ids[i] for i in protocol['retained_slots']],separators=(',',':')).encode()+b'\n');work_exposures.update(rows[i]['canonical_work'] for i in ids);domain_exposures.update(rows[i]['domain'] for i in ids);transition_exposures.update(positive_wait=sum(i in silence_set for i in ids),duration_changed=sum(i in duration_set for i in ids))
+                                                                                                                                                                                                                                                                                                                                                                                                                                                 ~~~~~~~^^^^^^^^^^
+KeyError: 'domain'

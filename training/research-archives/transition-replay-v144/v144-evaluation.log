@@ -1,0 +1,10 @@
+EVALUATED 17 old_validation
+EVALUATED 17 reused_source
+EVALUATED 17 train_silence
+EVALUATED 17 train_duration_changes
+EVALUATED 29 old_validation
+EVALUATED 29 reused_source
+EVALUATED 29 train_silence
+EVALUATED 29 train_duration_changes
+VALIDATION 17 {'positive_wait': {'true_positive': 4, 'false_positive': 10, 'false_negative': 43, 'positive_source_cases': 47, 'precision': 0.2857142857142857, 'recall': 0.0851063829787234}, 'duration_change': {'true_positive': 161, 'false_positive': 422, 'false_negative': 145, 'positive_source_cases': 306, 'precision': 0.27615780445969124, 'recall': 0.5261437908496732}, 'reverse': {'true_positive': 504, 'false_positive': 326, 'false_negative': 311, 'positive_source_cases': 815, 'precision': 0.6072289156626506, 'recall': 0.6184049079754601}, 'unknown_targets': [0, 0, 0, 0], 'scope': 'Category classification against one written continuation. Timing confusion on reused_source includes unsupported UNKNOWNtargets as recorded; only old_validation has all timing supported. More category changes are not necessarily better music.'}
+VALIDATION 29 {'positive_wait': {'true_positive': 3, 'false_positive': 9, 'false_negative': 44, 'positive_source_cases': 47, 'precision': 0.25, 'recall': 0.06382978723404255}, 'duration_change': {'true_positive': 162, 'false_positive': 290, 'false_negative': 144, 'positive_source_cases': 306, 'precision': 0.3584070796460177, 'recall': 0.5294117647058824}, 'reverse': {'true_positive': 507, 'false_positive': 303, 'false_negative': 308, 'positive_source_cases': 815, 'precision': 0.6259259259259259, 'recall': 0.6220858895705521}, 'unknown_targets': [0, 0, 0, 0], 'scope': 'Category classification against one written continuation. Timing confusion on reused_source includes unsupported UNKNOWNtargets as recorded; only old_validation has all timing supported. More category changes are not necessarily better music.'}
