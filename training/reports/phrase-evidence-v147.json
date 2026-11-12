@@ -1,0 +1,1128 @@
+{
+  "experiment": "v147 executed TRAIN and phrase-supervision evidence audit",
+  "source_hashes": {
+    "training/research-archives/complete-lines-v119/train-candidate-records.jsonl.gz": "1d4e065442d60d855f00aa2d702470f2c9aa11f3277e9e4d89410e1ad50ebb7c",
+    "training/research-archives/barline-execution-v120/train-candidate-records.jsonl.gz": "79c41d86dd6e6d7366632eabb54d81d279549c052504f4f79f289a7a6713ee3a",
+    "training/research-archives/vocal-expansion-v120/train-candidate-records.jsonl.gz": "50721e444907561c022b95f90f3093e92098cb081851db6158df8779475362c9",
+    "training/research-archives/vocal-expansion-v120-additional/train-candidate-records.jsonl.gz": "89e4c4befa059fc683e089331626a1f701557bc172e100e23c6a8b5f950fdfe7",
+    "training/research-archives/complete-vocal-v127/train-candidate-records.jsonl.gz": "ca1447f5f7069669ddd080e9927c5b4967a7be9ae6fe49c7ce1d695ea27e0c54"
+  },
+  "report_hashes": {
+    "training/reports/context-suffix-v140-training.json": "55b6d3419475106b89b8e6c9bc97d5f6f1cc4e1aaaa57c85d1519166bedf1a22",
+    "training/reports/transition-replay-v144-training.json": "27248b918770257d0cf9fed333429115e57480c970a73e2bbce43d74aefe4ee6",
+    "training/reports/importance-replay-v146-training.json": "fdba11478445b2e4dd772709bd8b123fa926e10ac6967cfde99ea3f847df25cd"
+  },
+  "prior_evidence_hashes": {
+    "training/PHRASE-FUTURE-V60.md": "860c7ec94548ad505bc4317c889f5d26de5256647fcf1f969bd2f58b07ecd8e0",
+    "training/FUTURE-ATTACK-LEARNING-V113.md": "536b9037f3bb7cae0b9a69bba0707b5b173ed35a9db178432a3b8971902af041",
+    "training/TRAJECTORY-CONTRAST-PERSONAL-V32.md": "850fce678e39dea8bd604075bbb5efedfdbc8cad593231498c83da60609a84be",
+    "training/TRAJECTORY-REFRESH-PERSONAL-V33.md": "edf624d61dd9e5aaee30049ca442719ebe21a8ebf2ad43ed6cb0499bd9ed34cd",
+    "training/TRAJECTORY-MARGIN-PERSONAL-V35.md": "bf4ebf8ed66d832ec319f0f544d52fc44f36d22be5856a8ccc7f1393947fc380",
+    "training/CADENCE-PERSONAL-V8.md": "ccf5ddd38d1509e6b9e5dc5000193dd51f5705ea3b474ca9a66ce7796f73e687",
+    "training/PHRASE-DISTANCE-PERSONAL-V9.md": "ae42c7989014ebf33e8586b70eac85c7b9d7959c79e9b61a21293858ae7c7bd1",
+    "training/BALANCED-PHRASE-PERSONAL-V10.md": "88caca717b854764fc10946baf5c65446d60cf3c559c786dc2147c5b7716402b",
+    "training/TYPED-CADENCE-CANDIDATE-V7.md": "a7cd4d43dbc19b220935d01b5d049f16725ddef34c7283340c694ce29cbf2fb9",
+    "training/THEME-VARIATION-V79.md": "9934601359c82ffc23bc5e161d1b0cd1765dc0928078f2f109313d94df88c8f9"
+  },
+  "n_train_positions": 22101,
+  "canonical_works": 46,
+  "split_groups": 11,
+  "per_group": {
+    "QuantzJJ:Minuetto:Gieddes-I17-mu6310.0860": 1636,
+    "GiulianiM:Op38": 824,
+    "QuantzJJ:Capricio:Gieddes-I17-mu6310.0860": 619,
+    "BachJS:BWV1005": 1195,
+    "Playford:DivisionViolin:1685": 1710,
+    "KoppraschG:Op6:complete-collection": 11416,
+    "BachJS:BWV1013:all-editions": 3782,
+    "QuantzJJ:GieddesI17:mu6310.0860": 525,
+    "GriegE:Op5:collection": 119,
+    "FosterSC:SlumberMyDarling:all-arrangements": 107,
+    "PurcellH:Z628:complete-opera-all-editions": 168
+  },
+  "cohorts": {
+    "older_selected_lines": {
+      "n": 5984,
+      "works": 7
+    },
+    "horn_study_collection": {
+      "n": 11416,
+      "works": 34
+    },
+    "complete_line_expansion": {
+      "n": 4533,
+      "works": 4
+    },
+    "complete_purcell_voice": {
+      "n": 168,
+      "works": 1
+    }
+  },
+  "per_work": {
+    "Anonymous:Playford1685:DivisionViolin:02": {
+      "source_positions": 613,
+      "split_groups": [
+        "Playford:DivisionViolin:1685"
+      ],
+      "source_lines": [
+        "division-violin-02:violin"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 613
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 613
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "Anonymous:Playford1685:DivisionViolin:04": {
+      "source_positions": 559,
+      "split_groups": [
+        "Playford:DivisionViolin:1685"
+      ],
+      "source_lines": [
+        "division-violin-04:violin"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 559
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 559
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "Anonymous:Playford1685:DivisionViolin:23": {
+      "source_positions": 538,
+      "split_groups": [
+        "Playford:DivisionViolin:1685"
+      ],
+      "source_lines": [
+        "division-violin-23:violin"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 538
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 538
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "BachJS:BWV1005": {
+      "source_positions": 1195,
+      "split_groups": [
+        "BachJS:BWV1005"
+      ],
+      "source_lines": [
+        "bach-1005-allegro:stream0"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 1195
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 1195
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "BachJS:BWV1013": {
+      "source_positions": 3782,
+      "split_groups": [
+        "BachJS:BWV1013:all-editions"
+      ],
+      "source_lines": [
+        "bach-1013:allemande",
+        "bach-1013:bouree",
+        "bach-1013:corrente",
+        "bach-1013:sarabande"
+      ],
+      "raw_domain_fields": {
+        "unaccompanied_flute": 3782
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 3782
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "FosterSC:SlumberMyDarling": {
+      "source_positions": 107,
+      "split_groups": [
+        "FosterSC:SlumberMyDarling:all-arrangements"
+      ],
+      "source_lines": [
+        "foster-slumber:MEL"
+      ],
+      "raw_domain_fields": {
+        "accompanied_song_vocal_line": 107
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 107
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "GiulianiM:Op38": {
+      "source_positions": 824,
+      "split_groups": [
+        "GiulianiM:Op38"
+      ],
+      "source_lines": [
+        "theme:upperVoice",
+        "variation1:upperVoice",
+        "variation2:upperVoice",
+        "variation4:upperVoice",
+        "variation5:upperVoice"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 824
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 824
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "GriegE:Op5:No3": {
+      "source_positions": 119,
+      "split_groups": [
+        "GriegE:Op5:collection"
+      ],
+      "source_lines": [
+        "grieg-op5-no3:sopNotes"
+      ],
+      "raw_domain_fields": {
+        "accompanied_romantic_vocal_line": 119
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 119
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:01": {
+      "source_positions": 119,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study01"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 119
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 119
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:02": {
+      "source_positions": 105,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study02"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 105
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 105
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:03": {
+      "source_positions": 197,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study03"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 197
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 197
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:04": {
+      "source_positions": 217,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study04"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 217
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 217
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:08": {
+      "source_positions": 202,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study08"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 202
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 202
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:13": {
+      "source_positions": 211,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study13"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 211
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 211
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:19": {
+      "source_positions": 505,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study19"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 505
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 505
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:20": {
+      "source_positions": 173,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study20"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 173
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 173
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:21": {
+      "source_positions": 436,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study21"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 436
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 436
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:23": {
+      "source_positions": 213,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study23"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 213
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 213
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:24": {
+      "source_positions": 403,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study24"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 403
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 403
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:26": {
+      "source_positions": 262,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study26"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 262
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 262
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:27": {
+      "source_positions": 302,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study27"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 302
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 302
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:28": {
+      "source_positions": 218,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study28"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 218
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 218
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:29": {
+      "source_positions": 219,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study29"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 219
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 219
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:30": {
+      "source_positions": 485,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study30"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 485
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 485
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:31": {
+      "source_positions": 511,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study31"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 511
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 511
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:35": {
+      "source_positions": 522,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study35"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 522
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 522
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:36": {
+      "source_positions": 445,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study36"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 445
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 445
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:37": {
+      "source_positions": 434,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study37"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 434
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 434
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:39": {
+      "source_positions": 389,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study39"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 389
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 389
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:40": {
+      "source_positions": 291,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study40"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 291
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 291
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:41": {
+      "source_positions": 240,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study41"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 240
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 240
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:42": {
+      "source_positions": 333,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study42"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 333
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 333
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:43": {
+      "source_positions": 285,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study43"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 285
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 285
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:47": {
+      "source_positions": 303,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study47"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 303
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 303
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:48": {
+      "source_positions": 284,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study48"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 284
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 284
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:50": {
+      "source_positions": 371,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study50"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 371
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 371
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:51": {
+      "source_positions": 307,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study51"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 307
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 307
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:52": {
+      "source_positions": 545,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study52"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 545
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 545
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:56": {
+      "source_positions": 363,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study56"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 363
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 363
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:57": {
+      "source_positions": 361,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study57"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 361
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 361
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:58": {
+      "source_positions": 503,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study58"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 503
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 503
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "KoppraschG:Op6:60": {
+      "source_positions": 662,
+      "split_groups": [
+        "KoppraschG:Op6:complete-collection"
+      ],
+      "source_lines": [
+        "kopprasch-op6:study60"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 662
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 662
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "PurcellH:Z628:ColdSong": {
+      "source_positions": 168,
+      "split_groups": [
+        "PurcellH:Z628:complete-opera-all-editions"
+      ],
+      "source_lines": [
+        "purcell-cold-song:voice"
+      ],
+      "raw_domain_fields": {
+        "accompanied_bass_vocal_line": 168
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 168
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "QuantzJJ:Allegro:GieddesI17": {
+      "source_positions": 525,
+      "split_groups": [
+        "QuantzJJ:GieddesI17:mu6310.0860"
+      ],
+      "source_lines": [
+        "quantz-allegro:staffFlute"
+      ],
+      "raw_domain_fields": {
+        "flute_with_basso_continuo": 525
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 525
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "QuantzJJ:Capricio:Gieddes-I17-mu6310.0860": {
+      "source_positions": 619,
+      "split_groups": [
+        "QuantzJJ:Capricio:Gieddes-I17-mu6310.0860"
+      ],
+      "source_lines": [
+        "quantz-capricio:stream0"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 619
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 619
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    },
+    "QuantzJJ:Minuetto:Gieddes-I17-mu6310.0860": {
+      "source_positions": 1636,
+      "split_groups": [
+        "QuantzJJ:Minuetto:Gieddes-I17-mu6310.0860"
+      ],
+      "source_lines": [
+        "staffFlute",
+        "staffFluteVarI",
+        "staffFluteVarII",
+        "staffFluteVarIII",
+        "staffFluteVarIV",
+        "staffFluteVarIX",
+        "staffFluteVarV",
+        "staffFluteVarVI",
+        "staffFluteVarVII",
+        "staffFluteVarVIII",
+        "staffFluteVarX"
+      ],
+      "raw_domain_fields": {
+        "UNSPECIFIED": 1636
+      },
+      "target_field_sets": {
+        "pitch,role,written_duration_quarters": 1636
+      },
+      "positions_with_explicit_phrase_or_cadence_target": 0
+    }
+  },
+  "actual_exposures": [
+    {
+      "seed": 17,
+      "arm": "v140_original",
+      "n": 65536,
+      "per_work": {
+        "QuantzJJ:Minuetto:Gieddes-I17-mu6310.0860": 11523,
+        "BachJS:BWV1005": 3262,
+        "Anonymous:Playford1685:DivisionViolin:02": 2488,
+        "QuantzJJ:Capricio:Gieddes-I17-mu6310.0860": 1697,
+        "Anonymous:Playford1685:DivisionViolin:04": 1584,
+        "GiulianiM:Op38": 2490,
+        "Anonymous:Playford1685:DivisionViolin:23": 1532,
+        "KoppraschG:Op6:37": 609,
+        "KoppraschG:Op6:03": 287,
+        "KoppraschG:Op6:27": 429,
+        "KoppraschG:Op6:28": 307,
+        "KoppraschG:Op6:51": 449,
+        "KoppraschG:Op6:40": 424,
+        "KoppraschG:Op6:60": 957,
+        "KoppraschG:Op6:41": 347,
+        "KoppraschG:Op6:30": 703,
+        "KoppraschG:Op6:50": 530,
+        "KoppraschG:Op6:24": 570,
+        "KoppraschG:Op6:26": 376,
+        "KoppraschG:Op6:19": 722,
+        "KoppraschG:Op6:31": 744,
+        "KoppraschG:Op6:42": 485,
+        "KoppraschG:Op6:58": 715,
+        "KoppraschG:Op6:47": 430,
+        "KoppraschG:Op6:08": 292,
+        "KoppraschG:Op6:57": 519,
+        "KoppraschG:Op6:39": 568,
+        "BachJS:BWV1013": 13662,
+        "QuantzJJ:Allegro:GieddesI17": 1898,
+        "GriegE:Op5:No3": 436,
+        "PurcellH:Z628:ColdSong": 8192,
+        "KoppraschG:Op6:35": 757,
+        "KoppraschG:Op6:36": 617,
+        "KoppraschG:Op6:29": 312,
+        "KoppraschG:Op6:43": 402,
+        "KoppraschG:Op6:48": 414,
+        "KoppraschG:Op6:52": 791,
+        "KoppraschG:Op6:23": 304,
+        "FosterSC:SlumberMyDarling": 388,
+        "KoppraschG:Op6:21": 626,
+        "KoppraschG:Op6:01": 179,
+        "KoppraschG:Op6:56": 518,
+        "KoppraschG:Op6:20": 249,
+        "KoppraschG:Op6:04": 318,
+        "KoppraschG:Op6:13": 296,
+        "KoppraschG:Op6:02": 138
+      },
+      "horn_collection_exposures": 16384,
+      "schedule_sha256": "84efee5d7f809212c0dfcf28b257a324791e6b46c640aad030053789ffe0f56e"
+    },
+    {
+      "seed": 17,
+      "arm": "v144_and_v146_same_actual_sources",
+      "n": 65536,
+      "per_work": {
+        "QuantzJJ:Minuetto:Gieddes-I17-mu6310.0860": 10413,
+        "BachJS:BWV1005": 2126,
+        "Anonymous:Playford1685:DivisionViolin:02": 2384,
+        "QuantzJJ:Capricio:Gieddes-I17-mu6310.0860": 1244,
+        "KoppraschG:Op6:26": 822,
+        "BachJS:BWV1013": 11519,
+        "KoppraschG:Op6:47": 364,
+        "KoppraschG:Op6:28": 770,
+        "KoppraschG:Op6:50": 582,
+        "KoppraschG:Op6:19": 882,
+        "GiulianiM:Op38": 2016,
+        "KoppraschG:Op6:58": 1439,
+        "QuantzJJ:Allegro:GieddesI17": 1558,
+        "KoppraschG:Op6:31": 1270,
+        "KoppraschG:Op6:20": 2042,
+        "KoppraschG:Op6:56": 640,
+        "KoppraschG:Op6:37": 727,
+        "KoppraschG:Op6:03": 277,
+        "KoppraschG:Op6:27": 498,
+        "KoppraschG:Op6:51": 336,
+        "KoppraschG:Op6:40": 371,
+        "KoppraschG:Op6:60": 1470,
+        "KoppraschG:Op6:57": 705,
+        "KoppraschG:Op6:24": 607,
+        "KoppraschG:Op6:41": 340,
+        "KoppraschG:Op6:30": 608,
+        "KoppraschG:Op6:42": 442,
+        "KoppraschG:Op6:04": 338,
+        "KoppraschG:Op6:39": 655,
+        "KoppraschG:Op6:52": 1058,
+        "KoppraschG:Op6:29": 268,
+        "GriegE:Op5:No3": 716,
+        "PurcellH:Z628:ColdSong": 8300,
+        "Anonymous:Playford1685:DivisionViolin:23": 1337,
+        "Anonymous:Playford1685:DivisionViolin:04": 1374,
+        "KoppraschG:Op6:01": 311,
+        "KoppraschG:Op6:35": 1025,
+        "KoppraschG:Op6:08": 303,
+        "KoppraschG:Op6:36": 584,
+        "KoppraschG:Op6:48": 571,
+        "KoppraschG:Op6:43": 439,
+        "KoppraschG:Op6:21": 716,
+        "FosterSC:SlumberMyDarling": 459,
+        "KoppraschG:Op6:23": 270,
+        "KoppraschG:Op6:13": 249,
+        "KoppraschG:Op6:02": 111
+      },
+      "horn_collection_exposures": 22090,
+      "schedule_sha256": "e5a0c055f15fe6cfb89e8392e8aeab3b7d0b80933c0d35e9aaeb15e2e714d3df",
+      "importance_note": "v146same actual source appearances but TRAINloss weights differ; appearances are not weighted target risk or new compositions."
+    },
+    {
+      "seed": 29,
+      "arm": "v140_original",
+      "n": 65536,
+      "per_work": {
+        "Anonymous:Playford1685:DivisionViolin:02": 2494,
+        "BachJS:BWV1005": 3293,
+        "Anonymous:Playford1685:DivisionViolin:04": 1584,
+        "GiulianiM:Op38": 2477,
+        "Anonymous:Playford1685:DivisionViolin:23": 1542,
+        "QuantzJJ:Minuetto:Gieddes-I17-mu6310.0860": 11492,
+        "QuantzJJ:Capricio:Gieddes-I17-mu6310.0860": 1694,
+        "KoppraschG:Op6:35": 747,
+        "KoppraschG:Op6:56": 523,
+        "KoppraschG:Op6:60": 962,
+        "KoppraschG:Op6:13": 297,
+        "KoppraschG:Op6:47": 418,
+        "KoppraschG:Op6:31": 734,
+        "KoppraschG:Op6:24": 574,
+        "KoppraschG:Op6:39": 577,
+        "KoppraschG:Op6:28": 305,
+        "KoppraschG:Op6:08": 288,
+        "KoppraschG:Op6:37": 617,
+        "KoppraschG:Op6:04": 313,
+        "KoppraschG:Op6:48": 401,
+        "KoppraschG:Op6:50": 539,
+        "KoppraschG:Op6:02": 146,
+        "KoppraschG:Op6:52": 789,
+        "KoppraschG:Op6:26": 372,
+        "KoppraschG:Op6:51": 442,
+        "KoppraschG:Op6:57": 522,
+        "KoppraschG:Op6:19": 731,
+        "QuantzJJ:Allegro:GieddesI17": 1898,
+        "BachJS:BWV1013": 13664,
+        "GriegE:Op5:No3": 424,
+        "PurcellH:Z628:ColdSong": 8192,
+        "KoppraschG:Op6:30": 692,
+        "KoppraschG:Op6:58": 731,
+        "KoppraschG:Op6:27": 428,
+        "KoppraschG:Op6:36": 633,
+        "KoppraschG:Op6:01": 173,
+        "KoppraschG:Op6:40": 434,
+        "KoppraschG:Op6:43": 406,
+        "FosterSC:SlumberMyDarling": 398,
+        "KoppraschG:Op6:21": 602,
+        "KoppraschG:Op6:41": 343,
+        "KoppraschG:Op6:03": 290,
+        "KoppraschG:Op6:42": 486,
+        "KoppraschG:Op6:29": 320,
+        "KoppraschG:Op6:20": 246,
+        "KoppraschG:Op6:23": 303
+      },
+      "horn_collection_exposures": 16384,
+      "schedule_sha256": "2e82e9e77a67f5f65d1c0679cac2915ad302ca735b20133976a7eb7c1aadbf8b"
+    },
+    {
+      "seed": 29,
+      "arm": "v144_and_v146_same_actual_sources",
+      "n": 65536,
+      "per_work": {
+        "Anonymous:Playford1685:DivisionViolin:02": 2434,
+        "BachJS:BWV1005": 2103,
+        "Anonymous:Playford1685:DivisionViolin:04": 1350,
+        "GiulianiM:Op38": 2000,
+        "Anonymous:Playford1685:DivisionViolin:23": 1345,
+        "QuantzJJ:Minuetto:Gieddes-I17-mu6310.0860": 10407,
+        "KoppraschG:Op6:01": 293,
+        "GriegE:Op5:No3": 686,
+        "KoppraschG:Op6:47": 366,
+        "KoppraschG:Op6:57": 701,
+        "KoppraschG:Op6:58": 1429,
+        "KoppraschG:Op6:19": 908,
+        "KoppraschG:Op6:21": 710,
+        "BachJS:BWV1013": 11496,
+        "KoppraschG:Op6:08": 305,
+        "KoppraschG:Op6:37": 730,
+        "KoppraschG:Op6:26": 829,
+        "KoppraschG:Op6:35": 1033,
+        "KoppraschG:Op6:56": 659,
+        "KoppraschG:Op6:60": 1411,
+        "KoppraschG:Op6:13": 252,
+        "KoppraschG:Op6:31": 1258,
+        "KoppraschG:Op6:24": 593,
+        "KoppraschG:Op6:20": 2074,
+        "KoppraschG:Op6:52": 1041,
+        "KoppraschG:Op6:04": 337,
+        "KoppraschG:Op6:48": 568,
+        "KoppraschG:Op6:50": 607,
+        "KoppraschG:Op6:02": 112,
+        "KoppraschG:Op6:39": 664,
+        "QuantzJJ:Allegro:GieddesI17": 1580,
+        "KoppraschG:Op6:29": 280,
+        "PurcellH:Z628:ColdSong": 8300,
+        "QuantzJJ:Capricio:Gieddes-I17-mu6310.0860": 1249,
+        "KoppraschG:Op6:43": 461,
+        "KoppraschG:Op6:51": 323,
+        "KoppraschG:Op6:30": 597,
+        "KoppraschG:Op6:27": 508,
+        "KoppraschG:Op6:28": 786,
+        "KoppraschG:Op6:36": 576,
+        "FosterSC:SlumberMyDarling": 478,
+        "KoppraschG:Op6:41": 353,
+        "KoppraschG:Op6:03": 293,
+        "KoppraschG:Op6:42": 425,
+        "KoppraschG:Op6:40": 351,
+        "KoppraschG:Op6:23": 275
+      },
+      "horn_collection_exposures": 22108,
+      "schedule_sha256": "faca2231199fe36479240d310e7ef0687dc8559812663954a05dbaab5705925d",
+      "importance_note": "v146same actual source appearances but TRAINloss weights differ; appearances are not weighted target risk or new compositions."
+    }
+  ],
+  "observed_context_lengths": {
+    "1": 57,
+    "2": 60,
+    "3": 60,
+    "4": 62,
+    "5": 61,
+    "6": 61,
+    "7": 63,
+    "8": 63,
+    "9": 62,
+    "10": 62,
+    "11": 61,
+    "12": 61,
+    "13": 63,
+    "14": 60,
+    "15": 62,
+    "16": 63,
+    "17": 61,
+    "18": 60,
+    "19": 63,
+    "20": 61,
+    "21": 62,
+    "22": 63,
+    "23": 63,
+    "24": 60,
+    "25": 62,
+    "26": 62,
+    "27": 62,
+    "28": 60,
+    "29": 62,
+    "30": 60,
+    "31": 61,
+    "32": 62,
+    "33": 62,
+    "34": 63,
+    "35": 62,
+    "36": 62,
+    "37": 62,
+    "38": 63,
+    "39": 59,
+    "40": 62,
+    "41": 63,
+    "42": 60,
+    "43": 63,
+    "44": 60,
+    "45": 58,
+    "46": 61,
+    "47": 63,
+    "48": 62,
+    "49": 60,
+    "50": 60,
+    "51": 60,
+    "52": 60,
+    "53": 62,
+    "54": 60,
+    "55": 62,
+    "56": 59,
+    "57": 60,
+    "58": 60,
+    "59": 60,
+    "60": 60,
+    "61": 60,
+    "62": 61,
+    "63": 61,
+    "64": 18246
+  },
+  "actual_target_schema": {
+    "output_fields": [
+      "relative_next_pitch",
+      "next_note_or_grace_role",
+      "next_written_duration",
+      "intervening_wait"
+    ],
+    "sample_tensor_shape": [
+      128,
+      4
+    ],
+    "observed_features": 9,
+    "explicit_phrase_or_cadence_target_positions": 0,
+    "current_training_rows_with_target_fields_other_than_role_pitch_duration": 0
+  },
+  "legacy_training_admitted_flags": {
+    "False": 22101
+  },
+  "scope": "Counts actual executed current TRAIN membership and archived source schedules, not legacy parser flags. Work counts are not independent style/composer counts. Structural source-line integrity/monophony is not listener approval or proof a selected accompanied part works alone. Absence of explicit phrase labels does not prove implicit phrase learning impossible. No new source, label, target rule, model query or optimization.",
+  "optimizer_updates": 0,
+  "models_queried": 0,
+  "installed": false
+}

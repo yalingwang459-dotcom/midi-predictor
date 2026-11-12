@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/workspace/midi-predictor/scripts/prepare-form-candidate-v148.py", line 44, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/midi-predictor/scripts/prepare-form-candidate-v148.py", line 25, in main
+    helper.compile_source(entry,archive/'original-entry.ly',archive/'original-entry',original)
+  File "/workspace/midi-predictor/scripts/prepare-fresh-evaluation-v112.py", line 36, in compile_source
+    if result.returncode:raise ValueError('Compile failed: '+str(log))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Compile failed: /workspace/midi-predictor/training/research-archives/form-candidate-v148/original-entry.log

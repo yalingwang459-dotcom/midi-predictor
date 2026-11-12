@@ -1,0 +1,186 @@
+{
+  "include_adapter_changes": [
+    {
+      "line": 8,
+      "original": "I = \"1-\" + \\instr + \".ly\"",
+      "replacement": "I = \"1-violin.ly\""
+    },
+    {
+      "line": 9,
+      "original": "II = \"2-\" + \\instr + \".ly\"",
+      "replacement": "II = \"2-violin.ly\""
+    },
+    {
+      "line": 10,
+      "original": "III = \"3-\" + \\instr + \".ly\"",
+      "replacement": "III = \"3-violin.ly\""
+    },
+    {
+      "line": 11,
+      "original": "IV = \"4-\" + \\instr + \".ly\"",
+      "replacement": "IV = \"4-violin.ly\""
+    },
+    {
+      "line": 12,
+      "original": "V = \"5-\" + \\instr + \".ly\"",
+      "replacement": "V = \"5-violin.ly\""
+    },
+    {
+      "line": 13,
+      "original": "VI = \"6-\" + \\instr + \".ly\"",
+      "replacement": "VI = \"6-violin.ly\""
+    },
+    {
+      "line": 14,
+      "original": "VII = \"7-\" + \\instr + \".ly\"",
+      "replacement": "VII = \"7-violin.ly\""
+    },
+    {
+      "line": 15,
+      "original": "VIII = \"8-\" + \\instr + \".ly\"",
+      "replacement": "VIII = \"8-violin.ly\""
+    }
+  ],
+  "original_entry_compiles": false,
+  "original_failure_archive": "training/research-archives/form-candidate-v148-stopped-includes",
+  "experiment": "v148 whole BWV1002solo violin formal-relation candidate",
+  "repository": "https://github.com/MutopiaProject/MutopiaProject",
+  "revision": "2144afd6f52d56c5b6995b8b589ef1268b3139f0",
+  "canonical_work": "BachJS:BWV1002",
+  "group": "BachJS:BWV1002:all-movements-editions-transpositions",
+  "source_entry": "ftp/BachJS/BWV1002/partita-1/partita-1-lys/violin.ly",
+  "source_files": [
+    {
+      "path": "ftp/BachJS/BWV1002/partita-1/partita-1-lys/header.ly",
+      "local_path": "training/source-candidates/form-candidate-v148/original/header.ly",
+      "sha256": "516f8621dafc504521d5879d35e65b4e7f0b8923ccef8dd940253b6d8da41a37"
+    },
+    {
+      "path": "ftp/BachJS/BWV1002/partita-1/partita-1-lys/violin.ly",
+      "local_path": "training/source-candidates/form-candidate-v148/original/violin.ly",
+      "sha256": "49366473065a5910d1e023b6d81fa8e2774c8dc376cb3ff4182c7d5b24590a33"
+    },
+    {
+      "path": "ftp/BachJS/BWV1002/partita-1/partita-1-lys/solo-violin-partita-i.ly",
+      "local_path": "training/source-candidates/form-candidate-v148/original/solo-violin-partita-i.ly",
+      "sha256": "bcccf75832e579a48e5fd063af652342eb8f9036bb6e54e1e11acf37d60bac8f"
+    },
+    {
+      "path": "ftp/BachJS/BWV1002/partita-1/partita-1-lys/1.ly",
+      "local_path": "training/source-candidates/form-candidate-v148/original/1.ly",
+      "sha256": "f9f9643de9074a570a8ca94af304d78f186a0db3fee415456e62782cde7a1fab"
+    },
+    {
+      "path": "ftp/BachJS/BWV1002/partita-1/partita-1-lys/1-violin.ly",
+      "local_path": "training/source-candidates/form-candidate-v148/original/1-violin.ly",
+      "sha256": "d2a3b061a6224fd851106e9e18b3cba6ea78eaa131eeea92970a07919889fdab"
+    },
+    {
+      "path": "ftp/BachJS/BWV1002/partita-1/partita-1-lys/2.ly",
+      "local_path": "training/source-candidates/form-candidate-v148/original/2.ly",
+      "sha256": "96d8cc902e92529167b52f3f920fc8edc5060ea4511a9227cb950b250e31cf41"
+    },
+    {
+      "path": "ftp/BachJS/BWV1002/partita-1/partita-1-lys/2-violin.ly",
+      "local_path": "training/source-candidates/form-candidate-v148/original/2-violin.ly",
+      "sha256": "2076686716c4d08b4c1ef8a7b73708c3b7fa0e6b2535cbdf86594a901ad75ba5"
+    },
+    {
+      "path": "ftp/BachJS/BWV1002/partita-1/partita-1-lys/3.ly",
+      "local_path": "training/source-candidates/form-candidate-v148/original/3.ly",
+      "sha256": "671d41a107b6d1ee82ac6bbe8f7c855cbcbef28de98eac7c4eb4df347e5fb4b1"
+    },
+    {
+      "path": "ftp/BachJS/BWV1002/partita-1/partita-1-lys/3-violin.ly",
+      "local_path": "training/source-candidates/form-candidate-v148/original/3-violin.ly",
+      "sha256": "be43c36c492a24ef8c3fc5e31c6135e554c6ec3531f480f89446cb78a4584355"
+    },
+    {
+      "path": "ftp/BachJS/BWV1002/partita-1/partita-1-lys/4.ly",
+      "local_path": "training/source-candidates/form-candidate-v148/original/4.ly",
+      "sha256": "dfafd4612c0ef3650135cfa910be8dd88ce75a33a99384c3d4a2729523ddbe40"
+    },
+    {
+      "path": "ftp/BachJS/BWV1002/partita-1/partita-1-lys/4-violin.ly",
+      "local_path": "training/source-candidates/form-candidate-v148/original/4-violin.ly",
+      "sha256": "48b24ac43675dd42325d99615928a1484ea7f1904e0a5357c28453e881dfe939"
+    },
+    {
+      "path": "ftp/BachJS/BWV1002/partita-1/partita-1-lys/5.ly",
+      "local_path": "training/source-candidates/form-candidate-v148/original/5.ly",
+      "sha256": "09f8935c2494c9b296ee16aeb7d478c224475a205bfb7cf5c6158b0998828ec6"
+    },
+    {
+      "path": "ftp/BachJS/BWV1002/partita-1/partita-1-lys/5-violin.ly",
+      "local_path": "training/source-candidates/form-candidate-v148/original/5-violin.ly",
+      "sha256": "14fcf45f6244db231e6847d92abd7ff4148cffa66eefe3e05e15b78ea6a1e525"
+    },
+    {
+      "path": "ftp/BachJS/BWV1002/partita-1/partita-1-lys/6.ly",
+      "local_path": "training/source-candidates/form-candidate-v148/original/6.ly",
+      "sha256": "346e30f10bd0892cf4df5ac80eb17c6c1f0fc250183e4d883a9716434bb47c82"
+    },
+    {
+      "path": "ftp/BachJS/BWV1002/partita-1/partita-1-lys/6-violin.ly",
+      "local_path": "training/source-candidates/form-candidate-v148/original/6-violin.ly",
+      "sha256": "5ad173a247a331c9eec1aa99e918b48d72c3e9a02718f5625709401868e6923d"
+    },
+    {
+      "path": "ftp/BachJS/BWV1002/partita-1/partita-1-lys/7.ly",
+      "local_path": "training/source-candidates/form-candidate-v148/original/7.ly",
+      "sha256": "c122182c2d074804587ff5088cd7c3fb0ba4e01934abd3f5ca4612cd010822e1"
+    },
+    {
+      "path": "ftp/BachJS/BWV1002/partita-1/partita-1-lys/7-violin.ly",
+      "local_path": "training/source-candidates/form-candidate-v148/original/7-violin.ly",
+      "sha256": "622693a096b68d8e1587a0fa3fafefa199e38e8836a1e01f8b2b9cc008edfdde"
+    },
+    {
+      "path": "ftp/BachJS/BWV1002/partita-1/partita-1-lys/8.ly",
+      "local_path": "training/source-candidates/form-candidate-v148/original/8.ly",
+      "sha256": "e0708558084a1ebfe80344504c322df7621fe286d5250dd904cc18e2068ede86"
+    },
+    {
+      "path": "ftp/BachJS/BWV1002/partita-1/partita-1-lys/8-violin.ly",
+      "local_path": "training/source-candidates/form-candidate-v148/original/8-violin.ly",
+      "sha256": "772ba1256f65d90dcab69af81c27cc71785b2cfb4b14db7f61b056dacf36a179"
+    }
+  ],
+  "edition_rights": "Original header explicitly declares Public Domain and typesetter dedication; preserve attribution. Not blanket downstream commercial clearance.",
+  "attribution": "J. S. Bach; edition entered/maintained by Erik Sandberg; source Reproduction of Autograph; Mutopia-2013/01/12-180.",
+  "movement_titles": [
+    "Allemanda",
+    "Double",
+    "Corrente",
+    "Double",
+    "Sarabande",
+    "Double",
+    "Tempo di Borea",
+    "Double"
+  ],
+  "ordered_double_pair_candidates": [
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      7,
+      8
+    ]
+  ],
+  "source_scope": "One canonical work, eight movements, four ordered dance/Double pair candidates; violin only. Viola/cello transpositions are same work and not new examples. Printed Double titles and source order are form evidence, not note/beat correspondence, phrase boundaries, cadence classes or aesthetic labels. Do not extract a top note from chords.",
+  "verification": "Original aggregator failed on + string syntax. Preserve every original; resolve only8include filenames to reviewed violin edition in separate adapted copy. Compare adapted entry, independent direct ordered include list, and observation-only entry; all8MIDIoutputs exact. Inspect whole movement monophony without dropping chord components. No claim original unadapted aggregator compiles, performed repeats unfold, or phrase labels are admitted.",
+  "current_train_membership": false,
+  "training_admitted": false,
+  "models_queried": 0,
+  "optimizer_updates": 0,
+  "installed": false
+}

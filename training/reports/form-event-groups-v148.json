@@ -1,0 +1,149 @@
+{
+  "source_report_sha256": "b82943cc57c1774eecacf8327a88647b34c550d8e8a533728b00c86165d40ea1",
+  "raw_path": "training/research-archives/form-candidate-v148/all-pitched-event-groups.json.gz",
+  "raw_sha256": "1bea498919a56e5a3578bec1e27d0f4459c1b0984965be7a87e2f3130e159348",
+  "raw_uncompressed_sha256": "47087af419befef87a91b0b13d56e2cdf3c94b0ce591bed5c14246c7f4b3d3d3",
+  "movements": [
+    {
+      "movement": 1,
+      "title": "Allemanda",
+      "notes": 536,
+      "onset_groups": 460,
+      "simultaneous_groups": 41,
+      "last_onset_members": 4,
+      "current_monophonic_eligible": false,
+      "played_duration_quarters": {
+        "1/4": 27,
+        "3/4": 43,
+        "1/8": 122,
+        "3/8": 110,
+        "1/16": 35,
+        "5/8": 1,
+        "1/6": 174,
+        "1/2": 9,
+        "5/16": 3,
+        "1": 2,
+        "7/8": 1,
+        "5/4": 1,
+        "3/2": 8
+      }
+    },
+    {
+      "movement": 2,
+      "title": "Double",
+      "notes": 380,
+      "onset_groups": 380,
+      "simultaneous_groups": 0,
+      "last_onset_members": 1,
+      "current_monophonic_eligible": true,
+      "played_duration_quarters": {
+        "1/4": 378,
+        "3/4": 2
+      }
+    },
+    {
+      "movement": 3,
+      "title": "Corrente",
+      "notes": 476,
+      "onset_groups": 474,
+      "simultaneous_groups": 1,
+      "last_onset_members": 1,
+      "current_monophonic_eligible": false,
+      "played_duration_quarters": {
+        "1/2": 474,
+        "3/2": 1,
+        "2": 1
+      }
+    },
+    {
+      "movement": 4,
+      "title": "Double",
+      "notes": 955,
+      "onset_groups": 955,
+      "simultaneous_groups": 0,
+      "last_onset_members": 1,
+      "current_monophonic_eligible": true,
+      "played_duration_quarters": {
+        "1/4": 952,
+        "1/2": 1,
+        "3/4": 2
+      }
+    },
+    {
+      "movement": 5,
+      "title": "Sarabande",
+      "notes": 268,
+      "onset_groups": 146,
+      "simultaneous_groups": 66,
+      "last_onset_members": 3,
+      "current_monophonic_eligible": false,
+      "played_duration_quarters": {
+        "1": 122,
+        "1/2": 98,
+        "3/2": 23,
+        "1/4": 12,
+        "2": 7,
+        "3": 6
+      }
+    },
+    {
+      "movement": 6,
+      "title": "Double",
+      "notes": 299,
+      "onset_groups": 299,
+      "simultaneous_groups": 0,
+      "last_onset_members": 1,
+      "current_monophonic_eligible": true,
+      "played_duration_quarters": {
+        "1/2": 297,
+        "3": 1,
+        "3/2": 1
+      }
+    },
+    {
+      "movement": 7,
+      "title": "Tempo di Borea",
+      "notes": 533,
+      "onset_groups": 388,
+      "simultaneous_groups": 97,
+      "last_onset_members": 3,
+      "current_monophonic_eligible": false,
+      "played_duration_quarters": {
+        "1": 268,
+        "1/2": 252,
+        "2": 4,
+        "5/2": 2,
+        "3": 7
+      }
+    },
+    {
+      "movement": 8,
+      "title": "Double",
+      "notes": 554,
+      "onset_groups": 541,
+      "simultaneous_groups": 11,
+      "last_onset_members": 1,
+      "current_monophonic_eligible": false,
+      "played_duration_quarters": {
+        "1/2": 541,
+        "1": 10,
+        "1/4": 2,
+        "2": 1
+      }
+    }
+  ],
+  "total_notes": 4001,
+  "strict_monophonic_accepted_notes": 1634,
+  "strict_monophonic_accepted_movements": [
+    2,
+    4,
+    6
+  ],
+  "scope": "Lossless merged MIDI message stream and note fields, original tracks retained in immutable MIDI. Played durations are not written notation targets. Simultaneous-onset membership is not chord/root/phrase or melody-voice annotation. No top-note selection, note deletion, note-to-note dance/Double alignment, fabricated monophonic targets or model query. Candidate example of eligibility bias, not proof all current failures have one cause.",
+  "phrase_labels_created": 0,
+  "single_note_training_targets_created": 0,
+  "optimizer_updates": 0,
+  "models_queried": 0,
+  "training_admitted": false,
+  "installed": false
+}

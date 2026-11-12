@@ -1,0 +1,24 @@
+{
+  "candidate": "BachJS:BWV1002:all-movements-editions-transpositions",
+  "candidate_training_ready": false,
+  "verified": {
+    "originals_hash_preserved": 19,
+    "original_music_files_not_edited": true,
+    "compiled_attacks_preserved": 4001,
+    "simultaneous_members_not_collapsed": true,
+    "independent_movement_compiles": 8
+  },
+  "pending": [
+    "Verified performed repeat/unfolding semantics before attack-target extraction",
+    "Genuine melodic-role or explicitly partial/unsupported-target semantics for the one-next-melody-note task",
+    "Written-clock/tie/ornament mapping kept separate from played MIDI",
+    "Actual phrase/structure annotations or another justified sequence target; printed Double does not imply note correspondence",
+    "Broader whole-work/composer coverage and frozen independent evaluation before optimization"
+  ],
+  "single_note_targets_created": 0,
+  "phrase_labels_created": 0,
+  "optimizer_updates": 0,
+  "models_queried": 0,
+  "installed": false,
+  "scope": "Internal source admission readiness, not user permission or a claim that more data/annotations automatically solve musicality. Existing TRAINcorpus and model weights unchanged. Do not derive a melody by taking top notes or call source-form headings complete phrase labels."
+}
