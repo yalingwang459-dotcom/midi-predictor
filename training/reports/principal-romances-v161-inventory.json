@@ -1,0 +1,214 @@
+{
+  "date": "2026-11-13",
+  "repository": "MutopiaProject/MutopiaProject",
+  "revision": "2144afd6f52d56c5b6995b8b589ef1268b3139f0",
+  "works": [
+    {
+      "canonical_candidate_work": "BeethovenLv:Op40:all-arrangements",
+      "proposed_group": "BeethovenLv:Romances:Op40-Op50:all-arrangements",
+      "split_assignment": "UNASSIGNED_CANDIDATE",
+      "title": "Romanze - Opus 40",
+      "declared_instruments": "Violin, Orchestra",
+      "source_edition": "Breitkopf and Hartel",
+      "declared_license": "Public Domain",
+      "license_scope": "Literal score header/typesetter declaration retained, not a new legal/ML-rights determination.",
+      "files": [
+        {
+          "repository_path": "ftp/BeethovenLv/O40/Romanze_Opus40/Romanze_Opus40-lys/Romanze_Opus40.ly",
+          "local_path": "training/source-candidates/principal-romances-v161/op40/original/Romanze_Opus40.ly",
+          "sha256": "29cb94503201ce8baacd5d9ea96e905f2e5b96ad256e72beb05ee7b483e04c44",
+          "bytes": 2178
+        },
+        {
+          "repository_path": "ftp/BeethovenLv/O40/Romanze_Opus40/Romanze_Opus40-lys/cornig.ly",
+          "local_path": "training/source-candidates/principal-romances-v161/op40/original/cornig.ly",
+          "sha256": "571bf666b3d881cd1b8e9ddb17a12a509c1d1360fa2251d01a8c8763d92f2d12",
+          "bytes": 2417
+        },
+        {
+          "repository_path": "ftp/BeethovenLv/O40/Romanze_Opus40/Romanze_Opus40-lys/fagotti.ly",
+          "local_path": "training/source-candidates/principal-romances-v161/op40/original/fagotti.ly",
+          "sha256": "8a4cfd5c2981ec38894a18b4c6686e5c21f27af5cd7d74eddfa24bd51cf03a4a",
+          "bytes": 3225
+        },
+        {
+          "repository_path": "ftp/BeethovenLv/O40/Romanze_Opus40/Romanze_Opus40-lys/flauto.ly",
+          "local_path": "training/source-candidates/principal-romances-v161/op40/original/flauto.ly",
+          "sha256": "8c3abc9133887ccda396a1e70b1911d0f5d08708d508a1c26be3aa80fb8e1b4e",
+          "bytes": 1670
+        },
+        {
+          "repository_path": "ftp/BeethovenLv/O40/Romanze_Opus40/Romanze_Opus40-lys/oboi.ly",
+          "local_path": "training/source-candidates/principal-romances-v161/op40/original/oboi.ly",
+          "sha256": "b010f3234f2820f1e21af86d677b0744dc9a5612497e6da1b2a18c94b513c8eb",
+          "bytes": 3307
+        },
+        {
+          "repository_path": "ftp/BeethovenLv/O40/Romanze_Opus40/Romanze_Opus40-lys/viola.ly",
+          "local_path": "training/source-candidates/principal-romances-v161/op40/original/viola.ly",
+          "sha256": "8d17127ed340a8a6b276bedd0d4c6d2f67c18255b7ce49a7bfa02ac44e340973",
+          "bytes": 2710
+        },
+        {
+          "repository_path": "ftp/BeethovenLv/O40/Romanze_Opus40/Romanze_Opus40-lys/violinoone.ly",
+          "local_path": "training/source-candidates/principal-romances-v161/op40/original/violinoone.ly",
+          "sha256": "e2f9bb589746a23105df817a557e417fd82c58f3262bc6076abfa9536c5fa367",
+          "bytes": 3164
+        },
+        {
+          "repository_path": "ftp/BeethovenLv/O40/Romanze_Opus40/Romanze_Opus40-lys/violinoprincipale.ly",
+          "local_path": "training/source-candidates/principal-romances-v161/op40/original/violinoprincipale.ly",
+          "sha256": "58ed435041eada5c9384768187e48c24a6048d808d6cadbcc1e0d80453ceac3d",
+          "bytes": 5814
+        },
+        {
+          "repository_path": "ftp/BeethovenLv/O40/Romanze_Opus40/Romanze_Opus40-lys/violinotwo.ly",
+          "local_path": "training/source-candidates/principal-romances-v161/op40/original/violinotwo.ly",
+          "sha256": "993f6c53926b7532c16fae0f96d838f3aa6990222d33fb727b452652b8a8fe9b",
+          "bytes": 2782
+        },
+        {
+          "repository_path": "ftp/BeethovenLv/O40/Romanze_Opus40/Romanze_Opus40-lys/violoncello.ly",
+          "local_path": "training/source-candidates/principal-romances-v161/op40/original/violoncello.ly",
+          "sha256": "7a2b845c4d87d90fb1ca1e6b3c113186307340c8ce59220178bf4df0c2e3d879",
+          "bytes": 2546
+        }
+      ],
+      "principal_variable": "violinoprincipale",
+      "score_staff_id": "five",
+      "role_evidence": [
+        "\\version \"2.10.3\"",
+        "",
+        " violinoprincipale = {",
+        " \\set Staff.instrumentName = \\markup { \\center-align { \"Violino\" \"principale.\" } }",
+        " \\set Staff.midiInstrument = \"violin\"",
+        " \\clef treble",
+        " \\key g \\major",
+        " \\time 4/4"
+      ],
+      "scope": "Explicit principal soloist part, not an assertion that every note is a stand-alone lead melody or monophonic.",
+      "has_after_grace": false,
+      "has_appoggiatura": false,
+      "raw_tie_marker_count": 12,
+      "training_ready": false,
+      "models_queried": 0,
+      "optimizer_updates": 0
+    },
+    {
+      "canonical_candidate_work": "BeethovenLv:Op50:all-arrangements",
+      "proposed_group": "BeethovenLv:Romances:Op40-Op50:all-arrangements",
+      "split_assignment": "UNASSIGNED_CANDIDATE",
+      "title": "Romanze - Opus 50",
+      "declared_instruments": "Violin, Orchestra",
+      "source_edition": "Breitkopf and Hartel (1862-1865)",
+      "declared_license": "Public Domain",
+      "license_scope": "Literal score header/typesetter declaration retained, not a new legal/ML-rights determination.",
+      "files": [
+        {
+          "repository_path": "ftp/BeethovenLv/O50/Romanze_Opus50/Romanze_Opus50-lys/Romanze_Opus50.ly",
+          "local_path": "training/source-candidates/principal-romances-v161/op50/original/Romanze_Opus50.ly",
+          "sha256": "5a4731f508ce369391620adbf01d74905eebd7c5b3c8ef644f47ad496a5a3a0a",
+          "bytes": 2243
+        },
+        {
+          "repository_path": "ftp/BeethovenLv/O50/Romanze_Opus50/Romanze_Opus50-lys/cornif.ly",
+          "local_path": "training/source-candidates/principal-romances-v161/op50/original/cornif.ly",
+          "sha256": "6588ebfb19914bb9166af1165a00504a4eb2e090d4c35d66bc202fe0780c2b24",
+          "bytes": 1773
+        },
+        {
+          "repository_path": "ftp/BeethovenLv/O50/Romanze_Opus50/Romanze_Opus50-lys/fagotti.ly",
+          "local_path": "training/source-candidates/principal-romances-v161/op50/original/fagotti.ly",
+          "sha256": "41103b60d04a6c1c0e4e505a3893e930239146f0fe4c781312f9eb371f9ca9ec",
+          "bytes": 3312
+        },
+        {
+          "repository_path": "ftp/BeethovenLv/O50/Romanze_Opus50/Romanze_Opus50-lys/flauto.ly",
+          "local_path": "training/source-candidates/principal-romances-v161/op50/original/flauto.ly",
+          "sha256": "0d9dcabe86b5d7cdf725612a7cebf8058858866898a22c04ce2bf1178ff190ea",
+          "bytes": 2556
+        },
+        {
+          "repository_path": "ftp/BeethovenLv/O50/Romanze_Opus50/Romanze_Opus50-lys/oboi.ly",
+          "local_path": "training/source-candidates/principal-romances-v161/op50/original/oboi.ly",
+          "sha256": "fe2049835005f2ac348d50e17db7c81978b261dc7aa33f67e302b9ab729e40b7",
+          "bytes": 3356
+        },
+        {
+          "repository_path": "ftp/BeethovenLv/O50/Romanze_Opus50/Romanze_Opus50-lys/viola.ly",
+          "local_path": "training/source-candidates/principal-romances-v161/op50/original/viola.ly",
+          "sha256": "3245993fd2332f62d5ebba1098caa735f32949739cc8d216d8e961ebc35156ca",
+          "bytes": 4032
+        },
+        {
+          "repository_path": "ftp/BeethovenLv/O50/Romanze_Opus50/Romanze_Opus50-lys/violinoone.ly",
+          "local_path": "training/source-candidates/principal-romances-v161/op50/original/violinoone.ly",
+          "sha256": "ff17ac77be9eab14688965cb86aa301078409d51169f0298258267a35204c919",
+          "bytes": 4424
+        },
+        {
+          "repository_path": "ftp/BeethovenLv/O50/Romanze_Opus50/Romanze_Opus50-lys/violinoprincipale.ly",
+          "local_path": "training/source-candidates/principal-romances-v161/op50/original/violinoprincipale.ly",
+          "sha256": "399faeee5e29194a50f4679a7e41d1a69757fb058f40975c6f52db3878713c49",
+          "bytes": 8218
+        },
+        {
+          "repository_path": "ftp/BeethovenLv/O50/Romanze_Opus50/Romanze_Opus50-lys/violinotwo.ly",
+          "local_path": "training/source-candidates/principal-romances-v161/op50/original/violinotwo.ly",
+          "sha256": "c68920b1da5a88fcb717bf577a47cac2c710d69a20c2618a603c4638173bfa4f",
+          "bytes": 4588
+        },
+        {
+          "repository_path": "ftp/BeethovenLv/O50/Romanze_Opus50/Romanze_Opus50-lys/violoncello.ly",
+          "local_path": "training/source-candidates/principal-romances-v161/op50/original/violoncello.ly",
+          "sha256": "a8986f85276dda229605dbeed52ca6b44da20f350d6f1c5456036c4b698bdb3e",
+          "bytes": 2457
+        }
+      ],
+      "principal_variable": "violinoprincipale",
+      "score_staff_id": "five",
+      "role_evidence": [
+        "\\version \"2.10.3\"",
+        "",
+        " violinoprincipale = {",
+        " \\set Staff.instrumentName = \\markup { \\center-align { \"Violino\" \"principale.\" } }",
+        " \\set Staff.midiInstrument = \"violin\"",
+        " \\clef treble",
+        " \\key f \\major",
+        " \\time 4/4"
+      ],
+      "scope": "Explicit principal soloist part, not an assertion that every note is a stand-alone lead melody or monophonic.",
+      "has_after_grace": true,
+      "has_appoggiatura": true,
+      "raw_tie_marker_count": 15,
+      "training_ready": false,
+      "models_queried": 0,
+      "optimizer_updates": 0
+    }
+  ],
+  "raw_files": 20,
+  "checked_active_metadata": [
+    {
+      "path": "training/reports/phrase-evidence-v147.json",
+      "sha256": "f02a0501ebbef159e5727bb6bbae3c7a1376e965bd32de694ea2c1a694fe49f8",
+      "exact_normalized_alias_matches": []
+    },
+    {
+      "path": "training/reports/fresh-heldout-v112-sources.json",
+      "sha256": "795f1e0231c02894dea520d5219608b030797d883f709906beb43456524a41f7",
+      "exact_normalized_alias_matches": []
+    }
+  ],
+  "training_ready": false,
+  "split_clearance_complete": false,
+  "models_queried": 0,
+  "optimizer_updates": 0,
+  "installed": false,
+  "pending": [
+    "Complete historical canonical/split and edition clearance; keep all protected families untouched",
+    "Official version conversion and actual source note order/clock verification",
+    "Grace/tie/chord/voice and Solo/Tutti role semantics; do not take highest notes",
+    "Causal source-prefix targets and independent compiler/MIDI comparisons"
+  ],
+  "inventory_note": "No Telemann solo Fantasias present in this pinned cache. Existing canonic-sonata paths are evaluation-reserved and not training candidates. New candidates are soloist-with-orchestra, not unaccompanied compositions."
+}

@@ -1,0 +1,52 @@
+{
+  "results": [
+    {
+      "arm": "legacy",
+      "seed": 17,
+      "optimizer_updates_replayed": 128,
+      "model_and_optimizer_bit_exact": true,
+      "optimizer_step_640_to768_verified": true,
+      "carried_tail_schedule_0to768_verified": true,
+      "raw96_replays": 4,
+      "source_curve_records_verified": 441,
+      "requested_and_actual_cohort_exposures_verified": true
+    },
+    {
+      "arm": "balanced",
+      "seed": 17,
+      "optimizer_updates_replayed": 128,
+      "model_and_optimizer_bit_exact": true,
+      "optimizer_step_640_to768_verified": true,
+      "carried_tail_schedule_0to768_verified": true,
+      "raw96_replays": 4,
+      "source_curve_records_verified": 441,
+      "requested_and_actual_cohort_exposures_verified": true
+    },
+    {
+      "arm": "legacy",
+      "seed": 29,
+      "optimizer_updates_replayed": 128,
+      "model_and_optimizer_bit_exact": true,
+      "optimizer_step_640_to768_verified": true,
+      "carried_tail_schedule_0to768_verified": true,
+      "raw96_replays": 4,
+      "source_curve_records_verified": 441,
+      "requested_and_actual_cohort_exposures_verified": true
+    },
+    {
+      "arm": "balanced",
+      "seed": 29,
+      "optimizer_updates_replayed": 128,
+      "model_and_optimizer_bit_exact": true,
+      "optimizer_step_640_to768_verified": true,
+      "carried_tail_schedule_0to768_verified": true,
+      "raw96_replays": 4,
+      "source_curve_records_verified": 441,
+      "requested_and_actual_cohort_exposures_verified": true
+    }
+  ],
+  "optimizer_updates_replayed": 512,
+  "raw96_replays": 16,
+  "source_curve_records_verified": 1764,
+  "installed": false
+}

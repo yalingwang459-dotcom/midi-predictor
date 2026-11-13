@@ -1,0 +1,143 @@
+{
+  "date": "2026-11-13",
+  "experiment": "v160 source-cohort full/short allocation, continuing default wide encoder",
+  "parents": [
+    {
+      "arm": "legacy",
+      "seed": 17,
+      "report_path": "training/reports/budget-continuation-v159-training.json",
+      "report_sha256": "c8c95916810227ebdf2397859dfd04b86fcc6293b3d6ca7af28591db7f0f54fa",
+      "parent_checkpoint": {
+        "updates": 512,
+        "weight_path": "training/weights/research/budget-continuation-v159-wide256-seed17-step512.safetensors",
+        "weight_sha256": "139bb2bc665d880b0e68df2cd1db9bbf26fedec481f588626d57837358cce244",
+        "resume_archive": "training/research-archives/budget-continuation-v159/wide256-seed17-step512-resume.pt.gz",
+        "resume_sha256": "093f4f08f60b7ce0fb1876b5c6e49e3483fb1e10a328cb0fb75c529083fe7094",
+        "schedule_sha256": "56479cb63879d9fcbdec2afa919438d3e64571074333e943b86cf2d5854def61",
+        "interior_queries_available": 2091901
+      },
+      "resume_sha256": "093f4f08f60b7ce0fb1876b5c6e49e3483fb1e10a328cb0fb75c529083fe7094"
+    },
+    {
+      "arm": "balanced",
+      "seed": 17,
+      "report_path": "training/reports/budget-continuation-v159-training.json",
+      "report_sha256": "c8c95916810227ebdf2397859dfd04b86fcc6293b3d6ca7af28591db7f0f54fa",
+      "parent_checkpoint": {
+        "updates": 512,
+        "weight_path": "training/weights/research/budget-continuation-v159-wide256-seed17-step512.safetensors",
+        "weight_sha256": "139bb2bc665d880b0e68df2cd1db9bbf26fedec481f588626d57837358cce244",
+        "resume_archive": "training/research-archives/budget-continuation-v159/wide256-seed17-step512-resume.pt.gz",
+        "resume_sha256": "093f4f08f60b7ce0fb1876b5c6e49e3483fb1e10a328cb0fb75c529083fe7094",
+        "schedule_sha256": "56479cb63879d9fcbdec2afa919438d3e64571074333e943b86cf2d5854def61",
+        "interior_queries_available": 2091901
+      },
+      "resume_sha256": "093f4f08f60b7ce0fb1876b5c6e49e3483fb1e10a328cb0fb75c529083fe7094"
+    },
+    {
+      "arm": "legacy",
+      "seed": 29,
+      "report_path": "training/reports/budget-continuation-v159-training.json",
+      "report_sha256": "c8c95916810227ebdf2397859dfd04b86fcc6293b3d6ca7af28591db7f0f54fa",
+      "parent_checkpoint": {
+        "updates": 512,
+        "weight_path": "training/weights/research/budget-continuation-v159-wide256-seed29-step512.safetensors",
+        "weight_sha256": "bd3d7126075cb6ff422ff8c756f620cbbc7d92a4664ab04873553826a204eec5",
+        "resume_archive": "training/research-archives/budget-continuation-v159/wide256-seed29-step512-resume.pt.gz",
+        "resume_sha256": "09c8db02d3773ca4138b3004236cbb16122f383e17da934fefe15e996fa4f736",
+        "schedule_sha256": "c2850ce35bc657942d2b9e2d65398edc7f8733d87c6fb6e0eecff1e4ee46623e",
+        "interior_queries_available": 2091706
+      },
+      "resume_sha256": "09c8db02d3773ca4138b3004236cbb16122f383e17da934fefe15e996fa4f736"
+    },
+    {
+      "arm": "balanced",
+      "seed": 29,
+      "report_path": "training/reports/budget-continuation-v159-training.json",
+      "report_sha256": "c8c95916810227ebdf2397859dfd04b86fcc6293b3d6ca7af28591db7f0f54fa",
+      "parent_checkpoint": {
+        "updates": 512,
+        "weight_path": "training/weights/research/budget-continuation-v159-wide256-seed29-step512.safetensors",
+        "weight_sha256": "bd3d7126075cb6ff422ff8c756f620cbbc7d92a4664ab04873553826a204eec5",
+        "resume_archive": "training/research-archives/budget-continuation-v159/wide256-seed29-step512-resume.pt.gz",
+        "resume_sha256": "09c8db02d3773ca4138b3004236cbb16122f383e17da934fefe15e996fa4f736",
+        "schedule_sha256": "c2850ce35bc657942d2b9e2d65398edc7f8733d87c6fb6e0eecff1e4ee46623e",
+        "interior_queries_available": 2091706
+      },
+      "resume_sha256": "09c8db02d3773ca4138b3004236cbb16122f383e17da934fefe15e996fa4f736"
+    }
+  ],
+  "start_updates": 512,
+  "end_updates": 768,
+  "checkpoints": [
+    512,
+    640,
+    768
+  ],
+  "new_updates_per_model": 256,
+  "new_updates_total": 1024,
+  "source_hashes": {
+    "training/research-archives/complete-lines-v119/train-candidate-records.jsonl.gz": "1d4e065442d60d855f00aa2d702470f2c9aa11f3277e9e4d89410e1ad50ebb7c",
+    "training/research-archives/barline-execution-v120/train-candidate-records.jsonl.gz": "79c41d86dd6e6d7366632eabb54d81d279549c052504f4f79f289a7a6713ee3a",
+    "training/research-archives/vocal-expansion-v120/train-candidate-records.jsonl.gz": "50721e444907561c022b95f90f3093e92098cb081851db6158df8779475362c9",
+    "training/research-archives/vocal-expansion-v120-additional/train-candidate-records.jsonl.gz": "89e4c4befa059fc683e089331626a1f701557bc172e100e23c6a8b5f950fdfe7",
+    "training/research-archives/complete-vocal-v127/train-candidate-records.jsonl.gz": "ca1447f5f7069669ddd080e9927c5b4967a7be9ae6fe49c7ce1d695ea27e0c54"
+  },
+  "source_candidate_sha256": "dd733be54075735c239534596378a50ff3e46fafc7e86f7d4e83c865fc8e5401",
+  "durations": [
+    "UNKNOWN",
+    "1/8",
+    "1/6",
+    "1/4",
+    "1/3",
+    "1/2",
+    "3/4",
+    "1",
+    "5/4",
+    "3/2",
+    "2",
+    "3",
+    "4",
+    "1/16",
+    "3/8"
+  ],
+  "waits": [
+    "UNKNOWN",
+    "0",
+    "1/6",
+    "1/4",
+    "1/3",
+    "1/2",
+    "2/3",
+    "3/4",
+    "1",
+    "3/2",
+    "2",
+    "3",
+    "7/2",
+    "4",
+    "5",
+    "11/2",
+    "8",
+    "17/2",
+    "5/8",
+    "9/8",
+    "5/2",
+    "9/2",
+    "21/4",
+    "12",
+    "17",
+    "83"
+  ],
+  "data_module_sha256": "bcc8e1aa73374e49edcf3c6ec1672b8a8e06fccb157d21a734fdf95c5da771fb",
+  "encoder_sha256": "4f01875dfe4d9382513976cdff5101023031e991bb58caa64ea6e69290f92f14",
+  "request_module_sha256": "dbccbaee2f0ce9cafd0d7789c5b3fd8fc9388404ba0a124c70b85ef6520bd806",
+  "parent_protocol_sha256": "5425648a549bec8ae0d0600d91e754d4d670654a3c604a446ee748b7903421c7",
+  "change": "Only swap requests72..79 and80..87 after512. Source IDs and final source labels unchanged, global requested-length multiset identical, other112requests identical. Interior true-source labels/available counts change with authentic crop. Bothcomplete16andadded16now8full+8short in treatment; legacy retains complete16full/added16short.",
+  "optimizer": "Restore same model/AdamW moments/step512/RNG for botharms; memory_only lr.001 decay.01 clip1, same normalized source-interior CE.",
+  "selection": "Default original wide256encoding only, BOTHseeds. Rejected octave interaction remains archived; no preferred seed or milestone selection.",
+  "prior_art": "v156changed global missing-length exposure and failed; v137work balancing changed work exposure. This intervention keeps both global request mix and source-row schedule fixed, changing only source/context association.",
+  "evaluation": "All30reused real prefixes96/32 and15fixedcold96permodel; source full-context and short-context performance separately; all141genuine-repeat/71exit and6Purcell source contexts. Preserve512parent/640/768snapshots. No newsource/ENDlabels or musicality/latency claims.",
+  "installed": false,
+  "background_scheduler": false
+}
