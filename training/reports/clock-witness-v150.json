@@ -1,0 +1,42 @@
+{
+  "baseline_eager_deferred_midi_exact": true,
+  "note_fields_unchanged": true,
+  "eager_first_note": {
+    "kind": "note",
+    "onset_quarters": "0",
+    "grace_offset_quarters": "0",
+    "is_grace": false,
+    "bar_number": 1,
+    "bar_position_quarters": "0",
+    "bar_grace_position_quarters": "0",
+    "pitch_midi": 60,
+    "pitch_semitone_value": "60",
+    "duration_quarters": "1/4",
+    "meter": [
+      4,
+      4
+    ],
+    "mark": ""
+  },
+  "deferred_first_note": {
+    "kind": "note",
+    "onset_quarters": "0",
+    "grace_offset_quarters": "0",
+    "is_grace": false,
+    "bar_number": 1,
+    "bar_position_quarters": "-1/4",
+    "bar_grace_position_quarters": "0",
+    "pitch_midi": 60,
+    "pitch_semitone_value": "60",
+    "duration_quarters": "1/4",
+    "meter": [
+      2,
+      2
+    ],
+    "mark": ""
+  },
+  "meaning": "Same-time parallel Timingproperty propagation, read at end of current timestep. No future note input or source phase guessed from later events.",
+  "optimizer_updates": 0,
+  "models_queried": 0,
+  "installed": false
+}

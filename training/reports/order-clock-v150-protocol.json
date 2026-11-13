@@ -1,0 +1,72 @@
+{
+  "experiment": "v150 compiler repeat execution and same-timestep clock",
+  "date": "2026-11-13",
+  "source_parent_sha256": "b82943cc57c1774eecacf8327a88647b34c550d8e8a533728b00c86165d40ea1",
+  "old_voice_report_sha256": "8f79f263cf9aeb8db5036373acb65b16f7d37b68447645918070c1b3c4225359",
+  "clock_witness_sha256": "22ab65aeb3070b90425427ce0455ad7cb85535cc3e5374aba6ffc53282372818",
+  "score_edits": [
+    {
+      "movement": 1,
+      "source_file": "1-violin.ly",
+      "staff": "iViolinStaff",
+      "original_sha256": "d2a3b061a6224fd851106e9e18b3cba6ea78eaa131eeea92970a07919889fdab",
+      "expanded_sha256": "9c5429c2f3401207518acb317932644be5884f41f54d1c84324cc3e057bdfdbd"
+    },
+    {
+      "movement": 2,
+      "source_file": "2-violin.ly",
+      "staff": "iiViolinStaff",
+      "original_sha256": "2076686716c4d08b4c1ef8a7b73708c3b7fa0e6b2535cbdf86594a901ad75ba5",
+      "expanded_sha256": "eed4d4abeb327cf5ffb1bc1f3d4600512a2efeb34f968062c3456b1ff3ef42e3"
+    },
+    {
+      "movement": 3,
+      "source_file": "3-violin.ly",
+      "staff": "iiiViolinStaff",
+      "original_sha256": "be43c36c492a24ef8c3fc5e31c6135e554c6ec3531f480f89446cb78a4584355",
+      "expanded_sha256": "cc596427505d6fd8030b3ccc386f8634c4dffb02f2c14cbc682b8ab252081ebd"
+    },
+    {
+      "movement": 4,
+      "source_file": "4-violin.ly",
+      "staff": "ivViolinStaff",
+      "original_sha256": "48b24ac43675dd42325d99615928a1484ea7f1904e0a5357c28453e881dfe939",
+      "expanded_sha256": "3f98f6f57e43a805b87fe635f6490dfb3cb54ed15059920f391b7c3dfefc2d9a"
+    },
+    {
+      "movement": 5,
+      "source_file": "5-violin.ly",
+      "staff": "vViolinStaff",
+      "original_sha256": "14fcf45f6244db231e6847d92abd7ff4148cffa66eefe3e05e15b78ea6a1e525",
+      "expanded_sha256": "b205c8b61f05428056b07660a74ec27698cae1f282869474c1a5a6d4af7dca1d"
+    },
+    {
+      "movement": 6,
+      "source_file": "6-violin.ly",
+      "staff": "viViolinStaff",
+      "original_sha256": "5ad173a247a331c9eec1aa99e918b48d72c3e9a02718f5625709401868e6923d",
+      "expanded_sha256": "2902b5f899d5bd332d6faf5cc429bc8583b431a278be6ec89ea5fedb65d1b311"
+    },
+    {
+      "movement": 7,
+      "source_file": "7-violin.ly",
+      "staff": "viiViolinStaff",
+      "original_sha256": "622693a096b68d8e1587a0fa3fafefa199e38e8836a1e01f8b2b9cc008edfdde",
+      "expanded_sha256": "057ece20781034786b2f40a3e128bb2b1000e05ca26f7817b5a6a0807aa9f065"
+    },
+    {
+      "movement": 8,
+      "source_file": "8-violin.ly",
+      "staff": "viiiViolinStaff",
+      "original_sha256": "772ba1256f65d90dcab69af81c27cc71785b2cfb4b14db7f61b056dacf36a179",
+      "expanded_sha256": "3d6fe9a2ad17d6f4f6aa5289a74254eb735aa186d0644d24ba266d4096b9afea"
+    }
+  ],
+  "selection": "All8whole movements, all source contexts. Original files unchanged. Only prepend unfoldRepeats to reviewed named Staff expression in separate copies; compiler executes explicit repeats/alternatives.",
+  "observer": "Queue current timestep events and read metadata at stop-translation-timestep after parallel context propagation. Pitch/duration/onset/grace event fields preserved, no next timestep consulted.",
+  "scope": "Source/compiler performance-order evidence, not a recording or full expressive rendering. No source pitch selection, chord removal, invented phrase label or new model query. Original source-role and training-admission gates remain separate.",
+  "optimizer_updates": 0,
+  "models_queried": 0,
+  "training_admitted": false,
+  "installed": false
+}

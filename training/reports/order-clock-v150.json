@@ -1,0 +1,867 @@
+{
+  "protocol_sha256": "c515e17347cfcda0f522d61be7a1b0a3559b6b294ed4c887d2cbfc909bd5a673",
+  "raw_path": "training/research-archives/order-clock-v150/all-contexts.json.gz",
+  "raw_sha256": "74df9364cf009693f9a3adfc5bfad8105203752d74a8a4b36d7a985835c08c6e",
+  "raw_uncompressed_sha256": "0816be2fe423a2d544dfd448f9eef2cb8d901b83ac3d3b29da177b44974b816b",
+  "movements": [
+    {
+      "mode": "native",
+      "movement": 1,
+      "title": "Allemanda",
+      "midi_path": "training/research-archives/order-clock-v150/native/movement1-baseline.midi",
+      "midi_sha256": "bbfc6ebd35d26d7724f80b11f5ca1da7c0537cbc585765d5a1a8ce649630cc9c",
+      "tsv_path": "training/research-archives/order-clock-v150/native/movement1.tsv",
+      "tsv_sha256": "5ef837df14348984382aa90d0a3d92a3b83d4829f66cce119b5a811df3c155bf",
+      "observer_midi_exact": true,
+      "played_attacks": 536,
+      "written_note_events": 542,
+      "written_nonattack_inside_played_holds": 6,
+      "unmatched_played_attacks": 0,
+      "unexplained_written_notes": 0,
+      "expected_meter": [
+        4,
+        4
+      ],
+      "declared_initial_partial_quarters": "1/4",
+      "initial_phase_quarters": "15/4",
+      "clock_errors": [],
+      "native_note_clock_changes": 1,
+      "zero_duration_layout_anchors": [],
+      "source_contexts": [
+        {
+          "source_stream": 0,
+          "source_voice_id": "A",
+          "raw_events": 533,
+          "note_events": 395,
+          "groups": 378,
+          "status_counts": {
+            "unsupported_current_multi_pitch": 9,
+            "ambiguous_next_multi_pitch": 7,
+            "unique_source_voice_link": 349,
+            "unsupported_tie_region": 12,
+            "no_further_observed_source_group": 1
+          }
+        },
+        {
+          "source_stream": 1,
+          "source_voice_id": "B",
+          "raw_events": 227,
+          "note_events": 147,
+          "groups": 127,
+          "status_counts": {
+            "unique_source_voice_link": 99,
+            "ambiguous_next_multi_pitch": 8,
+            "unsupported_current_multi_pitch": 13,
+            "unsupported_tie_region": 6,
+            "no_further_observed_source_group": 1
+          }
+        },
+        {
+          "source_stream": 2,
+          "source_voice_id": "",
+          "raw_events": 8,
+          "note_events": 0,
+          "groups": 0,
+          "status_counts": {}
+        }
+      ]
+    },
+    {
+      "mode": "native",
+      "movement": 2,
+      "title": "Double",
+      "midi_path": "training/research-archives/order-clock-v150/native/movement2-baseline.midi",
+      "midi_sha256": "efe3462250eb3ae93e20381351947bd51721ed730e93e2c71e779cfc5dec8886",
+      "tsv_path": "training/research-archives/order-clock-v150/native/movement2.tsv",
+      "tsv_sha256": "0b9996709b29680741ca9004342707496edf7d3cb83c974e02c7833a996c70bf",
+      "observer_midi_exact": true,
+      "played_attacks": 380,
+      "written_note_events": 380,
+      "written_nonattack_inside_played_holds": 0,
+      "unmatched_played_attacks": 0,
+      "unexplained_written_notes": 0,
+      "expected_meter": [
+        2,
+        2
+      ],
+      "declared_initial_partial_quarters": "1/4",
+      "initial_phase_quarters": "15/4",
+      "clock_errors": [],
+      "native_note_clock_changes": 1,
+      "zero_duration_layout_anchors": [],
+      "source_contexts": [
+        {
+          "source_stream": 0,
+          "source_voice_id": "A",
+          "raw_events": 722,
+          "note_events": 380,
+          "groups": 380,
+          "status_counts": {
+            "unique_source_voice_link": 379,
+            "no_further_observed_source_group": 1
+          }
+        },
+        {
+          "source_stream": 1,
+          "source_voice_id": "",
+          "raw_events": 7,
+          "note_events": 0,
+          "groups": 0,
+          "status_counts": {}
+        }
+      ]
+    },
+    {
+      "mode": "native",
+      "movement": 3,
+      "title": "Corrente",
+      "midi_path": "training/research-archives/order-clock-v150/native/movement3-baseline.midi",
+      "midi_sha256": "ce7ad599ced223e48e96045d6ca11f7de25f9aab339aced3b73d704545a3475f",
+      "tsv_path": "training/research-archives/order-clock-v150/native/movement3.tsv",
+      "tsv_sha256": "a92ca29d65070cd19b47ea57e7f0e93082663da4233371d7283b1a1356821bd4",
+      "observer_midi_exact": true,
+      "played_attacks": 476,
+      "written_note_events": 476,
+      "written_nonattack_inside_played_holds": 0,
+      "unmatched_played_attacks": 0,
+      "unexplained_written_notes": 0,
+      "expected_meter": [
+        3,
+        4
+      ],
+      "declared_initial_partial_quarters": "1/2",
+      "initial_phase_quarters": "5/2",
+      "clock_errors": [],
+      "native_note_clock_changes": 1,
+      "zero_duration_layout_anchors": [],
+      "source_contexts": [
+        {
+          "source_stream": 0,
+          "source_voice_id": "A",
+          "raw_events": 551,
+          "note_events": 476,
+          "groups": 474,
+          "status_counts": {
+            "unique_source_voice_link": 471,
+            "ambiguous_next_multi_pitch": 1,
+            "unsupported_current_multi_pitch": 1,
+            "no_further_observed_source_group": 1
+          }
+        },
+        {
+          "source_stream": 1,
+          "source_voice_id": "",
+          "raw_events": 6,
+          "note_events": 0,
+          "groups": 0,
+          "status_counts": {}
+        }
+      ]
+    },
+    {
+      "mode": "native",
+      "movement": 4,
+      "title": "Double",
+      "midi_path": "training/research-archives/order-clock-v150/native/movement4-baseline.midi",
+      "midi_sha256": "104ca1f9befa30db62bfd5bb2959298738537fb9e990732fe1f86457b455c39e",
+      "tsv_path": "training/research-archives/order-clock-v150/native/movement4.tsv",
+      "tsv_sha256": "97ab9189c632222182d444efd693d9711483fd71ad1c742362f629a2f3dd3e2b",
+      "observer_midi_exact": true,
+      "played_attacks": 955,
+      "written_note_events": 955,
+      "written_nonattack_inside_played_holds": 0,
+      "unmatched_played_attacks": 0,
+      "unexplained_written_notes": 0,
+      "expected_meter": [
+        3,
+        4
+      ],
+      "declared_initial_partial_quarters": "1/4",
+      "initial_phase_quarters": "11/4",
+      "clock_errors": [],
+      "native_note_clock_changes": 1,
+      "zero_duration_layout_anchors": [],
+      "source_contexts": [
+        {
+          "source_stream": 0,
+          "source_voice_id": "A",
+          "raw_events": 979,
+          "note_events": 955,
+          "groups": 955,
+          "status_counts": {
+            "unique_source_voice_link": 954,
+            "no_further_observed_source_group": 1
+          }
+        },
+        {
+          "source_stream": 1,
+          "source_voice_id": "",
+          "raw_events": 6,
+          "note_events": 0,
+          "groups": 0,
+          "status_counts": {}
+        }
+      ]
+    },
+    {
+      "mode": "native",
+      "movement": 5,
+      "title": "Sarabande",
+      "midi_path": "training/research-archives/order-clock-v150/native/movement5-baseline.midi",
+      "midi_sha256": "89ed35fb01f0a6836ccfc9cd0410243941b26dbe4c93df91ca72b4b5278f401f",
+      "tsv_path": "training/research-archives/order-clock-v150/native/movement5.tsv",
+      "tsv_sha256": "7fea9913c4e406596f96198d8ec932cce9ad46f14219bf5c22230c19d34e1a88",
+      "observer_midi_exact": true,
+      "played_attacks": 268,
+      "written_note_events": 268,
+      "written_nonattack_inside_played_holds": 0,
+      "unmatched_played_attacks": 0,
+      "unexplained_written_notes": 0,
+      "expected_meter": [
+        3,
+        4
+      ],
+      "declared_initial_partial_quarters": "0",
+      "initial_phase_quarters": "0",
+      "clock_errors": [],
+      "native_note_clock_changes": 4,
+      "zero_duration_layout_anchors": [],
+      "source_contexts": [
+        {
+          "source_stream": 0,
+          "source_voice_id": "A",
+          "raw_events": 124,
+          "note_events": 108,
+          "groups": 85,
+          "status_counts": {
+            "unique_source_voice_link": 61,
+            "ambiguous_next_multi_pitch": 7,
+            "unsupported_current_multi_pitch": 16,
+            "no_further_observed_source_group": 1
+          }
+        },
+        {
+          "source_stream": 1,
+          "source_voice_id": "B",
+          "raw_events": 187,
+          "note_events": 160,
+          "groups": 113,
+          "status_counts": {
+            "unsupported_current_multi_pitch": 30,
+            "unique_source_voice_link": 73,
+            "ambiguous_next_multi_pitch": 9,
+            "no_further_observed_source_group": 1
+          }
+        },
+        {
+          "source_stream": 2,
+          "source_voice_id": "",
+          "raw_events": 4,
+          "note_events": 0,
+          "groups": 0,
+          "status_counts": {}
+        }
+      ]
+    },
+    {
+      "mode": "native",
+      "movement": 6,
+      "title": "Double",
+      "midi_path": "training/research-archives/order-clock-v150/native/movement6-baseline.midi",
+      "midi_sha256": "fc5baf15d4170236502997f8702d26b4afff7ad3fa509f82fd4c2261f9c0aaf8",
+      "tsv_path": "training/research-archives/order-clock-v150/native/movement6.tsv",
+      "tsv_sha256": "8b6580c02b9d68d5393fe0963a4878794640d3359f505d02bdc59b12274596b0",
+      "observer_midi_exact": true,
+      "played_attacks": 299,
+      "written_note_events": 299,
+      "written_nonattack_inside_played_holds": 0,
+      "unmatched_played_attacks": 0,
+      "unexplained_written_notes": 0,
+      "expected_meter": [
+        9,
+        8
+      ],
+      "declared_initial_partial_quarters": "0",
+      "initial_phase_quarters": "0",
+      "clock_errors": [],
+      "native_note_clock_changes": 1,
+      "zero_duration_layout_anchors": [],
+      "source_contexts": [
+        {
+          "source_stream": 0,
+          "source_voice_id": "A",
+          "raw_events": 299,
+          "note_events": 299,
+          "groups": 299,
+          "status_counts": {
+            "unique_source_voice_link": 298,
+            "no_further_observed_source_group": 1
+          }
+        },
+        {
+          "source_stream": 1,
+          "source_voice_id": "",
+          "raw_events": 9,
+          "note_events": 0,
+          "groups": 0,
+          "status_counts": {}
+        }
+      ]
+    },
+    {
+      "mode": "native",
+      "movement": 7,
+      "title": "Tempo di Borea",
+      "midi_path": "training/research-archives/order-clock-v150/native/movement7-baseline.midi",
+      "midi_sha256": "e9b4310594f5e93e6ee51a369c7d05c7138ae2b0e374077f7f9701bc0881d4d2",
+      "tsv_path": "training/research-archives/order-clock-v150/native/movement7.tsv",
+      "tsv_sha256": "79e1871e2f8c9688cd0416bc17b8adceb3c8c1f9b1e9407f00d4fa06729a37a7",
+      "observer_midi_exact": true,
+      "played_attacks": 533,
+      "written_note_events": 536,
+      "written_nonattack_inside_played_holds": 2,
+      "unmatched_played_attacks": 0,
+      "unexplained_written_notes": 0,
+      "expected_meter": [
+        2,
+        2
+      ],
+      "declared_initial_partial_quarters": "1",
+      "initial_phase_quarters": "3",
+      "clock_errors": [],
+      "native_note_clock_changes": 1,
+      "zero_duration_layout_anchors": [],
+      "source_contexts": [
+        {
+          "source_stream": 0,
+          "source_voice_id": "A",
+          "raw_events": 482,
+          "note_events": 460,
+          "groups": 384,
+          "status_counts": {
+            "ambiguous_next_multi_pitch": 31,
+            "unsupported_current_multi_pitch": 59,
+            "unique_source_voice_link": 287,
+            "unsupported_tie_region": 6,
+            "no_further_observed_source_group": 1
+          }
+        },
+        {
+          "source_stream": 1,
+          "source_voice_id": "B",
+          "raw_events": 117,
+          "note_events": 76,
+          "groups": 69,
+          "status_counts": {
+            "unique_source_voice_link": 56,
+            "ambiguous_next_multi_pitch": 5,
+            "unsupported_current_multi_pitch": 7,
+            "no_further_observed_source_group": 1
+          }
+        },
+        {
+          "source_stream": 2,
+          "source_voice_id": "",
+          "raw_events": 6,
+          "note_events": 0,
+          "groups": 0,
+          "status_counts": {}
+        }
+      ]
+    },
+    {
+      "mode": "native",
+      "movement": 8,
+      "title": "Double",
+      "midi_path": "training/research-archives/order-clock-v150/native/movement8-baseline.midi",
+      "midi_sha256": "8d1aaf718d799efde512481dd02b93774d844364e59933446212161f681f8be1",
+      "tsv_path": "training/research-archives/order-clock-v150/native/movement8.tsv",
+      "tsv_sha256": "dadceb9680f3c472b21e22bf08c01770008b1fd546a0090c0aa68808a87cba15",
+      "observer_midi_exact": true,
+      "played_attacks": 554,
+      "written_note_events": 554,
+      "written_nonattack_inside_played_holds": 0,
+      "unmatched_played_attacks": 0,
+      "unexplained_written_notes": 0,
+      "expected_meter": [
+        2,
+        2
+      ],
+      "declared_initial_partial_quarters": "3/2",
+      "initial_phase_quarters": "5/2",
+      "clock_errors": [],
+      "native_note_clock_changes": 1,
+      "zero_duration_layout_anchors": [],
+      "source_contexts": [
+        {
+          "source_stream": 0,
+          "source_voice_id": "A",
+          "raw_events": 603,
+          "note_events": 531,
+          "groups": 531,
+          "status_counts": {
+            "unique_source_voice_link": 530,
+            "no_further_observed_source_group": 1
+          }
+        },
+        {
+          "source_stream": 1,
+          "source_voice_id": "B",
+          "raw_events": 29,
+          "note_events": 23,
+          "groups": 21,
+          "status_counts": {
+            "unique_source_voice_link": 17,
+            "ambiguous_next_multi_pitch": 2,
+            "unsupported_current_multi_pitch": 1,
+            "no_further_observed_source_group": 1
+          }
+        },
+        {
+          "source_stream": 2,
+          "source_voice_id": "",
+          "raw_events": 6,
+          "note_events": 0,
+          "groups": 0,
+          "status_counts": {}
+        }
+      ]
+    },
+    {
+      "mode": "unfolded",
+      "movement": 1,
+      "title": "Allemanda",
+      "midi_path": "training/research-archives/order-clock-v150/unfolded/movement1-baseline.midi",
+      "midi_sha256": "162351231d26d966fca4f9877e6d18aa8132e6725d9bf9729451a41563786e16",
+      "tsv_path": "training/research-archives/order-clock-v150/unfolded/movement1.tsv",
+      "tsv_sha256": "38c5999e34810bbe0bbe5f30b0750e8442d32637833163ca9c5660274e473626",
+      "observer_midi_exact": true,
+      "played_attacks": 536,
+      "written_note_events": 542,
+      "written_nonattack_inside_played_holds": 6,
+      "unmatched_played_attacks": 0,
+      "unexplained_written_notes": 0,
+      "expected_meter": [
+        4,
+        4
+      ],
+      "declared_initial_partial_quarters": "1/4",
+      "initial_phase_quarters": "15/4",
+      "clock_errors": [],
+      "native_note_clock_changes": null,
+      "zero_duration_layout_anchors": [],
+      "source_contexts": [
+        {
+          "source_stream": 0,
+          "source_voice_id": "A",
+          "raw_events": 533,
+          "note_events": 395,
+          "groups": 378,
+          "status_counts": {
+            "unsupported_current_multi_pitch": 9,
+            "ambiguous_next_multi_pitch": 7,
+            "unique_source_voice_link": 349,
+            "unsupported_tie_region": 12,
+            "no_further_observed_source_group": 1
+          }
+        },
+        {
+          "source_stream": 1,
+          "source_voice_id": "B",
+          "raw_events": 227,
+          "note_events": 147,
+          "groups": 127,
+          "status_counts": {
+            "unique_source_voice_link": 99,
+            "ambiguous_next_multi_pitch": 8,
+            "unsupported_current_multi_pitch": 13,
+            "unsupported_tie_region": 6,
+            "no_further_observed_source_group": 1
+          }
+        },
+        {
+          "source_stream": 2,
+          "source_voice_id": "",
+          "raw_events": 11,
+          "note_events": 0,
+          "groups": 0,
+          "status_counts": {}
+        }
+      ]
+    },
+    {
+      "mode": "unfolded",
+      "movement": 2,
+      "title": "Double",
+      "midi_path": "training/research-archives/order-clock-v150/unfolded/movement2-baseline.midi",
+      "midi_sha256": "8171a8dfb2e79d2c0ddf6f9804996ab3de479b2c78cc8a814a8d893e9cc71fb1",
+      "tsv_path": "training/research-archives/order-clock-v150/unfolded/movement2.tsv",
+      "tsv_sha256": "cedde632318129ca772ead4db913d80dc9371db841c55c01c8d7f7bbef337115",
+      "observer_midi_exact": true,
+      "played_attacks": 380,
+      "written_note_events": 380,
+      "written_nonattack_inside_played_holds": 0,
+      "unmatched_played_attacks": 0,
+      "unexplained_written_notes": 0,
+      "expected_meter": [
+        2,
+        2
+      ],
+      "declared_initial_partial_quarters": "1/4",
+      "initial_phase_quarters": "15/4",
+      "clock_errors": [],
+      "native_note_clock_changes": null,
+      "zero_duration_layout_anchors": [],
+      "source_contexts": [
+        {
+          "source_stream": 0,
+          "source_voice_id": "A",
+          "raw_events": 722,
+          "note_events": 380,
+          "groups": 380,
+          "status_counts": {
+            "unique_source_voice_link": 379,
+            "no_further_observed_source_group": 1
+          }
+        },
+        {
+          "source_stream": 1,
+          "source_voice_id": "",
+          "raw_events": 14,
+          "note_events": 0,
+          "groups": 0,
+          "status_counts": {}
+        }
+      ]
+    },
+    {
+      "mode": "unfolded",
+      "movement": 3,
+      "title": "Corrente",
+      "midi_path": "training/research-archives/order-clock-v150/unfolded/movement3-baseline.midi",
+      "midi_sha256": "de4f61663cc82c82d2e4789fd22a91a9c4f6678c31f19842be3d764c73ee257f",
+      "tsv_path": "training/research-archives/order-clock-v150/unfolded/movement3.tsv",
+      "tsv_sha256": "9fab38a1931d490dae5c355916a90c27ff1debb4ffd75a6b33201c884158a1f8",
+      "observer_midi_exact": true,
+      "played_attacks": 476,
+      "written_note_events": 476,
+      "written_nonattack_inside_played_holds": 0,
+      "unmatched_played_attacks": 0,
+      "unexplained_written_notes": 0,
+      "expected_meter": [
+        3,
+        4
+      ],
+      "declared_initial_partial_quarters": "1/2",
+      "initial_phase_quarters": "5/2",
+      "clock_errors": [],
+      "native_note_clock_changes": null,
+      "zero_duration_layout_anchors": [],
+      "source_contexts": [
+        {
+          "source_stream": 0,
+          "source_voice_id": "A",
+          "raw_events": 551,
+          "note_events": 476,
+          "groups": 474,
+          "status_counts": {
+            "unique_source_voice_link": 471,
+            "ambiguous_next_multi_pitch": 1,
+            "unsupported_current_multi_pitch": 1,
+            "no_further_observed_source_group": 1
+          }
+        },
+        {
+          "source_stream": 1,
+          "source_voice_id": "",
+          "raw_events": 12,
+          "note_events": 0,
+          "groups": 0,
+          "status_counts": {}
+        }
+      ]
+    },
+    {
+      "mode": "unfolded",
+      "movement": 4,
+      "title": "Double",
+      "midi_path": "training/research-archives/order-clock-v150/unfolded/movement4-baseline.midi",
+      "midi_sha256": "049ec7ba44e10e91b249100bada0ecd897f4d95d3847bdafced4c93b9a310179",
+      "tsv_path": "training/research-archives/order-clock-v150/unfolded/movement4.tsv",
+      "tsv_sha256": "e0d89af0d3351d1e70a92c614d67535a511434ee69ab16bfa5296043a7e90410",
+      "observer_midi_exact": true,
+      "played_attacks": 955,
+      "written_note_events": 955,
+      "written_nonattack_inside_played_holds": 0,
+      "unmatched_played_attacks": 0,
+      "unexplained_written_notes": 0,
+      "expected_meter": [
+        3,
+        4
+      ],
+      "declared_initial_partial_quarters": "1/4",
+      "initial_phase_quarters": "11/4",
+      "clock_errors": [],
+      "native_note_clock_changes": null,
+      "zero_duration_layout_anchors": [],
+      "source_contexts": [
+        {
+          "source_stream": 0,
+          "source_voice_id": "A",
+          "raw_events": 979,
+          "note_events": 955,
+          "groups": 955,
+          "status_counts": {
+            "unique_source_voice_link": 954,
+            "no_further_observed_source_group": 1
+          }
+        },
+        {
+          "source_stream": 1,
+          "source_voice_id": "",
+          "raw_events": 12,
+          "note_events": 0,
+          "groups": 0,
+          "status_counts": {}
+        }
+      ]
+    },
+    {
+      "mode": "unfolded",
+      "movement": 5,
+      "title": "Sarabande",
+      "midi_path": "training/research-archives/order-clock-v150/unfolded/movement5-baseline.midi",
+      "midi_sha256": "870922834932552a6138c0bcdd8622b88480c4e5c7be7505fb8f462760851b23",
+      "tsv_path": "training/research-archives/order-clock-v150/unfolded/movement5.tsv",
+      "tsv_sha256": "1041c35eb01f8f7275a1d178a7afc726f52d5e5a82da1f847b3d91a07efc2490",
+      "observer_midi_exact": true,
+      "played_attacks": 268,
+      "written_note_events": 268,
+      "written_nonattack_inside_played_holds": 0,
+      "unmatched_played_attacks": 0,
+      "unexplained_written_notes": 0,
+      "expected_meter": [
+        3,
+        4
+      ],
+      "declared_initial_partial_quarters": "0",
+      "initial_phase_quarters": "0",
+      "clock_errors": [],
+      "native_note_clock_changes": null,
+      "zero_duration_layout_anchors": [],
+      "source_contexts": [
+        {
+          "source_stream": 0,
+          "source_voice_id": "A",
+          "raw_events": 124,
+          "note_events": 108,
+          "groups": 85,
+          "status_counts": {
+            "unique_source_voice_link": 61,
+            "ambiguous_next_multi_pitch": 7,
+            "unsupported_current_multi_pitch": 16,
+            "no_further_observed_source_group": 1
+          }
+        },
+        {
+          "source_stream": 1,
+          "source_voice_id": "B",
+          "raw_events": 187,
+          "note_events": 160,
+          "groups": 113,
+          "status_counts": {
+            "unsupported_current_multi_pitch": 30,
+            "unique_source_voice_link": 73,
+            "ambiguous_next_multi_pitch": 9,
+            "no_further_observed_source_group": 1
+          }
+        },
+        {
+          "source_stream": 2,
+          "source_voice_id": "",
+          "raw_events": 6,
+          "note_events": 0,
+          "groups": 0,
+          "status_counts": {}
+        }
+      ]
+    },
+    {
+      "mode": "unfolded",
+      "movement": 6,
+      "title": "Double",
+      "midi_path": "training/research-archives/order-clock-v150/unfolded/movement6-baseline.midi",
+      "midi_sha256": "e49f3a172b7a2d8b1909ae0694b9ada5f551e40f497a6b330c1e1ea40f208fe1",
+      "tsv_path": "training/research-archives/order-clock-v150/unfolded/movement6.tsv",
+      "tsv_sha256": "8971319461b90553412d35d43ee4cea2e91750de125903ec9bbdd6ea5c2ea243",
+      "observer_midi_exact": true,
+      "played_attacks": 299,
+      "written_note_events": 299,
+      "written_nonattack_inside_played_holds": 0,
+      "unmatched_played_attacks": 0,
+      "unexplained_written_notes": 0,
+      "expected_meter": [
+        9,
+        8
+      ],
+      "declared_initial_partial_quarters": "0",
+      "initial_phase_quarters": "0",
+      "clock_errors": [],
+      "native_note_clock_changes": null,
+      "zero_duration_layout_anchors": [],
+      "source_contexts": [
+        {
+          "source_stream": 0,
+          "source_voice_id": "A",
+          "raw_events": 299,
+          "note_events": 299,
+          "groups": 299,
+          "status_counts": {
+            "unique_source_voice_link": 298,
+            "no_further_observed_source_group": 1
+          }
+        },
+        {
+          "source_stream": 1,
+          "source_voice_id": "",
+          "raw_events": 13,
+          "note_events": 0,
+          "groups": 0,
+          "status_counts": {}
+        }
+      ]
+    },
+    {
+      "mode": "unfolded",
+      "movement": 7,
+      "title": "Tempo di Borea",
+      "midi_path": "training/research-archives/order-clock-v150/unfolded/movement7-baseline.midi",
+      "midi_sha256": "045605183ad9bfdbc283672edd00e6b8e3bf09355e94e2018f02fa5293b02328",
+      "tsv_path": "training/research-archives/order-clock-v150/unfolded/movement7.tsv",
+      "tsv_sha256": "1e3ce74768e57c3d7ef6b078b9e1c1996f9dd5b3e61294c4413838504bc2de36",
+      "observer_midi_exact": true,
+      "played_attacks": 533,
+      "written_note_events": 536,
+      "written_nonattack_inside_played_holds": 2,
+      "unmatched_played_attacks": 0,
+      "unexplained_written_notes": 0,
+      "expected_meter": [
+        2,
+        2
+      ],
+      "declared_initial_partial_quarters": "1",
+      "initial_phase_quarters": "3",
+      "clock_errors": [],
+      "native_note_clock_changes": null,
+      "zero_duration_layout_anchors": [],
+      "source_contexts": [
+        {
+          "source_stream": 0,
+          "source_voice_id": "A",
+          "raw_events": 482,
+          "note_events": 460,
+          "groups": 384,
+          "status_counts": {
+            "ambiguous_next_multi_pitch": 31,
+            "unsupported_current_multi_pitch": 59,
+            "unique_source_voice_link": 287,
+            "unsupported_tie_region": 6,
+            "no_further_observed_source_group": 1
+          }
+        },
+        {
+          "source_stream": 1,
+          "source_voice_id": "B",
+          "raw_events": 117,
+          "note_events": 76,
+          "groups": 69,
+          "status_counts": {
+            "unique_source_voice_link": 56,
+            "ambiguous_next_multi_pitch": 5,
+            "unsupported_current_multi_pitch": 7,
+            "no_further_observed_source_group": 1
+          }
+        },
+        {
+          "source_stream": 2,
+          "source_voice_id": "",
+          "raw_events": 12,
+          "note_events": 0,
+          "groups": 0,
+          "status_counts": {}
+        }
+      ]
+    },
+    {
+      "mode": "unfolded",
+      "movement": 8,
+      "title": "Double",
+      "midi_path": "training/research-archives/order-clock-v150/unfolded/movement8-baseline.midi",
+      "midi_sha256": "663b0d9297000c0b43fa532c25c2b714786ed0fbae9edf04ba972d6d3c0d36a7",
+      "tsv_path": "training/research-archives/order-clock-v150/unfolded/movement8.tsv",
+      "tsv_sha256": "e284950f048a7457576b42836a48f75096265748703eb2d8da2b8663801bc016",
+      "observer_midi_exact": true,
+      "played_attacks": 554,
+      "written_note_events": 554,
+      "written_nonattack_inside_played_holds": 0,
+      "unmatched_played_attacks": 0,
+      "unexplained_written_notes": 0,
+      "expected_meter": [
+        2,
+        2
+      ],
+      "declared_initial_partial_quarters": "3/2",
+      "initial_phase_quarters": "5/2",
+      "clock_errors": [],
+      "native_note_clock_changes": null,
+      "zero_duration_layout_anchors": [],
+      "source_contexts": [
+        {
+          "source_stream": 0,
+          "source_voice_id": "A",
+          "raw_events": 603,
+          "note_events": 531,
+          "groups": 531,
+          "status_counts": {
+            "unique_source_voice_link": 530,
+            "no_further_observed_source_group": 1
+          }
+        },
+        {
+          "source_stream": 1,
+          "source_voice_id": "B",
+          "raw_events": 29,
+          "note_events": 23,
+          "groups": 21,
+          "status_counts": {
+            "unique_source_voice_link": 17,
+            "ambiguous_next_multi_pitch": 2,
+            "unsupported_current_multi_pitch": 1,
+            "no_further_observed_source_group": 1
+          }
+        },
+        {
+          "source_stream": 2,
+          "source_voice_id": "",
+          "raw_events": 12,
+          "note_events": 0,
+          "groups": 0,
+          "status_counts": {}
+        }
+      ]
+    }
+  ],
+  "all_clock_checks_passed": true,
+  "all16observer_midi_exact": true,
+  "all8native_midi_equal_prior": true,
+  "source_repeat_scope": "Compiler-executed explicit timing repeats only; actual pitched repeat traversal not verified.",
+  "melodic_role_verified": false,
+  "training_admitted": false,
+  "models_queried": 0,
+  "optimizer_updates": 0,
+  "installed": false,
+  "performed_order_verified": false,
+  "training_ready": false,
+  "repeat_realization": "FAILED: timing expands, all pitched MIDI messages remain unchanged",
+  "full_causal_context_encoding_verified": false
+}
