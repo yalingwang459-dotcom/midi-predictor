@@ -1,0 +1,22 @@
+{
+  "candidate_sha256": "2d99767ab4d4afc7e2dc4fb1448879a9504fb178ac7ee0a7c2f1f4de26527da5",
+  "source_attacks": 852,
+  "source_visible_prefix_checks": 851,
+  "gold_next_attack_feedback_tensor_checks": 815,
+  "features": "attack pitch, attack/grace role, log1p observed inter-attack interval and validity bit,5observed meter/phase features",
+  "no_duration_or_tie_segmentation_in_inputs": true,
+  "unknown_grace_intervals_masked_in_input": true,
+  "input_tensor_shape": [
+    851,
+    64,
+    7
+  ],
+  "finite_random_preflight_loss": 8.229829788208008,
+  "model_forward_calls": 1,
+  "backward_calls": 1,
+  "optimizer_updates": 0,
+  "weights_unchanged": true,
+  "training_ready": false,
+  "installed": false,
+  "limits": "GOLDfeedback equivalence tests, not model-generated accuracy. Duration/articulation inputs deliberately removed; information tradeoff untested. Causal source-prefix filtering retains tie marker at observed moment. New randomly initialized architecture; no checkpoint transfer, canonical split admission, training, quality or latency claim."
+}
