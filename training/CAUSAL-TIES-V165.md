@@ -1,0 +1,11 @@
+# v165: causal continuation versus attack identity
+
+Research codec `causal_tie_attacks.py` consumes the v164 written representation. A tie on the current written note stores only its pitch, meter and immediate written end. When the next observed event arrives, a same-pitch, same-meter, ordinary note at that end becomes a continuation, not a new attack. Repeated pitches without ties remain separate attacks. Chords, broken ties, silence/grace inside a pending tie and unmatched markers are rejected. No future note duration is merged into earlier tokens. Prefixes may end with a pending tie; this does not invent an ending or a continuation.
+
+Every written notehead and marker is retained in audit data. The token roles distinguish ordinary attacks, grace attacks and tied continuations. These are research tokens, not yet a production next-note dataset. In particular, eventual sounding duration cannot be read from future tied notes and placed in a causal input. No duration/gap training labels are introduced here.
+
+Actual Op.50 source witness:867written noteheads become852attacks and15tied continuations;20graces remain attacks. The852attack pitches match every actual note-on in the explicitly named principal MIDI track in exact order. This is an independent performed-attack count/pitch/order check, not proof of grace onset or note-off alignment. All937observed music-event prefixes physically remove later exported events, then re-encode; visible tokens match the full trace. Compiler-source future-removal is not newly tested in this stage. Original v162/v163/v164 archives remain unchanged.
+
+Four new unit tests check tied chains versus legitimate same-pitch re-attacks, future-duration independence with pending prefixes, grace attacks and broken ties. Full regression suite:596tests pass. Reports and logs are under `reports/causal-ties-v165.json` and `research-archives/causal-ties-v165/`.
+
+No source admission, model training, sampler adjustment, production/Studio changes or musical-quality approval. Op.40polyphony remains unsupported. Remaining gates include causal attack-duration/timing target definitions, source execution alignment, historical whole-work split clearance and musical evaluation. This fixes a source-label distinction; it does not prove the model's repeated-note loops are solved.
