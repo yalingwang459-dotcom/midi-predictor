@@ -1,0 +1,41 @@
+{
+  "seed": 17,
+  "source_candidate_sha256": "2d99767ab4d4afc7e2dc4fb1448879a9504fb178ac7ee0a7c2f1f4de26527da5",
+  "model": "TypedAttackModel: existing25input48hidden1layerGRU harness,7role embeddings,relative255pitch head",
+  "parameters": 26738,
+  "parameter_bytes": 106952,
+  "rows": 851,
+  "head_shapes": [
+    [
+      851,
+      255
+    ],
+    [
+      851,
+      2
+    ],
+    [
+      851,
+      14
+    ],
+    [
+      851,
+      11
+    ]
+  ],
+  "finite_preflight_loss": 7.334251403808594,
+  "core_gradient_norm": 0.7938265800476074,
+  "continuation_embedding_gradient_norm": 0.0005227613146416843,
+  "unknown_wait_gradient_zero": true,
+  "known_wait_gradient_nonzero": true,
+  "label_mutation_logits_exact": true,
+  "single_vs_padded_batch_checks": 5,
+  "initial_and_final_state_sha256": "f417252fb9743020ff854e7e0f1d569e1fdb1077ec95e7dab18be6e2ed965ddf",
+  "weights_unchanged": true,
+  "model_forward_calls": 7,
+  "backward_calls": 1,
+  "optimizer_updates": 0,
+  "training_ready": false,
+  "installed": false,
+  "limits": "Randomly initialized interface harness, not trained replacement or matched ablation. No quality/latency claim or source admission. No checkpoint transfer, rollout, causal clock model integration or canonical/split clearance yet."
+}

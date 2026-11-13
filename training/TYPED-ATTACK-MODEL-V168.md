@@ -1,0 +1,11 @@
+# v168: real-batch forward/backward interface preflight
+
+`TypedAttackModel` minimally extends the existing small `WrittenAttackModel` interface harness: its25input/48hidden/single-layer GRU core shape stays unchanged; role embedding becomes7rows (six source roles plus padding), pitch output becomes255relative intervals. It accepts only the explicit v167schema, reading pitch/role/observed log-written-duration/lengths. Labels and masks are used only by a separate loss function. This uses v167 log2 durations, not the original model's log1p transform. No old checkpoint was transferred; it is not a matched ablation or promoted replacement for the current memory model.
+
+The four-head loss independently averages known examples per head, weights1/.3/.3/.3. Unknown target indices are excluded BEFORE cross-entropy, so even an invalid placeholder cannot silently supervise a zero class. An entirely masked head contributes differentiable zero. GRU packing makes padding invisible. No sampling, note caps or output repairs are introduced.
+
+Actual candidate preflight: all851rows pass forward and one backward calculation in one batch. Shapes851×255/2/14/11; loss finite. Recurrent core and continuation-role embedding receive nonzero gradients.36masked silence rows have exactly zero silence-logit gradients,815known rows have nonzero gradients. Label/mask mutation leaves every forward logit exactly unchanged; five independently collated single-prefix queries match padded-batch output within1e-6. Initial/final model tensor hashes are identical: no optimizer or parameter update. The harness has26,738parameters/106,952parameter bytes; this is not measured total runtime memory or minimum-MacBook latency certification.
+
+Four new unit tests cover padding/label independence, invalid masked placeholders, fully masked heads and legacy schema rejection. Full regression suite:608tests pass. Reports/logs: `reports/typed-attack-model-v168.json`, `research-archives/typed-attack-model-v168/`.
+
+No source admission, music training, generated listening examples or Studio changes. Work/split clearance, observed meter/clock integration, compatible rollout and a controlled training protocol remain necessary. Random-model loss or gradients are not evidence of improved music or repetition behavior. No background training job is running.
