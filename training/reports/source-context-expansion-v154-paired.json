@@ -1,0 +1,3567 @@
+{
+  "training_sha256": "606c1d4997b7582076e0b4dd8cb4f4fa607b2699c6ddb422066155ad6b96b0c7",
+  "pairs": [
+    {
+      "seed": 17,
+      "control": {
+        "summary96": {
+          "n": 30,
+          "same24": 7,
+          "cycles": 17,
+          "bounds": 15,
+          "unknown_stops": 0,
+          "full96": 30,
+          "directional24": 17
+        },
+        "cold_summary96": {
+          "n": 15,
+          "same24": 0,
+          "cycles": 0,
+          "bounds": 8,
+          "unknown_stops": 0,
+          "full96": 15,
+          "directional24": 12
+        },
+        "old_validation": {
+          "n": 1673,
+          "pitch_accuracy": 0.2522414823670054,
+          "role_accuracy": 0.9910340705319785,
+          "duration_accuracy": 0.6784219964136282,
+          "wait_accuracy": 0.9719067543335326,
+          "joint_accuracy": 0.19246861924686193,
+          "sum_head_nll": 4.117138804714777,
+          "per_work": {
+            "BachCPE:Wq132-H562": {
+              "n": 1341,
+              "pitch_correct": 301
+            },
+            "BachJS:BWV1006-family": {
+              "n": 332,
+              "pitch_correct": 121
+            }
+          }
+        },
+        "new_train_source": {
+          "n": 7077,
+          "pitch_accuracy": 0.29504027130139887,
+          "role_accuracy": 1.0,
+          "duration_accuracy": 0.7672742687579482,
+          "wait_accuracy": 0.9908153172248128,
+          "joint_accuracy": 0.22834534407234705,
+          "sum_head_nll": 3.8169842558072413,
+          "per_work": {
+            "BachJS:BWV1002": {
+              "n": 7077,
+              "pitch_correct": 2088
+            }
+          }
+        }
+      },
+      "expansion": {
+        "summary96": {
+          "n": 30,
+          "same24": 3,
+          "cycles": 9,
+          "bounds": 19,
+          "unknown_stops": 0,
+          "full96": 30,
+          "directional24": 21
+        },
+        "cold_summary96": {
+          "n": 15,
+          "same24": 0,
+          "cycles": 0,
+          "bounds": 8,
+          "unknown_stops": 0,
+          "full96": 15,
+          "directional24": 15
+        },
+        "old_validation": {
+          "n": 1673,
+          "pitch_accuracy": 0.24865511057979678,
+          "role_accuracy": 0.9910340705319785,
+          "duration_accuracy": 0.6873879258816498,
+          "wait_accuracy": 0.9719067543335326,
+          "joint_accuracy": 0.18947997609085476,
+          "sum_head_nll": 4.1590669328133645,
+          "per_work": {
+            "BachCPE:Wq132-H562": {
+              "n": 1341,
+              "pitch_correct": 291
+            },
+            "BachJS:BWV1006-family": {
+              "n": 332,
+              "pitch_correct": 125
+            }
+          }
+        },
+        "new_train_source": {
+          "n": 7077,
+          "pitch_accuracy": 0.29772502472799206,
+          "role_accuracy": 1.0,
+          "duration_accuracy": 0.7894588102303236,
+          "wait_accuracy": 0.9908153172248128,
+          "joint_accuracy": 0.23851914653101597,
+          "sum_head_nll": 3.517087703398066,
+          "per_work": {
+            "BachJS:BWV1002": {
+              "n": 7077,
+              "pitch_correct": 2107
+            }
+          }
+        }
+      },
+      "case_descriptions": {
+        "cases96": {
+          "control": [
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 72,
+              "interval_histogram": {
+                "2": 46,
+                "1": 31,
+                "-3": 18
+              },
+              "duration_histogram": {
+                "1/2": 41,
+                "1/4": 55
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 3,
+              "positive_waits": 0,
+              "pitch_range": 75,
+              "interval_histogram": {
+                "-2": 25,
+                "-1": 13,
+                "2": 38,
+                "1": 19
+              },
+              "duration_histogram": {
+                "1/2": 56,
+                "1": 3,
+                "1/4": 37
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 55,
+              "interval_histogram": {
+                "2": 30,
+                "1": 19,
+                "-1": 18,
+                "-2": 28
+              },
+              "duration_histogram": {
+                "1/2": 39,
+                "1/4": 57
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 50,
+              "interval_histogram": {
+                "-3": 23,
+                "-4": 14,
+                "5": 15,
+                "-5": 7,
+                "4": 14,
+                "3": 22
+              },
+              "duration_histogram": {
+                "1/4": 95,
+                "1/2": 1
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 101,
+              "interval_histogram": {
+                "-2": 24,
+                "-1": 10,
+                "1": 21,
+                "2": 40
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 1,
+              "interval_histogram": {
+                "0": 94,
+                "-1": 1
+              },
+              "duration_histogram": {
+                "1/4": 67,
+                "1/2": 29
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 60,
+              "interval_histogram": {
+                "2": 37,
+                "1": 28,
+                "-1": 17,
+                "-2": 13
+              },
+              "duration_histogram": {
+                "1/2": 18,
+                "1/4": 78
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 5,
+              "interval_histogram": {
+                "-5": 48,
+                "5": 47
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 60,
+              "interval_histogram": {
+                "2": 30,
+                "1": 29,
+                "-1": 22,
+                "-2": 14
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 3,
+              "positive_waits": 0,
+              "pitch_range": 72,
+              "interval_histogram": {
+                "2": 45,
+                "1": 23,
+                "-2": 18,
+                "-1": 9
+              },
+              "duration_histogram": {
+                "1": 1,
+                "1/2": 43,
+                "1/4": 52
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 73,
+              "interval_histogram": {
+                "2": 44,
+                "1": 29,
+                "-2": 6,
+                "-1": 3,
+                "-3": 13
+              },
+              "duration_histogram": {
+                "1/2": 63,
+                "1/4": 33
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 68,
+              "interval_histogram": {
+                "-2": 2,
+                "-1": 1,
+                "1": 31,
+                "2": 44,
+                "-3": 17
+              },
+              "duration_histogram": {
+                "1/2": 48,
+                "1/4": 48
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 5,
+              "interval_histogram": {
+                "5": 48,
+                "-5": 47
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 5,
+              "interval_histogram": {
+                "1": 1,
+                "-5": 47,
+                "5": 47
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 70,
+              "interval_histogram": {
+                "1": 23,
+                "2": 44,
+                "-3": 1,
+                "-2": 18,
+                "-1": 9
+              },
+              "duration_histogram": {
+                "1/2": 30,
+                "1/4": 66
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 64,
+              "interval_histogram": {
+                "2": 44,
+                "1": 21,
+                "-2": 20,
+                "-1": 10
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 106,
+              "interval_histogram": {
+                "-2": 22,
+                "-1": 9,
+                "1": 22,
+                "2": 42
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 68,
+              "interval_histogram": {
+                "1": 32,
+                "0": 2,
+                "-1": 2,
+                "2": 43,
+                "-3": 16
+              },
+              "duration_histogram": {
+                "1/2": 53,
+                "1/4": 43
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 58,
+              "interval_histogram": {
+                "1": 21,
+                "2": 39,
+                "-2": 23,
+                "-1": 12
+              },
+              "duration_histogram": {
+                "1/2": 34,
+                "1/4": 62
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 23,
+              "interval_histogram": {
+                "3": 20,
+                "-3": 23,
+                "-4": 23,
+                "5": 6,
+                "4": 20,
+                "-5": 3
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 17,
+              "interval_histogram": {
+                "1": 1,
+                "-3": 24,
+                "-4": 23,
+                "5": 2,
+                "4": 23,
+                "3": 22
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 24,
+              "interval_histogram": {
+                "-2": 9,
+                "0": 80,
+                "-1": 6
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 22,
+              "interval_histogram": {
+                "0": 77,
+                "-2": 10,
+                "-1": 5,
+                "1": 1,
+                "2": 2
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 3,
+              "positive_waits": 0,
+              "pitch_range": 15,
+              "interval_histogram": {
+                "-3": 1,
+                "0": 85,
+                "-2": 5,
+                "-1": 3,
+                "1": 1
+              },
+              "duration_histogram": {
+                "1/2": 91,
+                "1/3": 1,
+                "1": 4
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 8,
+              "interval_histogram": {
+                "-1": 2,
+                "0": 90,
+                "-2": 3
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 2,
+              "interval_histogram": {
+                "0": 93,
+                "2": 1,
+                "-2": 1
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 20,
+              "interval_histogram": {
+                "0": 83,
+                "-2": 8,
+                "-1": 4
+              },
+              "duration_histogram": {
+                "1/2": 86,
+                "1/4": 10
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 4,
+              "positive_waits": 0,
+              "pitch_range": 95,
+              "interval_histogram": {
+                "-2": 25,
+                "-1": 13,
+                "1": 19,
+                "2": 38
+              },
+              "duration_histogram": {
+                "1/3": 6,
+                "1/2": 77,
+                "1": 2,
+                "1/4": 11
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 3,
+              "positive_waits": 0,
+              "pitch_range": 55,
+              "interval_histogram": {
+                "1": 21,
+                "2": 41,
+                "-2": 22,
+                "-1": 11
+              },
+              "duration_histogram": {
+                "1/2": 24,
+                "1/3": 1,
+                "1/4": 71
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 3,
+              "positive_waits": 0,
+              "pitch_range": 70,
+              "interval_histogram": {
+                "-2": 21,
+                "-1": 11,
+                "1": 21,
+                "2": 42
+              },
+              "duration_histogram": {
+                "1/3": 4,
+                "1/2": 48,
+                "1/4": 44
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            }
+          ],
+          "expansion": [
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 72,
+              "interval_histogram": {
+                "2": 34,
+                "1": 17,
+                "-2": 29,
+                "-1": 15
+              },
+              "duration_histogram": {
+                "1/2": 45,
+                "1/4": 51
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 71,
+              "interval_histogram": {
+                "-2": 21,
+                "-1": 14,
+                "1": 22,
+                "2": 38
+              },
+              "duration_histogram": {
+                "1/2": 75,
+                "1/4": 21
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 55,
+              "interval_histogram": {
+                "2": 45,
+                "1": 28,
+                "-3": 19,
+                "-4": 3
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 97,
+              "interval_histogram": {
+                "-2": 26,
+                "-1": 11,
+                "2": 39,
+                "1": 19
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 102,
+              "interval_histogram": {
+                "-2": 24,
+                "-1": 10,
+                "2": 41,
+                "1": 20
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 7,
+              "interval_histogram": {
+                "0": 91,
+                "-1": 1,
+                "-2": 2,
+                "7": 1
+              },
+              "duration_histogram": {
+                "1/4": 95,
+                "1/2": 1
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 100,
+              "interval_histogram": {
+                "2": 24,
+                "1": 12,
+                "-1": 18,
+                "-2": 41
+              },
+              "duration_histogram": {
+                "1/2": 24,
+                "1/4": 72
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 15,
+              "interval_histogram": {
+                "-5": 4,
+                "5": 5,
+                "4": 19,
+                "3": 23,
+                "-3": 25,
+                "1": 1,
+                "-4": 18
+              },
+              "duration_histogram": {
+                "1/2": 48,
+                "1/4": 48
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 100,
+              "interval_histogram": {
+                "2": 24,
+                "1": 12,
+                "-1": 18,
+                "-2": 41
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 72,
+              "interval_histogram": {
+                "2": 37,
+                "1": 18,
+                "-2": 27,
+                "-1": 13
+              },
+              "duration_histogram": {
+                "1/2": 56,
+                "1/4": 40
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 73,
+              "interval_histogram": {
+                "2": 44,
+                "1": 29,
+                "-2": 6,
+                "-1": 3,
+                "-3": 13
+              },
+              "duration_histogram": {
+                "1/2": 70,
+                "1/4": 26
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 68,
+              "interval_histogram": {
+                "-2": 2,
+                "-1": 1,
+                "1": 30,
+                "2": 43,
+                "-3": 18,
+                "-4": 1
+              },
+              "duration_histogram": {
+                "1/2": 94,
+                "1/4": 2
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 20,
+              "interval_histogram": {
+                "5": 31,
+                "4": 9,
+                "3": 9,
+                "-5": 29,
+                "-4": 9,
+                "-3": 8
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 22,
+              "interval_histogram": {
+                "1": 1,
+                "-5": 26,
+                "5": 28,
+                "4": 10,
+                "3": 10,
+                "-3": 10,
+                "-4": 10
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 84,
+              "interval_histogram": {
+                "1": 15,
+                "2": 29,
+                "-3": 1,
+                "-2": 34,
+                "-1": 16
+              },
+              "duration_histogram": {
+                "1/2": 31,
+                "1/4": 65
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 97,
+              "interval_histogram": {
+                "2": 26,
+                "1": 12,
+                "-2": 40,
+                "-1": 17
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 106,
+              "interval_histogram": {
+                "-2": 22,
+                "-1": 9,
+                "1": 22,
+                "2": 42
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 80,
+              "interval_histogram": {
+                "1": 16,
+                "0": 2,
+                "-1": 18,
+                "2": 27,
+                "-2": 32
+              },
+              "duration_histogram": {
+                "1/2": 56,
+                "1/4": 40
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 100,
+              "interval_histogram": {
+                "1": 12,
+                "2": 23,
+                "-2": 40,
+                "-1": 20
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 17,
+              "interval_histogram": {
+                "3": 24,
+                "-3": 23,
+                "-4": 23,
+                "5": 2,
+                "4": 23
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 107,
+              "interval_histogram": {
+                "1": 11,
+                "2": 20,
+                "-1": 21,
+                "-2": 43
+              },
+              "duration_histogram": {
+                "1/2": 17,
+                "1/4": 79
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 67,
+              "interval_histogram": {
+                "-2": 28,
+                "-1": 14,
+                "0": 48,
+                "2": 4,
+                "1": 1
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 92,
+              "interval_histogram": {
+                "-2": 27,
+                "-1": 13,
+                "2": 37,
+                "1": 18
+              },
+              "duration_histogram": {
+                "1/2": 95,
+                "1": 1
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 3,
+              "positive_waits": 0,
+              "pitch_range": 61,
+              "interval_histogram": {
+                "-3": 1,
+                "0": 60,
+                "-2": 24,
+                "-1": 10
+              },
+              "duration_histogram": {
+                "1/2": 82,
+                "1/3": 1,
+                "1": 13
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 23,
+              "interval_histogram": {
+                "-1": 5,
+                "0": 81,
+                "-2": 9
+              },
+              "duration_histogram": {
+                "1/2": 28,
+                "1/4": 68
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 3,
+              "positive_waits": 0,
+              "pitch_range": 48,
+              "interval_histogram": {
+                "-2": 19,
+                "0": 66,
+                "-1": 10
+              },
+              "duration_histogram": {
+                "1/2": 87,
+                "1": 4,
+                "1/4": 5
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 15,
+              "interval_histogram": {
+                "0": 86,
+                "-2": 6,
+                "-1": 3
+              },
+              "duration_histogram": {
+                "1/2": 7,
+                "1/4": 89
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 93,
+              "interval_histogram": {
+                "-2": 26,
+                "-1": 13,
+                "1": 19,
+                "2": 37
+              },
+              "duration_histogram": {
+                "1/2": 92,
+                "1/4": 4
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 74,
+              "interval_histogram": {
+                "1": 14,
+                "2": 28,
+                "-2": 36,
+                "-1": 17
+              },
+              "duration_histogram": {
+                "1/2": 55,
+                "1/4": 41
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 3,
+              "positive_waits": 0,
+              "pitch_range": 88,
+              "interval_histogram": {
+                "-2": 28,
+                "-1": 14,
+                "2": 35,
+                "1": 18
+              },
+              "duration_histogram": {
+                "1/3": 1,
+                "1/2": 92,
+                "1/4": 3
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            }
+          ]
+        },
+        "cold_cases96": {
+          "control": [
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 19,
+              "interval_histogram": {
+                "0": 84,
+                "2": 8,
+                "1": 3
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 11,
+              "interval_histogram": {
+                "0": 84,
+                "2": 5,
+                "1": 1,
+                "-1": 3,
+                "-2": 2
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 12,
+              "interval_histogram": {
+                "0": 84,
+                "2": 6,
+                "-1": 3,
+                "-2": 2
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 68,
+              "interval_histogram": {
+                "2": 41,
+                "1": 25,
+                "-1": 13,
+                "-2": 16
+              },
+              "duration_histogram": {
+                "1/2": 4,
+                "1/4": 92
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 65,
+              "interval_histogram": {
+                "2": 43,
+                "1": 23,
+                "-2": 18,
+                "-1": 11
+              },
+              "duration_histogram": {
+                "1/2": 3,
+                "1/4": 93
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 62,
+              "interval_histogram": {
+                "2": 39,
+                "1": 19,
+                "-2": 25,
+                "-1": 12
+              },
+              "duration_histogram": {
+                "1/2": 3,
+                "1/4": 93
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 58,
+              "interval_histogram": {
+                "2": 40,
+                "1": 24,
+                "-1": 13,
+                "-2": 18
+              },
+              "duration_histogram": {
+                "1/2": 3,
+                "1/4": 93
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 56,
+              "interval_histogram": {
+                "2": 40,
+                "1": 24,
+                "-1": 13,
+                "-2": 18
+              },
+              "duration_histogram": {
+                "1/2": 3,
+                "1/4": 93
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 81,
+              "interval_histogram": {
+                "2": 25,
+                "1": 14,
+                "-1": 20,
+                "-2": 36
+              },
+              "duration_histogram": {
+                "1/2": 3,
+                "1/4": 93
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 108,
+              "interval_histogram": {
+                "2": 20,
+                "1": 10,
+                "-2": 43,
+                "-1": 22
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 103,
+              "interval_histogram": {
+                "2": 19,
+                "1": 12,
+                "-1": 23,
+                "-2": 41
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 103,
+              "interval_histogram": {
+                "2": 19,
+                "1": 12,
+                "-1": 23,
+                "-2": 41
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 112,
+              "interval_histogram": {
+                "2": 19,
+                "1": 9,
+                "-2": 45,
+                "-1": 22
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 115,
+              "interval_histogram": {
+                "2": 17,
+                "1": 9,
+                "-1": 23,
+                "-2": 46
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 102,
+              "interval_histogram": {
+                "2": 19,
+                "1": 10,
+                "-2": 44,
+                "-1": 22
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            }
+          ],
+          "expansion": [
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 82,
+              "interval_histogram": {
+                "2": 31,
+                "1": 15,
+                "-2": 33,
+                "-1": 16
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 73,
+              "interval_histogram": {
+                "2": 49,
+                "1": 29,
+                "-3": 14,
+                "-4": 3
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 88,
+              "interval_histogram": {
+                "2": 28,
+                "1": 14,
+                "-2": 35,
+                "-1": 18
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 90,
+              "interval_histogram": {
+                "2": 27,
+                "1": 14,
+                "-1": 18,
+                "-2": 36
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 94,
+              "interval_histogram": {
+                "2": 26,
+                "1": 13,
+                "-2": 38,
+                "-1": 18
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 97,
+              "interval_histogram": {
+                "2": 25,
+                "1": 12,
+                "-2": 39,
+                "-1": 19
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 100,
+              "interval_histogram": {
+                "2": 23,
+                "1": 12,
+                "-1": 20,
+                "-2": 40
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 104,
+              "interval_histogram": {
+                "2": 22,
+                "1": 11,
+                "-2": 42,
+                "-1": 20
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 105,
+              "interval_histogram": {
+                "2": 21,
+                "1": 11,
+                "-1": 21,
+                "-2": 42
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 109,
+              "interval_histogram": {
+                "2": 20,
+                "1": 10,
+                "-2": 44,
+                "-1": 21
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 48,
+              "interval_histogram": {
+                "2": 46,
+                "1": 27,
+                "-3": 17,
+                "-4": 5
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 48,
+              "interval_histogram": {
+                "2": 46,
+                "1": 27,
+                "-3": 17,
+                "-4": 5
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 113,
+              "interval_histogram": {
+                "2": 19,
+                "1": 9,
+                "-2": 46,
+                "-1": 21
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 116,
+              "interval_histogram": {
+                "2": 17,
+                "1": 9,
+                "-1": 22,
+                "-2": 47
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 119,
+              "interval_histogram": {
+                "2": 16,
+                "1": 8,
+                "-2": 48,
+                "-1": 23
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "seed": 29,
+      "control": {
+        "summary96": {
+          "n": 30,
+          "same24": 7,
+          "cycles": 8,
+          "bounds": 20,
+          "unknown_stops": 0,
+          "full96": 30,
+          "directional24": 21
+        },
+        "cold_summary96": {
+          "n": 15,
+          "same24": 15,
+          "cycles": 15,
+          "bounds": 0,
+          "unknown_stops": 0,
+          "full96": 15,
+          "directional24": 0
+        },
+        "old_validation": {
+          "n": 1673,
+          "pitch_accuracy": 0.255827854154214,
+          "role_accuracy": 0.9910340705319785,
+          "duration_accuracy": 0.6939629408248655,
+          "wait_accuracy": 0.9719067543335326,
+          "joint_accuracy": 0.19964136282127914,
+          "sum_head_nll": 4.167038115319277,
+          "per_work": {
+            "BachCPE:Wq132-H562": {
+              "n": 1341,
+              "pitch_correct": 312
+            },
+            "BachJS:BWV1006-family": {
+              "n": 332,
+              "pitch_correct": 116
+            }
+          }
+        },
+        "new_train_source": {
+          "n": 7077,
+          "pitch_accuracy": 0.28995337007206445,
+          "role_accuracy": 1.0,
+          "duration_accuracy": 0.6834817012858556,
+          "wait_accuracy": 0.9908153172248128,
+          "joint_accuracy": 0.2063021054118977,
+          "sum_head_nll": 3.9241742207569366,
+          "per_work": {
+            "BachJS:BWV1002": {
+              "n": 7077,
+              "pitch_correct": 2052
+            }
+          }
+        }
+      },
+      "expansion": {
+        "summary96": {
+          "n": 30,
+          "same24": 4,
+          "cycles": 5,
+          "bounds": 16,
+          "unknown_stops": 0,
+          "full96": 30,
+          "directional24": 22
+        },
+        "cold_summary96": {
+          "n": 15,
+          "same24": 12,
+          "cycles": 12,
+          "bounds": 0,
+          "unknown_stops": 0,
+          "full96": 15,
+          "directional24": 0
+        },
+        "old_validation": {
+          "n": 1673,
+          "pitch_accuracy": 0.25881649731022116,
+          "role_accuracy": 0.9910340705319785,
+          "duration_accuracy": 0.7035265989240884,
+          "wait_accuracy": 0.9719067543335326,
+          "joint_accuracy": 0.20502092050209206,
+          "sum_head_nll": 4.196428702308618,
+          "per_work": {
+            "BachCPE:Wq132-H562": {
+              "n": 1341,
+              "pitch_correct": 313
+            },
+            "BachJS:BWV1006-family": {
+              "n": 332,
+              "pitch_correct": 120
+            }
+          }
+        },
+        "new_train_source": {
+          "n": 7077,
+          "pitch_accuracy": 0.2997032640949555,
+          "role_accuracy": 1.0,
+          "duration_accuracy": 0.7513070510103151,
+          "wait_accuracy": 0.9908153172248128,
+          "joint_accuracy": 0.2304648862512364,
+          "sum_head_nll": 3.599152030806564,
+          "per_work": {
+            "BachJS:BWV1002": {
+              "n": 7077,
+              "pitch_correct": 2121
+            }
+          }
+        }
+      },
+      "case_descriptions": {
+        "cases96": {
+          "control": [
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 8,
+              "interval_histogram": {
+                "0": 89,
+                "2": 5,
+                "-2": 1
+              },
+              "duration_histogram": {
+                "1": 37,
+                "1/2": 59
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 59,
+              "interval_histogram": {
+                "-2": 45,
+                "-1": 18,
+                "2": 22,
+                "1": 10
+              },
+              "duration_histogram": {
+                "1/2": 95,
+                "1/4": 1
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 76,
+              "interval_histogram": {
+                "2": 21,
+                "-2": 49,
+                "-1": 18,
+                "1": 7
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 106,
+              "interval_histogram": {
+                "2": 23,
+                "1": 11,
+                "-2": 45,
+                "-1": 16
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 102,
+              "interval_histogram": {
+                "-2": 25,
+                "-1": 9,
+                "2": 41,
+                "1": 20
+              },
+              "duration_histogram": {
+                "1/4": 66,
+                "1/2": 30
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 96,
+              "interval_histogram": {
+                "2": 27,
+                "1": 13,
+                "-2": 41,
+                "-1": 14
+              },
+              "duration_histogram": {
+                "1/2": 69,
+                "1/4": 27
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 101,
+              "interval_histogram": {
+                "2": 24,
+                "1": 12,
+                "-1": 17,
+                "-2": 42
+              },
+              "duration_histogram": {
+                "1/2": 12,
+                "1/4": 84
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 91,
+              "interval_histogram": {
+                "-2": 39,
+                "-1": 16,
+                "1": 14,
+                "2": 26
+              },
+              "duration_histogram": {
+                "1/4": 81,
+                "1/2": 15
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 100,
+              "interval_histogram": {
+                "2": 24,
+                "1": 12,
+                "-1": 18,
+                "-2": 41
+              },
+              "duration_histogram": {
+                "1/2": 4,
+                "1/4": 92
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 84,
+              "interval_histogram": {
+                "2": 27,
+                "1": 12,
+                "-2": 40,
+                "-1": 16
+              },
+              "duration_histogram": {
+                "1/2": 86,
+                "1/4": 10
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 89,
+              "interval_histogram": {
+                "2": 25,
+                "1": 12,
+                "-2": 41,
+                "-1": 17
+              },
+              "duration_histogram": {
+                "1/2": 88,
+                "1/4": 8
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 96,
+              "interval_histogram": {
+                "-2": 26,
+                "-1": 12,
+                "2": 39,
+                "1": 18
+              },
+              "duration_histogram": {
+                "1/2": 60,
+                "1/4": 36
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 1,
+              "interval_histogram": {
+                "0": 89,
+                "-1": 3,
+                "1": 3
+              },
+              "duration_histogram": {
+                "1/2": 95,
+                "1/4": 1
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 80,
+              "interval_histogram": {
+                "-2": 33,
+                "-1": 12,
+                "9": 1,
+                "10": 1,
+                "2": 32,
+                "1": 16
+              },
+              "duration_histogram": {
+                "1/2": 23,
+                "1/4": 73
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 70,
+              "interval_histogram": {
+                "1": 17,
+                "2": 35,
+                "-2": 31,
+                "-1": 12
+              },
+              "duration_histogram": {
+                "1/2": 58,
+                "1/4": 38
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 67,
+              "interval_histogram": {
+                "4": 19,
+                "3": 16,
+                "-3": 30,
+                "-4": 26,
+                "5": 4
+              },
+              "duration_histogram": {
+                "1/4": 92,
+                "1/2": 4
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 105,
+              "interval_histogram": {
+                "-1": 11,
+                "-2": 21,
+                "1": 21,
+                "2": 42
+              },
+              "duration_histogram": {
+                "1/2": 36,
+                "1/4": 60
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 3,
+              "positive_waits": 0,
+              "pitch_range": 100,
+              "interval_histogram": {
+                "-2": 24,
+                "-1": 11,
+                "1": 20,
+                "2": 40
+              },
+              "duration_histogram": {
+                "1/4": 87,
+                "1/2": 8,
+                "1/3": 1
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 84,
+              "interval_histogram": {
+                "1": 13,
+                "2": 24,
+                "-2": 41,
+                "-1": 17
+              },
+              "duration_histogram": {
+                "1/2": 72,
+                "1/4": 24
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 47,
+              "interval_histogram": {
+                "4": 17,
+                "3": 16,
+                "-3": 30,
+                "-4": 23,
+                "5": 9
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 90,
+              "interval_histogram": {
+                "-2": 29,
+                "-1": 12,
+                "1": 18,
+                "2": 36
+              },
+              "duration_histogram": {
+                "1/2": 45,
+                "1/4": 51
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 0,
+              "interval_histogram": {
+                "0": 95
+              },
+              "duration_histogram": {
+                "1/2": 62,
+                "1": 34
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 67,
+              "interval_histogram": {
+                "-2": 36,
+                "-1": 14,
+                "2": 31,
+                "1": 14
+              },
+              "duration_histogram": {
+                "1/2": 75,
+                "1/4": 21
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 0,
+              "interval_histogram": {
+                "0": 95
+              },
+              "duration_histogram": {
+                "1/2": 64,
+                "1": 32
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 1,
+              "interval_histogram": {
+                "0": 94,
+                "-1": 1
+              },
+              "duration_histogram": {
+                "1/2": 12,
+                "1/4": 84
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 3,
+              "interval_histogram": {
+                "0": 91,
+                "-1": 2,
+                "1": 1,
+                "-2": 1
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 5,
+              "interval_histogram": {
+                "0": 88,
+                "5": 1,
+                "-1": 3,
+                "1": 3
+              },
+              "duration_histogram": {
+                "1/2": 13,
+                "1/4": 83
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 65,
+              "interval_histogram": {
+                "-2": 35,
+                "-1": 14,
+                "1": 15,
+                "2": 31
+              },
+              "duration_histogram": {
+                "1/2": 60,
+                "1/4": 36
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 77,
+              "interval_histogram": {
+                "1": 15,
+                "2": 29,
+                "-2": 36,
+                "-1": 15
+              },
+              "duration_histogram": {
+                "1/2": 69,
+                "1/4": 27
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 70,
+              "interval_histogram": {
+                "-2": 34,
+                "-1": 13,
+                "2": 33,
+                "1": 15
+              },
+              "duration_histogram": {
+                "1/2": 63,
+                "1/4": 33
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            }
+          ],
+          "expansion": [
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 10,
+              "interval_histogram": {
+                "0": 84,
+                "2": 5,
+                "-1": 3,
+                "1": 3
+              },
+              "duration_histogram": {
+                "1": 9,
+                "1/2": 87
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 59,
+              "interval_histogram": {
+                "-2": 41,
+                "-1": 15,
+                "2": 28,
+                "1": 11
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 95,
+              "interval_histogram": {
+                "2": 27,
+                "1": 13,
+                "-2": 40,
+                "-1": 15
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 101,
+              "interval_histogram": {
+                "2": 24,
+                "1": 12,
+                "-1": 17,
+                "-2": 42
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 102,
+              "interval_histogram": {
+                "-2": 24,
+                "-1": 10,
+                "1": 20,
+                "2": 41
+              },
+              "duration_histogram": {
+                "1/4": 67,
+                "1/2": 29
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 3,
+              "positive_waits": 0,
+              "pitch_range": 103,
+              "interval_histogram": {
+                "2": 23,
+                "1": 12,
+                "-1": 17,
+                "-2": 43
+              },
+              "duration_histogram": {
+                "1/3": 1,
+                "1/2": 36,
+                "1/4": 59
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 101,
+              "interval_histogram": {
+                "2": 24,
+                "1": 12,
+                "-1": 17,
+                "-2": 42
+              },
+              "duration_histogram": {
+                "1/2": 12,
+                "1/4": 84
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 81,
+              "interval_histogram": {
+                "-2": 37,
+                "-1": 15,
+                "1": 15,
+                "2": 28
+              },
+              "duration_histogram": {
+                "1/2": 39,
+                "1/4": 57
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 101,
+              "interval_histogram": {
+                "2": 24,
+                "1": 12,
+                "-1": 17,
+                "-2": 42
+              },
+              "duration_histogram": {
+                "1/2": 7,
+                "1/4": 89
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 108,
+              "interval_histogram": {
+                "2": 23,
+                "1": 10,
+                "-2": 46,
+                "-1": 16
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 97,
+              "interval_histogram": {
+                "2": 26,
+                "1": 13,
+                "-1": 15,
+                "-2": 41
+              },
+              "duration_histogram": {
+                "1/2": 95,
+                "1/4": 1
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 88,
+              "interval_histogram": {
+                "-2": 39,
+                "-1": 15,
+                "1": 14,
+                "2": 27
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 33,
+              "interval_histogram": {
+                "0": 77,
+                "-12": 1,
+                "-1": 7,
+                "1": 2,
+                "-2": 8
+              },
+              "duration_histogram": {
+                "1/2": 95,
+                "1/4": 1
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 80,
+              "interval_histogram": {
+                "-2": 33,
+                "-1": 12,
+                "9": 1,
+                "10": 1,
+                "2": 32,
+                "1": 16
+              },
+              "duration_histogram": {
+                "1/2": 36,
+                "1/4": 60
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 91,
+              "interval_histogram": {
+                "1": 14,
+                "2": 28,
+                "-2": 38,
+                "-1": 15
+              },
+              "duration_histogram": {
+                "1/2": 29,
+                "1/4": 67
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 22,
+              "interval_histogram": {
+                "4": 23,
+                "3": 20,
+                "-3": 24,
+                "-4": 24,
+                "5": 4
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 105,
+              "interval_histogram": {
+                "-1": 11,
+                "-2": 21,
+                "1": 21,
+                "2": 42
+              },
+              "duration_histogram": {
+                "1/2": 36,
+                "1/4": 60
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 3,
+              "positive_waits": 0,
+              "pitch_range": 100,
+              "interval_histogram": {
+                "-2": 24,
+                "-1": 11,
+                "1": 20,
+                "2": 40
+              },
+              "duration_histogram": {
+                "1/4": 78,
+                "1/3": 15,
+                "1/2": 3
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 105,
+              "interval_histogram": {
+                "1": 12,
+                "2": 23,
+                "-3": 1,
+                "-2": 43,
+                "-1": 16
+              },
+              "duration_histogram": {
+                "1/2": 95,
+                "1/4": 1
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 103,
+              "interval_histogram": {
+                "2": 21,
+                "1": 11,
+                "-3": 3,
+                "-2": 43,
+                "-1": 17
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 91,
+              "interval_histogram": {
+                "-2": 30,
+                "-1": 11,
+                "2": 37,
+                "1": 17
+              },
+              "duration_histogram": {
+                "1/2": 45,
+                "1/4": 51
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 4,
+              "interval_histogram": {
+                "0": 83,
+                "-1": 6,
+                "-2": 1,
+                "1": 5
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 86,
+              "interval_histogram": {
+                "-2": 40,
+                "-1": 15,
+                "2": 28,
+                "1": 12
+              },
+              "duration_histogram": {
+                "1/2": 83,
+                "1/4": 13
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 15,
+              "interval_histogram": {
+                "0": 84,
+                "-1": 4,
+                "-2": 6,
+                "1": 1
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 63,
+              "interval_histogram": {
+                "0": 85,
+                "-12": 6,
+                "5": 3,
+                "-1": 1
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 31,
+              "interval_histogram": {
+                "0": 85,
+                "-12": 5,
+                "7": 2,
+                "5": 3
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 19,
+              "interval_histogram": {
+                "0": 76,
+                "-2": 9,
+                "-12": 1,
+                "5": 3,
+                "-1": 4,
+                "1": 1,
+                "7": 1
+              },
+              "duration_histogram": {
+                "1/4": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 96,
+              "interval_histogram": {
+                "-2": 27,
+                "-1": 11,
+                "1": 18,
+                "2": 39
+              },
+              "duration_histogram": {
+                "1/2": 60,
+                "1/4": 36
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 86,
+              "interval_histogram": {
+                "1": 15,
+                "2": 30,
+                "-2": 36,
+                "-1": 14
+              },
+              "duration_histogram": {
+                "1/2": 73,
+                "1/4": 23
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 87,
+              "interval_histogram": {
+                "-2": 30,
+                "-1": 12,
+                "2": 36,
+                "1": 17
+              },
+              "duration_histogram": {
+                "1/2": 58,
+                "1/4": 38
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            }
+          ]
+        },
+        "cold_cases96": {
+          "control": [
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 0,
+              "interval_histogram": {
+                "0": 95
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 0,
+              "interval_histogram": {
+                "0": 95
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 0,
+              "interval_histogram": {
+                "0": 95
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 0,
+              "interval_histogram": {
+                "0": 95
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 0,
+              "interval_histogram": {
+                "0": 95
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 0,
+              "interval_histogram": {
+                "0": 95
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 0,
+              "interval_histogram": {
+                "0": 95
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 0,
+              "interval_histogram": {
+                "0": 95
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 0,
+              "interval_histogram": {
+                "0": 95
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 0,
+              "interval_histogram": {
+                "0": 95
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 0,
+              "interval_histogram": {
+                "0": 95
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 0,
+              "interval_histogram": {
+                "0": 95
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 0,
+              "interval_histogram": {
+                "0": 95
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 0,
+              "interval_histogram": {
+                "0": 95
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 0,
+              "interval_histogram": {
+                "0": 95
+              },
+              "duration_histogram": {
+                "1/4": 1,
+                "1/2": 95
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            }
+          ],
+          "expansion": [
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 2,
+              "interval_histogram": {
+                "0": 88,
+                "-1": 4,
+                "1": 3
+              },
+              "duration_histogram": {
+                "1/2": 59,
+                "1/4": 37
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 2,
+              "interval_histogram": {
+                "0": 88,
+                "-1": 4,
+                "1": 3
+              },
+              "duration_histogram": {
+                "1/2": 92,
+                "1/4": 4
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 2,
+              "interval_histogram": {
+                "0": 88,
+                "-1": 4,
+                "1": 3
+              },
+              "duration_histogram": {
+                "1/2": 92,
+                "1/4": 4
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 2,
+              "interval_histogram": {
+                "0": 87,
+                "-1": 5,
+                "1": 3
+              },
+              "duration_histogram": {
+                "1/2": 93,
+                "1/4": 3
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 2,
+              "interval_histogram": {
+                "0": 87,
+                "-1": 5,
+                "1": 3
+              },
+              "duration_histogram": {
+                "1/2": 93,
+                "1/4": 3
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 1,
+              "interval_histogram": {
+                "0": 83,
+                "-1": 6,
+                "1": 6
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 1,
+              "interval_histogram": {
+                "0": 83,
+                "-1": 6,
+                "1": 6
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 1,
+              "interval_histogram": {
+                "0": 88,
+                "-1": 4,
+                "1": 3
+              },
+              "duration_histogram": {
+                "1/2": 94,
+                "1/4": 2
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 1,
+              "positive_waits": 0,
+              "pitch_range": 1,
+              "interval_histogram": {
+                "0": 79,
+                "-1": 8,
+                "1": 8
+              },
+              "duration_histogram": {
+                "1/2": 96
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 2,
+              "interval_histogram": {
+                "0": 88,
+                "-1": 4,
+                "1": 3
+              },
+              "duration_histogram": {
+                "1/2": 85,
+                "1/4": 11
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 3,
+              "interval_histogram": {
+                "0": 87,
+                "-1": 4,
+                "1": 3,
+                "-2": 1
+              },
+              "duration_histogram": {
+                "1/2": 77,
+                "1/4": 19
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 22,
+              "interval_histogram": {
+                "0": 83,
+                "-1": 2,
+                "-2": 10
+              },
+              "duration_histogram": {
+                "1/2": 89,
+                "1/4": 7
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 26,
+              "interval_histogram": {
+                "0": 81,
+                "-1": 2,
+                "-2": 12
+              },
+              "duration_histogram": {
+                "1/2": 88,
+                "1/4": 8
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 25,
+              "interval_histogram": {
+                "0": 81,
+                "-1": 3,
+                "-2": 11
+              },
+              "duration_histogram": {
+                "1/2": 80,
+                "1/4": 16
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            },
+            {
+              "attacks": 96,
+              "unique_durations": 2,
+              "positive_waits": 0,
+              "pitch_range": 51,
+              "interval_histogram": {
+                "0": 83,
+                "-1": 3,
+                "-2": 6,
+                "-12": 3
+              },
+              "duration_histogram": {
+                "1/2": 9,
+                "1/4": 87
+              },
+              "wait_histogram": {
+                "0": 96
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "decision": "NO_PROMOTION: source fit and structural diagnostics are not musicality approval",
+  "music_quality_verified": false,
+  "installed": false
+}
