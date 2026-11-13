@@ -1,0 +1,13 @@
+# v171: raw continuous-feedback integration probes
+
+`typed_attack_rollout.py` provides an inference-only batch without target labels/masks and a deterministic argmax feedback loop up to the fixed96attack research horizon. The initial visible window is source context; every subsequent attack is the model's own unmodified output. Input windows retain at most64events. The decoder never clamps/resamples pitches, suppresses repeats or enforces a melodic direction. All raw classes and decoded candidates, including failed decisions, are archived.
+
+Onset-delta head determines placement. The silence head remains a separately recorded prediction; disagreements are exposed. A positive uncovered gap between already placed ordinary notes is represented as an observed rest in the next input, not copied from an inconsistent silence head. Negative gaps are recorded as overlaps, not shortened/repaired. Current pending-tie end leaves silence consistency unknown. Grace timing remains unsupported and stops the probe without fabricating an onset. Out-of-MIDI raw outputs stop without clamping.
+
+Generated attacks use their predicted total notated duration as a flat MIDI-like event. Their audit metadata explicitly identifies this origin and duration meaning. This differs from split source tie-head histories: there is NO claim of train/rollout context-distribution equivalence. A future controlled training protocol must address that distinction; this stage does not silently declare it solved.
+
+Two random/untrained seeds17/29, ten predeclared reused Op.50contexts each, horizon96: all20probes stop early (13invalid raw outputs,7unsupported grace timing).30raw decisions contain10placed candidates,2overlaps and10silence-head disagreements. No seed/probe was discarded or retried to obtain nicer music. These are integration diagnostics from random networks, not trained-model quality/regression results. All model tensors unchanged, no optimizer steps. A second process reproduces the complete report and compressed raw-rollout digest exactly.
+
+Four new unit tests verify self-fed histories and absence of label tensors,24same-pitch outputs retained (not forcibly banned), overlap/head-disagreement preservation, grace/out-of-range stops, rational rest clocks and original-input immutability. Full unittest suite:620tests pass. Tests passing does not imply generated music is usable. Reports/logs/raw: `reports/typed-rollout-v171.json`, `research-archives/typed-rollout-v171/`.
+
+No model promotion, source admission, Studio update, installer or certified latency claim. Remaining: source/split assignment, train/rollout representation matching, controlled optimizer training and genuine musicality/repetition/rhythm evaluation.

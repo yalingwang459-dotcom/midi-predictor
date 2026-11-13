@@ -1,0 +1,35 @@
+{
+  "candidate_sha256": "2d99767ab4d4afc7e2dc4fb1448879a9504fb178ac7ee0a7c2f1f4de26527da5",
+  "probe_indices": [
+    0,
+    1,
+    8,
+    32,
+    64,
+    128,
+    256,
+    400,
+    600,
+    800
+  ],
+  "seeds": [
+    17,
+    29
+  ],
+  "horizon": 96,
+  "probes": 20,
+  "stop_counts": {
+    "invalid_raw_output": 13,
+    "unsupported_grace_timing": 7
+  },
+  "generated_candidates": 10,
+  "raw_decisions": 30,
+  "overlaps": 2,
+  "silence_head_disagreements": 10,
+  "rollout_sha256": "1d617553983caf254d494591d1d6956309dfbebb74881c0f67c779d21c7c03a8",
+  "weights_unchanged": true,
+  "optimizer_updates": 0,
+  "training_ready": false,
+  "installed": false,
+  "limits": "Random models on reused source contexts, not trained predictions or independent quality evaluation. Unsupported grace/out-of-MIDI results exposed; no repair. Generated total-duration flat notes differ from source tie-head segmentation; no context-distribution equivalence claim."
+}
