@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/workspace/midi-predictor/scripts/verify-source-contexts-v153.py", line 31, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/midi-predictor/scripts/verify-source-contexts-v153.py", line 19, in main
+    matches=[e for e in events if F(e['onset_quarters'])==F(onset) and e['kind']==token['role'] and F(e['duration_quarters'])==duration and (pitch is None or e['pitch_midi']==pitch)];assert any(e['meter']==meter and e['bar_position_quarters']==t['phase_quarters'] for e in matches)
+                                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/fractions.py", line 225, in __new__
+    elif isinstance(numerator, numbers.Rational):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen abc>", line 119, in __instancecheck__
+KeyboardInterrupt

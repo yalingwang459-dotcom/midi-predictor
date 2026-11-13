@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-13",
+  "parent_sha256": "cc4a8c3bf84f2b8339a0a94b6f6bf1eb032b81b413f093842df6d61c3a56d85d",
+  "archive": "training/research-archives/source-contexts-v153/candidates.json.gz",
+  "archive_sha256": "dd733be54075735c239534596378a50ff3e46fafc7e86f7d4e83c865fc8e5401",
+  "counts": {
+    "source_groups": 7539,
+    "input_candidates": 7235,
+    "target_candidates": 7077
+  },
+  "source_contexts": 12,
+  "source_link_statuses": {
+    "unsupported_current_multi_pitch": 269,
+    "ambiguous_next_multi_pitch": 139,
+    "unique_source_voice_link": 7077,
+    "unsupported_tie_region": 42,
+    "no_further_observed_source_group": 12
+  },
+  "context_resets": {
+    "unsupported_current_source_group": 304,
+    "genuine_partial_source_observation": 158
+  },
+  "training_ready": false,
+  "models_queried": 0,
+  "optimizer_updates": 0,
+  "installed": false,
+  "scope": "Native nine-feature candidate inputs; no vocabulary admission/weights/role inference or invented END targets."
+}
