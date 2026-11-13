@@ -1,0 +1,34 @@
+{
+  "arms": {
+    "written": {
+      "probes": 20,
+      "completed96": 20,
+      "same24": 0,
+      "two_pitch_cycles8": 20,
+      "first_cycle_semitone_distances": {
+        "1": 19,
+        "2": 1
+      },
+      "overlaps": 63,
+      "silence_head_disagreements": 98,
+      "mean_train_pitch_accuracy": 0.3601645231246948,
+      "mean_train_onset_accuracy": 0.6202453970909119
+    },
+    "timeline": {
+      "probes": 20,
+      "completed96": 20,
+      "same24": 0,
+      "two_pitch_cycles8": 19,
+      "first_cycle_semitone_distances": {
+        "1": 19
+      },
+      "overlaps": 480,
+      "silence_head_disagreements": 559,
+      "mean_train_pitch_accuracy": 0.3166862428188324,
+      "mean_train_onset_accuracy": 0.43558283150196075
+    }
+  },
+  "decision": "REJECT_PROMOTION",
+  "scope": "Single source work fit only; no generalization or musicality approval",
+  "timing_diagnostic_scope": "generated-to-generated transitions only, first source-to-generated decision excluded in both arms"
+}

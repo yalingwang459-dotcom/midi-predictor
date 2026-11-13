@@ -1,0 +1,58 @@
+{
+  "arm": "written",
+  "seed": 29,
+  "updates": 256,
+  "schedule_sha256": "6dae44e7f1e3e76f0957cc163c52666aa82d055d6508f25b780a35ba593c135e",
+  "curve": [
+    {
+      "step": 0,
+      "source_fit_loss": 8.148075103759766,
+      "source_fit_head_accuracy": [
+        0.0047003524377942085,
+        0.6615746021270752,
+        0.02467685006558895,
+        0.17546012997627258
+      ],
+      "source_fit_onset_accuracy": 0.001226993859745562,
+      "scope": "same TRAIN work/positions, no heldout estimate"
+    },
+    {
+      "step": 128,
+      "source_fit_loss": 3.4148683547973633,
+      "source_fit_head_accuracy": [
+        0.225616917014122,
+        0.9764982461929321,
+        0.3877790868282318,
+        0.9717791676521301
+      ],
+      "source_fit_onset_accuracy": 0.3680981695652008,
+      "scope": "same TRAIN work/positions, no heldout estimate"
+    },
+    {
+      "step": 256,
+      "source_fit_loss": 3.052244186401367,
+      "source_fit_head_accuracy": [
+        0.3560517132282257,
+        0.9764982461929321,
+        0.6298472285270691,
+        0.9717791676521301
+      ],
+      "source_fit_onset_accuracy": 0.641717791557312,
+      "scope": "same TRAIN work/positions, no heldout estimate"
+    }
+  ],
+  "feedback": {
+    "stops": {
+      "horizon_completed": 10
+    },
+    "generated_attacks": 960,
+    "same24_cases": 0,
+    "two_pitch_cycle8_cases": 10,
+    "directional24_cases": 0,
+    "varied_duration_cases": 5,
+    "overlaps": 46,
+    "silence_head_disagreements": 79
+  },
+  "feedback_sha256": "144ffcc799fae0ef14ab9888b84116ec6a1aba34d91eb1caadeffc6e39483fee",
+  "final_checkpoint_sha256": "27bd2413cefaa573791931c028804af2eb7557732f7b70286702da2cca8fffd4"
+}

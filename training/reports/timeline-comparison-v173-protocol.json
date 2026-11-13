@@ -1,0 +1,21 @@
+{
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": [
+    "written",
+    "timeline"
+  ],
+  "updates_per_run": 256,
+  "batch_size": 64,
+  "optimizer": "AdamW lr0.001 default betas/weight_decay; gradnorm clip1",
+  "source_candidate_sha256": "2d99767ab4d4afc7e2dc4fb1448879a9504fb178ac7ee0a7c2f1f4de26527da5",
+  "work_group": "BeethovenLv:Romances:Op40-Op50:all-arrangements",
+  "scope": "Isolated fresh-model Op50TRAIN-only sandbox,851positions. No validation/test partition inside this work, no global source/split admission or historical-clearance claim. No other weights/checkpoints loaded. Both works remain excluded from heldout claims for this sandbox.",
+  "license_evidence": "Pinned original source headers Public Domain, attribution retained in v161",
+  "comparison": "Matched31input48hiddenGRU parameters/initialization/source IDs/targets/optimizer/budget. Representation package differs:64writtenevents duration/rest/continuations vs64attacks interonset+validity. No claim single-feature ablation.",
+  "metric_scope": "Source-fit and10reused-source-context raw96feedback probes; not generalization, cross-style or listening evidence",
+  "promotion_allowed": false,
+  "installed": false
+}

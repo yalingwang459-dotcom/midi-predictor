@@ -1,0 +1,243 @@
+{
+  "complete": true,
+  "protocol_sha256": "566cff85fb1bbf170314d898a4ec3b75a97b74901bded4e8267209c8962b8e22",
+  "new_optimizer_updates": 1024,
+  "results": [
+    {
+      "arm": "written",
+      "seed": 17,
+      "updates": 256,
+      "schedule_sha256": "a1fb2a4e0660570566d2906b2894a180360453ccbba389f32224af7c10c57fd6",
+      "curve": [
+        {
+          "step": 0,
+          "source_fit_loss": 8.206000328063965,
+          "source_fit_head_accuracy": [
+            0.0,
+            0.9553466439247131,
+            0.012925969436764717,
+            0.001226993859745562
+          ],
+          "source_fit_onset_accuracy": 0.15214723348617554,
+          "scope": "same TRAIN work/positions, no heldout estimate"
+        },
+        {
+          "step": 128,
+          "source_fit_loss": 3.420186758041382,
+          "source_fit_head_accuracy": [
+            0.23384253680706024,
+            0.9764982461929321,
+            0.4218566417694092,
+            0.9717791676521301
+          ],
+          "source_fit_onset_accuracy": 0.3987730145454407,
+          "scope": "same TRAIN work/positions, no heldout estimate"
+        },
+        {
+          "step": 256,
+          "source_fit_loss": 3.0779013633728027,
+          "source_fit_head_accuracy": [
+            0.36427733302116394,
+            0.9764982461929321,
+            0.6039953231811523,
+            0.9717791676521301
+          ],
+          "source_fit_onset_accuracy": 0.5987730026245117,
+          "scope": "same TRAIN work/positions, no heldout estimate"
+        }
+      ],
+      "feedback": {
+        "stops": {
+          "horizon_completed": 10
+        },
+        "generated_attacks": 960,
+        "same24_cases": 0,
+        "two_pitch_cycle8_cases": 10,
+        "directional24_cases": 0,
+        "varied_duration_cases": 9,
+        "overlaps": 17,
+        "silence_head_disagreements": 19
+      },
+      "feedback_sha256": "35e72901284350080d5cff0f77b369239c0060babdc1448cb1c1c18f017cdb37",
+      "final_checkpoint_sha256": "89cb1a0614523fee651abc7ded2a7b61cf0e36a6ebbba0e7ec38bb93163614bd"
+    },
+    {
+      "arm": "timeline",
+      "seed": 17,
+      "updates": 256,
+      "schedule_sha256": "a1fb2a4e0660570566d2906b2894a180360453ccbba389f32224af7c10c57fd6",
+      "curve": [
+        {
+          "step": 0,
+          "source_fit_loss": 8.229829788208008,
+          "source_fit_head_accuracy": [
+            0.0035252643283456564,
+            0.8683901429176331,
+            0.0493537001311779,
+            0.002453987719491124
+          ],
+          "source_fit_onset_accuracy": 0.029447853565216064,
+          "scope": "same TRAIN work/positions, no heldout estimate"
+        },
+        {
+          "step": 128,
+          "source_fit_loss": 3.454904317855835,
+          "source_fit_head_accuracy": [
+            0.22679200768470764,
+            0.9764982461929321,
+            0.3877790868282318,
+            0.9717791676521301
+          ],
+          "source_fit_onset_accuracy": 0.3680981695652008,
+          "scope": "same TRAIN work/positions, no heldout estimate"
+        },
+        {
+          "step": 256,
+          "source_fit_loss": 3.3245530128479004,
+          "source_fit_head_accuracy": [
+            0.3125734329223633,
+            0.9764982461929321,
+            0.42420682311058044,
+            0.9717791676521301
+          ],
+          "source_fit_onset_accuracy": 0.4000000059604645,
+          "scope": "same TRAIN work/positions, no heldout estimate"
+        }
+      ],
+      "feedback": {
+        "stops": {
+          "horizon_completed": 10
+        },
+        "generated_attacks": 960,
+        "same24_cases": 0,
+        "two_pitch_cycle8_cases": 10,
+        "directional24_cases": 0,
+        "varied_duration_cases": 7,
+        "overlaps": 64,
+        "silence_head_disagreements": 66
+      },
+      "feedback_sha256": "0e867be19b1fe8b76ae463201118cb93324cb5b08098d1120d66add9cb34530e",
+      "final_checkpoint_sha256": "901c0190b90bfc171bdce6b9904612d0f548f9d9cdf71e03006b754f6c5f6fad"
+    },
+    {
+      "arm": "written",
+      "seed": 29,
+      "updates": 256,
+      "schedule_sha256": "6dae44e7f1e3e76f0957cc163c52666aa82d055d6508f25b780a35ba593c135e",
+      "curve": [
+        {
+          "step": 0,
+          "source_fit_loss": 8.148075103759766,
+          "source_fit_head_accuracy": [
+            0.0047003524377942085,
+            0.6615746021270752,
+            0.02467685006558895,
+            0.17546012997627258
+          ],
+          "source_fit_onset_accuracy": 0.001226993859745562,
+          "scope": "same TRAIN work/positions, no heldout estimate"
+        },
+        {
+          "step": 128,
+          "source_fit_loss": 3.4148683547973633,
+          "source_fit_head_accuracy": [
+            0.225616917014122,
+            0.9764982461929321,
+            0.3877790868282318,
+            0.9717791676521301
+          ],
+          "source_fit_onset_accuracy": 0.3680981695652008,
+          "scope": "same TRAIN work/positions, no heldout estimate"
+        },
+        {
+          "step": 256,
+          "source_fit_loss": 3.052244186401367,
+          "source_fit_head_accuracy": [
+            0.3560517132282257,
+            0.9764982461929321,
+            0.6298472285270691,
+            0.9717791676521301
+          ],
+          "source_fit_onset_accuracy": 0.641717791557312,
+          "scope": "same TRAIN work/positions, no heldout estimate"
+        }
+      ],
+      "feedback": {
+        "stops": {
+          "horizon_completed": 10
+        },
+        "generated_attacks": 960,
+        "same24_cases": 0,
+        "two_pitch_cycle8_cases": 10,
+        "directional24_cases": 0,
+        "varied_duration_cases": 5,
+        "overlaps": 46,
+        "silence_head_disagreements": 79
+      },
+      "feedback_sha256": "144ffcc799fae0ef14ab9888b84116ec6a1aba34d91eb1caadeffc6e39483fee",
+      "final_checkpoint_sha256": "27bd2413cefaa573791931c028804af2eb7557732f7b70286702da2cca8fffd4"
+    },
+    {
+      "arm": "timeline",
+      "seed": 29,
+      "updates": 256,
+      "schedule_sha256": "6dae44e7f1e3e76f0957cc163c52666aa82d055d6508f25b780a35ba593c135e",
+      "curve": [
+        {
+          "step": 0,
+          "source_fit_loss": 8.206915855407715,
+          "source_fit_head_accuracy": [
+            0.0011750881094485521,
+            0.6909518241882324,
+            0.02820211462676525,
+            0.0061349691823124886
+          ],
+          "source_fit_onset_accuracy": 0.0061349691823124886,
+          "scope": "same TRAIN work/positions, no heldout estimate"
+        },
+        {
+          "step": 128,
+          "source_fit_loss": 3.4256675243377686,
+          "source_fit_head_accuracy": [
+            0.22796709835529327,
+            0.9764982461929321,
+            0.3901292681694031,
+            0.9717791676521301
+          ],
+          "source_fit_onset_accuracy": 0.3680981695652008,
+          "scope": "same TRAIN work/positions, no heldout estimate"
+        },
+        {
+          "step": 256,
+          "source_fit_loss": 3.1921284198760986,
+          "source_fit_head_accuracy": [
+            0.3207990527153015,
+            0.9764982461929321,
+            0.4994124472141266,
+            0.9717791676521301
+          ],
+          "source_fit_onset_accuracy": 0.47116565704345703,
+          "scope": "same TRAIN work/positions, no heldout estimate"
+        }
+      ],
+      "feedback": {
+        "stops": {
+          "horizon_completed": 10
+        },
+        "generated_attacks": 960,
+        "same24_cases": 0,
+        "two_pitch_cycle8_cases": 9,
+        "directional24_cases": 0,
+        "varied_duration_cases": 10,
+        "overlaps": 416,
+        "silence_head_disagreements": 493
+      },
+      "feedback_sha256": "12e923d2ead728039726fd52402b8a42fd3c1cf624494560529bb72e0e8ee229",
+      "final_checkpoint_sha256": "be1c4eec953f8fbc91755b22859bfeec02b470b668415411fffeecfb3eea5833"
+    }
+  ],
+  "promoted": false,
+  "installed": false,
+  "limits": "Source-fit and10reused-source-context raw96feedback probes; not generalization, cross-style or listening evidence",
+  "timing_diagnostic_scope": "generated-to-generated transitions only, first source-to-generated decision excluded in both arms"
+}
