@@ -1,0 +1,15 @@
+{
+  "experiment": "v149 source-voice typed link contract",
+  "date": "2026-11-13",
+  "source_report_sha256": "b82943cc57c1774eecacf8327a88647b34c550d8e8a533728b00c86165d40ea1",
+  "source_group": "BachJS:BWV1002:all-movements-editions-transpositions",
+  "selection": "All8whole original violin movements, every exported context kept separate by movement/stream. Only source Voice IDs are reported; A/B does not mean lead/accompaniment. No highest/lowest pitch or voice switching.",
+  "contract": "Unique note-to-note link only for singleton adjacent notated groups within same stream, no unsupported tie/grace/overlap/meter transition. Next multi-pitch group remains ambiguous; no skip to a later singleton. Final group is censored, not phrase END. Full raw events and non-note contexts preserved.",
+  "timing": "Exact written source onsets, grace offsets, durations and meters. Keep separate from compiled MIDIplayed durations. Original compiler-native notated traversal only; unfolded/performed order remains unverified.",
+  "training_rows_exported": 0,
+  "melodic_role_verified": false,
+  "performed_order_verified": false,
+  "models_queried": 0,
+  "optimizer_updates": 0,
+  "installed": false
+}

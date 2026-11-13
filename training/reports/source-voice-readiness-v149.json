@@ -1,0 +1,26 @@
+{
+  "previous_readiness_sha256": "a27152388c8e2b66cad145b75ccb6a5b556462e5f592c60249897cd8b0ae56ab",
+  "source_contract_report_sha256": "8f79f263cf9aeb8db5036373acb65b16f7d37b68447645918070c1b3c4225359",
+  "candidate": "BachJS:BWV1002:all-movements-editions-transpositions",
+  "candidate_training_ready": false,
+  "completed": {
+    "explicit_source_voice_partition": true,
+    "typed_adjacent_source_link_contract": true,
+    "nullable_unsupported_pitch_labels": true,
+    "all_note_members_preserved": true
+  },
+  "structurally_unique_source_links": 3568,
+  "admitted_melody_training_rows": 0,
+  "pending": [
+    "Verified performed repeat traversal",
+    "Reported source/global Timing alignment and exact complete written-clock/tie/ornament handling",
+    "Actual model input-context construction preserving or explicitly censoring unsupported past events",
+    "Genuine source-role scope: source VoiceA/B is not automatically user lead melody",
+    "Whole-work partition, broader composer/work coverage and independent evaluation"
+  ],
+  "phrase_labels_created": 0,
+  "optimizer_updates": 0,
+  "models_queried": 0,
+  "installed": false,
+  "scope": "Internal source readiness only, not a permission request. Structural source links are not automatically admitted next-melody-note examples or evidence of a better predictor. Existing TRAINand models unchanged."
+}

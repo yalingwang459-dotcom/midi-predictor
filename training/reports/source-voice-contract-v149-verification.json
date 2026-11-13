@@ -1,0 +1,21 @@
+{
+  "all_checks_passed": true,
+  "report_sha256": "8f79f263cf9aeb8db5036373acb65b16f7d37b68447645918070c1b3c4225359",
+  "independent_tsv_contexts": 20,
+  "source_note_events_checked": 4010,
+  "notated_groups_checked": 3816,
+  "source_links_checked": 3816,
+  "observer_baseline_midi_pairs": 8,
+  "status_counts": {
+    "unsupported_current_multi_pitch": 136,
+    "ambiguous_next_multi_pitch": 70,
+    "unique_source_voice_link": 3568,
+    "unsupported_tie_region": 24,
+    "no_further_observed_source_group": 12,
+    "unsupported_meter_transition": 6
+  },
+  "scope": "All TSVevents independently reconstructed, all adjacent source-voice links/nullable pitch+gap targets checked without calling source_voice_contract; every note member conserved, no voice switching, chord pitch choice, source skipping, ENDfabrication or predictor query. Source identity does not establish melodic role or performed-order training readiness.",
+  "models_queried": 0,
+  "optimizer_updates": 0,
+  "installed": false
+}
