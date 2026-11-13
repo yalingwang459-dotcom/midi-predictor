@@ -1,0 +1,1094 @@
+{
+  "parent_sha256": "606c1d4997b7582076e0b4dd8cb4f4fa607b2699c6ddb422066155ad6b96b0c7",
+  "archive": "training/research-archives/cold-components-v155/traces.json.gz",
+  "archive_sha256": "997f7f6993abee32caec9a9a56f5e402d9aec697365376a20a3b1cc8e50b7551",
+  "native_cold96_exact_replays": 30,
+  "summaries": [
+    {
+      "seed": 17,
+      "same24_cases": 0,
+      "onset_indices": [],
+      "core_repeat_modes": 0,
+      "residual_repeat_modes": 0,
+      "combined_repeat_modes": 0,
+      "initial_components": [
+        {
+          "start_pitch": 48,
+          "context_events": 1,
+          "anchor": 48,
+          "core": {
+            "mode_interval": -5,
+            "mode_probability": 0.18855030834674835,
+            "runner_up_margin": 0.08887147158384323,
+            "entropy_nats": 3.1698296070098877,
+            "negative_mass": 0.4664561450481415,
+            "zero_mass": 0.07066728174686432,
+            "positive_mass": 0.4628765285015106,
+            "expected_interval": 0.6562250852584839
+          },
+          "residual": {
+            "mode_interval": -9,
+            "mode_probability": 0.08613842725753784,
+            "runner_up_margin": 0.02488960698246956,
+            "entropy_nats": 3.80216908454895,
+            "negative_mass": 0.532418429851532,
+            "zero_mass": 0.023708250373601913,
+            "positive_mass": 0.4438733756542206,
+            "expected_interval": 0.6515591740608215
+          },
+          "combined": {
+            "mode_interval": 2,
+            "mode_probability": 0.11443488299846649,
+            "runner_up_margin": 0.01720937341451645,
+            "entropy_nats": 3.0349979400634766,
+            "negative_mass": 0.4561728835105896,
+            "zero_mass": 0.07889329642057419,
+            "positive_mass": 0.4649337828159332,
+            "expected_interval": 0.32266730070114136
+          }
+        },
+        {
+          "start_pitch": 51,
+          "context_events": 1,
+          "anchor": 51,
+          "core": {
+            "mode_interval": -5,
+            "mode_probability": 0.18919901549816132,
+            "runner_up_margin": 0.08986299484968185,
+            "entropy_nats": 3.1683194637298584,
+            "negative_mass": 0.46761980652809143,
+            "zero_mass": 0.07056892663240433,
+            "positive_mass": 0.4618113338947296,
+            "expected_interval": 0.6173394322395325
+          },
+          "residual": {
+            "mode_interval": -9,
+            "mode_probability": 0.086480051279068,
+            "runner_up_margin": 0.025005612522363663,
+            "entropy_nats": 3.7936322689056396,
+            "negative_mass": 0.5350850224494934,
+            "zero_mass": 0.02339319884777069,
+            "positive_mass": 0.4415217638015747,
+            "expected_interval": 0.32086700201034546
+          },
+          "combined": {
+            "mode_interval": 2,
+            "mode_probability": 0.11402133852243423,
+            "runner_up_margin": 0.01631990075111389,
+            "entropy_nats": 3.036217451095581,
+            "negative_mass": 0.4576568305492401,
+            "zero_mass": 0.077571339905262,
+            "positive_mass": 0.46477189660072327,
+            "expected_interval": 0.31680744886398315
+          }
+        },
+        {
+          "start_pitch": 54,
+          "context_events": 1,
+          "anchor": 54,
+          "core": {
+            "mode_interval": -5,
+            "mode_probability": 0.18983055651187897,
+            "runner_up_margin": 0.09084402769804001,
+            "entropy_nats": 3.167353868484497,
+            "negative_mass": 0.4687614142894745,
+            "zero_mass": 0.0704645961523056,
+            "positive_mass": 0.4607740044593811,
+            "expected_interval": 0.5827281475067139
+          },
+          "residual": {
+            "mode_interval": -9,
+            "mode_probability": 0.08675333857536316,
+            "runner_up_margin": 0.025098767131567,
+            "entropy_nats": 3.7870936393737793,
+            "negative_mass": 0.5373578071594238,
+            "zero_mass": 0.02306988649070263,
+            "positive_mass": 0.439572274684906,
+            "expected_interval": 0.04873555898666382
+          },
+          "combined": {
+            "mode_interval": 2,
+            "mode_probability": 0.11360134929418564,
+            "runner_up_margin": 0.015434429049491882,
+            "entropy_nats": 3.037449359893799,
+            "negative_mass": 0.45911461114883423,
+            "zero_mass": 0.07627854496240616,
+            "positive_mass": 0.4646068215370178,
+            "expected_interval": 0.31137168407440186
+          }
+        },
+        {
+          "start_pitch": 57,
+          "context_events": 1,
+          "anchor": 57,
+          "core": {
+            "mode_interval": -5,
+            "mode_probability": 0.1904447376728058,
+            "runner_up_margin": 0.09181438386440277,
+            "entropy_nats": 3.1669421195983887,
+            "negative_mass": 0.4698818325996399,
+            "zero_mass": 0.07035426050424576,
+            "positive_mass": 0.45976388454437256,
+            "expected_interval": 0.5518330931663513
+          },
+          "residual": {
+            "mode_interval": -9,
+            "mode_probability": 0.08695226162672043,
+            "runner_up_margin": 0.025167353451251984,
+            "entropy_nats": 3.7829670906066895,
+            "negative_mass": 0.5392351150512695,
+            "zero_mass": 0.02273748070001602,
+            "positive_mass": 0.4380274713039398,
+            "expected_interval": -0.16779664158821106
+          },
+          "combined": {
+            "mode_interval": 2,
+            "mode_probability": 0.11317543685436249,
+            "runner_up_margin": 0.01455351710319519,
+            "entropy_nats": 3.038688898086548,
+            "negative_mass": 0.4605468511581421,
+            "zero_mass": 0.07501482218503952,
+            "positive_mass": 0.4644382894039154,
+            "expected_interval": 0.30625924468040466
+          }
+        },
+        {
+          "start_pitch": 60,
+          "context_events": 1,
+          "anchor": 60,
+          "core": {
+            "mode_interval": -5,
+            "mode_probability": 0.1910598874092102,
+            "runner_up_margin": 0.09278273582458496,
+            "entropy_nats": 3.166442632675171,
+            "negative_mass": 0.47099921107292175,
+            "zero_mass": 0.07024484872817993,
+            "positive_mass": 0.4587559401988983,
+            "expected_interval": 0.5208881497383118
+          },
+          "residual": {
+            "mode_interval": -9,
+            "mode_probability": 0.08710595965385437,
+            "runner_up_margin": 0.025219812989234924,
+            "entropy_nats": 3.780191659927368,
+            "negative_mass": 0.5408512949943542,
+            "zero_mass": 0.022404244169592857,
+            "positive_mass": 0.4367445409297943,
+            "expected_interval": -0.3500162661075592
+          },
+          "combined": {
+            "mode_interval": 2,
+            "mode_probability": 0.11274447292089462,
+            "runner_up_margin": 0.013677634298801422,
+            "entropy_nats": 3.039893865585327,
+            "negative_mass": 0.46195533871650696,
+            "zero_mass": 0.07378026098012924,
+            "positive_mass": 0.4642643928527832,
+            "expected_interval": 0.30121099948883057
+          }
+        },
+        {
+          "start_pitch": 63,
+          "context_events": 1,
+          "anchor": 63,
+          "core": {
+            "mode_interval": -5,
+            "mode_probability": 0.19167646765708923,
+            "runner_up_margin": 0.09374936670064926,
+            "entropy_nats": 3.1658308506011963,
+            "negative_mass": 0.4720924496650696,
+            "zero_mass": 0.07013643532991409,
+            "positive_mass": 0.4577711224555969,
+            "expected_interval": 0.492737740278244
+          },
+          "residual": {
+            "mode_interval": -9,
+            "mode_probability": 0.0872233584523201,
+            "runner_up_margin": 0.025258835405111313,
+            "entropy_nats": 3.778484582901001,
+            "negative_mass": 0.5422970056533813,
+            "zero_mass": 0.02207276038825512,
+            "positive_mass": 0.43563032150268555,
+            "expected_interval": -0.5118157863616943
+          },
+          "combined": {
+            "mode_interval": 2,
+            "mode_probability": 0.11230888962745667,
+            "runner_up_margin": 0.012807339429855347,
+            "entropy_nats": 3.0410637855529785,
+            "negative_mass": 0.46333983540534973,
+            "zero_mass": 0.07257462292909622,
+            "positive_mass": 0.46408548951148987,
+            "expected_interval": 0.296255886554718
+          }
+        },
+        {
+          "start_pitch": 66,
+          "context_events": 1,
+          "anchor": 66,
+          "core": {
+            "mode_interval": -5,
+            "mode_probability": 0.19227999448776245,
+            "runner_up_margin": 0.09470712393522263,
+            "entropy_nats": 3.1656384468078613,
+            "negative_mass": 0.473177433013916,
+            "zero_mass": 0.0700237900018692,
+            "positive_mass": 0.4567986726760864,
+            "expected_interval": 0.46553492546081543
+          },
+          "residual": {
+            "mode_interval": -9,
+            "mode_probability": 0.08731567114591599,
+            "runner_up_margin": 0.0252876915037632,
+            "entropy_nats": 3.7773849964141846,
+            "negative_mass": 0.5436710715293884,
+            "zero_mass": 0.02174603007733822,
+            "positive_mass": 0.4345829486846924,
+            "expected_interval": -0.6665337085723877
+          },
+          "combined": {
+            "mode_interval": 2,
+            "mode_probability": 0.11186899244785309,
+            "runner_up_margin": 0.01194300502538681,
+            "entropy_nats": 3.0422117710113525,
+            "negative_mass": 0.4647015631198883,
+            "zero_mass": 0.0713975727558136,
+            "positive_mass": 0.4639010727405548,
+            "expected_interval": 0.2913303077220917
+          }
+        },
+        {
+          "start_pitch": 69,
+          "context_events": 1,
+          "anchor": 69,
+          "core": {
+            "mode_interval": -5,
+            "mode_probability": 0.1928803026676178,
+            "runner_up_margin": 0.09566070884466171,
+            "entropy_nats": 3.1655030250549316,
+            "negative_mass": 0.4742526113986969,
+            "zero_mass": 0.06991059333086014,
+            "positive_mass": 0.45583686232566833,
+            "expected_interval": 0.43919116258621216
+          },
+          "residual": {
+            "mode_interval": -9,
+            "mode_probability": 0.08739219605922699,
+            "runner_up_margin": 0.025309208780527115,
+            "entropy_nats": 3.7764859199523926,
+            "negative_mass": 0.545013964176178,
+            "zero_mass": 0.021426353603601456,
+            "positive_mass": 0.4335595965385437,
+            "expected_interval": -0.8192825317382812
+          },
+          "combined": {
+            "mode_interval": 2,
+            "mode_probability": 0.1114252507686615,
+            "runner_up_margin": 0.011085033416748047,
+            "entropy_nats": 3.043325662612915,
+            "negative_mass": 0.46604031324386597,
+            "zero_mass": 0.07024886459112167,
+            "positive_mass": 0.46371084451675415,
+            "expected_interval": 0.2864118218421936
+          }
+        },
+        {
+          "start_pitch": 72,
+          "context_events": 1,
+          "anchor": 72,
+          "core": {
+            "mode_interval": -5,
+            "mode_probability": 0.19349226355552673,
+            "runner_up_margin": 0.09661759436130524,
+            "entropy_nats": 3.1648807525634766,
+            "negative_mass": 0.4753721356391907,
+            "zero_mass": 0.06980215013027191,
+            "positive_mass": 0.454825758934021,
+            "expected_interval": 0.40704289078712463
+          },
+          "residual": {
+            "mode_interval": -9,
+            "mode_probability": 0.0874304547905922,
+            "runner_up_margin": 0.025316942483186722,
+            "entropy_nats": 3.77683687210083,
+            "negative_mass": 0.5463076829910278,
+            "zero_mass": 0.0211082361638546,
+            "positive_mass": 0.43258407711982727,
+            "expected_interval": -0.9710181951522827
+          },
+          "combined": {
+            "mode_interval": 2,
+            "mode_probability": 0.11097821593284607,
+            "runner_up_margin": 0.010233886539936066,
+            "entropy_nats": 3.0443952083587646,
+            "negative_mass": 0.4673578143119812,
+            "zero_mass": 0.06912832707166672,
+            "positive_mass": 0.4635138213634491,
+            "expected_interval": 0.28137123584747314
+          }
+        },
+        {
+          "start_pitch": 75,
+          "context_events": 1,
+          "anchor": 75,
+          "core": {
+            "mode_interval": -5,
+            "mode_probability": 0.19409509003162384,
+            "runner_up_margin": 0.0975673720240593,
+            "entropy_nats": 3.1645212173461914,
+            "negative_mass": 0.4764866232872009,
+            "zero_mass": 0.0696910172700882,
+            "positive_mass": 0.45382243394851685,
+            "expected_interval": 0.37504082918167114
+          },
+          "residual": {
+            "mode_interval": -9,
+            "mode_probability": 0.08743122965097427,
+            "runner_up_margin": 0.02531122788786888,
+            "entropy_nats": 3.778373956680298,
+            "negative_mass": 0.547674834728241,
+            "zero_mass": 0.020792005583643913,
+            "positive_mass": 0.43153321743011475,
+            "expected_interval": -1.1390166282653809
+          },
+          "combined": {
+            "mode_interval": 2,
+            "mode_probability": 0.11052802950143814,
+            "runner_up_margin": 0.009389877319335938,
+            "entropy_nats": 3.045444965362549,
+            "negative_mass": 0.4686538279056549,
+            "zero_mass": 0.06803546100854874,
+            "positive_mass": 0.4633106291294098,
+            "expected_interval": 0.27627238631248474
+          }
+        },
+        {
+          "start_pitch": 76,
+          "context_events": 1,
+          "anchor": 76,
+          "core": {
+            "mode_interval": -5,
+            "mode_probability": 0.19429440796375275,
+            "runner_up_margin": 0.09788261353969574,
+            "entropy_nats": 3.164447784423828,
+            "negative_mass": 0.4768463671207428,
+            "zero_mass": 0.06965351104736328,
+            "positive_mass": 0.45350009202957153,
+            "expected_interval": 0.3657207787036896
+          },
+          "residual": {
+            "mode_interval": -9,
+            "mode_probability": 0.08743040263652802,
+            "runner_up_margin": 0.02530844509601593,
+            "entropy_nats": 3.778820753097534,
+            "negative_mass": 0.5481434464454651,
+            "zero_mass": 0.020688744261860847,
+            "positive_mass": 0.4311678409576416,
+            "expected_interval": -1.1971230506896973
+          },
+          "combined": {
+            "mode_interval": 2,
+            "mode_probability": 0.11037736386060715,
+            "runner_up_margin": 0.009110212326049805,
+            "entropy_nats": 3.045787811279297,
+            "negative_mass": 0.46908092498779297,
+            "zero_mass": 0.06767726689577103,
+            "positive_mass": 0.463241845369339,
+            "expected_interval": 0.274591863155365
+          }
+        },
+        {
+          "start_pitch": 77,
+          "context_events": 1,
+          "anchor": 77,
+          "core": {
+            "mode_interval": -5,
+            "mode_probability": 0.19448481500148773,
+            "runner_up_margin": 0.09819299727678299,
+            "entropy_nats": 3.1646697521209717,
+            "negative_mass": 0.477222740650177,
+            "zero_mass": 0.06961289793252945,
+            "positive_mass": 0.4531641900539398,
+            "expected_interval": 0.3537607491016388
+          },
+          "residual": {
+            "mode_interval": -9,
+            "mode_probability": 0.08742034435272217,
+            "runner_up_margin": 0.02530273050069809,
+            "entropy_nats": 3.7796237468719482,
+            "negative_mass": 0.5486207008361816,
+            "zero_mass": 0.020584503188729286,
+            "positive_mass": 0.43079477548599243,
+            "expected_interval": -1.2583212852478027
+          },
+          "combined": {
+            "mode_interval": 2,
+            "mode_probability": 0.11022628098726273,
+            "runner_up_margin": 0.008831366896629333,
+            "entropy_nats": 3.046140670776367,
+            "negative_mass": 0.46950605511665344,
+            "zero_mass": 0.0673220306634903,
+            "positive_mass": 0.4631718695163727,
+            "expected_interval": 0.27282723784446716
+          }
+        },
+        {
+          "start_pitch": 78,
+          "context_events": 1,
+          "anchor": 78,
+          "core": {
+            "mode_interval": -5,
+            "mode_probability": 0.19467870891094208,
+            "runner_up_margin": 0.09850495308637619,
+            "entropy_nats": 3.164771556854248,
+            "negative_mass": 0.4775938391685486,
+            "zero_mass": 0.06957359611988068,
+            "positive_mass": 0.4528326392173767,
+            "expected_interval": 0.34263062477111816
+          },
+          "residual": {
+            "mode_interval": -9,
+            "mode_probability": 0.08740723133087158,
+            "runner_up_margin": 0.025295868515968323,
+            "entropy_nats": 3.780505418777466,
+            "negative_mass": 0.549103319644928,
+            "zero_mass": 0.020480744540691376,
+            "positive_mass": 0.4304158687591553,
+            "expected_interval": -1.321030616760254
+          },
+          "combined": {
+            "mode_interval": 2,
+            "mode_probability": 0.1100749522447586,
+            "runner_up_margin": 0.0085534006357193,
+            "entropy_nats": 3.046485424041748,
+            "negative_mass": 0.46992871165275574,
+            "zero_mass": 0.0669698566198349,
+            "positive_mass": 0.463101327419281,
+            "expected_interval": 0.2710796296596527
+          }
+        },
+        {
+          "start_pitch": 81,
+          "context_events": 1,
+          "anchor": 81,
+          "core": {
+            "mode_interval": -5,
+            "mode_probability": 0.195234015583992,
+            "runner_up_margin": 0.09942541271448135,
+            "entropy_nats": 3.1657891273498535,
+            "negative_mass": 0.4788256287574768,
+            "zero_mass": 0.06944675743579865,
+            "positive_mass": 0.45172765851020813,
+            "expected_interval": 0.2918572723865509
+          },
+          "residual": {
+            "mode_interval": -9,
+            "mode_probability": 0.08732501417398453,
+            "runner_up_margin": 0.025261290371418,
+            "entropy_nats": 3.7846217155456543,
+            "negative_mass": 0.550693929195404,
+            "zero_mass": 0.020166711881756783,
+            "positive_mass": 0.4291393756866455,
+            "expected_interval": -1.5387260913848877
+          },
+          "combined": {
+            "mode_interval": 2,
+            "mode_probability": 0.1096188947558403,
+            "runner_up_margin": 0.007724732160568237,
+            "entropy_nats": 3.047560453414917,
+            "negative_mass": 0.4711872935295105,
+            "zero_mass": 0.06593086570501328,
+            "positive_mass": 0.46288174390792847,
+            "expected_interval": 0.26517394185066223
+          }
+        },
+        {
+          "start_pitch": 84,
+          "context_events": 1,
+          "anchor": 84,
+          "core": {
+            "mode_interval": -5,
+            "mode_probability": 0.19565847516059875,
+            "runner_up_margin": 0.10027597844600677,
+            "entropy_nats": 3.170116901397705,
+            "negative_mass": 0.48036038875579834,
+            "zero_mass": 0.06927439570426941,
+            "positive_mass": 0.45036521553993225,
+            "expected_interval": 0.18979871273040771
+          },
+          "residual": {
+            "mode_interval": -9,
+            "mode_probability": 0.08708129823207855,
+            "runner_up_margin": 0.02517777308821678,
+            "entropy_nats": 3.7941412925720215,
+            "negative_mass": 0.5530437231063843,
+            "zero_mass": 0.019826672971248627,
+            "positive_mass": 0.42712971568107605,
+            "expected_interval": -1.900317907333374
+          },
+          "combined": {
+            "mode_interval": 2,
+            "mode_probability": 0.10915519297122955,
+            "runner_up_margin": 0.006903760135173798,
+            "entropy_nats": 3.049018383026123,
+            "negative_mass": 0.47245198488235474,
+            "zero_mass": 0.0649152621626854,
+            "positive_mass": 0.4626327455043793,
+            "expected_interval": 0.2549329400062561
+          }
+        }
+      ]
+    },
+    {
+      "seed": 29,
+      "same24_cases": 12,
+      "onset_indices": [
+        6,
+        15,
+        15,
+        23,
+        23,
+        24,
+        24,
+        31,
+        40,
+        23,
+        23,
+        63
+      ],
+      "core_repeat_modes": 12,
+      "residual_repeat_modes": 0,
+      "combined_repeat_modes": 0,
+      "initial_components": [
+        {
+          "start_pitch": 48,
+          "context_events": 1,
+          "anchor": 48,
+          "core": {
+            "mode_interval": -5,
+            "mode_probability": 0.2059304416179657,
+            "runner_up_margin": 0.061150923371315,
+            "entropy_nats": 3.0093421936035156,
+            "negative_mass": 0.6736677885055542,
+            "zero_mass": 0.03464442491531372,
+            "positive_mass": 0.2916877567768097,
+            "expected_interval": -2.1149814128875732
+          },
+          "residual": {
+            "mode_interval": 0,
+            "mode_probability": 0.1183418482542038,
+            "runner_up_margin": 0.02963392436504364,
+            "entropy_nats": 3.4440579414367676,
+            "negative_mass": 0.2455870509147644,
+            "zero_mass": 0.1183418482542038,
+            "positive_mass": 0.6360710859298706,
+            "expected_interval": 3.8959407806396484
+          },
+          "combined": {
+            "mode_interval": 0,
+            "mode_probability": 0.23736697435379028,
+            "runner_up_margin": 0.1198793426156044,
+            "entropy_nats": 2.746291160583496,
+            "negative_mass": 0.3519505262374878,
+            "zero_mass": 0.23736697435379028,
+            "positive_mass": 0.41068241000175476,
+            "expected_interval": 0.022141940891742706
+          }
+        },
+        {
+          "start_pitch": 51,
+          "context_events": 1,
+          "anchor": 51,
+          "core": {
+            "mode_interval": -5,
+            "mode_probability": 0.20615267753601074,
+            "runner_up_margin": 0.06111590564250946,
+            "entropy_nats": 3.0076065063476562,
+            "negative_mass": 0.674477219581604,
+            "zero_mass": 0.03457413986325264,
+            "positive_mass": 0.2909485697746277,
+            "expected_interval": -2.1452157497406006
+          },
+          "residual": {
+            "mode_interval": 0,
+            "mode_probability": 0.11676415801048279,
+            "runner_up_margin": 0.02743208408355713,
+            "entropy_nats": 3.4390077590942383,
+            "negative_mass": 0.24698565900325775,
+            "zero_mass": 0.11676415801048279,
+            "positive_mass": 0.6362500190734863,
+            "expected_interval": 3.7119364738464355
+          },
+          "combined": {
+            "mode_interval": 0,
+            "mode_probability": 0.2347138673067093,
+            "runner_up_margin": 0.11813240498304367,
+            "entropy_nats": 2.7527554035186768,
+            "negative_mass": 0.35439997911453247,
+            "zero_mass": 0.2347138673067093,
+            "positive_mass": 0.41088613867759705,
+            "expected_interval": 0.016656380146741867
+          }
+        },
+        {
+          "start_pitch": 54,
+          "context_events": 1,
+          "anchor": 54,
+          "core": {
+            "mode_interval": -5,
+            "mode_probability": 0.20636487007141113,
+            "runner_up_margin": 0.06107793748378754,
+            "entropy_nats": 3.006171703338623,
+            "negative_mass": 0.6752485036849976,
+            "zero_mass": 0.034502312541007996,
+            "positive_mass": 0.2902491092681885,
+            "expected_interval": -2.1705713272094727
+          },
+          "residual": {
+            "mode_interval": 0,
+            "mode_probability": 0.11515848338603973,
+            "runner_up_margin": 0.025233395397663116,
+            "entropy_nats": 3.4349887371063232,
+            "negative_mass": 0.24828577041625977,
+            "zero_mass": 0.11515848338603973,
+            "positive_mass": 0.6365558505058289,
+            "expected_interval": 3.552438259124756
+          },
+          "combined": {
+            "mode_interval": 0,
+            "mode_probability": 0.23204487562179565,
+            "runner_up_margin": 0.11640133708715439,
+            "entropy_nats": 2.759220838546753,
+            "negative_mass": 0.3568657338619232,
+            "zero_mass": 0.23204487562179565,
+            "positive_mass": 0.4110894203186035,
+            "expected_interval": 0.01131634321063757
+          }
+        },
+        {
+          "start_pitch": 57,
+          "context_events": 1,
+          "anchor": 57,
+          "core": {
+            "mode_interval": -5,
+            "mode_probability": 0.20656508207321167,
+            "runner_up_margin": 0.06103646755218506,
+            "entropy_nats": 3.005096912384033,
+            "negative_mass": 0.675986111164093,
+            "zero_mass": 0.03442862629890442,
+            "positive_mass": 0.2895853519439697,
+            "expected_interval": -2.191896915435791
+          },
+          "residual": {
+            "mode_interval": 0,
+            "mode_probability": 0.11349643766880035,
+            "runner_up_margin": 0.023036226630210876,
+            "entropy_nats": 3.4333066940307617,
+            "negative_mass": 0.24951305985450745,
+            "zero_mass": 0.11349643766880035,
+            "positive_mass": 0.6369905471801758,
+            "expected_interval": 3.4232282638549805
+          },
+          "combined": {
+            "mode_interval": 0,
+            "mode_probability": 0.22936278581619263,
+            "runner_up_margin": 0.11468863487243652,
+            "entropy_nats": 2.76568865776062,
+            "negative_mass": 0.3593459725379944,
+            "zero_mass": 0.22936278581619263,
+            "positive_mass": 0.41129130125045776,
+            "expected_interval": 0.0061166491359472275
+          }
+        },
+        {
+          "start_pitch": 60,
+          "context_events": 1,
+          "anchor": 60,
+          "core": {
+            "mode_interval": -5,
+            "mode_probability": 0.20675046741962433,
+            "runner_up_margin": 0.06099054217338562,
+            "entropy_nats": 3.004518985748291,
+            "negative_mass": 0.6766955256462097,
+            "zero_mass": 0.03435266390442848,
+            "positive_mass": 0.28895196318626404,
+            "expected_interval": -2.2105305194854736
+          },
+          "residual": {
+            "mode_interval": 0,
+            "mode_probability": 0.11185101419687271,
+            "runner_up_margin": 0.020859912037849426,
+            "entropy_nats": 3.4312620162963867,
+            "negative_mass": 0.2506300210952759,
+            "zero_mass": 0.11185101419687271,
+            "positive_mass": 0.6375189423561096,
+            "expected_interval": 3.305410623550415
+          },
+          "combined": {
+            "mode_interval": 0,
+            "mode_probability": 0.22667056322097778,
+            "runner_up_margin": 0.11299677193164825,
+            "entropy_nats": 2.772135019302368,
+            "negative_mass": 0.3618398904800415,
+            "zero_mass": 0.22667056322097778,
+            "positive_mass": 0.4114895761013031,
+            "expected_interval": 0.0009022541344165802
+          }
+        },
+        {
+          "start_pitch": 63,
+          "context_events": 1,
+          "anchor": 63,
+          "core": {
+            "mode_interval": -5,
+            "mode_probability": 0.20693188905715942,
+            "runner_up_margin": 0.06094357371330261,
+            "entropy_nats": 3.004061460494995,
+            "negative_mass": 0.6773896217346191,
+            "zero_mass": 0.03427619859576225,
+            "positive_mass": 0.28833428025245667,
+            "expected_interval": -2.2274882793426514
+          },
+          "residual": {
+            "mode_interval": 0,
+            "mode_probability": 0.1102188304066658,
+            "runner_up_margin": 0.018706314265727997,
+            "entropy_nats": 3.429049491882324,
+            "negative_mass": 0.2517261803150177,
+            "zero_mass": 0.1102188304066658,
+            "positive_mass": 0.6380549669265747,
+            "expected_interval": 3.189316749572754
+          },
+          "combined": {
+            "mode_interval": 0,
+            "mode_probability": 0.2239714115858078,
+            "runner_up_margin": 0.11132828146219254,
+            "entropy_nats": 2.778541326522827,
+            "negative_mass": 0.3643456697463989,
+            "zero_mass": 0.2239714115858078,
+            "positive_mass": 0.41168296337127686,
+            "expected_interval": -0.004369295202195644
+          }
+        },
+        {
+          "start_pitch": 66,
+          "context_events": 1,
+          "anchor": 66,
+          "core": {
+            "mode_interval": -5,
+            "mode_probability": 0.20711098611354828,
+            "runner_up_margin": 0.06089599430561066,
+            "entropy_nats": 3.0036675930023193,
+            "negative_mass": 0.6780701875686646,
+            "zero_mass": 0.03419952467083931,
+            "positive_mass": 0.2877303659915924,
+            "expected_interval": -2.2429897785186768
+          },
+          "residual": {
+            "mode_interval": 0,
+            "mode_probability": 0.10868845134973526,
+            "runner_up_margin": 0.01659153401851654,
+            "entropy_nats": 3.4231948852539062,
+            "negative_mass": 0.2529492676258087,
+            "zero_mass": 0.10868845134973526,
+            "positive_mass": 0.6383621692657471,
+            "expected_interval": 3.03424072265625
+          },
+          "combined": {
+            "mode_interval": 0,
+            "mode_probability": 0.22126860916614532,
+            "runner_up_margin": 0.10968571156263351,
+            "entropy_nats": 2.7848873138427734,
+            "negative_mass": 0.36686161160469055,
+            "zero_mass": 0.22126860916614532,
+            "positive_mass": 0.41186973452568054,
+            "expected_interval": -0.00975446030497551
+          }
+        },
+        {
+          "start_pitch": 69,
+          "context_events": 1,
+          "anchor": 69,
+          "core": {
+            "mode_interval": -5,
+            "mode_probability": 0.20728826522827148,
+            "runner_up_margin": 0.06084780395030975,
+            "entropy_nats": 3.0033140182495117,
+            "negative_mass": 0.6787632703781128,
+            "zero_mass": 0.03412273898720741,
+            "positive_mass": 0.2871139645576477,
+            "expected_interval": -2.260373592376709
+          },
+          "residual": {
+            "mode_interval": 0,
+            "mode_probability": 0.10714565217494965,
+            "runner_up_margin": 0.014498338103294373,
+            "entropy_nats": 3.418134927749634,
+            "negative_mass": 0.2539382576942444,
+            "zero_mass": 0.10714565217494965,
+            "positive_mass": 0.6389161348342896,
+            "expected_interval": 2.9177346229553223
+          },
+          "combined": {
+            "mode_interval": 0,
+            "mode_probability": 0.21856480836868286,
+            "runner_up_margin": 0.10807111114263535,
+            "entropy_nats": 2.791182518005371,
+            "negative_mass": 0.369385689496994,
+            "zero_mass": 0.21856480836868286,
+            "positive_mass": 0.41204947233200073,
+            "expected_interval": -0.015208096243441105
+          }
+        },
+        {
+          "start_pitch": 72,
+          "context_events": 1,
+          "anchor": 72,
+          "core": {
+            "mode_interval": -5,
+            "mode_probability": 0.20746147632598877,
+            "runner_up_margin": 0.06079864501953125,
+            "entropy_nats": 3.0030951499938965,
+            "negative_mass": 0.6794316172599792,
+            "zero_mass": 0.03404545411467552,
+            "positive_mass": 0.28652286529541016,
+            "expected_interval": -2.2751805782318115
+          },
+          "residual": {
+            "mode_interval": 0,
+            "mode_probability": 0.10561862587928772,
+            "runner_up_margin": 0.01243416965007782,
+            "entropy_nats": 3.412956714630127,
+            "negative_mass": 0.2549400329589844,
+            "zero_mass": 0.10561862587928772,
+            "positive_mass": 0.6394414305686951,
+            "expected_interval": 2.8014793395996094
+          },
+          "combined": {
+            "mode_interval": 0,
+            "mode_probability": 0.2158631533384323,
+            "runner_up_margin": 0.10648676753044128,
+            "entropy_nats": 2.7974231243133545,
+            "negative_mass": 0.3719155490398407,
+            "zero_mass": 0.2158631533384323,
+            "positive_mass": 0.4122212529182434,
+            "expected_interval": -0.02069934271275997
+          }
+        },
+        {
+          "start_pitch": 75,
+          "context_events": 1,
+          "anchor": 75,
+          "core": {
+            "mode_interval": -5,
+            "mode_probability": 0.20763084292411804,
+            "runner_up_margin": 0.06074829399585724,
+            "entropy_nats": 3.0029938220977783,
+            "negative_mass": 0.6800966262817383,
+            "zero_mass": 0.033967744559049606,
+            "positive_mass": 0.2859356999397278,
+            "expected_interval": -2.290187358856201
+          },
+          "residual": {
+            "mode_interval": 0,
+            "mode_probability": 0.1040661558508873,
+            "runner_up_margin": 0.010397650301456451,
+            "entropy_nats": 3.409543514251709,
+            "negative_mass": 0.25610023736953735,
+            "zero_mass": 0.1040661558508873,
+            "positive_mass": 0.6398335695266724,
+            "expected_interval": 2.6746597290039062
+          },
+          "combined": {
+            "mode_interval": 0,
+            "mode_probability": 0.21316643059253693,
+            "runner_up_margin": 0.10493437200784683,
+            "entropy_nats": 2.8036091327667236,
+            "negative_mass": 0.37444987893104553,
+            "zero_mass": 0.21316643059253693,
+            "positive_mass": 0.4123837351799011,
+            "expected_interval": -0.026304852217435837
+          }
+        },
+        {
+          "start_pitch": 76,
+          "context_events": 1,
+          "anchor": 76,
+          "core": {
+            "mode_interval": -5,
+            "mode_probability": 0.20768596231937408,
+            "runner_up_margin": 0.06073114275932312,
+            "entropy_nats": 3.003004550933838,
+            "negative_mass": 0.6803162097930908,
+            "zero_mass": 0.03394165635108948,
+            "positive_mass": 0.2857421040534973,
+            "expected_interval": -2.295175552368164
+          },
+          "residual": {
+            "mode_interval": 0,
+            "mode_probability": 0.10355778783559799,
+            "runner_up_margin": 0.009727247059345245,
+            "entropy_nats": 3.4081614017486572,
+            "negative_mass": 0.2564183175563812,
+            "zero_mass": 0.10355778783559799,
+            "positive_mass": 0.640023946762085,
+            "expected_interval": 2.6407830715179443
+          },
+          "combined": {
+            "mode_interval": 0,
+            "mode_probability": 0.21226926147937775,
+            "runner_up_margin": 0.10442451387643814,
+            "entropy_nats": 2.8056554794311523,
+            "negative_mass": 0.3752950429916382,
+            "zero_mass": 0.21226926147937775,
+            "positive_mass": 0.4124355912208557,
+            "expected_interval": -0.028182493522763252
+          }
+        },
+        {
+          "start_pitch": 77,
+          "context_events": 1,
+          "anchor": 77,
+          "core": {
+            "mode_interval": -5,
+            "mode_probability": 0.20774012804031372,
+            "runner_up_margin": 0.06071372330188751,
+            "entropy_nats": 3.003039598464966,
+            "negative_mass": 0.6805498600006104,
+            "zero_mass": 0.033915434032678604,
+            "positive_mass": 0.2855348289012909,
+            "expected_interval": -2.302124500274658
+          },
+          "residual": {
+            "mode_interval": 0,
+            "mode_probability": 0.10304106771945953,
+            "runner_up_margin": 0.009059928357601166,
+            "entropy_nats": 3.407230854034424,
+            "negative_mass": 0.25668957829475403,
+            "zero_mass": 0.10304106771945953,
+            "positive_mass": 0.6402692794799805,
+            "expected_interval": 2.6146955490112305
+          },
+          "combined": {
+            "mode_interval": 0,
+            "mode_probability": 0.211372971534729,
+            "runner_up_margin": 0.10391828417778015,
+            "entropy_nats": 2.8076953887939453,
+            "negative_mass": 0.37614068388938904,
+            "zero_mass": 0.211372971534729,
+            "positive_mass": 0.4124862849712372,
+            "expected_interval": -0.030094439163804054
+          }
+        },
+        {
+          "start_pitch": 78,
+          "context_events": 1,
+          "anchor": 78,
+          "core": {
+            "mode_interval": -5,
+            "mode_probability": 0.20778290927410126,
+            "runner_up_margin": 0.06069302558898926,
+            "entropy_nats": 3.003451347351074,
+            "negative_mass": 0.6807873845100403,
+            "zero_mass": 0.033887382596731186,
+            "positive_mass": 0.2853252589702606,
+            "expected_interval": -2.311533212661743
+          },
+          "residual": {
+            "mode_interval": 0,
+            "mode_probability": 0.10253652185201645,
+            "runner_up_margin": 0.008397810161113739,
+            "entropy_nats": 3.4058618545532227,
+            "negative_mass": 0.25700199604034424,
+            "zero_mass": 0.10253652185201645,
+            "positive_mass": 0.6404614448547363,
+            "expected_interval": 2.582097291946411
+          },
+          "combined": {
+            "mode_interval": 0,
+            "mode_probability": 0.21047784388065338,
+            "runner_up_margin": 0.10341611504554749,
+            "entropy_nats": 2.809736490249634,
+            "negative_mass": 0.37698671221733093,
+            "zero_mass": 0.21047784388065338,
+            "positive_mass": 0.41253548860549927,
+            "expected_interval": -0.03206683322787285
+          }
+        },
+        {
+          "start_pitch": 81,
+          "context_events": 1,
+          "anchor": 81,
+          "core": {
+            "mode_interval": -5,
+            "mode_probability": 0.20792587101459503,
+            "runner_up_margin": 0.060635074973106384,
+            "entropy_nats": 3.0041818618774414,
+            "negative_mass": 0.6814853549003601,
+            "zero_mass": 0.033805761486291885,
+            "positive_mass": 0.2847089171409607,
+            "expected_interval": -2.3357105255126953
+          },
+          "residual": {
+            "mode_interval": 0,
+            "mode_probability": 0.10099063813686371,
+            "runner_up_margin": 0.006434537470340729,
+            "entropy_nats": 3.4038069248199463,
+            "negative_mass": 0.2581315040588379,
+            "zero_mass": 0.10099063813686371,
+            "positive_mass": 0.6408778429031372,
+            "expected_interval": 2.4667909145355225
+          },
+          "combined": {
+            "mode_interval": 0,
+            "mode_probability": 0.20780007541179657,
+            "runner_up_margin": 0.10193341225385666,
+            "entropy_nats": 2.8158092498779297,
+            "negative_mass": 0.3795248866081238,
+            "zero_mass": 0.20780007541179657,
+            "positive_mass": 0.41267502307891846,
+            "expected_interval": -0.03807232901453972
+          }
+        },
+        {
+          "start_pitch": 84,
+          "context_events": 1,
+          "anchor": 84,
+          "core": {
+            "mode_interval": -5,
+            "mode_probability": 0.2080545574426651,
+            "runner_up_margin": 0.060573190450668335,
+            "entropy_nats": 3.005340576171875,
+            "negative_mass": 0.6822148561477661,
+            "zero_mass": 0.03372202441096306,
+            "positive_mass": 0.28406333923339844,
+            "expected_interval": -2.36716365814209
+          },
+          "residual": {
+            "mode_interval": 0,
+            "mode_probability": 0.09940285235643387,
+            "runner_up_margin": 0.0045113638043403625,
+            "entropy_nats": 3.404651641845703,
+            "negative_mass": 0.25950756669044495,
+            "zero_mass": 0.09940285235643387,
+            "positive_mass": 0.6410896182060242,
+            "expected_interval": 2.3271396160125732
+          },
+          "combined": {
+            "mode_interval": 0,
+            "mode_probability": 0.20513570308685303,
+            "runner_up_margin": 0.10048756748437881,
+            "entropy_nats": 2.8218441009521484,
+            "negative_mass": 0.3820638358592987,
+            "zero_mass": 0.20513570308685303,
+            "positive_mass": 0.4128004312515259,
+            "expected_interval": -0.04453028738498688
+          }
+        }
+      ]
+    }
+  ],
+  "optimizer_updates": 0,
+  "scope": "Descriptive components of the same prediction, not independently deployed models or a causal proof. No gold successor assigned to synthetic context.",
+  "installed": false
+}
