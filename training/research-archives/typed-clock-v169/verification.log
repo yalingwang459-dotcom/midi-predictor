@@ -1,0 +1,27 @@
+{
+  "candidate_sha256": "2d99767ab4d4afc7e2dc4fb1448879a9504fb178ac7ee0a7c2f1f4de26527da5",
+  "rows": 851,
+  "clock_features": [
+    851,
+    64,
+    5
+  ],
+  "clock_weight_gradient_norm": 0.4186832010746002,
+  "zero_initialized_clock_columns_forward_exact": true,
+  "source_label_decoder_pitch_checks": 851,
+  "source_label_decoder_onset_checks": 800,
+  "decoder_statuses": {
+    "ordinary_notated_timing": 800,
+    "current_tie_end_unobserved": 15,
+    "unsupported_grace_timing": 36
+  },
+  "finite_backward_loss": 7.334251403808594,
+  "weights_unchanged": true,
+  "model_state_sha256": "78233a7a36c1891956594061fc00eaca7695e9aa26bd966419ac770d0a51a4f0",
+  "model_forward_calls": 2,
+  "backward_calls": 1,
+  "optimizer_updates": 0,
+  "training_ready": false,
+  "installed": false,
+  "limits": "Random interface harness and GOLD-label decoder roundtrips, not free generation or model accuracy. Clock input weights zero at initialization; learning not demonstrated. Pending current ties/grace timing remain explicit unknowns. No canonical/split admission, Studio update or latency/musicity claim."
+}

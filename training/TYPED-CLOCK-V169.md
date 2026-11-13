@@ -1,0 +1,13 @@
+# v169: observed clock and single-candidate timing boundary
+
+`typed_attack_clock.py` extracts five meter/phase features from each currently observed source event only, using its declared meter and bar position. It does not advance by grace written duration or consult later anchors to correct earlier phases. Source prefixes use exactly the same64event slice as v166inputs. This is observed notation state, not inferred key, phrase or future bar labels.
+
+The small typed harness expands its GRU input25→30by zero-padding the original input weights. All other randomly initialized tensor values are retained. At initialization, zero-clock and actual-clock forward results are therefore exactly equal; this is intentional, not evidence that clock context has been learned. Backward on all851candidates gives nonzero gradients to the new clock columns (norm recorded in report). No optimizer step occurred and parameter hashes are unchanged. This is an interface preflight, not a checkpoint transfer, trained model or matched musicality experiment.
+
+A conservative decoder maps raw relative-pitch/role/duration/silence classes to one candidate. Out-of-range pitches raise instead of clamping/resampling. For ordinary current notes without outgoing ties, source-label roundtrips match800actual next onsets. All851source-label pitches match. These are GOLD-label decoder checks, NOT model-generated predictions or accuracy. Current outgoing ties remain unknown in15ordinary pairs because their full end has not yet been observed;36grace-adjacent pairs also have unknown performed timing. The decoder does not peek at future tied lengths or fabricate grace times.
+
+This exposes a concrete training/inference mismatch: a silence-only timing head cannot locate the next attack when current-note total tied duration is still unknown. v166already records next_attack_onset_delta_quarters as a separate source label. A next-stage explicit onset-delta head can predict that interval without reading the future tie end; its grace cases must stay masked. Full free-running rollout remains pending until that contract is resolved. No arbitrary source endings or playback rules are added here.
+
+Four unit tests cover visible-only clocks, unsupported tie/grace timing, unclamped pitches, clock gradients and padding. The gradient/padding test also sets nonzero clock weights to verify observed-clock changes actually can affect logits, preventing a vacuous zero-initialization test. Full unittest suite:612tests pass. Evidence: `reports/typed-clock-v169.json` and `research-archives/typed-clock-v169/`.
+
+No source admission, new optimization, promoted weights, Studio change, listening result or latency certification. Canonical/split clearance and controlled training remain pending.
