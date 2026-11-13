@@ -1,0 +1,50 @@
+{
+  "candidate_sha256": "2d99767ab4d4afc7e2dc4fb1448879a9504fb178ac7ee0a7c2f1f4de26527da5",
+  "rows": 851,
+  "onset_vocabulary": [
+    "1/16",
+    "1/8",
+    "1/6",
+    "1/4",
+    "3/8",
+    "1/2",
+    "3/4",
+    "7/8",
+    "1",
+    "9/8",
+    "5/4",
+    "3/2",
+    "2",
+    "9/4",
+    "4",
+    "9/2",
+    "49/4",
+    "16",
+    "42",
+    "46"
+  ],
+  "known_onset_labels": 815,
+  "unknown_onset_labels": 36,
+  "source_label_onset_roundtrips": 815,
+  "current_outgoing_tie_roundtrips": 15,
+  "decoder_statuses": {
+    "predicted_attack_onset_delta": 815,
+    "unsupported_grace_timing": 36
+  },
+  "onset_logit_shape": [
+    851,
+    20
+  ],
+  "masked_onset_gradients_zero": true,
+  "known_onset_gradients_nonzero": true,
+  "labels_and_masks_forward_independent": true,
+  "finite_preflight_loss": 8.216647148132324,
+  "weights_unchanged": true,
+  "state_sha256": "4a2814df4c00965e26a4cd78a8eca91ff7244d0ffe8a0f109d6af40df872c867",
+  "model_forward_calls": 2,
+  "backward_calls": 1,
+  "optimizer_updates": 0,
+  "training_ready": false,
+  "installed": false,
+  "limits": "GOLD source-label roundtrip and random-model gradient preflight, not prediction accuracy, free rollout, musicity, source admission or latency certification. Predicted onset/silence/duration may disagree; no output repairs."
+}
