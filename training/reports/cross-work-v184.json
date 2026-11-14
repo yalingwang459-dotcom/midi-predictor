@@ -1,0 +1,62 @@
+{
+  "status": "CROSS_WORK_SCHEMA_AUDIT_ONLY",
+  "works": 1,
+  "lines": [
+    {
+      "line": "allemande",
+      "rows": 1021,
+      "attacks": 1022,
+      "ties": 0,
+      "old_events_identical": true,
+      "observer_midi_identical": true,
+      "native_attack_pitch_order_identical": true,
+      "prefix_checks": 1021,
+      "tsv_sha256": "0d800fad96f57712a7d1ef9f090f68d72192565546fb0bb735b1232e0dcc046e",
+      "baseline_midi_sha256": "d902ec5d8b1a42acffbf75508f35fb949eb912858f081dcb948a169b10e3885b"
+    },
+    {
+      "line": "corrente",
+      "rows": 1337,
+      "attacks": 1338,
+      "ties": 6,
+      "old_events_identical": true,
+      "observer_midi_identical": true,
+      "native_attack_pitch_order_identical": true,
+      "prefix_checks": 1337,
+      "tsv_sha256": "6df1f2642e13189d4a8c8bbc574b2d542fe304898c7063f07cf6d151db5f581e",
+      "baseline_midi_sha256": "fdc84eedc20fa4c6180838957d23d93c95f289d858fcbbdca8344e65469feba7"
+    },
+    {
+      "line": "sarabande",
+      "rows": 601,
+      "attacks": 602,
+      "ties": 8,
+      "old_events_identical": true,
+      "observer_midi_identical": true,
+      "native_attack_pitch_order_identical": true,
+      "prefix_checks": 601,
+      "tsv_sha256": "f67a7662cda8b7419550a6bf012b9002b665e21aeec760ea4fc9d3a156df29e0",
+      "baseline_midi_sha256": "05686c2863207df5abc99799a692c00eac5c184b54e8e1d5c6f8ca5b07b9cb4e"
+    },
+    {
+      "line": "bouree",
+      "rows": 823,
+      "attacks": 824,
+      "ties": 0,
+      "old_events_identical": true,
+      "observer_midi_identical": true,
+      "native_attack_pitch_order_identical": true,
+      "prefix_checks": 823,
+      "tsv_sha256": "00a023be68a10a02a79724172ef44aade4a94e426d6d3e5e02c643f515a097b2",
+      "baseline_midi_sha256": "75f5cd1cf8484a2369f8e2053337cc1ab45df0bd8cb217a9aa0b62c5e4939a8f"
+    }
+  ],
+  "rows": 3782,
+  "source_archive_sha256": "345ac2b99e2221d6f0cbe359634fd8be640c5149b547f1aae2f72cfc858aae58",
+  "candidate_sha256": "c9d8ca12d1d32b37015efb868e606c0c0af0d97e7dcb4f962893f8e7a02dce81",
+  "optimizer_updates": 0,
+  "models_loaded": false,
+  "training_admitted": false,
+  "installed": false,
+  "scope": "Historical research TRAIN source, unseen by fresh Op50-only v173-v183 weights; reused regression, not untouched evaluation. Four movements are one work. Boismortier Op40 and reserved evaluation unchanged. No output repair or source-successor labels on generated histories. Vocabulary compatibility and cross-work optimizer trial remain pending."
+}

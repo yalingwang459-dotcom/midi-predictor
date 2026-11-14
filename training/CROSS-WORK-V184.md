@@ -1,0 +1,13 @@
+# Cross-work causal schema audit v184
+
+The v183 current-note cue trial did not improve repeated two-pitch loops. This stage checks additional whole source lines before running another optimizer trial. It does not claim a musicality improvement.
+
+BWV1013's Allemande, Corrente, Sarabande and Bourrée are four movements of **one work**, grouped as `BachJS:BWV1013:all-editions`. The original edition declares Public Domain; provenance remains in the v119 source report and immutable originals. These sources were used in historical research TRAIN experiments. They are unseen by the fresh Op50-only v173–v183 weights, but are **reused regression material, not untouched evaluation**. Boismortier Op40 and other reserved sets remain reserved.
+
+`scripts/audit-cross-work-v184.py` reads the archived whole-movement wrappers, recompiles baseline and current deferred Staff observer versions, and requires exact MIDI message equality. It rejects polyphonic reference MIDI rather than selecting a highest note. The current attack/tie adapter must reproduce native attack pitch order. Every source next-attack example is checked using only raw events at or before its current onset/grace moment, including the visible outgoing tie mark. First written-head duration and tie annotation must equal their full-source counterparts; future tied total lengths remain labels only.
+
+Raw notation and current-schema candidates, compiler wrappers, logs, TSV and MIDI witnesses are archived under `research-archives/cross-work-v184/`. Numerical results are in `reports/cross-work-v184.json`. The four lines retain whole source order; no cropping, note deletion, invented END, phrase or cadence labels, or generated-history source targets are introduced.
+
+No optimizer updates, model promotion, Studio/backend changes or installer. Before cross-work training, audit timing-label vocabulary coverage and freeze work-level allocation. Unknown timing categories must not silently fall back to a known label. Then compare matched training budgets and raw continuous rollouts, retaining genuine repetitions and checking cycles, contour, rhythm and listener judgments separately.
+
+Results: all 3,782 prefix checks pass; all four old traces are identical to the corrected observer, with 14 tie chains retained. 650 existing tests pass in the research environment. `scripts/check-cross-work-v184-vocabulary.py` found four duration targets and three onset targets of length `3` in Sarabande missing from the current Op50 vocabularies; all other checked timing labels are covered. No fallback was applied. See `reports/cross-work-v184-vocabulary.json`.
