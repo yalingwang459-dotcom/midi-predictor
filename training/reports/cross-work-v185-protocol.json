@@ -1,0 +1,75 @@
+{
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": [
+    "op50_only",
+    "two_works"
+  ],
+  "from_step": 1536,
+  "to_step": 1792,
+  "updates_per_run": 256,
+  "batch_size": 64,
+  "durations": [
+    "1/16",
+    "1/8",
+    "1/6",
+    "1/4",
+    "3/8",
+    "1/2",
+    "3/4",
+    "7/8",
+    "1",
+    "9/8",
+    "5/4",
+    "3/2",
+    "2",
+    "9/4",
+    "3"
+  ],
+  "waits": [
+    "0",
+    "1/4",
+    "1/2",
+    "1",
+    "3/2",
+    "3",
+    "7/2",
+    "45/4",
+    "31/2",
+    "83/2",
+    "91/2"
+  ],
+  "deltas": [
+    "1/16",
+    "1/8",
+    "1/6",
+    "1/4",
+    "3/8",
+    "1/2",
+    "3/4",
+    "7/8",
+    "1",
+    "9/8",
+    "5/4",
+    "3/2",
+    "2",
+    "9/4",
+    "4",
+    "9/2",
+    "49/4",
+    "16",
+    "42",
+    "46",
+    "3"
+  ],
+  "source_sha256": "7d5ad853c7d75520090af6676dfcbd5a78532a739dd8330e722243d5c1327b7b",
+  "parents": {
+    "17": "6b442d0d2489a21d62afdfced7d5aeaa3ddeba742bd3551974225b24640b09d5",
+    "29": "64ee93ff5c761e2e72ae3c808a1bc2da02676a29a33d5f49de46e765fd81ceee"
+  },
+  "split": "Op50 and BWV1013 complete work groups TRAIN-only sandbox; Bach historical TRAIN reuse, not untouched evaluation. All reserved sets unchanged.",
+  "comparison": "Same expanded initial tensors/AdamW/RNG/loss/clip,256updates each. Control64Op50 queries; treatment32Op50+32Bach, one uniformly sampled whole movement per step. Equal update/query budget, not equal tokens/FLOPs or Op50 exposure. Added duration3/onset3 derived only from designated TRAIN sources; no generated-history source labels, output repair or promotion.",
+  "installed": false
+}

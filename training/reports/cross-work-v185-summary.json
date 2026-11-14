@@ -1,0 +1,47 @@
+{
+  "arms": {
+    "op50_only": {
+      "op50_pitch_accuracy": 0.8607520461082458,
+      "bach_pitch_accuracy": 0.13286620811699623,
+      "op50_feedback": {
+        "generated_attacks": 2745,
+        "reached96": 17,
+        "same24_by96": 0,
+        "two_pitch_cycle8_by96": 14,
+        "same24_by160": 0,
+        "two_pitch_cycle8_by160": 14,
+        "overlaps": 79,
+        "silence_head_disagreements": 178
+      }
+    },
+    "two_works": {
+      "op50_pitch_accuracy": 0.7802585363388062,
+      "bach_pitch_accuracy": 0.26745108563486447,
+      "op50_feedback": {
+        "generated_attacks": 3188,
+        "reached96": 20,
+        "same24_by96": 0,
+        "two_pitch_cycle8_by96": 15,
+        "same24_by160": 0,
+        "two_pitch_cycle8_by160": 18,
+        "overlaps": 53,
+        "silence_head_disagreements": 115
+      }
+    }
+  },
+  "matched_complete": {
+    "op50": {
+      "both_complete160": 15,
+      "control_cycle8": 13,
+      "mixture_cycle8": 15
+    },
+    "bach": {
+      "both_complete160": 6,
+      "control_cycle8": 3,
+      "mixture_cycle8": 4
+    }
+  },
+  "initial_metrics_equal_both_arms_each_seed": true,
+  "decision": "NO_PROMOTION",
+  "musicity_verified": false
+}
