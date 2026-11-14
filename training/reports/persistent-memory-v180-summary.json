@@ -1,0 +1,34 @@
+{
+  "arms": {
+    "window128": {
+      "probes": 20,
+      "completed160": 14,
+      "invalid_stops": 6,
+      "cycle8_by96": 14,
+      "cycle8_by160": 18,
+      "same24_by160": 0,
+      "mean_train_pitch_accuracy": 0.7473560571670532,
+      "generated_transitions": 2832,
+      "overlaps": 102,
+      "overlap_rate": 0.036016949152542374,
+      "silence_head_disagreements": 194,
+      "silence_head_disagreement_rate": 0.06850282485875706
+    },
+    "persistent": {
+      "probes": 20,
+      "completed160": 16,
+      "invalid_stops": 4,
+      "cycle8_by96": 12,
+      "cycle8_by160": 16,
+      "same24_by160": 0,
+      "mean_train_pitch_accuracy": 0.7432432174682617,
+      "generated_transitions": 2870,
+      "overlaps": 120,
+      "overlap_rate": 0.041811846689895474,
+      "silence_head_disagreements": 244,
+      "silence_head_disagreement_rate": 0.08501742160278745
+    }
+  },
+  "decision": "NO_PROMOTION",
+  "scope": "SingleTRAINwork; raw failures/censoring retained, no independent generalization/musicity estimate"
+}

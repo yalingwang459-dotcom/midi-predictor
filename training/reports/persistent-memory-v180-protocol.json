@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-14",
+  "parents": {
+    "17": "d58077c73b3fca75424ea561c778a65fda823cfc0766ffbb3b1477b4638d84c5",
+    "29": "53eebc3857549c88996d991098a3da5a5036016e28beef5e179bcc07784029be"
+  },
+  "arms": [
+    "window128",
+    "persistent"
+  ],
+  "seeds": [
+    17,
+    29
+  ],
+  "from_step": 1024,
+  "to_step": 1280,
+  "batch_size": 64,
+  "new_updates_per_run": 256,
+  "comparison": "Same33input48hiddenGRU parameters/initial model+AdamW+RNG/source query IDs/labels/objective/clip; reset128window vs full causal completed-past states with current-duration-masked query. Same update/query budget, not token/FLOP budget. Persistent inference retains state before current and reprocesses current when it becomes past.",
+  "scope": "Same isolated singleOp50TRAIN-only sandbox,851source queries; no heldout/generalization or global admission. True-source sequence queries only; no generated gold labels. All40free probes160steps, early failures kept; no output repair.",
+  "promotion_allowed": false,
+  "installed": false
+}

@@ -1,0 +1,161 @@
+{
+  "results": [
+    {
+      "seed": 17,
+      "candidate_index": 0,
+      "stop": "horizon_completed",
+      "generated_attacks": 160,
+      "first_exact_cache_state_repeat": null
+    },
+    {
+      "seed": 17,
+      "candidate_index": 1,
+      "stop": "horizon_completed",
+      "generated_attacks": 160,
+      "first_exact_cache_state_repeat": null
+    },
+    {
+      "seed": 17,
+      "candidate_index": 8,
+      "stop": "horizon_completed",
+      "generated_attacks": 160,
+      "first_exact_cache_state_repeat": null
+    },
+    {
+      "seed": 17,
+      "candidate_index": 32,
+      "stop": "horizon_completed",
+      "generated_attacks": 160,
+      "first_exact_cache_state_repeat": null
+    },
+    {
+      "seed": 17,
+      "candidate_index": 64,
+      "stop": "horizon_completed",
+      "generated_attacks": 160,
+      "first_exact_cache_state_repeat": null
+    },
+    {
+      "seed": 17,
+      "candidate_index": 128,
+      "stop": "horizon_completed",
+      "generated_attacks": 160,
+      "first_exact_cache_state_repeat": null
+    },
+    {
+      "seed": 17,
+      "candidate_index": 256,
+      "stop": "horizon_completed",
+      "generated_attacks": 160,
+      "first_exact_cache_state_repeat": null
+    },
+    {
+      "seed": 17,
+      "candidate_index": 400,
+      "stop": "horizon_completed",
+      "generated_attacks": 160,
+      "first_exact_cache_state_repeat": null
+    },
+    {
+      "seed": 17,
+      "candidate_index": 600,
+      "stop": "horizon_completed",
+      "generated_attacks": 160,
+      "first_exact_cache_state_repeat": null
+    },
+    {
+      "seed": 17,
+      "candidate_index": 800,
+      "stop": "horizon_completed",
+      "generated_attacks": 160,
+      "first_exact_cache_state_repeat": null
+    },
+    {
+      "seed": 29,
+      "candidate_index": 0,
+      "stop": "horizon_completed",
+      "generated_attacks": 160,
+      "first_exact_cache_state_repeat": null
+    },
+    {
+      "seed": 29,
+      "candidate_index": 1,
+      "stop": "horizon_completed",
+      "generated_attacks": 160,
+      "first_exact_cache_state_repeat": null
+    },
+    {
+      "seed": 29,
+      "candidate_index": 8,
+      "stop": "invalid_raw_output",
+      "generated_attacks": 82,
+      "first_exact_cache_state_repeat": null
+    },
+    {
+      "seed": 29,
+      "candidate_index": 32,
+      "stop": "horizon_completed",
+      "generated_attacks": 160,
+      "first_exact_cache_state_repeat": null
+    },
+    {
+      "seed": 29,
+      "candidate_index": 64,
+      "stop": "invalid_raw_output",
+      "generated_attacks": 128,
+      "first_exact_cache_state_repeat": null
+    },
+    {
+      "seed": 29,
+      "candidate_index": 128,
+      "stop": "invalid_raw_output",
+      "generated_attacks": 57,
+      "first_exact_cache_state_repeat": null
+    },
+    {
+      "seed": 29,
+      "candidate_index": 256,
+      "stop": "horizon_completed",
+      "generated_attacks": 160,
+      "first_exact_cache_state_repeat": null
+    },
+    {
+      "seed": 29,
+      "candidate_index": 400,
+      "stop": "horizon_completed",
+      "generated_attacks": 160,
+      "first_exact_cache_state_repeat": null
+    },
+    {
+      "seed": 29,
+      "candidate_index": 600,
+      "stop": "horizon_completed",
+      "generated_attacks": 160,
+      "first_exact_cache_state_repeat": null
+    },
+    {
+      "seed": 29,
+      "candidate_index": 800,
+      "stop": "invalid_raw_output",
+      "generated_attacks": 63,
+      "first_exact_cache_state_repeat": null
+    }
+  ],
+  "raw_decisions_replayed": 2894,
+  "generated_full_prefix_recompute_checks": 75,
+  "exact_cache_repeat_cases": 0,
+  "max_cached_tensor_elements": 81,
+  "cache_shapes": {
+    "before": [
+      1,
+      1,
+      48
+    ],
+    "current": [
+      33
+    ]
+  },
+  "no_autograd_history_retained": true,
+  "optimizer_updates": 0,
+  "limits": "Cache tensors only, not total process/model memory. No exact repeat within160does not mean absence of effective forgetting or behavioral loops; cache state can still converge despite no explicit window reset."
+}

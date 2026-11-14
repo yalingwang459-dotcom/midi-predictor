@@ -1,0 +1,86 @@
+{
+  "results": [
+    {
+      "arm": "window128",
+      "seed": 17,
+      "repeats": {
+        "tp": 10,
+        "fp": 4,
+        "fn": 2,
+        "positive_positions": 12,
+        "precision": 0.7142857142857143,
+        "recall": 0.8333333333333334
+      },
+      "silence_head": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 16,
+        "positive_positions": 23,
+        "precision": 1.0,
+        "recall": 0.30434782608695654
+      }
+    },
+    {
+      "arm": "persistent",
+      "seed": 17,
+      "repeats": {
+        "tp": 10,
+        "fp": 4,
+        "fn": 2,
+        "positive_positions": 12,
+        "precision": 0.7142857142857143,
+        "recall": 0.8333333333333334
+      },
+      "silence_head": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 16,
+        "positive_positions": 23,
+        "precision": 1.0,
+        "recall": 0.30434782608695654
+      }
+    },
+    {
+      "arm": "window128",
+      "seed": 29,
+      "repeats": {
+        "tp": 10,
+        "fp": 4,
+        "fn": 2,
+        "positive_positions": 12,
+        "precision": 0.7142857142857143,
+        "recall": 0.8333333333333334
+      },
+      "silence_head": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 14,
+        "positive_positions": 23,
+        "precision": 1.0,
+        "recall": 0.391304347826087
+      }
+    },
+    {
+      "arm": "persistent",
+      "seed": 29,
+      "repeats": {
+        "tp": 10,
+        "fp": 4,
+        "fn": 2,
+        "positive_positions": 12,
+        "precision": 0.7142857142857143,
+        "recall": 0.8333333333333334
+      },
+      "silence_head": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 14,
+        "positive_positions": 23,
+        "precision": 1.0,
+        "recall": 0.391304347826087
+      }
+    }
+  ],
+  "optimizer_updates": 0,
+  "scope": "Same TRAIN work/positions only, not heldout or musicity. Silence head assessed separately from onset-implied gaps."
+}
