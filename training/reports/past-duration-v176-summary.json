@@ -1,0 +1,40 @@
+{
+  "arms": {
+    "control": {
+      "completed96": 18,
+      "out_of_range_stops": 2,
+      "same24": 0,
+      "two_pitch_cycle8": 16,
+      "overlaps": 81,
+      "silence_head_disagreements": 168,
+      "mean_train_pitch_accuracy": 0.5528789758682251,
+      "repeats_retained_per_seed": [
+        6,
+        3
+      ],
+      "silence_detected_per_seed": [
+        0,
+        0
+      ]
+    },
+    "past_duration": {
+      "completed96": 18,
+      "out_of_range_stops": 2,
+      "same24": 0,
+      "two_pitch_cycle8": 17,
+      "overlaps": 77,
+      "silence_head_disagreements": 143,
+      "mean_train_pitch_accuracy": 0.555229127407074,
+      "repeats_retained_per_seed": [
+        6,
+        3
+      ],
+      "silence_detected_per_seed": [
+        0,
+        0
+      ]
+    }
+  },
+  "decision": "REJECT_PROMOTION",
+  "scope": "Single same TRAIN work; input ablation/feedback diagnostics are not generalization or musicality approval"
+}

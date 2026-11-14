@@ -1,0 +1,30 @@
+{
+  "results": [
+    {
+      "seed": 17,
+      "new_column_weight_norm": 2.3544957637786865,
+      "same_train_argmax_changes_when_ablated": [
+        37,
+        1,
+        45,
+        0,
+        45
+      ],
+      "scope": "Input ablation at fixed trained treatment weights; not a separate heldout or retraining advantage estimate"
+    },
+    {
+      "seed": 29,
+      "new_column_weight_norm": 2.037299633026123,
+      "same_train_argmax_changes_when_ablated": [
+        16,
+        0,
+        6,
+        0,
+        4
+      ],
+      "scope": "Input ablation at fixed trained treatment weights; not a separate heldout or retraining advantage estimate"
+    }
+  ],
+  "control_new_columns_exact_zero": true,
+  "optimizer_updates": 0
+}

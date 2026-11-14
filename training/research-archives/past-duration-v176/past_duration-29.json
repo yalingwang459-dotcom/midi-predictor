@@ -1,0 +1,85 @@
+{
+  "arm": "past_duration",
+  "seed": 29,
+  "curve": [
+    {
+      "step": 512,
+      "source_fit_loss": 2.5066728591918945,
+      "source_fit_head_accuracy": [
+        0.4465335011482239,
+        0.9764982461929321,
+        0.6897767186164856,
+        0.9717791676521301
+      ],
+      "source_fit_onset_accuracy": 0.6846625804901123,
+      "scope": "same TRAIN work/positions, no heldout estimate",
+      "source_changes": {
+        "true_repeats": 12,
+        "repeats_retained": 0,
+        "true_positive_silences": 23,
+        "silences_detected": 0,
+        "source_cycle_exits": 121,
+        "cycle_exits_exact": 33,
+        "exits_wrongly_returning_B": 37,
+        "predicted_semitone_steps": 446
+      }
+    },
+    {
+      "step": 640,
+      "source_fit_loss": 2.174398422241211,
+      "source_fit_head_accuracy": [
+        0.4970622658729553,
+        0.9764982461929321,
+        0.7955346703529358,
+        0.9717791676521301
+      ],
+      "source_fit_onset_accuracy": 0.7914110422134399,
+      "scope": "same TRAIN work/positions, no heldout estimate",
+      "source_changes": {
+        "true_repeats": 12,
+        "repeats_retained": 1,
+        "true_positive_silences": 23,
+        "silences_detected": 0,
+        "source_cycle_exits": 121,
+        "cycle_exits_exact": 40,
+        "exits_wrongly_returning_B": 33,
+        "predicted_semitone_steps": 437
+      }
+    },
+    {
+      "step": 768,
+      "source_fit_loss": 1.91303288936615,
+      "source_fit_head_accuracy": [
+        0.5522913932800293,
+        0.9764982461929321,
+        0.8237367868423462,
+        0.9717791676521301
+      ],
+      "source_fit_onset_accuracy": 0.8220859169960022,
+      "scope": "same TRAIN work/positions, no heldout estimate",
+      "source_changes": {
+        "true_repeats": 12,
+        "repeats_retained": 3,
+        "true_positive_silences": 23,
+        "silences_detected": 0,
+        "source_cycle_exits": 121,
+        "cycle_exits_exact": 41,
+        "exits_wrongly_returning_B": 33,
+        "predicted_semitone_steps": 414
+      }
+    }
+  ],
+  "feedback": {
+    "stops": {
+      "horizon_completed": 8,
+      "invalid_raw_output": 2
+    },
+    "generated_attacks": 946,
+    "same24_cases": 0,
+    "two_pitch_cycle8_cases": 7,
+    "overlaps": 17,
+    "silence_head_disagreements": 33
+  },
+  "feedback_sha256": "6da133b364eca5945f37d1034415964d4864e81fb8abaddc34fddf79c35d8d42",
+  "final_checkpoint_sha256": "6879e066fbe9f73f726a37f65e1db998cc49ec3f82c2e659d8cbbd4e7891d4a1"
+}

@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-14",
+  "parents": {
+    "17": "34805b1be9b4372388f98eb6c5a505f54c772331f25882d7adb9519af16f3453",
+    "29": "3a8a72c6bac0be9dfdef4e8fa13a5d377f4c2245f35a2560403708489ffc9ec0"
+  },
+  "arms": [
+    "control",
+    "past_duration"
+  ],
+  "seeds": [
+    17,
+    29
+  ],
+  "from_step": 512,
+  "to_step": 768,
+  "new_updates_per_run": 256,
+  "batch_size": 64,
+  "source_candidate_sha256": "2d99767ab4d4afc7e2dc4fb1448879a9504fb178ac7ee0a7c2f1f4de26527da5",
+  "comparison": "Same parent/model/AdamW/RNG/source IDs/labels/objective/budget. Add2zero-initialized GRU columns and optimizer moments in BOTHarms; controlalwayszero, treatmentpastlog1pduration+knownmask. Current attack duration hidden in BOTHpaths.",
+  "scope": "Same isolated one-work TRAIN-only Op50sandbox, not heldout/cross-style/global admission. All visible-duration claims must pass prefix audit. No pitch/loop/output repair.",
+  "promotion_allowed": false,
+  "installed": false
+}

@@ -1,0 +1,29 @@
+/workspace/midi-predictor/scripts/audit-past-duration-effect-v176.py:13: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  model=PastDurationTimelineModel(len(vocab['durations']),len(vocab['waits']),len(deltas));saved=torch.load(folder/f'{arm}-{seed}-768.pt',weights_only=False);model.load_state_dict(saved['model']);model.eval();norm=float(model.rnn.weight_ih_l0[:,-2:].norm())
+[
+  {
+    "seed": 17,
+    "new_column_weight_norm": 2.3544957637786865,
+    "same_train_argmax_changes_when_ablated": [
+      37,
+      1,
+      45,
+      0,
+      45
+    ],
+    "scope": "Input ablation at fixed trained treatment weights; not a separate heldout or retraining advantage estimate"
+  },
+  {
+    "seed": 29,
+    "new_column_weight_norm": 2.037299633026123,
+    "same_train_argmax_changes_when_ablated": [
+      16,
+      0,
+      6,
+      0,
+      4
+    ],
+    "scope": "Input ablation at fixed trained treatment weights; not a separate heldout or retraining advantage estimate"
+  }
+]

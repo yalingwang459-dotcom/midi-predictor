@@ -1,0 +1,84 @@
+{
+  "arm": "control",
+  "seed": 17,
+  "curve": [
+    {
+      "step": 512,
+      "source_fit_loss": 2.621799945831299,
+      "source_fit_head_accuracy": [
+        0.4430082142353058,
+        0.9764982461929321,
+        0.6662749648094177,
+        0.9717791676521301
+      ],
+      "source_fit_onset_accuracy": 0.6638036966323853,
+      "scope": "same TRAIN work/positions, no heldout estimate",
+      "source_changes": {
+        "true_repeats": 12,
+        "repeats_retained": 0,
+        "true_positive_silences": 23,
+        "silences_detected": 0,
+        "source_cycle_exits": 121,
+        "cycle_exits_exact": 34,
+        "exits_wrongly_returning_B": 34,
+        "predicted_semitone_steps": 514
+      }
+    },
+    {
+      "step": 640,
+      "source_fit_loss": 2.2565319538116455,
+      "source_fit_head_accuracy": [
+        0.500587522983551,
+        0.9764982461929321,
+        0.7649824023246765,
+        0.9717791676521301
+      ],
+      "source_fit_onset_accuracy": 0.7631902098655701,
+      "scope": "same TRAIN work/positions, no heldout estimate",
+      "source_changes": {
+        "true_repeats": 12,
+        "repeats_retained": 4,
+        "true_positive_silences": 23,
+        "silences_detected": 0,
+        "source_cycle_exits": 121,
+        "cycle_exits_exact": 37,
+        "exits_wrongly_returning_B": 34,
+        "predicted_semitone_steps": 482
+      }
+    },
+    {
+      "step": 768,
+      "source_fit_loss": 1.970015287399292,
+      "source_fit_head_accuracy": [
+        0.5581668615341187,
+        0.977673351764679,
+        0.8178613185882568,
+        0.9717791676521301
+      ],
+      "source_fit_onset_accuracy": 0.8110429644584656,
+      "scope": "same TRAIN work/positions, no heldout estimate",
+      "source_changes": {
+        "true_repeats": 12,
+        "repeats_retained": 6,
+        "true_positive_silences": 23,
+        "silences_detected": 0,
+        "source_cycle_exits": 121,
+        "cycle_exits_exact": 41,
+        "exits_wrongly_returning_B": 34,
+        "predicted_semitone_steps": 436
+      }
+    }
+  ],
+  "feedback": {
+    "stops": {
+      "horizon_completed": 10
+    },
+    "generated_attacks": 960,
+    "same24_cases": 0,
+    "two_pitch_cycle8_cases": 10,
+    "overlaps": 49,
+    "silence_head_disagreements": 105
+  },
+  "feedback_sha256": "9445fff8c33017ee078bd4bc2799b5d387e2b2d94b182bcb08b99fc324faafab",
+  "final_checkpoint_sha256": "38deaf18295211673209e744e2575cf0988f461e1bef562f3f1f92b3c2fdfd8d"
+}
