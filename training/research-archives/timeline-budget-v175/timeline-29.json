@@ -1,0 +1,88 @@
+{
+  "arm": "timeline",
+  "seed": 29,
+  "new_updates": 256,
+  "parent_checkpoint_sha256": "be1c4eec953f8fbc91755b22859bfeec02b470b668415411fffeecfb3eea5833",
+  "final_checkpoint_sha256": "3a8a72c6bac0be9dfdef4e8fa13a5d377f4c2245f35a2560403708489ffc9ec0",
+  "curve": [
+    {
+      "step": 256,
+      "source_fit_loss": 3.1921284198760986,
+      "source_fit_head_accuracy": [
+        0.3207990527153015,
+        0.9764982461929321,
+        0.4994124472141266,
+        0.9717791676521301
+      ],
+      "source_fit_onset_accuracy": 0.47116565704345703,
+      "scope": "same TRAIN work/positions, no heldout estimate",
+      "source_changes": {
+        "true_repeats": 12,
+        "repeats_retained": 0,
+        "true_positive_silences": 23,
+        "silences_detected": 0,
+        "source_cycle_exits": 121,
+        "cycle_exits_exact": 20,
+        "exits_wrongly_returning_B": 23,
+        "predicted_semitone_steps": 602
+      }
+    },
+    {
+      "step": 384,
+      "source_fit_loss": 2.846506357192993,
+      "source_fit_head_accuracy": [
+        0.3983548879623413,
+        0.9764982461929321,
+        0.619271457195282,
+        0.9717791676521301
+      ],
+      "source_fit_onset_accuracy": 0.6061349511146545,
+      "scope": "same TRAIN work/positions, no heldout estimate",
+      "source_changes": {
+        "true_repeats": 12,
+        "repeats_retained": 0,
+        "true_positive_silences": 23,
+        "silences_detected": 0,
+        "source_cycle_exits": 121,
+        "cycle_exits_exact": 30,
+        "exits_wrongly_returning_B": 38,
+        "predicted_semitone_steps": 496
+      }
+    },
+    {
+      "step": 512,
+      "source_fit_loss": 2.5066728591918945,
+      "source_fit_head_accuracy": [
+        0.4465335011482239,
+        0.9764982461929321,
+        0.6897767186164856,
+        0.9717791676521301
+      ],
+      "source_fit_onset_accuracy": 0.6846625804901123,
+      "scope": "same TRAIN work/positions, no heldout estimate",
+      "source_changes": {
+        "true_repeats": 12,
+        "repeats_retained": 0,
+        "true_positive_silences": 23,
+        "silences_detected": 0,
+        "source_cycle_exits": 121,
+        "cycle_exits_exact": 33,
+        "exits_wrongly_returning_B": 37,
+        "predicted_semitone_steps": 446
+      }
+    }
+  ],
+  "feedback": {
+    "stops": {
+      "horizon_completed": 10
+    },
+    "generated_attacks": 960,
+    "same24_cases": 0,
+    "two_pitch_cycle8_cases": 10,
+    "directional24_cases": 0,
+    "varied_duration_cases": 9,
+    "overlaps": 21,
+    "silence_head_disagreements": 43
+  },
+  "feedback_sha256": "c3f166402078faed7672b3ccacdf19e2a12bd9e30eba4b6a2048d0a2e74293b7"
+}

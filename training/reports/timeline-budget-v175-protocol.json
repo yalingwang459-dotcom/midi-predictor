@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-14",
+  "parent_report_sha256": "8cc345843ab53165be1bbf5373abfab4aa4610fb3d3b5cafab235eeed6ff09da",
+  "diagnosis_sha256": "e7964adc152a1f3595b525dbd821b6b805e5e820a7160cd7c8a5649b14c100a3",
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": [
+    "written",
+    "timeline"
+  ],
+  "resume_from": 256,
+  "finish_at": 512,
+  "new_updates_per_run": 256,
+  "batch_size": 64,
+  "continuation": "Restore parent model/AdamW/RNG; same uninterrupted shuffled-pass source schedule, same labels/weights/loss/gradientclip. All4parents included.",
+  "scope": "Same singleOp50TRAIN-only sandbox. No validation/test/generalization claim or global admission; prior budget continuation v159known, not a novel guaranteed cure.",
+  "promotion_allowed": false,
+  "installed": false
+}
