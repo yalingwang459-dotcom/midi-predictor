@@ -1,0 +1,40 @@
+{
+  "version": 186,
+  "train_groups": [
+    "BeethovenL:Romances:Op40+Op50",
+    "BachJS:BWV1013:all-editions",
+    "QuantzJJ:GieddesI17:mu6310.0860",
+    "FosterSC:SlumberMyDarling:all-arrangements"
+  ],
+  "development_groups": [
+    "GriegE:Op5:collection"
+  ],
+  "sources": [
+    {
+      "batch": "barline-execution-v120",
+      "slug": "quantz-allegro",
+      "line": "quantz-allegro:staffFlute",
+      "split": "train_candidate",
+      "full": "executed"
+    },
+    {
+      "batch": "vocal-expansion-v120",
+      "slug": "grieg-op5-no3",
+      "line": "grieg-op5-no3:sopNotes",
+      "split": "development",
+      "full": "unfolded"
+    },
+    {
+      "batch": "vocal-expansion-v120-additional",
+      "slug": "foster-slumber",
+      "line": "foster-slumber:MEL",
+      "split": "train_candidate",
+      "full": "unfolded"
+    }
+  ],
+  "protected": "Existing v112 evaluation and all Boismortier Op40 unchanged; no training admission.",
+  "history": "All additional sources historically used as TRAIN in earlier research. Current v173-v185 fresh Op50/Bach lineage has not optimized Grieg/Quantz/Foster. Prospective development split, not historically untouched or final blind test.",
+  "rules": "Freeze before loading new source model outputs. Entire groups/editions stay together, no dev labels for class construction or optimization; unknown timing labels explicitly masked in evaluation. Accompanied lines retain source role; not certified unaccompanied melodies. No source retrieval at prediction.",
+  "optimizer_updates": 0,
+  "installed": false
+}
