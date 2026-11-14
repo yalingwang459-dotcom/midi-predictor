@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-14",
+  "windows": [
+    64,
+    128
+  ],
+  "seeds": [
+    17,
+    29
+  ],
+  "parent_sha256": {
+    "17": "7f9d5185f564bcebc2a1a37dbf1dc9c2a6d7fb4cdca6016fae5398d1428d4d56",
+    "29": "6879e066fbe9f73f726a37f65e1db998cc49ec3f82c2e659d8cbbd4e7891d4a1"
+  },
+  "from_step": 768,
+  "to_step": 1024,
+  "new_updates_per_run": 256,
+  "batch_size": 64,
+  "comparison": "Same33input48hiddenGRU parameters/parent model/AdamW/RNG/source IDs/targets/loss/clip; only visible history maximum64or128. Same sample/update budget, NOTsame token/FLOP cost.",
+  "scope": "Isolated singleOp50TRAIN-only sandbox,851positions. No new sources, heldout or global admission. All40feedback probes to160steps; first96 and160metrics both retained, early stops failures. No repairs.",
+  "preflight": "64batch bitexact to frozen v176on all851rows;13visible-prefix checks for128before training, full851audit separate",
+  "promotion_allowed": false,
+  "installed": false
+}

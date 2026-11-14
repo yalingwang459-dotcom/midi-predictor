@@ -1,0 +1,322 @@
+{
+  "complete": true,
+  "protocol_sha256": "0df543a6effd81142f3ca16f73a552d6e8020320a6d7b5d3b0ad8dfe4c952d7c",
+  "new_optimizer_updates": 1024,
+  "results": [
+    {
+      "window": 64,
+      "seed": 17,
+      "curve": [
+        {
+          "step": 768,
+          "source_fit_loss": 1.9619773626327515,
+          "source_fit_head_accuracy": [
+            0.5581668615341187,
+            0.978848397731781,
+            0.8213865756988525,
+            0.9717791676521301
+          ],
+          "source_fit_onset_accuracy": 0.8159509301185608,
+          "scope": "same TRAIN work/positions, no heldout estimate"
+        },
+        {
+          "step": 896,
+          "source_fit_loss": 1.7099225521087646,
+          "source_fit_head_accuracy": [
+            0.619271457195282,
+            0.977673351764679,
+            0.8448883891105652,
+            0.9717791676521301
+          ],
+          "source_fit_onset_accuracy": 0.8564417362213135,
+          "scope": "same TRAIN work/positions, no heldout estimate",
+          "source_changes": {
+            "true_repeats": 12,
+            "repeats_retained": 6,
+            "true_positive_silences": 23,
+            "silences_detected": 0,
+            "source_cycle_exits": 121,
+            "cycle_exits_exact": 49,
+            "exits_wrongly_returning_B": 36,
+            "predicted_semitone_steps": 450
+          }
+        },
+        {
+          "step": 1024,
+          "source_fit_loss": 1.492195963859558,
+          "source_fit_head_accuracy": [
+            0.6733254790306091,
+            0.977673351764679,
+            0.8625146746635437,
+            0.9742331504821777
+          ],
+          "source_fit_onset_accuracy": 0.8699386715888977,
+          "scope": "same TRAIN work/positions, no heldout estimate",
+          "source_changes": {
+            "true_repeats": 12,
+            "repeats_retained": 6,
+            "true_positive_silences": 23,
+            "silences_detected": 3,
+            "source_cycle_exits": 121,
+            "cycle_exits_exact": 57,
+            "exits_wrongly_returning_B": 38,
+            "predicted_semitone_steps": 410
+          }
+        }
+      ],
+      "feedback": {
+        "stops": {
+          "invalid_raw_output": 4,
+          "horizon_completed": 6
+        },
+        "generated_attacks": 1252,
+        "reached96": 6,
+        "same24_by96": 0,
+        "two_pitch_cycle8_by96": 8,
+        "same24_by160": 0,
+        "two_pitch_cycle8_by160": 9,
+        "overlaps": 48,
+        "silence_head_disagreements": 93
+      },
+      "feedback_sha256": "b82c09f55f487a55820e2e6d94951ff54b07a5d7e4227569dba37936c7a5e650",
+      "final_checkpoint_sha256": "9d38a2b39dbce79cfc66955338c385117ae380072063e15ce65a0c46a3ccf5dd"
+    },
+    {
+      "window": 128,
+      "seed": 17,
+      "curve": [
+        {
+          "step": 768,
+          "source_fit_loss": 1.982890009880066,
+          "source_fit_head_accuracy": [
+            0.5569917559623718,
+            0.978848397731781,
+            0.8119859099388123,
+            0.9717791676521301
+          ],
+          "source_fit_onset_accuracy": 0.8061349987983704,
+          "scope": "same TRAIN work/positions, no heldout estimate"
+        },
+        {
+          "step": 896,
+          "source_fit_loss": 1.7378181219100952,
+          "source_fit_head_accuracy": [
+            0.6145710945129395,
+            0.978848397731781,
+            0.8484136462211609,
+            0.9717791676521301
+          ],
+          "source_fit_onset_accuracy": 0.8552147150039673,
+          "scope": "same TRAIN work/positions, no heldout estimate",
+          "source_changes": {
+            "true_repeats": 12,
+            "repeats_retained": 6,
+            "true_positive_silences": 23,
+            "silences_detected": 0,
+            "source_cycle_exits": 121,
+            "cycle_exits_exact": 47,
+            "exits_wrongly_returning_B": 39,
+            "predicted_semitone_steps": 447
+          }
+        },
+        {
+          "step": 1024,
+          "source_fit_loss": 1.5269620418548584,
+          "source_fit_head_accuracy": [
+            0.6603995561599731,
+            0.9764982461929321,
+            0.8648648858070374,
+            0.9742331504821777
+          ],
+          "source_fit_onset_accuracy": 0.8711656332015991,
+          "scope": "same TRAIN work/positions, no heldout estimate",
+          "source_changes": {
+            "true_repeats": 12,
+            "repeats_retained": 6,
+            "true_positive_silences": 23,
+            "silences_detected": 3,
+            "source_cycle_exits": 121,
+            "cycle_exits_exact": 55,
+            "exits_wrongly_returning_B": 35,
+            "predicted_semitone_steps": 418
+          }
+        }
+      ],
+      "feedback": {
+        "stops": {
+          "horizon_completed": 9,
+          "invalid_raw_output": 1
+        },
+        "generated_attacks": 1573,
+        "reached96": 10,
+        "same24_by96": 0,
+        "two_pitch_cycle8_by96": 8,
+        "same24_by160": 0,
+        "two_pitch_cycle8_by160": 9,
+        "overlaps": 137,
+        "silence_head_disagreements": 218
+      },
+      "feedback_sha256": "78ea2be83f4b2f0e86584d60b3fa599a69cb971f16897fa6ede3006618087c93",
+      "final_checkpoint_sha256": "d58077c73b3fca75424ea561c778a65fda823cfc0766ffbb3b1477b4638d84c5"
+    },
+    {
+      "window": 64,
+      "seed": 29,
+      "curve": [
+        {
+          "step": 768,
+          "source_fit_loss": 1.91303288936615,
+          "source_fit_head_accuracy": [
+            0.5522913932800293,
+            0.9764982461929321,
+            0.8237367868423462,
+            0.9717791676521301
+          ],
+          "source_fit_onset_accuracy": 0.8220859169960022,
+          "scope": "same TRAIN work/positions, no heldout estimate"
+        },
+        {
+          "step": 896,
+          "source_fit_loss": 1.6824108362197876,
+          "source_fit_head_accuracy": [
+            0.6263219714164734,
+            0.9753231406211853,
+            0.8413631319999695,
+            0.9730061292648315
+          ],
+          "source_fit_onset_accuracy": 0.8478527665138245,
+          "scope": "same TRAIN work/positions, no heldout estimate",
+          "source_changes": {
+            "true_repeats": 12,
+            "repeats_retained": 7,
+            "true_positive_silences": 23,
+            "silences_detected": 1,
+            "source_cycle_exits": 121,
+            "cycle_exits_exact": 53,
+            "exits_wrongly_returning_B": 34,
+            "predicted_semitone_steps": 399
+          }
+        },
+        {
+          "step": 1024,
+          "source_fit_loss": 1.4908506870269775,
+          "source_fit_head_accuracy": [
+            0.6721504330635071,
+            0.9764982461929321,
+            0.8554641604423523,
+            0.9754601120948792
+          ],
+          "source_fit_onset_accuracy": 0.8699386715888977,
+          "scope": "same TRAIN work/positions, no heldout estimate",
+          "source_changes": {
+            "true_repeats": 12,
+            "repeats_retained": 9,
+            "true_positive_silences": 23,
+            "silences_detected": 4,
+            "source_cycle_exits": 121,
+            "cycle_exits_exact": 60,
+            "exits_wrongly_returning_B": 33,
+            "predicted_semitone_steps": 380
+          }
+        }
+      ],
+      "feedback": {
+        "stops": {
+          "horizon_completed": 7,
+          "invalid_raw_output": 3
+        },
+        "generated_attacks": 1342,
+        "reached96": 8,
+        "same24_by96": 0,
+        "two_pitch_cycle8_by96": 4,
+        "same24_by160": 0,
+        "two_pitch_cycle8_by160": 6,
+        "overlaps": 35,
+        "silence_head_disagreements": 86
+      },
+      "feedback_sha256": "de39a166862971d37865c678e1468dfbcbc178073c2ebb25c56c059da3ece484",
+      "final_checkpoint_sha256": "7942ae1e275b334fdce961927898d35fed3ec38bb9ff40df61145958cd724bd9"
+    },
+    {
+      "window": 128,
+      "seed": 29,
+      "curve": [
+        {
+          "step": 768,
+          "source_fit_loss": 1.9191210269927979,
+          "source_fit_head_accuracy": [
+            0.5475910902023315,
+            0.9764982461929321,
+            0.8237367868423462,
+            0.9717791676521301
+          ],
+          "source_fit_onset_accuracy": 0.8134969472885132,
+          "scope": "same TRAIN work/positions, no heldout estimate"
+        },
+        {
+          "step": 896,
+          "source_fit_loss": 1.710654377937317,
+          "source_fit_head_accuracy": [
+            0.6133959889411926,
+            0.9753231406211853,
+            0.8413631319999695,
+            0.9730061292648315
+          ],
+          "source_fit_onset_accuracy": 0.8453987836837769,
+          "scope": "same TRAIN work/positions, no heldout estimate",
+          "source_changes": {
+            "true_repeats": 12,
+            "repeats_retained": 7,
+            "true_positive_silences": 23,
+            "silences_detected": 1,
+            "source_cycle_exits": 121,
+            "cycle_exits_exact": 53,
+            "exits_wrongly_returning_B": 35,
+            "predicted_semitone_steps": 397
+          }
+        },
+        {
+          "step": 1024,
+          "source_fit_loss": 1.5139120817184448,
+          "source_fit_head_accuracy": [
+            0.6650998592376709,
+            0.9753231406211853,
+            0.8554641604423523,
+            0.9742331504821777
+          ],
+          "source_fit_onset_accuracy": 0.8687116503715515,
+          "scope": "same TRAIN work/positions, no heldout estimate",
+          "source_changes": {
+            "true_repeats": 12,
+            "repeats_retained": 9,
+            "true_positive_silences": 23,
+            "silences_detected": 3,
+            "source_cycle_exits": 121,
+            "cycle_exits_exact": 59,
+            "exits_wrongly_returning_B": 32,
+            "predicted_semitone_steps": 387
+          }
+        }
+      ],
+      "feedback": {
+        "stops": {
+          "horizon_completed": 9,
+          "invalid_raw_output": 1
+        },
+        "generated_attacks": 1495,
+        "reached96": 9,
+        "same24_by96": 0,
+        "two_pitch_cycle8_by96": 6,
+        "same24_by160": 0,
+        "two_pitch_cycle8_by160": 6,
+        "overlaps": 24,
+        "silence_head_disagreements": 82
+      },
+      "feedback_sha256": "e0ea7fd310d188799031552ab357f9cf2917ff793b753d18993efdc811cb15a5",
+      "final_checkpoint_sha256": "53eebc3857549c88996d991098a3da5a5036016e28beef5e179bcc07784029be"
+    }
+  ],
+  "promoted": false,
+  "installed": false,
+  "scope": "Isolated singleOp50TRAIN-only sandbox,851positions. No new sources, heldout or global admission. All40feedback probes to160steps; first96 and160metrics both retained, early stops failures. No repairs."
+}

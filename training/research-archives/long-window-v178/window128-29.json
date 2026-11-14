@@ -1,0 +1,78 @@
+{
+  "window": 128,
+  "seed": 29,
+  "curve": [
+    {
+      "step": 768,
+      "source_fit_loss": 1.9191210269927979,
+      "source_fit_head_accuracy": [
+        0.5475910902023315,
+        0.9764982461929321,
+        0.8237367868423462,
+        0.9717791676521301
+      ],
+      "source_fit_onset_accuracy": 0.8134969472885132,
+      "scope": "same TRAIN work/positions, no heldout estimate"
+    },
+    {
+      "step": 896,
+      "source_fit_loss": 1.710654377937317,
+      "source_fit_head_accuracy": [
+        0.6133959889411926,
+        0.9753231406211853,
+        0.8413631319999695,
+        0.9730061292648315
+      ],
+      "source_fit_onset_accuracy": 0.8453987836837769,
+      "scope": "same TRAIN work/positions, no heldout estimate",
+      "source_changes": {
+        "true_repeats": 12,
+        "repeats_retained": 7,
+        "true_positive_silences": 23,
+        "silences_detected": 1,
+        "source_cycle_exits": 121,
+        "cycle_exits_exact": 53,
+        "exits_wrongly_returning_B": 35,
+        "predicted_semitone_steps": 397
+      }
+    },
+    {
+      "step": 1024,
+      "source_fit_loss": 1.5139120817184448,
+      "source_fit_head_accuracy": [
+        0.6650998592376709,
+        0.9753231406211853,
+        0.8554641604423523,
+        0.9742331504821777
+      ],
+      "source_fit_onset_accuracy": 0.8687116503715515,
+      "scope": "same TRAIN work/positions, no heldout estimate",
+      "source_changes": {
+        "true_repeats": 12,
+        "repeats_retained": 9,
+        "true_positive_silences": 23,
+        "silences_detected": 3,
+        "source_cycle_exits": 121,
+        "cycle_exits_exact": 59,
+        "exits_wrongly_returning_B": 32,
+        "predicted_semitone_steps": 387
+      }
+    }
+  ],
+  "feedback": {
+    "stops": {
+      "horizon_completed": 9,
+      "invalid_raw_output": 1
+    },
+    "generated_attacks": 1495,
+    "reached96": 9,
+    "same24_by96": 0,
+    "two_pitch_cycle8_by96": 6,
+    "same24_by160": 0,
+    "two_pitch_cycle8_by160": 6,
+    "overlaps": 24,
+    "silence_head_disagreements": 82
+  },
+  "feedback_sha256": "e0ea7fd310d188799031552ab357f9cf2917ff793b753d18993efdc811cb15a5",
+  "final_checkpoint_sha256": "53eebc3857549c88996d991098a3da5a5036016e28beef5e179bcc07784029be"
+}

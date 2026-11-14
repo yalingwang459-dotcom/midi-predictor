@@ -1,0 +1,34 @@
+{
+  "verified": [
+    {
+      "window": 64,
+      "seed": 17,
+      "optimizer_updates_replayed": 128,
+      "raw160step_cases": 10
+    },
+    {
+      "window": 128,
+      "seed": 17,
+      "optimizer_updates_replayed": 128,
+      "raw160step_cases": 10
+    },
+    {
+      "window": 64,
+      "seed": 29,
+      "optimizer_updates_replayed": 128,
+      "raw160step_cases": 10
+    },
+    {
+      "window": 128,
+      "seed": 29,
+      "optimizer_updates_replayed": 128,
+      "raw160step_cases": 10
+    }
+  ],
+  "bit_exact_optimizer_updates": 512,
+  "raw160step_cases_replayed": 40,
+  "initial_model_states_equal_per_seed": true,
+  "verification_updates_not_new_training_budget": true,
+  "promoted": false,
+  "installed": false
+}
