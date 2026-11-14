@@ -1,0 +1,34 @@
+{
+  "verified": [
+    {
+      "seed": 17,
+      "arm": "control",
+      "bit_exact_optimizer_updates": 128,
+      "raw160step_cases": 10
+    },
+    {
+      "seed": 17,
+      "arm": "visible_current",
+      "bit_exact_optimizer_updates": 128,
+      "raw160step_cases": 10
+    },
+    {
+      "seed": 29,
+      "arm": "control",
+      "bit_exact_optimizer_updates": 128,
+      "raw160step_cases": 10
+    },
+    {
+      "seed": 29,
+      "arm": "visible_current",
+      "bit_exact_optimizer_updates": 128,
+      "raw160step_cases": 10
+    }
+  ],
+  "matched_expanded_model_optimizer_rng": true,
+  "bit_exact_optimizer_updates": 512,
+  "raw160step_cases_replayed": 40,
+  "verification_updates_not_new_training_budget": true,
+  "promoted": false,
+  "installed": false
+}

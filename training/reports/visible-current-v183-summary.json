@@ -1,0 +1,48 @@
+{
+  "arms": {
+    "control": {
+      "complete160": 18,
+      "invalid_stops": 2,
+      "two_pitch_cycles_by96": 14,
+      "two_pitch_cycles_by160": 15,
+      "same24": 0,
+      "overlaps": 104,
+      "overlap_rate": 0.03445990722332671,
+      "silence_head_conflicts": 246,
+      "silence_head_conflict_rate": 0.08151093439363817,
+      "generated_transitions": 3018,
+      "mean_train_pitch_accuracy": 0.8037602603435516,
+      "cycle_exit_exact_per_seed": [
+        85,
+        80
+      ],
+      "genuine_cycle_extensions_retained_per_seed": [
+        69,
+        71
+      ]
+    },
+    "visible_current": {
+      "complete160": 17,
+      "invalid_stops": 3,
+      "two_pitch_cycles_by96": 13,
+      "two_pitch_cycles_by160": 15,
+      "same24": 0,
+      "overlaps": 111,
+      "overlap_rate": 0.037198391420911525,
+      "silence_head_conflicts": 235,
+      "silence_head_conflict_rate": 0.07875335120643431,
+      "generated_transitions": 2984,
+      "mean_train_pitch_accuracy": 0.8084606528282166,
+      "cycle_exit_exact_per_seed": [
+        85,
+        81
+      ],
+      "genuine_cycle_extensions_retained_per_seed": [
+        69,
+        71
+      ]
+    }
+  },
+  "decision": "NO_PROMOTION",
+  "scope": "Same singleTRAINwork; reused160probes, no independent quality/generalization estimate"
+}

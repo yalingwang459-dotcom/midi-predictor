@@ -1,0 +1,32 @@
+{
+  "results": [
+    {
+      "seed": 17,
+      "new_query_column_weight_norm": 3.5534799098968506,
+      "same_train_argmax_changes_when_fields_ablated": [
+        9,
+        0,
+        3,
+        2,
+        9
+      ]
+    },
+    {
+      "seed": 29,
+      "new_query_column_weight_norm": 3.5551505088806152,
+      "same_train_argmax_changes_when_fields_ablated": [
+        10,
+        1,
+        3,
+        1,
+        18
+      ]
+    }
+  ],
+  "control_columns_exact_zero": true,
+  "raw_generated_decisions_replayed": 3007,
+  "own_generated_prefix_native_cache_checks": 77,
+  "generated_metadata_from_own_predicted_flat_notes_only": true,
+  "optimizer_updates": 0,
+  "scope": "Fixed-weight input ablation/source and own-history equivalence diagnostics only, not heldout efficacy or musicity. No source labels assigned after generation diverges."
+}

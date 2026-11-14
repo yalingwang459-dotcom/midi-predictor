@@ -1,0 +1,1 @@
+Clarified proof report key past_total_or_future_current_metadata_not_leaked to unobserved_current_total_or_future_metadata_not_leaked. Assertions always masked CURRENT future-total columns, not legitimately observed completed PAST durations. Original stdout retained its initial key; no masks, results, checkpoints or optimizer computation changed.

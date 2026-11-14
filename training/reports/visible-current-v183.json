@@ -1,0 +1,312 @@
+{
+  "complete": true,
+  "protocol_sha256": "453461b052b64cbb4822fac5b09a280df9e7e45ae3d92c51724e4ba1160bed74",
+  "new_optimizer_updates": 1024,
+  "results": [
+    {
+      "arm": "control",
+      "seed": 17,
+      "curve": [
+        {
+          "step": 1280,
+          "source_fit_loss": 1.1999304294586182,
+          "source_fit_head_accuracy": [
+            0.7414805889129639,
+            0.977673351764679,
+            0.880141019821167,
+            0.979141116142273
+          ],
+          "source_fit_onset_accuracy": 0.8883435726165771,
+          "source_changes": {
+            "true_repeats_retained": 10,
+            "cycle_exits_exact": 69,
+            "genuine_cycle_extensions_retained": 67,
+            "exits_wrongly_returning_B": 30,
+            "silences_detected": 7
+          }
+        },
+        {
+          "step": 1408,
+          "source_fit_loss": 1.064227819442749,
+          "source_fit_head_accuracy": [
+            0.7720329165458679,
+            0.977673351764679,
+            0.8918918967247009,
+            0.9815950989723206
+          ],
+          "source_fit_onset_accuracy": 0.9116564393043518,
+          "source_changes": {
+            "true_repeats_retained": 10,
+            "cycle_exits_exact": 77,
+            "genuine_cycle_extensions_retained": 67,
+            "exits_wrongly_returning_B": 25,
+            "silences_detected": 10
+          }
+        },
+        {
+          "step": 1536,
+          "source_fit_loss": 0.9339433908462524,
+          "source_fit_head_accuracy": [
+            0.8143360614776611,
+            0.978848397731781,
+            0.9059929251670837,
+            0.982822060585022
+          ],
+          "source_fit_onset_accuracy": 0.9226993918418884,
+          "source_changes": {
+            "true_repeats_retained": 10,
+            "cycle_exits_exact": 85,
+            "genuine_cycle_extensions_retained": 69,
+            "exits_wrongly_returning_B": 21,
+            "silences_detected": 11
+          }
+        }
+      ],
+      "feedback": {
+        "stops": {
+          "horizon_completed": 10
+        },
+        "generated_attacks": 1600,
+        "reached96": 10,
+        "same24_by96": 0,
+        "two_pitch_cycle8_by96": 9,
+        "same24_by160": 0,
+        "two_pitch_cycle8_by160": 10,
+        "overlaps": 50,
+        "silence_head_disagreements": 108
+      },
+      "feedback_sha256": "263c956b5c4de7307f8057852aef8c5fec1b0682c52edee47957ccf13e5dd561",
+      "final_checkpoint_sha256": "4e35a9bf822b83ba3e8c3725c77cf1886ed22da67e152ceaa7f4adc30c28d4ba"
+    },
+    {
+      "arm": "visible_current",
+      "seed": 17,
+      "curve": [
+        {
+          "step": 1280,
+          "source_fit_loss": 1.1999304294586182,
+          "source_fit_head_accuracy": [
+            0.7414805889129639,
+            0.977673351764679,
+            0.880141019821167,
+            0.979141116142273
+          ],
+          "source_fit_onset_accuracy": 0.8883435726165771,
+          "source_changes": {
+            "true_repeats_retained": 10,
+            "cycle_exits_exact": 69,
+            "genuine_cycle_extensions_retained": 67,
+            "exits_wrongly_returning_B": 30,
+            "silences_detected": 7
+          }
+        },
+        {
+          "step": 1408,
+          "source_fit_loss": 1.0579023361206055,
+          "source_fit_head_accuracy": [
+            0.7790834307670593,
+            0.977673351764679,
+            0.8918918967247009,
+            0.9815950989723206
+          ],
+          "source_fit_onset_accuracy": 0.9141104221343994,
+          "source_changes": {
+            "true_repeats_retained": 10,
+            "cycle_exits_exact": 77,
+            "genuine_cycle_extensions_retained": 67,
+            "exits_wrongly_returning_B": 25,
+            "silences_detected": 10
+          }
+        },
+        {
+          "step": 1536,
+          "source_fit_loss": 0.9251573085784912,
+          "source_fit_head_accuracy": [
+            0.8166862726211548,
+            0.978848397731781,
+            0.9048178791999817,
+            0.9840490818023682
+          ],
+          "source_fit_onset_accuracy": 0.9263803958892822,
+          "source_changes": {
+            "true_repeats_retained": 10,
+            "cycle_exits_exact": 85,
+            "genuine_cycle_extensions_retained": 69,
+            "exits_wrongly_returning_B": 21,
+            "silences_detected": 12
+          }
+        }
+      ],
+      "feedback": {
+        "stops": {
+          "horizon_completed": 10
+        },
+        "generated_attacks": 1600,
+        "reached96": 10,
+        "same24_by96": 0,
+        "two_pitch_cycle8_by96": 9,
+        "same24_by160": 0,
+        "two_pitch_cycle8_by160": 10,
+        "overlaps": 55,
+        "silence_head_disagreements": 106
+      },
+      "feedback_sha256": "5db3e0fcb269ed2a98ec72f71e2d97a59fe808025b3d11fbb1442b26a81d0015",
+      "final_checkpoint_sha256": "6b442d0d2489a21d62afdfced7d5aeaa3ddeba742bd3551974225b24640b09d5"
+    },
+    {
+      "arm": "control",
+      "seed": 29,
+      "curve": [
+        {
+          "step": 1280,
+          "source_fit_loss": 1.2062840461730957,
+          "source_fit_head_accuracy": [
+            0.7450058460235596,
+            0.9800235033035278,
+            0.8871915340423584,
+            0.982822060585022
+          ],
+          "source_fit_onset_accuracy": 0.8969325423240662,
+          "source_changes": {
+            "true_repeats_retained": 10,
+            "cycle_exits_exact": 74,
+            "genuine_cycle_extensions_retained": 69,
+            "exits_wrongly_returning_B": 24,
+            "silences_detected": 9
+          }
+        },
+        {
+          "step": 1408,
+          "source_fit_loss": 1.0857921838760376,
+          "source_fit_head_accuracy": [
+            0.7743830680847168,
+            0.9800235033035278,
+            0.8883666396141052,
+            0.9840490818023682
+          ],
+          "source_fit_onset_accuracy": 0.9030674695968628,
+          "source_changes": {
+            "true_repeats_retained": 11,
+            "cycle_exits_exact": 78,
+            "genuine_cycle_extensions_retained": 71,
+            "exits_wrongly_returning_B": 25,
+            "silences_detected": 10
+          }
+        },
+        {
+          "step": 1536,
+          "source_fit_loss": 0.9721914529800415,
+          "source_fit_head_accuracy": [
+            0.7931844592094421,
+            0.9800235033035278,
+            0.8989424109458923,
+            0.9852761030197144
+          ],
+          "source_fit_onset_accuracy": 0.9141104221343994,
+          "source_changes": {
+            "true_repeats_retained": 11,
+            "cycle_exits_exact": 80,
+            "genuine_cycle_extensions_retained": 71,
+            "exits_wrongly_returning_B": 24,
+            "silences_detected": 11
+          }
+        }
+      ],
+      "feedback": {
+        "stops": {
+          "horizon_completed": 8,
+          "invalid_raw_output": 2
+        },
+        "generated_attacks": 1438,
+        "reached96": 8,
+        "same24_by96": 0,
+        "two_pitch_cycle8_by96": 5,
+        "same24_by160": 0,
+        "two_pitch_cycle8_by160": 5,
+        "overlaps": 54,
+        "silence_head_disagreements": 138
+      },
+      "feedback_sha256": "2d83bd19d183bf240d560cb28b5552bf556a7eda4da4b4a950e681a05389d5c6",
+      "final_checkpoint_sha256": "f60a823ff23ab75f1f1560802c510a55d286e5413bd58b6f861a1b0de8c93a16"
+    },
+    {
+      "arm": "visible_current",
+      "seed": 29,
+      "curve": [
+        {
+          "step": 1280,
+          "source_fit_loss": 1.2062840461730957,
+          "source_fit_head_accuracy": [
+            0.7450058460235596,
+            0.9800235033035278,
+            0.8871915340423584,
+            0.982822060585022
+          ],
+          "source_fit_onset_accuracy": 0.8969325423240662,
+          "source_changes": {
+            "true_repeats_retained": 10,
+            "cycle_exits_exact": 74,
+            "genuine_cycle_extensions_retained": 69,
+            "exits_wrongly_returning_B": 24,
+            "silences_detected": 9
+          }
+        },
+        {
+          "step": 1408,
+          "source_fit_loss": 1.0792624950408936,
+          "source_fit_head_accuracy": [
+            0.7743830680847168,
+            0.9800235033035278,
+            0.889541745185852,
+            0.9840490818023682
+          ],
+          "source_fit_onset_accuracy": 0.9092024564743042,
+          "source_changes": {
+            "true_repeats_retained": 11,
+            "cycle_exits_exact": 78,
+            "genuine_cycle_extensions_retained": 70,
+            "exits_wrongly_returning_B": 25,
+            "silences_detected": 10
+          }
+        },
+        {
+          "step": 1536,
+          "source_fit_loss": 0.9636634588241577,
+          "source_fit_head_accuracy": [
+            0.8002350330352783,
+            0.9811986088752747,
+            0.901292622089386,
+            0.9852761030197144
+          ],
+          "source_fit_onset_accuracy": 0.9239263534545898,
+          "source_changes": {
+            "true_repeats_retained": 11,
+            "cycle_exits_exact": 81,
+            "genuine_cycle_extensions_retained": 71,
+            "exits_wrongly_returning_B": 23,
+            "silences_detected": 11
+          }
+        }
+      ],
+      "feedback": {
+        "stops": {
+          "horizon_completed": 7,
+          "invalid_raw_output": 3
+        },
+        "generated_attacks": 1404,
+        "reached96": 8,
+        "same24_by96": 0,
+        "two_pitch_cycle8_by96": 4,
+        "same24_by160": 0,
+        "two_pitch_cycle8_by160": 5,
+        "overlaps": 56,
+        "silence_head_disagreements": 129
+      },
+      "feedback_sha256": "20a0ff385af9c6aed7958262b36c841c0aff3f312f43767cfcb1c7a1761f5bf2",
+      "final_checkpoint_sha256": "64ee93ff5c761e2e72ae3c808a1bc2da02676a29a33d5f49de46e765fd81ceee"
+    }
+  ],
+  "promoted": false,
+  "installed": false,
+  "scope": "Same isolated singleOp50TRAIN-only sandbox; no heldout/global admission. Raw40probes160steps, early stops retained; generated flat note firstduration=own predicted total,tieflagfalse. No source metadata copied onto generated states."
+}
