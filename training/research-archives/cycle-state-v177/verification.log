@@ -1,0 +1,101 @@
+{
+  "results": [
+    {
+      "arm": "control",
+      "seed": 17,
+      "candidate_index": 256,
+      "original_first_cycle_pair": {
+        "previous": 55,
+        "current": 79,
+        "period": 24,
+        "earlier_full_history_length": 312,
+        "current_full_history_length": 336,
+        "same_last64_input_and_semantic_state": true
+      },
+      "extended_steps": 160,
+      "exact_state_recurrence_steps": [
+        55,
+        79,
+        103,
+        127,
+        151
+      ],
+      "exact_equal_logits_at_initial_pair": true
+    },
+    {
+      "arm": "control",
+      "seed": 29,
+      "candidate_index": 256,
+      "original_first_cycle_pair": {
+        "previous": 55,
+        "current": 79,
+        "period": 24,
+        "earlier_full_history_length": 312,
+        "current_full_history_length": 336,
+        "same_last64_input_and_semantic_state": true
+      },
+      "extended_steps": 160,
+      "exact_state_recurrence_steps": [
+        55,
+        79,
+        103,
+        127,
+        151
+      ],
+      "exact_equal_logits_at_initial_pair": true
+    },
+    {
+      "arm": "past_duration",
+      "seed": 17,
+      "candidate_index": 256,
+      "original_first_cycle_pair": {
+        "previous": 55,
+        "current": 79,
+        "period": 24,
+        "earlier_full_history_length": 312,
+        "current_full_history_length": 336,
+        "same_last64_input_and_semantic_state": true
+      },
+      "extended_steps": 160,
+      "exact_state_recurrence_steps": [
+        55,
+        79,
+        103,
+        127,
+        151
+      ],
+      "exact_equal_logits_at_initial_pair": true
+    },
+    {
+      "arm": "past_duration",
+      "seed": 29,
+      "candidate_index": 256,
+      "original_first_cycle_pair": {
+        "previous": 55,
+        "current": 79,
+        "period": 24,
+        "earlier_full_history_length": 312,
+        "current_full_history_length": 336,
+        "same_last64_input_and_semantic_state": true
+      },
+      "extended_steps": 160,
+      "exact_state_recurrence_steps": [
+        55,
+        79,
+        103,
+        127,
+        151
+      ],
+      "exact_equal_logits_at_initial_pair": true
+    }
+  ],
+  "selected_cases": 4,
+  "independent_starting_positions": 1,
+  "actual_model_queries": 640,
+  "raw_extension_sha256": "319134b53fda2c6dcb5f39075a6ed9bff5a379b2aab76d47ba24d7188e9ff6bb",
+  "original_prefix_decisions_replayed": 384,
+  "optimizer_updates": 0,
+  "promoted": false,
+  "installed": false,
+  "limits": "All exact-state cases extended under unchanged deterministic policy; no inference about other non-repeating or early-stop cases. Recurrence proof does not establish that longer context alone improves musicity. No source gold successors assigned to generated histories."
+}

@@ -1,0 +1,469 @@
+{
+  "date": "2026-11-14",
+  "parent_report_sha256": "2678a610adee5044c738fe3310ea8c462b1c1a1e8f41f73a8720942e88ab844e",
+  "source_input_groups": {
+    "control": {
+      "unique_inputs": 851,
+      "duplicate_groups": [],
+      "conflicting_pitch_groups": 0,
+      "deterministic_source_pitch_ceiling": 1.0
+    },
+    "past_duration": {
+      "unique_inputs": 851,
+      "duplicate_groups": [],
+      "conflicting_pitch_groups": 0,
+      "deterministic_source_pitch_ceiling": 1.0
+    }
+  },
+  "results": [
+    {
+      "arm": "control",
+      "seed": 17,
+      "checkpoint_sha256": "38deaf18295211673209e744e2575cf0988f461e1bef562f3f1f92b3c2fdfd8d",
+      "feedback_sha256": "9445fff8c33017ee078bd4bc2799b5d387e2b2d94b182bcb08b99fc324faafab",
+      "cases": [
+        {
+          "candidate_index": 0,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        },
+        {
+          "candidate_index": 1,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        },
+        {
+          "candidate_index": 8,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        },
+        {
+          "candidate_index": 32,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        },
+        {
+          "candidate_index": 64,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        },
+        {
+          "candidate_index": 128,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        },
+        {
+          "candidate_index": 256,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 17,
+          "finite_state_repeat_count": 17,
+          "first_input_repeat": {
+            "previous": 55,
+            "current": 79,
+            "period": 24
+          },
+          "first_finite_state_repeat": {
+            "previous": 55,
+            "current": 79,
+            "period": 24,
+            "earlier_full_history_length": 312,
+            "current_full_history_length": 336,
+            "same_last64_input_and_semantic_state": true
+          }
+        },
+        {
+          "candidate_index": 400,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        },
+        {
+          "candidate_index": 600,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        },
+        {
+          "candidate_index": 800,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        }
+      ],
+      "input_repeat_cases": 1,
+      "finite_state_repeat_cases": 1
+    },
+    {
+      "arm": "control",
+      "seed": 29,
+      "checkpoint_sha256": "70879e00d7f8571f58f954babf197e8ef9d4b31a82a6ea77c5d47136270f71fb",
+      "feedback_sha256": "42d28e57ad7ab988ac3bd19f1d1d1e9c1f59ec9e2dd9e446c028bc1b1501b2c2",
+      "cases": [
+        {
+          "candidate_index": 0,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        },
+        {
+          "candidate_index": 1,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        },
+        {
+          "candidate_index": 8,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        },
+        {
+          "candidate_index": 32,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        },
+        {
+          "candidate_index": 64,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        },
+        {
+          "candidate_index": 128,
+          "stop": "invalid_raw_output",
+          "generated_attacks": 88,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        },
+        {
+          "candidate_index": 256,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 17,
+          "finite_state_repeat_count": 17,
+          "first_input_repeat": {
+            "previous": 55,
+            "current": 79,
+            "period": 24
+          },
+          "first_finite_state_repeat": {
+            "previous": 55,
+            "current": 79,
+            "period": 24,
+            "earlier_full_history_length": 312,
+            "current_full_history_length": 336,
+            "same_last64_input_and_semantic_state": true
+          }
+        },
+        {
+          "candidate_index": 400,
+          "stop": "invalid_raw_output",
+          "generated_attacks": 90,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        },
+        {
+          "candidate_index": 600,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        },
+        {
+          "candidate_index": 800,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        }
+      ],
+      "input_repeat_cases": 1,
+      "finite_state_repeat_cases": 1
+    },
+    {
+      "arm": "past_duration",
+      "seed": 17,
+      "checkpoint_sha256": "7f9d5185f564bcebc2a1a37dbf1dc9c2a6d7fb4cdca6016fae5398d1428d4d56",
+      "feedback_sha256": "fd91f5f6d82e7cc0fdd76a9e5392ecb2ffa1f2d74ffd75f02e4d3ebf510483fb",
+      "cases": [
+        {
+          "candidate_index": 0,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        },
+        {
+          "candidate_index": 1,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        },
+        {
+          "candidate_index": 8,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        },
+        {
+          "candidate_index": 32,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        },
+        {
+          "candidate_index": 64,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        },
+        {
+          "candidate_index": 128,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        },
+        {
+          "candidate_index": 256,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 17,
+          "finite_state_repeat_count": 17,
+          "first_input_repeat": {
+            "previous": 55,
+            "current": 79,
+            "period": 24
+          },
+          "first_finite_state_repeat": {
+            "previous": 55,
+            "current": 79,
+            "period": 24,
+            "earlier_full_history_length": 312,
+            "current_full_history_length": 336,
+            "same_last64_input_and_semantic_state": true
+          }
+        },
+        {
+          "candidate_index": 400,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        },
+        {
+          "candidate_index": 600,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        },
+        {
+          "candidate_index": 800,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        }
+      ],
+      "input_repeat_cases": 1,
+      "finite_state_repeat_cases": 1
+    },
+    {
+      "arm": "past_duration",
+      "seed": 29,
+      "checkpoint_sha256": "6879e066fbe9f73f726a37f65e1db998cc49ec3f82c2e659d8cbbd4e7891d4a1",
+      "feedback_sha256": "6da133b364eca5945f37d1034415964d4864e81fb8abaddc34fddf79c35d8d42",
+      "cases": [
+        {
+          "candidate_index": 0,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        },
+        {
+          "candidate_index": 1,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        },
+        {
+          "candidate_index": 8,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        },
+        {
+          "candidate_index": 32,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        },
+        {
+          "candidate_index": 64,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        },
+        {
+          "candidate_index": 128,
+          "stop": "invalid_raw_output",
+          "generated_attacks": 88,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        },
+        {
+          "candidate_index": 256,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 17,
+          "finite_state_repeat_count": 17,
+          "first_input_repeat": {
+            "previous": 55,
+            "current": 79,
+            "period": 24
+          },
+          "first_finite_state_repeat": {
+            "previous": 55,
+            "current": 79,
+            "period": 24,
+            "earlier_full_history_length": 312,
+            "current_full_history_length": 336,
+            "same_last64_input_and_semantic_state": true
+          }
+        },
+        {
+          "candidate_index": 400,
+          "stop": "invalid_raw_output",
+          "generated_attacks": 90,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        },
+        {
+          "candidate_index": 600,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        },
+        {
+          "candidate_index": 800,
+          "stop": "horizon_completed",
+          "generated_attacks": 96,
+          "input_repeat_count": 0,
+          "finite_state_repeat_count": 0,
+          "first_input_repeat": null,
+          "first_finite_state_repeat": null
+        }
+      ],
+      "input_repeat_cases": 1,
+      "finite_state_repeat_cases": 1
+    }
+  ],
+  "saved_weight_queries_replayed": 244,
+  "optimizer_updates": 0,
+  "installed": false,
+  "promoted": false,
+  "scope": "Same single TRAIN work and reused96step probes. Exact model-input recurrence is separated from full finite generation-state recurrence, including masked current duration. Absolute time removed only by translation, keeping rational relative onsets/meter/phase. No source successors assigned to generated histories. Missing repeats within96steps do not rule out later recurrence; no claim longer context alone will solve musicity."
+}
