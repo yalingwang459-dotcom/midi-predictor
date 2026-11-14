@@ -1,0 +1,159 @@
+{
+  "direct_sliced_query_checks": 48,
+  "generated_records": 20,
+  "matched_generated_cohort_rule": "ALLselected histories with>128observed attacks, chosen by length only, not output quality; step0andstep>=64also separated",
+  "generated_matched_summaries": {
+    "all_long_histories": [
+      {
+        "retained_events": 1,
+        "eligible": 85,
+        "pitch_argmax_changes": 54,
+        "mean_pitch_total_variation": 0.8354197659913232
+      },
+      {
+        "retained_events": 2,
+        "eligible": 85,
+        "pitch_argmax_changes": 53,
+        "mean_pitch_total_variation": 0.7523375288528554
+      },
+      {
+        "retained_events": 4,
+        "eligible": 85,
+        "pitch_argmax_changes": 44,
+        "mean_pitch_total_variation": 0.577218530480476
+      },
+      {
+        "retained_events": 8,
+        "eligible": 85,
+        "pitch_argmax_changes": 24,
+        "mean_pitch_total_variation": 0.3514246381380979
+      },
+      {
+        "retained_events": 16,
+        "eligible": 85,
+        "pitch_argmax_changes": 19,
+        "mean_pitch_total_variation": 0.22317619670511168
+      },
+      {
+        "retained_events": 32,
+        "eligible": 85,
+        "pitch_argmax_changes": 8,
+        "mean_pitch_total_variation": 0.11828361695413203
+      },
+      {
+        "retained_events": 64,
+        "eligible": 85,
+        "pitch_argmax_changes": 5,
+        "mean_pitch_total_variation": 0.0670137798119172
+      },
+      {
+        "retained_events": 128,
+        "eligible": 85,
+        "pitch_argmax_changes": 6,
+        "mean_pitch_total_variation": 0.07468279523877001
+      }
+    ],
+    "initial_step0": [
+      {
+        "retained_events": 1,
+        "eligible": 10,
+        "pitch_argmax_changes": 6,
+        "mean_pitch_total_variation": 0.7964026033878326
+      },
+      {
+        "retained_events": 2,
+        "eligible": 10,
+        "pitch_argmax_changes": 5,
+        "mean_pitch_total_variation": 0.6141208276152611
+      },
+      {
+        "retained_events": 4,
+        "eligible": 10,
+        "pitch_argmax_changes": 5,
+        "mean_pitch_total_variation": 0.4428874470293522
+      },
+      {
+        "retained_events": 8,
+        "eligible": 10,
+        "pitch_argmax_changes": 2,
+        "mean_pitch_total_variation": 0.3461823970079422
+      },
+      {
+        "retained_events": 16,
+        "eligible": 10,
+        "pitch_argmax_changes": 4,
+        "mean_pitch_total_variation": 0.30693967775441705
+      },
+      {
+        "retained_events": 32,
+        "eligible": 10,
+        "pitch_argmax_changes": 1,
+        "mean_pitch_total_variation": 0.13650471339933573
+      },
+      {
+        "retained_events": 64,
+        "eligible": 10,
+        "pitch_argmax_changes": 0,
+        "mean_pitch_total_variation": 0.012878860138880555
+      },
+      {
+        "retained_events": 128,
+        "eligible": 10,
+        "pitch_argmax_changes": 2,
+        "mean_pitch_total_variation": 0.19832575823902943
+      }
+    ],
+    "own_history_step64_plus": [
+      {
+        "retained_events": 1,
+        "eligible": 55,
+        "pitch_argmax_changes": 32,
+        "mean_pitch_total_variation": 0.8564143484288996
+      },
+      {
+        "retained_events": 2,
+        "eligible": 55,
+        "pitch_argmax_changes": 35,
+        "mean_pitch_total_variation": 0.7666864969513633
+      },
+      {
+        "retained_events": 4,
+        "eligible": 55,
+        "pitch_argmax_changes": 26,
+        "mean_pitch_total_variation": 0.5904942836612463
+      },
+      {
+        "retained_events": 8,
+        "eligible": 55,
+        "pitch_argmax_changes": 16,
+        "mean_pitch_total_variation": 0.3395055655728687
+      },
+      {
+        "retained_events": 16,
+        "eligible": 55,
+        "pitch_argmax_changes": 11,
+        "mean_pitch_total_variation": 0.20541951673274692
+      },
+      {
+        "retained_events": 32,
+        "eligible": 55,
+        "pitch_argmax_changes": 5,
+        "mean_pitch_total_variation": 0.10611287990838966
+      },
+      {
+        "retained_events": 64,
+        "eligible": 55,
+        "pitch_argmax_changes": 4,
+        "mean_pitch_total_variation": 0.09350299729161303
+      },
+      {
+        "retained_events": 128,
+        "eligible": 55,
+        "pitch_argmax_changes": 2,
+        "mean_pitch_total_variation": 0.04267981634607581
+      }
+    ]
+  },
+  "optimizer_updates": 0,
+  "scope": "Secondary matched-eligibility summaries; artificial reset/gradient diagnostics are not a replacement generation policy or musicality proof. No generated-state source-gold targets."
+}

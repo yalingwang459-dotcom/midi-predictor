@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-14",
+  "models": {
+    "17": "f2f0468556ad7ff244b66347504939f582af989596fbdef7747a86af1e23c4b5",
+    "29": "fb572266e84b793949ebd2a2441d2b809d1d72de1a6655eaefa64444570b635c"
+  },
+  "lengths": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "source_queries": "ALL851true source histories; NLL/gold comparisons ONLYhere",
+  "generated_queries": "ALL20preserved free probes, fixed steps0/8/24/64/96/128/159when available; no replacement of early-stop missing cases",
+  "source_gradient_indices": [
+    128,
+    256,
+    400,
+    600,
+    800
+  ],
+  "generated_gradient_step": 64,
+  "boundary": "Reset earlier recurrent state but preserve exact lastLobserved embeddings, including entering inter-onset observation. Lcounts current attack. This is NOTnative-window rebatching, not an output policy.",
+  "optimizer_updates": 0,
+  "promoted": false
+}

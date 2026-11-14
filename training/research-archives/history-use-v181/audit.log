@@ -1,0 +1,450 @@
+{
+  "protocol_sha256": "512e20c0baa435ff2f5b6ac9ee40193a15ccc567b1aa8db1120d1b40e546bbea",
+  "results": [
+    {
+      "seed": 17,
+      "true_source_ablation": [
+        {
+          "eligible": 850,
+          "pitch_argmax_changes": 682,
+          "head_argmax_changes": [
+            682,
+            119,
+            759,
+            383,
+            698
+          ],
+          "mean_pitch_total_variation": 0.8241064548492432,
+          "max_abs_pitch_logit_change": 11.62841510772705,
+          "retained_events": 1,
+          "full_correct": 630,
+          "reset_correct": 158,
+          "mean_gold_nll_change": 3.404029369354248
+        },
+        {
+          "eligible": 849,
+          "pitch_argmax_changes": 622,
+          "head_argmax_changes": [
+            622,
+            117,
+            638,
+            330,
+            620
+          ],
+          "mean_pitch_total_variation": 0.7320375442504883,
+          "max_abs_pitch_logit_change": 11.856660842895508,
+          "retained_events": 2,
+          "full_correct": 629,
+          "reset_correct": 192,
+          "mean_gold_nll_change": 2.968705892562866
+        },
+        {
+          "eligible": 847,
+          "pitch_argmax_changes": 505,
+          "head_argmax_changes": [
+            505,
+            85,
+            503,
+            226,
+            514
+          ],
+          "mean_pitch_total_variation": 0.5757391452789307,
+          "max_abs_pitch_logit_change": 12.987849235534668,
+          "retained_events": 4,
+          "full_correct": 627,
+          "reset_correct": 291,
+          "mean_gold_nll_change": 2.355586290359497
+        },
+        {
+          "eligible": 843,
+          "pitch_argmax_changes": 364,
+          "head_argmax_changes": [
+            364,
+            93,
+            376,
+            147,
+            376
+          ],
+          "mean_pitch_total_variation": 0.40542900562286377,
+          "max_abs_pitch_logit_change": 14.540315628051758,
+          "retained_events": 8,
+          "full_correct": 623,
+          "reset_correct": 390,
+          "mean_gold_nll_change": 1.833420991897583
+        },
+        {
+          "eligible": 835,
+          "pitch_argmax_changes": 248,
+          "head_argmax_changes": [
+            248,
+            106,
+            251,
+            116,
+            258
+          ],
+          "mean_pitch_total_variation": 0.27405446767807007,
+          "max_abs_pitch_logit_change": 15.445734024047852,
+          "retained_events": 16,
+          "full_correct": 617,
+          "reset_correct": 483,
+          "mean_gold_nll_change": 1.5926657915115356
+        },
+        {
+          "eligible": 819,
+          "pitch_argmax_changes": 161,
+          "head_argmax_changes": [
+            161,
+            96,
+            127,
+            99,
+            138
+          ],
+          "mean_pitch_total_variation": 0.18682622909545898,
+          "max_abs_pitch_logit_change": 16.310117721557617,
+          "retained_events": 32,
+          "full_correct": 604,
+          "reset_correct": 521,
+          "mean_gold_nll_change": 1.4410431385040283
+        },
+        {
+          "eligible": 787,
+          "pitch_argmax_changes": 103,
+          "head_argmax_changes": [
+            103,
+            86,
+            105,
+            86,
+            109
+          ],
+          "mean_pitch_total_variation": 0.1352001279592514,
+          "max_abs_pitch_logit_change": 16.852100372314453,
+          "retained_events": 64,
+          "full_correct": 577,
+          "reset_correct": 513,
+          "mean_gold_nll_change": 1.334210991859436
+        },
+        {
+          "eligible": 723,
+          "pitch_argmax_changes": 91,
+          "head_argmax_changes": [
+            91,
+            80,
+            87,
+            83,
+            89
+          ],
+          "mean_pitch_total_variation": 0.12030179053544998,
+          "max_abs_pitch_logit_change": 15.872504234313965,
+          "retained_events": 128,
+          "full_correct": 535,
+          "reset_correct": 473,
+          "mean_gold_nll_change": 1.2229039669036865
+        }
+      ],
+      "true_source_gradients": [
+        {
+          "source_index": 128,
+          "target_kind": "true_source_pitch",
+          "current_norm": 0.3441748023033142,
+          "past_norm_sum": 0.7877069711685181,
+          "older_than": {
+            "4": 0.2774376245220585,
+            "8": 0.18721127718676436,
+            "16": 0.1155815260530603,
+            "32": 0.0817115261362957,
+            "64": 0.03578688766171315,
+            "128": 0.0015056823770972486
+          },
+          "scope": "Local log-probability input sensitivity at fixed weights, not proof of musical importance or a global causal mechanism"
+        },
+        {
+          "source_index": 256,
+          "target_kind": "true_source_pitch",
+          "current_norm": 0.1703791320323944,
+          "past_norm_sum": 0.3741079270839691,
+          "older_than": {
+            "4": 0.5646976307376919,
+            "8": 0.41138577544023613,
+            "16": 0.2564908297863001,
+            "32": 0.11749843403705208,
+            "64": 0.011484078052309336,
+            "128": 4.126035976699236e-05
+          },
+          "scope": "Local log-probability input sensitivity at fixed weights, not proof of musical importance or a global causal mechanism"
+        },
+        {
+          "source_index": 400,
+          "target_kind": "true_source_pitch",
+          "current_norm": 0.8750865459442139,
+          "past_norm_sum": 1.97786545753479,
+          "older_than": {
+            "4": 0.507955440900054,
+            "8": 0.3261353166897487,
+            "16": 0.06222135645290991,
+            "32": 0.01166976277304732,
+            "64": 0.00406268563679871,
+            "128": 0.0001690003266603057
+          },
+          "scope": "Local log-probability input sensitivity at fixed weights, not proof of musical importance or a global causal mechanism"
+        },
+        {
+          "source_index": 600,
+          "target_kind": "true_source_pitch",
+          "current_norm": 0.40548306703567505,
+          "past_norm_sum": 2.794971466064453,
+          "older_than": {
+            "4": 0.7878323392726752,
+            "8": 0.7652607361963191,
+            "16": 0.6361245368064038,
+            "32": 0.3772313903655732,
+            "64": 0.1609544858977596,
+            "128": 0.012173268046210172
+          },
+          "scope": "Local log-probability input sensitivity at fixed weights, not proof of musical importance or a global causal mechanism"
+        },
+        {
+          "source_index": 800,
+          "target_kind": "true_source_pitch",
+          "current_norm": 0.18516752123832703,
+          "past_norm_sum": 0.22397460043430328,
+          "older_than": {
+            "4": 0.6346386434520166,
+            "8": 0.5211385299175733,
+            "16": 0.23519649575425092,
+            "32": 0.0909131462506589,
+            "64": 0.00979717232206578,
+            "128": 0.0029109093073527406
+          },
+          "scope": "Local log-probability input sensitivity at fixed weights, not proof of musical importance or a global causal mechanism"
+        }
+      ],
+      "generated_selected_queries": 70,
+      "missing_generated_gradient64_cases": 0
+    },
+    {
+      "seed": 29,
+      "true_source_ablation": [
+        {
+          "eligible": 850,
+          "pitch_argmax_changes": 664,
+          "head_argmax_changes": [
+            664,
+            10,
+            635,
+            353,
+            763
+          ],
+          "mean_pitch_total_variation": 0.7870908975601196,
+          "max_abs_pitch_logit_change": 9.595885276794434,
+          "retained_events": 1,
+          "full_correct": 633,
+          "reset_correct": 168,
+          "mean_gold_nll_change": 2.7777717113494873
+        },
+        {
+          "eligible": 849,
+          "pitch_argmax_changes": 569,
+          "head_argmax_changes": [
+            569,
+            11,
+            547,
+            178,
+            600
+          ],
+          "mean_pitch_total_variation": 0.601879358291626,
+          "max_abs_pitch_logit_change": 8.810775756835938,
+          "retained_events": 2,
+          "full_correct": 632,
+          "reset_correct": 245,
+          "mean_gold_nll_change": 1.802844762802124
+        },
+        {
+          "eligible": 847,
+          "pitch_argmax_changes": 415,
+          "head_argmax_changes": [
+            415,
+            2,
+            440,
+            31,
+            430
+          ],
+          "mean_pitch_total_variation": 0.3988545835018158,
+          "max_abs_pitch_logit_change": 7.613567352294922,
+          "retained_events": 4,
+          "full_correct": 631,
+          "reset_correct": 376,
+          "mean_gold_nll_change": 0.9218538403511047
+        },
+        {
+          "eligible": 843,
+          "pitch_argmax_changes": 255,
+          "head_argmax_changes": [
+            255,
+            0,
+            354,
+            6,
+            351
+          ],
+          "mean_pitch_total_variation": 0.2599344551563263,
+          "max_abs_pitch_logit_change": 5.346983432769775,
+          "retained_events": 8,
+          "full_correct": 627,
+          "reset_correct": 490,
+          "mean_gold_nll_change": 0.46084168553352356
+        },
+        {
+          "eligible": 835,
+          "pitch_argmax_changes": 133,
+          "head_argmax_changes": [
+            133,
+            0,
+            160,
+            1,
+            158
+          ],
+          "mean_pitch_total_variation": 0.1321590691804886,
+          "max_abs_pitch_logit_change": 4.800212383270264,
+          "retained_events": 16,
+          "full_correct": 619,
+          "reset_correct": 560,
+          "mean_gold_nll_change": 0.17191697657108307
+        },
+        {
+          "eligible": 819,
+          "pitch_argmax_changes": 42,
+          "head_argmax_changes": [
+            42,
+            0,
+            32,
+            1,
+            35
+          ],
+          "mean_pitch_total_variation": 0.0449770912528038,
+          "max_abs_pitch_logit_change": 2.540924549102783,
+          "retained_events": 32,
+          "full_correct": 606,
+          "reset_correct": 594,
+          "mean_gold_nll_change": 0.02658921480178833
+        },
+        {
+          "eligible": 787,
+          "pitch_argmax_changes": 16,
+          "head_argmax_changes": [
+            16,
+            0,
+            5,
+            0,
+            4
+          ],
+          "mean_pitch_total_variation": 0.011562512256205082,
+          "max_abs_pitch_logit_change": 1.2295055389404297,
+          "retained_events": 64,
+          "full_correct": 580,
+          "reset_correct": 577,
+          "mean_gold_nll_change": 0.002110504312440753
+        },
+        {
+          "eligible": 723,
+          "pitch_argmax_changes": 2,
+          "head_argmax_changes": [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean_pitch_total_variation": 0.0005367679987102747,
+          "max_abs_pitch_logit_change": 0.27383899688720703,
+          "retained_events": 128,
+          "full_correct": 542,
+          "reset_correct": 542,
+          "mean_gold_nll_change": 5.953481741016731e-05
+        }
+      ],
+      "true_source_gradients": [
+        {
+          "source_index": 128,
+          "target_kind": "true_source_pitch",
+          "current_norm": 0.5733535885810852,
+          "past_norm_sum": 1.7472224235534668,
+          "older_than": {
+            "4": 0.770460314432299,
+            "8": 0.5067183656637987,
+            "16": 0.16571579169863143,
+            "32": 0.018984858714379244,
+            "64": 0.0007170810617285644,
+            "128": 3.9090355036365046e-07
+          },
+          "scope": "Local log-probability input sensitivity at fixed weights, not proof of musical importance or a global causal mechanism"
+        },
+        {
+          "source_index": 256,
+          "target_kind": "true_source_pitch",
+          "current_norm": 0.3228200376033783,
+          "past_norm_sum": 1.2794861793518066,
+          "older_than": {
+            "4": 0.6937776084988616,
+            "8": 0.5150716362865257,
+            "16": 0.37884765065254167,
+            "32": 0.2763978290351686,
+            "64": 0.00013599573025367513,
+            "128": 1.0755985693744264e-06
+          },
+          "scope": "Local log-probability input sensitivity at fixed weights, not proof of musical importance or a global causal mechanism"
+        },
+        {
+          "source_index": 400,
+          "target_kind": "true_source_pitch",
+          "current_norm": 0.6649417281150818,
+          "past_norm_sum": 0.6794858574867249,
+          "older_than": {
+            "4": 0.38464690991072625,
+            "8": 0.22830339193891586,
+            "16": 0.13267283228658264,
+            "32": 0.08986872867357124,
+            "64": 0.025682411728683834,
+            "128": 0.0005443022569298092
+          },
+          "scope": "Local log-probability input sensitivity at fixed weights, not proof of musical importance or a global causal mechanism"
+        },
+        {
+          "source_index": 600,
+          "target_kind": "true_source_pitch",
+          "current_norm": 0.18984365463256836,
+          "past_norm_sum": 7.994614601135254,
+          "older_than": {
+            "4": 0.7634166495585509,
+            "8": 0.6396133180149591,
+            "16": 0.4345901764304999,
+            "32": 0.10025674400727858,
+            "64": 0.01045728259829671,
+            "128": 8.678622180102144e-05
+          },
+          "scope": "Local log-probability input sensitivity at fixed weights, not proof of musical importance or a global causal mechanism"
+        },
+        {
+          "source_index": 800,
+          "target_kind": "true_source_pitch",
+          "current_norm": 0.10614722222089767,
+          "past_norm_sum": 0.8069396615028381,
+          "older_than": {
+            "4": 0.8114513885559832,
+            "8": 0.5661919556372372,
+            "16": 0.20811068250500933,
+            "32": 0.03667521076101618,
+            "64": 0.0010636059064919334,
+            "128": 6.023383911143984e-07
+          },
+          "scope": "Local log-probability input sensitivity at fixed weights, not proof of musical importance or a global causal mechanism"
+        }
+      ],
+      "generated_selected_queries": 58,
+      "missing_generated_gradient64_cases": 2
+    }
+  ],
+  "generated_archive_sha256": "46cb3ebb802d2fe50fe9512ef6de83fe442881930c62fcde498e1d2eabde65fe",
+  "optimizer_updates": 0,
+  "installed": false,
+  "promoted": false,
+  "limits": "Fixed-weight reset and local gradients can be out-of-training-distribution diagnostics, not proof of unique causation or musical significance. Entering interval retained; no original successors used as gold on generated states. One TRAINwork and reused probes, no generalization estimate."
+}
