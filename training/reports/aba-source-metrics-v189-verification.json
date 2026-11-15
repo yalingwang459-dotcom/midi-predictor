@@ -1,0 +1,54 @@
+{
+  "checks": [
+    {
+      "seed": 17,
+      "arm": "uniform",
+      "direct_source_targets_checked": 5265,
+      "non_aba_positions": 4389,
+      "non_aba_exact_pitch": 1554,
+      "real_exit_positions": 757,
+      "real_exit_exact_pitch": 253,
+      "real_exit_wrong_B": 86,
+      "genuine_extension_positions": 119,
+      "genuine_extension_exact_pitch": 80
+    },
+    {
+      "seed": 17,
+      "arm": "aba_replay",
+      "direct_source_targets_checked": 5265,
+      "non_aba_positions": 4389,
+      "non_aba_exact_pitch": 1377,
+      "real_exit_positions": 757,
+      "real_exit_exact_pitch": 341,
+      "real_exit_wrong_B": 68,
+      "genuine_extension_positions": 119,
+      "genuine_extension_exact_pitch": 86
+    },
+    {
+      "seed": 29,
+      "arm": "uniform",
+      "direct_source_targets_checked": 5265,
+      "non_aba_positions": 4389,
+      "non_aba_exact_pitch": 1648,
+      "real_exit_positions": 757,
+      "real_exit_exact_pitch": 239,
+      "real_exit_wrong_B": 138,
+      "genuine_extension_positions": 119,
+      "genuine_extension_exact_pitch": 85
+    },
+    {
+      "seed": 29,
+      "arm": "aba_replay",
+      "direct_source_targets_checked": 5265,
+      "non_aba_positions": 4389,
+      "non_aba_exact_pitch": 1468,
+      "real_exit_positions": 757,
+      "real_exit_exact_pitch": 329,
+      "real_exit_wrong_B": 83,
+      "genuine_extension_positions": 119,
+      "genuine_extension_exact_pitch": 83
+    }
+  ],
+  "optimizer_updates": 0,
+  "scope": "Direct raw-source pitch targets and unchanged final weights, independent of deriving nonpool counts by subtraction. Not a listening score."
+}

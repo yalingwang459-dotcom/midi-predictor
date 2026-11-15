@@ -1,0 +1,317 @@
+{
+  "arms": {
+    "uniform": {
+      "source_initial": [
+        {
+          "non_aba_exact_pitch": 1492,
+          "non_aba_positions": 4389,
+          "real_exit_exact_pitch": 231,
+          "real_exit_positions": 757,
+          "real_exit_wrong_B": 94,
+          "genuine_extension_exact_pitch": 82,
+          "genuine_extension_positions": 119
+        },
+        {
+          "non_aba_exact_pitch": 1521,
+          "non_aba_positions": 4389,
+          "real_exit_exact_pitch": 216,
+          "real_exit_positions": 757,
+          "real_exit_wrong_B": 155,
+          "genuine_extension_exact_pitch": 89,
+          "genuine_extension_positions": 119
+        }
+      ],
+      "source_final": [
+        {
+          "non_aba_exact_pitch": 1554,
+          "non_aba_positions": 4389,
+          "real_exit_exact_pitch": 253,
+          "real_exit_positions": 757,
+          "real_exit_wrong_B": 86,
+          "genuine_extension_exact_pitch": 80,
+          "genuine_extension_positions": 119
+        },
+        {
+          "non_aba_exact_pitch": 1648,
+          "non_aba_positions": 4389,
+          "real_exit_exact_pitch": 239,
+          "real_exit_positions": 757,
+          "real_exit_wrong_B": 138,
+          "genuine_extension_exact_pitch": 85,
+          "genuine_extension_positions": 119
+        }
+      ],
+      "development_pitch_accuracy": 0.16806723177433014,
+      "development_pitch_cross_entropy": 3.1377596855163574,
+      "op50_feedback": {
+        "generated_attacks": 2895,
+        "reached96": 17,
+        "same24_by96": 0,
+        "two_pitch_cycle8_by96": 13,
+        "same24_by160": 0,
+        "two_pitch_cycle8_by160": 16,
+        "overlaps": 53,
+        "silence_head_disagreements": 121
+      }
+    },
+    "aba_replay": {
+      "source_initial": [
+        {
+          "non_aba_exact_pitch": 1492,
+          "non_aba_positions": 4389,
+          "real_exit_exact_pitch": 231,
+          "real_exit_positions": 757,
+          "real_exit_wrong_B": 94,
+          "genuine_extension_exact_pitch": 82,
+          "genuine_extension_positions": 119
+        },
+        {
+          "non_aba_exact_pitch": 1521,
+          "non_aba_positions": 4389,
+          "real_exit_exact_pitch": 216,
+          "real_exit_positions": 757,
+          "real_exit_wrong_B": 155,
+          "genuine_extension_exact_pitch": 89,
+          "genuine_extension_positions": 119
+        }
+      ],
+      "source_final": [
+        {
+          "non_aba_exact_pitch": 1377,
+          "non_aba_positions": 4389,
+          "real_exit_exact_pitch": 341,
+          "real_exit_positions": 757,
+          "real_exit_wrong_B": 68,
+          "genuine_extension_exact_pitch": 86,
+          "genuine_extension_positions": 119
+        },
+        {
+          "non_aba_exact_pitch": 1468,
+          "non_aba_positions": 4389,
+          "real_exit_exact_pitch": 329,
+          "real_exit_positions": 757,
+          "real_exit_wrong_B": 83,
+          "genuine_extension_exact_pitch": 83,
+          "genuine_extension_positions": 119
+        }
+      ],
+      "development_pitch_accuracy": 0.15546219050884247,
+      "development_pitch_cross_entropy": 3.1925781965255737,
+      "op50_feedback": {
+        "generated_attacks": 3200,
+        "reached96": 20,
+        "same24_by96": 0,
+        "two_pitch_cycle8_by96": 11,
+        "same24_by160": 0,
+        "two_pitch_cycle8_by160": 13,
+        "overlaps": 79,
+        "silence_head_disagreements": 163
+      }
+    }
+  },
+  "matched_complete": {
+    "op50": {
+      "both_complete160": 15,
+      "uniform_cycle8": 12,
+      "aba_replay_cycle8": 11,
+      "changes": {
+        "resolved": [
+          {
+            "seed": 17,
+            "line": "op50",
+            "candidate_index": 600
+          },
+          {
+            "seed": 29,
+            "line": "op50",
+            "candidate_index": 1
+          },
+          {
+            "seed": 29,
+            "line": "op50",
+            "candidate_index": 8
+          },
+          {
+            "seed": 29,
+            "line": "op50",
+            "candidate_index": 32
+          }
+        ],
+        "introduced": [
+          {
+            "seed": 17,
+            "line": "op50",
+            "candidate_index": 0
+          },
+          {
+            "seed": 17,
+            "line": "op50",
+            "candidate_index": 1
+          },
+          {
+            "seed": 29,
+            "line": "op50",
+            "candidate_index": 400
+          }
+        ],
+        "retained_cycle": [
+          {
+            "seed": 17,
+            "line": "op50",
+            "candidate_index": 8
+          },
+          {
+            "seed": 17,
+            "line": "op50",
+            "candidate_index": 32
+          },
+          {
+            "seed": 17,
+            "line": "op50",
+            "candidate_index": 64
+          },
+          {
+            "seed": 17,
+            "line": "op50",
+            "candidate_index": 256
+          },
+          {
+            "seed": 17,
+            "line": "op50",
+            "candidate_index": 800
+          },
+          {
+            "seed": 29,
+            "line": "op50",
+            "candidate_index": 0
+          },
+          {
+            "seed": 29,
+            "line": "op50",
+            "candidate_index": 256
+          },
+          {
+            "seed": 29,
+            "line": "op50",
+            "candidate_index": 600
+          }
+        ],
+        "neither_cycle": []
+      }
+    },
+    "other_sources": {
+      "both_complete160": 19,
+      "uniform_cycle8": 6,
+      "aba_replay_cycle8": 4,
+      "changes": {
+        "resolved": [
+          {
+            "seed": 17,
+            "line": "quantz-allegro:staffFlute",
+            "candidate_index": 0
+          },
+          {
+            "seed": 29,
+            "line": "allemande",
+            "candidate_index": 0
+          },
+          {
+            "seed": 29,
+            "line": "bouree",
+            "candidate_index": 0
+          },
+          {
+            "seed": 29,
+            "line": "quantz-allegro:staffFlute",
+            "candidate_index": 0
+          },
+          {
+            "seed": 29,
+            "line": "foster-slumber:MEL",
+            "candidate_index": 53
+          }
+        ],
+        "introduced": [
+          {
+            "seed": 17,
+            "line": "bouree",
+            "candidate_index": 0
+          },
+          {
+            "seed": 17,
+            "line": "foster-slumber:MEL",
+            "candidate_index": 0
+          },
+          {
+            "seed": 29,
+            "line": "sarabande",
+            "candidate_index": 300
+          }
+        ],
+        "retained_cycle": [
+          {
+            "seed": 29,
+            "line": "allemande",
+            "candidate_index": 510
+          }
+        ],
+        "neither_cycle": [
+          {
+            "seed": 17,
+            "line": "corrente",
+            "candidate_index": 0
+          },
+          {
+            "seed": 17,
+            "line": "corrente",
+            "candidate_index": 668
+          },
+          {
+            "seed": 17,
+            "line": "sarabande",
+            "candidate_index": 0
+          },
+          {
+            "seed": 17,
+            "line": "sarabande",
+            "candidate_index": 300
+          },
+          {
+            "seed": 17,
+            "line": "bouree",
+            "candidate_index": 411
+          },
+          {
+            "seed": 17,
+            "line": "quantz-allegro:staffFlute",
+            "candidate_index": 262
+          },
+          {
+            "seed": 17,
+            "line": "foster-slumber:MEL",
+            "candidate_index": 53
+          },
+          {
+            "seed": 29,
+            "line": "corrente",
+            "candidate_index": 0
+          },
+          {
+            "seed": 29,
+            "line": "corrente",
+            "candidate_index": 668
+          },
+          {
+            "seed": 29,
+            "line": "foster-slumber:MEL",
+            "candidate_index": 0
+          }
+        ]
+      }
+    }
+  },
+  "new_optimizer_updates": 1024,
+  "musicity_verified": false,
+  "promoted": false,
+  "scope": "Source-pool fitting,4389nonpool source positions,one prospective reused development work and reused raw probes. No style-wide or listening claim; pool selection history-only, never generated-history source labels."
+}

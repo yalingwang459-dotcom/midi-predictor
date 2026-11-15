@@ -1,0 +1,246 @@
+{
+  "results": [
+    {
+      "seed": 17,
+      "arm": "uniform",
+      "work": "GriegE:Op5:No3",
+      "group": "GriegE:Op5:collection",
+      "source_queries": 119,
+      "heads": [
+        {
+          "head": 0,
+          "covered": 119,
+          "total": 119,
+          "unknown_categories": {},
+          "accuracy": 0.20168067514896393,
+          "cross_entropy": 2.987467050552368
+        },
+        {
+          "head": 1,
+          "covered": 119,
+          "total": 119,
+          "unknown_categories": {},
+          "accuracy": 1.0,
+          "cross_entropy": 0.006353905890136957
+        },
+        {
+          "head": 2,
+          "covered": 119,
+          "total": 119,
+          "unknown_categories": {},
+          "accuracy": 0.26050421595573425,
+          "cross_entropy": 2.198727607727051
+        },
+        {
+          "head": 3,
+          "covered": 114,
+          "total": 119,
+          "unknown_categories": {
+            "2": 2,
+            "11/2": 2,
+            "17/2": 1
+          },
+          "accuracy": 0.9298245906829834,
+          "cross_entropy": 0.37964755296707153
+        },
+        {
+          "head": 4,
+          "covered": 116,
+          "total": 119,
+          "unknown_categories": {
+            "13/2": 2,
+            "19/2": 1
+          },
+          "accuracy": 0.25,
+          "cross_entropy": 2.140117883682251
+        }
+      ],
+      "checkpoint_sha256": "9680449f5e91943679ff53c27254263a82ef55aa75cd05d65ebfa38096b2836d",
+      "raw_sha256": "05d1dceb72fc8a434e8f2369d3c05ac1d625769ea9b2fa76b1140a028119cbf4",
+      "independent_prefix_queries": 3
+    },
+    {
+      "seed": 17,
+      "arm": "aba_replay",
+      "work": "GriegE:Op5:No3",
+      "group": "GriegE:Op5:collection",
+      "source_queries": 119,
+      "heads": [
+        {
+          "head": 0,
+          "covered": 119,
+          "total": 119,
+          "unknown_categories": {},
+          "accuracy": 0.18487395346164703,
+          "cross_entropy": 2.9601235389709473
+        },
+        {
+          "head": 1,
+          "covered": 119,
+          "total": 119,
+          "unknown_categories": {},
+          "accuracy": 1.0,
+          "cross_entropy": 0.0064160265028476715
+        },
+        {
+          "head": 2,
+          "covered": 119,
+          "total": 119,
+          "unknown_categories": {},
+          "accuracy": 0.20168067514896393,
+          "cross_entropy": 2.488161325454712
+        },
+        {
+          "head": 3,
+          "covered": 114,
+          "total": 119,
+          "unknown_categories": {
+            "2": 2,
+            "11/2": 2,
+            "17/2": 1
+          },
+          "accuracy": 0.9298245906829834,
+          "cross_entropy": 0.4200541079044342
+        },
+        {
+          "head": 4,
+          "covered": 116,
+          "total": 119,
+          "unknown_categories": {
+            "13/2": 2,
+            "19/2": 1
+          },
+          "accuracy": 0.25,
+          "cross_entropy": 2.349567174911499
+        }
+      ],
+      "checkpoint_sha256": "3a51553a96349262dbed5b4d404954d827fb0065789beee85c1952d57a1caccd",
+      "raw_sha256": "11a55e141afe191e025e5ac232b19beb4488237a3e269ba3fa7ce56345188a14",
+      "independent_prefix_queries": 3
+    },
+    {
+      "seed": 29,
+      "arm": "uniform",
+      "work": "GriegE:Op5:No3",
+      "group": "GriegE:Op5:collection",
+      "source_queries": 119,
+      "heads": [
+        {
+          "head": 0,
+          "covered": 119,
+          "total": 119,
+          "unknown_categories": {},
+          "accuracy": 0.13445378839969635,
+          "cross_entropy": 3.2880523204803467
+        },
+        {
+          "head": 1,
+          "covered": 119,
+          "total": 119,
+          "unknown_categories": {},
+          "accuracy": 1.0,
+          "cross_entropy": 0.011825446970760822
+        },
+        {
+          "head": 2,
+          "covered": 119,
+          "total": 119,
+          "unknown_categories": {},
+          "accuracy": 0.5798319578170776,
+          "cross_entropy": 1.8623347282409668
+        },
+        {
+          "head": 3,
+          "covered": 114,
+          "total": 119,
+          "unknown_categories": {
+            "2": 2,
+            "11/2": 2,
+            "17/2": 1
+          },
+          "accuracy": 0.9210526347160339,
+          "cross_entropy": 0.4348422586917877
+        },
+        {
+          "head": 4,
+          "covered": 116,
+          "total": 119,
+          "unknown_categories": {
+            "13/2": 2,
+            "19/2": 1
+          },
+          "accuracy": 0.6034482717514038,
+          "cross_entropy": 1.7734448909759521
+        }
+      ],
+      "checkpoint_sha256": "3ba05df0df283e4251b4b040496e92576e977489efb841ce80140259ebf79612",
+      "raw_sha256": "521d345d6e3c2f90d8420aef50b6c81504b8e82ca14a00dbe9eff76bc92102fa",
+      "independent_prefix_queries": 3
+    },
+    {
+      "seed": 29,
+      "arm": "aba_replay",
+      "work": "GriegE:Op5:No3",
+      "group": "GriegE:Op5:collection",
+      "source_queries": 119,
+      "heads": [
+        {
+          "head": 0,
+          "covered": 119,
+          "total": 119,
+          "unknown_categories": {},
+          "accuracy": 0.1260504275560379,
+          "cross_entropy": 3.4250328540802
+        },
+        {
+          "head": 1,
+          "covered": 119,
+          "total": 119,
+          "unknown_categories": {},
+          "accuracy": 1.0,
+          "cross_entropy": 0.01207584235817194
+        },
+        {
+          "head": 2,
+          "covered": 119,
+          "total": 119,
+          "unknown_categories": {},
+          "accuracy": 0.5798319578170776,
+          "cross_entropy": 2.0451419353485107
+        },
+        {
+          "head": 3,
+          "covered": 114,
+          "total": 119,
+          "unknown_categories": {
+            "2": 2,
+            "11/2": 2,
+            "17/2": 1
+          },
+          "accuracy": 0.9210526347160339,
+          "cross_entropy": 0.5250557065010071
+        },
+        {
+          "head": 4,
+          "covered": 116,
+          "total": 119,
+          "unknown_categories": {
+            "13/2": 2,
+            "19/2": 1
+          },
+          "accuracy": 0.6034482717514038,
+          "cross_entropy": 1.9174383878707886
+        }
+      ],
+      "checkpoint_sha256": "c89bb0a922e3fd15aa607a728132b3719b256ff18d813d3a5520cf19e9099c90",
+      "raw_sha256": "ae8588e08ff1adfd72f35a0169099f6d7638b13cb6c06c081899c8f6eeac5a87",
+      "independent_prefix_queries": 3
+    }
+  ],
+  "candidate_sha256": "b640cfe8dde25284d41e60672c2957b359f078f9f3b996a0f001db7fad90dd2b",
+  "protocol_sha256": "1d67e3a9becc3621e84e0c0ef8cf0c7987e8e24fa4b3d095162b424ae20870de",
+  "optimizer_updates": 0,
+  "vocabulary_modified": false,
+  "installed": false,
+  "scope": "Prospective development of one accompanied vocal work/group; historical research TRAIN reuse, not untouched final test or standalone musicality/cross-style certification. Unsupported timing labels masked explicitly, never used to extend classes."
+}

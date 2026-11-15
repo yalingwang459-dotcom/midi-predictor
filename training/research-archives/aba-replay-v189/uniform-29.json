@@ -1,0 +1,178 @@
+{
+  "arm": "uniform",
+  "seed": 29,
+  "curve": [
+    {
+      "step": 2048,
+      "metrics": {
+        "source": [
+          {
+            "line": "op50",
+            "rows": 851,
+            "loss": 1.0991233587265015,
+            "pitch_accuracy": 0.760282039642334
+          },
+          {
+            "line": "allemande",
+            "rows": 1021,
+            "loss": 3.032545566558838,
+            "pitch_accuracy": 0.19000978767871857
+          },
+          {
+            "line": "corrente",
+            "rows": 1337,
+            "loss": 2.957792282104492,
+            "pitch_accuracy": 0.25355273485183716
+          },
+          {
+            "line": "sarabande",
+            "rows": 601,
+            "loss": 2.8385069370269775,
+            "pitch_accuracy": 0.4226289391517639
+          },
+          {
+            "line": "bouree",
+            "rows": 823,
+            "loss": 3.146615505218506,
+            "pitch_accuracy": 0.23207776248455048
+          },
+          {
+            "line": "quantz-allegro:staffFlute",
+            "rows": 525,
+            "loss": 2.6999964714050293,
+            "pitch_accuracy": 0.24571429193019867
+          },
+          {
+            "line": "foster-slumber:MEL",
+            "rows": 107,
+            "loss": 1.826780915260315,
+            "pitch_accuracy": 0.672897219657898
+          }
+        ],
+        "real_exit_exact_pitch": 216,
+        "real_exit_wrongly_returning_B": 155,
+        "genuine_extension_exact_pitch": 89
+      }
+    },
+    {
+      "step": 2176,
+      "metrics": {
+        "source": [
+          {
+            "line": "op50",
+            "rows": 851,
+            "loss": 1.0821069478988647,
+            "pitch_accuracy": 0.7579318284988403
+          },
+          {
+            "line": "allemande",
+            "rows": 1021,
+            "loss": 2.9801621437072754,
+            "pitch_accuracy": 0.20176297426223755
+          },
+          {
+            "line": "corrente",
+            "rows": 1337,
+            "loss": 2.9168190956115723,
+            "pitch_accuracy": 0.2610321640968323
+          },
+          {
+            "line": "sarabande",
+            "rows": 601,
+            "loss": 2.7741410732269287,
+            "pitch_accuracy": 0.41763725876808167
+          },
+          {
+            "line": "bouree",
+            "rows": 823,
+            "loss": 3.097034215927124,
+            "pitch_accuracy": 0.23693802952766418
+          },
+          {
+            "line": "quantz-allegro:staffFlute",
+            "rows": 525,
+            "loss": 2.450052499771118,
+            "pitch_accuracy": 0.3219047486782074
+          },
+          {
+            "line": "foster-slumber:MEL",
+            "rows": 107,
+            "loss": 1.5142585039138794,
+            "pitch_accuracy": 0.7757009267807007
+          }
+        ],
+        "real_exit_exact_pitch": 237,
+        "real_exit_wrongly_returning_B": 151,
+        "genuine_extension_exact_pitch": 86
+      }
+    },
+    {
+      "step": 2304,
+      "metrics": {
+        "source": [
+          {
+            "line": "op50",
+            "rows": 851,
+            "loss": 1.0426137447357178,
+            "pitch_accuracy": 0.7591069340705872
+          },
+          {
+            "line": "allemande",
+            "rows": 1021,
+            "loss": 2.871767997741699,
+            "pitch_accuracy": 0.20763957500457764
+          },
+          {
+            "line": "corrente",
+            "rows": 1337,
+            "loss": 2.8100643157958984,
+            "pitch_accuracy": 0.27449512481689453
+          },
+          {
+            "line": "sarabande",
+            "rows": 601,
+            "loss": 2.729583263397217,
+            "pitch_accuracy": 0.44592344760894775
+          },
+          {
+            "line": "bouree",
+            "rows": 823,
+            "loss": 3.0860095024108887,
+            "pitch_accuracy": 0.23936817049980164
+          },
+          {
+            "line": "quantz-allegro:staffFlute",
+            "rows": 525,
+            "loss": 2.265390396118164,
+            "pitch_accuracy": 0.36761903762817383
+          },
+          {
+            "line": "foster-slumber:MEL",
+            "rows": 107,
+            "loss": 1.2877141237258911,
+            "pitch_accuracy": 0.8317757248878479
+          }
+        ],
+        "real_exit_exact_pitch": 239,
+        "real_exit_wrongly_returning_B": 138,
+        "genuine_extension_exact_pitch": 85
+      }
+    }
+  ],
+  "op50_reused_feedback": {
+    "stops": {
+      "horizon_completed": 7,
+      "invalid_raw_output": 3
+    },
+    "generated_attacks": 1427,
+    "reached96": 8,
+    "same24_by96": 0,
+    "two_pitch_cycle8_by96": 6,
+    "same24_by160": 0,
+    "two_pitch_cycle8_by160": 9,
+    "overlaps": 23,
+    "silence_head_disagreements": 52
+  },
+  "feedback_sha256": "858824a95046034faa68d324018453bffe13d32cff4599474035eaeaf0bef368",
+  "checkpoint_sha256": "3ba05df0df283e4251b4b040496e92576e977489efb841ce80140259ebf79612"
+}
