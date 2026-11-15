@@ -1,0 +1,68 @@
+{
+  "results": [
+    {
+      "seed": 17,
+      "arm": "two_works",
+      "probes": 12,
+      "stops": {
+        "horizon_completed": 11,
+        "unsupported_grace_timing": 1
+      },
+      "generated_attacks": 1760,
+      "complete160": 11,
+      "same24": 0,
+      "cycle8": 5,
+      "overlaps": 24,
+      "silence_conflicts": 39,
+      "raw_sha256": "eda350cade742657eace188321f709b012a17a111527270034a74dcfa0597b8e"
+    },
+    {
+      "seed": 17,
+      "arm": "four_works",
+      "probes": 12,
+      "stops": {
+        "horizon_completed": 11,
+        "invalid_raw_output": 1
+      },
+      "generated_attacks": 1878,
+      "complete160": 11,
+      "same24": 0,
+      "cycle8": 8,
+      "overlaps": 36,
+      "silence_conflicts": 176,
+      "raw_sha256": "cbbec38e4a20190d080044d4560aab3cfabae2aec08cdc57b0d592cf1e9df100"
+    },
+    {
+      "seed": 29,
+      "arm": "two_works",
+      "probes": 12,
+      "stops": {
+        "horizon_completed": 11,
+        "invalid_raw_output": 1
+      },
+      "generated_attacks": 1816,
+      "complete160": 11,
+      "same24": 0,
+      "cycle8": 12,
+      "overlaps": 10,
+      "silence_conflicts": 17,
+      "raw_sha256": "8b4417ecad0552a5738970395b11c473db1fc0bb2afd462b5790427d614c36af"
+    },
+    {
+      "seed": 29,
+      "arm": "four_works",
+      "probes": 12,
+      "stops": {
+        "horizon_completed": 12
+      },
+      "generated_attacks": 1920,
+      "complete160": 12,
+      "same24": 0,
+      "cycle8": 10,
+      "overlaps": 24,
+      "silence_conflicts": 50,
+      "raw_sha256": "000f13ea724eba6394622cbd7cfc38cec30ac2fa7b08693438c3a15bc50a4b62"
+    }
+  ],
+  "scope": "Twelve prefixes of three historically reused works per model (four Bach movements one work). All TRAIN for treatment; Quantz/Foster model-unseen for control. Reused source probes, not heldout musicality or cross-style certification. No output modification."
+}

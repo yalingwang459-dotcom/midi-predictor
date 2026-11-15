@@ -1,0 +1,66 @@
+{
+  "arms": {
+    "two_works": {
+      "source_fit_pitch_accuracy": {
+        "op50": 0.7961222231388092,
+        "allemande": 0.22869735956192017,
+        "corrente": 0.2946895956993103,
+        "sarabande": 0.48585689067840576,
+        "bouree": 0.3001215159893036,
+        "quantz-allegro:staffFlute": 0.06857142969965935,
+        "foster-slumber:MEL": 0.06074766255915165
+      },
+      "grieg_development_pitch_accuracy": 0.079831937327981,
+      "grieg_development_pitch_cross_entropy": 3.589910626411438,
+      "op50_feedback": {
+        "generated_attacks": 2785,
+        "reached96": 16,
+        "same24_by96": 0,
+        "two_pitch_cycle8_by96": 9,
+        "same24_by160": 0,
+        "two_pitch_cycle8_by160": 12,
+        "overlaps": 73,
+        "silence_head_disagreements": 141
+      }
+    },
+    "four_works": {
+      "source_fit_pitch_accuracy": {
+        "op50": 0.7655699253082275,
+        "allemande": 0.19343779981136322,
+        "corrente": 0.2486911043524742,
+        "sarabande": 0.4284525662660599,
+        "bouree": 0.2351154312491417,
+        "quantz-allegro:staffFlute": 0.21714285761117935,
+        "foster-slumber:MEL": 0.6448598206043243
+      },
+      "grieg_development_pitch_accuracy": 0.16386555135250092,
+      "grieg_development_pitch_cross_entropy": 2.9933542013168335,
+      "op50_feedback": {
+        "generated_attacks": 3120,
+        "reached96": 19,
+        "same24_by96": 0,
+        "two_pitch_cycle8_by96": 19,
+        "same24_by160": 0,
+        "two_pitch_cycle8_by160": 19,
+        "overlaps": 52,
+        "silence_head_disagreements": 119
+      }
+    }
+  },
+  "matched_complete": {
+    "op50": {
+      "both_complete160": 14,
+      "two_work_cycle8": 12,
+      "four_work_cycle8": 14
+    },
+    "other_sources": {
+      "both_complete160": 21,
+      "two_work_cycle8": 15,
+      "four_work_cycle8": 16
+    }
+  },
+  "new_optimizer_updates": 1024,
+  "musicity_verified": false,
+  "promoted": false,
+  "scope": "Descriptive TRAIN fit, one prospective reused development work and reused feedback probes. No style-wide or aesthetic certification. Different source exposure and compute cost remain explicit in protocol."
+}

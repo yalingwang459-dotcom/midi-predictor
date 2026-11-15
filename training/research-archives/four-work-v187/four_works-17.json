@@ -1,0 +1,162 @@
+{
+  "seed": 17,
+  "arm": "four_works",
+  "curve": [
+    {
+      "step": 1792,
+      "metrics": [
+        {
+          "line": "op50",
+          "rows": 851,
+          "loss": 1.0244648456573486,
+          "pitch_accuracy": 0.7884841561317444
+        },
+        {
+          "line": "allemande",
+          "rows": 1021,
+          "loss": 2.92913818359375,
+          "pitch_accuracy": 0.20959843695163727
+        },
+        {
+          "line": "corrente",
+          "rows": 1337,
+          "loss": 2.939096212387085,
+          "pitch_accuracy": 0.28197458386421204
+        },
+        {
+          "line": "sarabande",
+          "rows": 601,
+          "loss": 2.739152193069458,
+          "pitch_accuracy": 0.47420963644981384
+        },
+        {
+          "line": "bouree",
+          "rows": 823,
+          "loss": 3.1498000621795654,
+          "pitch_accuracy": 0.2831105589866638
+        },
+        {
+          "line": "quantz-allegro:staffFlute",
+          "rows": 525,
+          "loss": 4.947587966918945,
+          "pitch_accuracy": 0.060952380299568176
+        },
+        {
+          "line": "foster-slumber:MEL",
+          "rows": 107,
+          "loss": 6.420346736907959,
+          "pitch_accuracy": 0.04672897234559059
+        }
+      ]
+    },
+    {
+      "step": 1920,
+      "metrics": [
+        {
+          "line": "op50",
+          "rows": 851,
+          "loss": 1.0620754957199097,
+          "pitch_accuracy": 0.7696827054023743
+        },
+        {
+          "line": "allemande",
+          "rows": 1021,
+          "loss": 3.1381518840789795,
+          "pitch_accuracy": 0.1919686645269394
+        },
+        {
+          "line": "corrente",
+          "rows": 1337,
+          "loss": 3.1004297733306885,
+          "pitch_accuracy": 0.21316379308700562
+        },
+        {
+          "line": "sarabande",
+          "rows": 601,
+          "loss": 2.738199472427368,
+          "pitch_accuracy": 0.4093177914619446
+        },
+        {
+          "line": "bouree",
+          "rows": 823,
+          "loss": 3.22094464302063,
+          "pitch_accuracy": 0.23450790345668793
+        },
+        {
+          "line": "quantz-allegro:staffFlute",
+          "rows": 525,
+          "loss": 3.0207760334014893,
+          "pitch_accuracy": 0.1542857140302658
+        },
+        {
+          "line": "foster-slumber:MEL",
+          "rows": 107,
+          "loss": 2.626969575881958,
+          "pitch_accuracy": 0.4859813153743744
+        }
+      ]
+    },
+    {
+      "step": 2048,
+      "metrics": [
+        {
+          "line": "op50",
+          "rows": 851,
+          "loss": 1.047221064567566,
+          "pitch_accuracy": 0.7708578109741211
+        },
+        {
+          "line": "allemande",
+          "rows": 1021,
+          "loss": 3.064556837081909,
+          "pitch_accuracy": 0.19686581194400787
+        },
+        {
+          "line": "corrente",
+          "rows": 1337,
+          "loss": 2.9847238063812256,
+          "pitch_accuracy": 0.24382947385311127
+        },
+        {
+          "line": "sarabande",
+          "rows": 601,
+          "loss": 2.7690412998199463,
+          "pitch_accuracy": 0.43427619338035583
+        },
+        {
+          "line": "bouree",
+          "rows": 823,
+          "loss": 3.144606351852417,
+          "pitch_accuracy": 0.2381531000137329
+        },
+        {
+          "line": "quantz-allegro:staffFlute",
+          "rows": 525,
+          "loss": 2.7348380088806152,
+          "pitch_accuracy": 0.18857142329216003
+        },
+        {
+          "line": "foster-slumber:MEL",
+          "rows": 107,
+          "loss": 2.093555212020874,
+          "pitch_accuracy": 0.6168224215507507
+        }
+      ]
+    }
+  ],
+  "op50_reused_feedback": {
+    "stops": {
+      "horizon_completed": 10
+    },
+    "generated_attacks": 1600,
+    "reached96": 10,
+    "same24_by96": 0,
+    "two_pitch_cycle8_by96": 10,
+    "same24_by160": 0,
+    "two_pitch_cycle8_by160": 10,
+    "overlaps": 34,
+    "silence_head_disagreements": 70
+  },
+  "feedback_sha256": "6f6d4ef1df0c57c518dd3deed6690a0c7c317640a5a3d9cb958bfe9c3ba26a95",
+  "checkpoint_sha256": "210304c44bffef6c57532ca0b490478125c875d093b11610df0f5a17e29380dc"
+}

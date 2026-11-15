@@ -1,0 +1,163 @@
+{
+  "seed": 29,
+  "arm": "two_works",
+  "curve": [
+    {
+      "step": 1792,
+      "metrics": [
+        {
+          "line": "op50",
+          "rows": 851,
+          "loss": 1.0527197122573853,
+          "pitch_accuracy": 0.7720329165458679
+        },
+        {
+          "line": "allemande",
+          "rows": 1021,
+          "loss": 2.8898251056671143,
+          "pitch_accuracy": 0.1978452503681183
+        },
+        {
+          "line": "corrente",
+          "rows": 1337,
+          "loss": 3.0029404163360596,
+          "pitch_accuracy": 0.23036649823188782
+        },
+        {
+          "line": "sarabande",
+          "rows": 601,
+          "loss": 3.1937122344970703,
+          "pitch_accuracy": 0.37770381569862366
+        },
+        {
+          "line": "bouree",
+          "rows": 823,
+          "loss": 3.211845874786377,
+          "pitch_accuracy": 0.2150668352842331
+        },
+        {
+          "line": "quantz-allegro:staffFlute",
+          "rows": 525,
+          "loss": 5.124387741088867,
+          "pitch_accuracy": 0.09714286029338837
+        },
+        {
+          "line": "foster-slumber:MEL",
+          "rows": 107,
+          "loss": 5.778078079223633,
+          "pitch_accuracy": 0.037383176386356354
+        }
+      ]
+    },
+    {
+      "step": 1920,
+      "metrics": [
+        {
+          "line": "op50",
+          "rows": 851,
+          "loss": 0.9859569668769836,
+          "pitch_accuracy": 0.7931844592094421
+        },
+        {
+          "line": "allemande",
+          "rows": 1021,
+          "loss": 2.8903727531433105,
+          "pitch_accuracy": 0.2115572988986969
+        },
+        {
+          "line": "corrente",
+          "rows": 1337,
+          "loss": 2.939772129058838,
+          "pitch_accuracy": 0.24308152496814728
+        },
+        {
+          "line": "sarabande",
+          "rows": 601,
+          "loss": 2.7989394664764404,
+          "pitch_accuracy": 0.4492512345314026
+        },
+        {
+          "line": "bouree",
+          "rows": 823,
+          "loss": 3.033904552459717,
+          "pitch_accuracy": 0.2831105589866638
+        },
+        {
+          "line": "quantz-allegro:staffFlute",
+          "rows": 525,
+          "loss": 4.63769006729126,
+          "pitch_accuracy": 0.07619047909975052
+        },
+        {
+          "line": "foster-slumber:MEL",
+          "rows": 107,
+          "loss": 6.6933183670043945,
+          "pitch_accuracy": 0.11214952915906906
+        }
+      ]
+    },
+    {
+      "step": 2048,
+      "metrics": [
+        {
+          "line": "op50",
+          "rows": 851,
+          "loss": 0.9469663500785828,
+          "pitch_accuracy": 0.7955346703529358
+        },
+        {
+          "line": "allemande",
+          "rows": 1021,
+          "loss": 2.7861478328704834,
+          "pitch_accuracy": 0.21645446121692657
+        },
+        {
+          "line": "corrente",
+          "rows": 1337,
+          "loss": 2.8412086963653564,
+          "pitch_accuracy": 0.2670156955718994
+        },
+        {
+          "line": "sarabande",
+          "rows": 601,
+          "loss": 2.6554291248321533,
+          "pitch_accuracy": 0.4625623822212219
+        },
+        {
+          "line": "bouree",
+          "rows": 823,
+          "loss": 2.9440739154815674,
+          "pitch_accuracy": 0.2916160523891449
+        },
+        {
+          "line": "quantz-allegro:staffFlute",
+          "rows": 525,
+          "loss": 4.6108479499816895,
+          "pitch_accuracy": 0.07619047909975052
+        },
+        {
+          "line": "foster-slumber:MEL",
+          "rows": 107,
+          "loss": 6.881400108337402,
+          "pitch_accuracy": 0.07476635277271271
+        }
+      ]
+    }
+  ],
+  "op50_reused_feedback": {
+    "stops": {
+      "horizon_completed": 5,
+      "invalid_raw_output": 5
+    },
+    "generated_attacks": 1309,
+    "reached96": 7,
+    "same24_by96": 0,
+    "two_pitch_cycle8_by96": 2,
+    "same24_by160": 0,
+    "two_pitch_cycle8_by160": 4,
+    "overlaps": 27,
+    "silence_head_disagreements": 55
+  },
+  "feedback_sha256": "192753af22b106654c9c83fe86ace95baefc18e41ae8a17420658761e08a6ebe",
+  "checkpoint_sha256": "3c9cb4266fcb1e725d62ac87477d31c6dcf213a8d867088c5307f9c74769aa7b"
+}
