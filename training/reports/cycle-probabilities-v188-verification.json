@@ -1,0 +1,34 @@
+{
+  "checks": [
+    {
+      "seed": 17,
+      "arm": "two_works",
+      "source_contexts": 876,
+      "raw_probes": 22,
+      "probability_records": 4114
+    },
+    {
+      "seed": 17,
+      "arm": "four_works",
+      "source_contexts": 876,
+      "raw_probes": 22,
+      "probability_records": 4355
+    },
+    {
+      "seed": 29,
+      "arm": "two_works",
+      "source_contexts": 876,
+      "raw_probes": 22,
+      "probability_records": 4007
+    },
+    {
+      "seed": 29,
+      "arm": "four_works",
+      "source_contexts": 876,
+      "raw_probes": 22,
+      "probability_records": 4317
+    }
+  ],
+  "optimizer_updates": 0,
+  "scope": "Independent source labels, raw output identity, loop membership, probability partitions and aggregation. Not new training or listening approval."
+}

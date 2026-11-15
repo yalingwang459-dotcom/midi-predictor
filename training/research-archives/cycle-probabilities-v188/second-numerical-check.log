@@ -1,0 +1,15 @@
+{'seed': 17, 'arm': 'two_works', 'source_exits': {'count': 757, 'argmax_returns_previous': 78, 'return_previous_pitch_probability': {'mean': 0.10064066385575343, 'median': 0.05880211293697357}, 'valid_outside_pair_mass': {'mean': 0.8791463677051675, 'median': 0.9160788059234619}, 'entropy_bits': {'mean': 3.265772314808643, 'median': 3.4572415351867676}, 'invalid_pitch_mass': {'mean': 0.002735093880901007, 'median': 0.0005316915921866894}}, 'source_genuine_extensions': {'count': 119, 'argmax_returns_previous': 77, 'return_previous_pitch_probability': {'mean': 0.5210782246460685, 'median': 0.5656508803367615}, 'valid_outside_pair_mass': {'mean': 0.46842116266958606, 'median': 0.41919592022895813}, 'entropy_bits': {'mean': 2.2374002222253493, 'median': 2.328367233276367}, 'invalid_pitch_mass': {'mean': 0.0006886866133586524, 'median': 0.00042647699592635036}}, 'generated_on_loop': {'count': 1299, 'argmax_returns_previous': 1284, 'return_previous_pitch_probability': {'mean': 0.779866624993485, 'median': 0.7766766548156738}, 'valid_outside_pair_mass': {'mean': 0.21858468115239407, 'median': 0.220418781042099}, 'entropy_bits': {'mean': 1.3334551353102193, 'median': 1.479736089706421}, 'invalid_pitch_mass': {'mean': 0.0012523427097774023, 'median': 0.0008495376096107066}}, 'on_loop_cases': 13, 'raw_probes': 22, 'native_cache_queries_checked': 84, 'native_cache_max_absolute_logit_difference': 8.225440979003906e-06, 'native_cache_argmax_identical': True, 'raw_sha256': '47d96f1e08e493c35e3725f788bc744096fe9f2c020168224273f018e85f912c', 'checkpoint_unchanged': True}
+Traceback (most recent call last):
+  File "/workspace/midi-predictor/scripts/diagnose-cycle-probabilities-v188.py", line 63, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/midi-predictor/scripts/diagnose-cycle-probabilities-v188.py", line 52, in main
+    max_logit_difference=max(max_logit_difference,float((native[k]-z[k]).abs().max()));assert int(native[k][0].argmax())==record['raw_classes'][k];torch.testing.assert_close(native[k],z[k],rtol=1e-5,atol=2e-5)
+                                                                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/midi-research-env/lib/python3.12/site-packages/torch/testing/_comparison.py", line 1589, in assert_close
+    raise error_metas[0].to_error(msg)
+AssertionError: Tensor-likes are not close!
+
+Mismatched elements: 5 / 255 (2.0%)
+Greatest absolute difference: 6.29425048828125e-05 at index (0, 128) (up to 2e-05 allowed)
+Greatest relative difference: 0.00011219541192986071 at index (0, 142) (up to 1e-05 allowed)

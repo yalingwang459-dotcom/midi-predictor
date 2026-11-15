@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/workspace/midi-predictor/scripts/diagnose-cycle-probabilities-v188.py", line 62, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/midi-predictor/scripts/diagnose-cycle-probabilities-v188.py", line 51, in main
+    for k in range(5):torch.testing.assert_close(native[k],z[k],rtol=1e-5,atol=1e-6)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/midi-research-env/lib/python3.12/site-packages/torch/testing/_comparison.py", line 1589, in assert_close
+    raise error_metas[0].to_error(msg)
+AssertionError: Tensor-likes are not close!
+
+Mismatched elements: 1 / 15 (6.7%)
+Greatest absolute difference: 1.2218952178955078e-06 at index (0, 8) (up to 1e-06 allowed)
+Greatest relative difference: 0.00026607411564327776 at index (0, 8) (up to 1e-05 allowed)
