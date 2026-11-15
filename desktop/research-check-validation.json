@@ -1,0 +1,22 @@
+{
+  "version": "0.8.0-inspection",
+  "user_authorized_inspection": true,
+  "models_quality_promoted": false,
+  "exact_tensor_exports": [
+    "research-control-17",
+    "research-progress-17",
+    "research-aba-17",
+    "research-control-29",
+    "research-progress-29",
+    "research-aba-29"
+  ],
+  "training_regression_tests": 662,
+  "updater_backup_rollback_tests": 9,
+  "native_ctest_tests_passed": 4,
+  "actual_research_profiles_native_protocol_passed": 6,
+  "gui_cpp_syntax_checked": true,
+  "extracted_archive_inference_passed": true,
+  "mac_app_built_here": false,
+  "mac_device_and_latency_verified": false,
+  "notes": "Source update; reuses user SDK/font and builds on Mac. No training during update. Linux core/codec/PCM/native client checks do not certify macOS device or listening quality."
+}

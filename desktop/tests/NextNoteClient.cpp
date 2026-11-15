@@ -7,7 +7,7 @@ int main(int argc,char** argv) {
         juce::ScopedJuceInitialiser_GUI init;
         const auto source=studio::readProject(juce::File(juce::String::fromUTF8(argv[1])));
         const auto id=source.tracks.front().id;
-        const std::string choice=argv[3],expected=choice=="motif" ? "motif-plan-semi-markov-v1" : choice=="interval" ? "interval-note-gru-v2" : "midi-model-tv2o-medium";
+        const std::string choice=argv[3],expected=choice.rfind("research-",0)==0 ? choice : choice=="motif" ? "motif-plan-semi-markov-v1" : choice=="interval" ? "interval-note-gru-v2" : "midi-model-tv2o-medium";
         juce::var payload(new juce::DynamicObject());payload.getDynamicObject()->setProperty("task","next_note");
         payload.getDynamicObject()->setProperty("note_model",juce::String(choice=="motif" ? "interval" : choice));
         payload.getDynamicObject()->setProperty("project",studio::projectJson(source));
@@ -21,7 +21,18 @@ int main(int argc,char** argv) {
         if(!done || failure.isNotEmpty()) throw std::runtime_error(failure.toStdString());
         if(argc==5 && !static_cast<bool>(result["explanation"]["melody_policy"]["enabled"])) throw std::runtime_error("Policy not applied");
         const auto note=studio::readNextNote(source,id,result,expected);
-        const auto preview=studio::withNextNote(source,id,note);
+        if(choice.rfind("research-",0)==0) {
+            auto tampered=juce::JSON::parse(juce::JSON::toString(result));
+            tampered["model"].getDynamicObject()->setProperty("sha256",juce::String::repeatedString("0",64));
+            bool rejected=false;try {studio::readNextNote(source,id,tampered,expected);} catch(...) {rejected=true;}
+            if(!rejected)throw std::runtime_error("Unverified research weights accepted");
+            const auto& last=source.tracks.front().notes.back();
+            studio::Note overlap{60,last.start+0.1,last.duration,80};
+            studio::withNextNote(source,id,overlap,true);
+            bool oldRejected=false;try {studio::withNextNote(source,id,overlap);} catch(...) {oldRejected=true;}
+            if(!oldRejected)throw std::runtime_error("Legacy timing restriction changed");
+        }
+        const auto preview=studio::withNextNote(source,id,note,choice.rfind("research-",0)==0);
         if(source.tracks.front().notes.size()+1!=preview.tracks.front().notes.size()) throw std::runtime_error("Not exactly one accepted note");
         studio::History history(source);history.commit(preview);
         studio::writeProject(juce::File(juce::String::fromUTF8(argv[2])),history.score());
