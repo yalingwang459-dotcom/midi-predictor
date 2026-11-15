@@ -62,15 +62,20 @@ def build_update(source,target,runner=subprocess.run):
     except Exception:restore(backup);raise
     return backup
 def python_for(target):
+    audio_probe='import onnxruntime,scipy,soundfile; assert onnxruntime.__version__=="1.23.2" and scipy.__version__=="1.16.3" and soundfile.__version__=="0.13.1"'
+    audio_packages=['onnxruntime==1.23.2','scipy==1.16.3','soundfile==0.13.1']
     for path in (target/'.venv-aria/bin/python',target/'.venv-studio-research/bin/python'):
-        if path.is_file() and subprocess.run([str(path),'-c','import torch,safetensors; assert torch.__version__.split("+")[0]=="2.9.1"'],capture_output=True).returncode==0:return path
+        if path.is_file() and subprocess.run([str(path),'-c','import torch,safetensors; assert torch.__version__.split("+")[0]=="2.9.1"'],capture_output=True).returncode==0:
+            if subprocess.run([str(path),'-c',audio_probe],capture_output=True).returncode:
+                subprocess.run([str(path),'-m','pip','install',*audio_packages],check=True)
+            return path
     candidate=None
     for name in ('python3.13','python3.12','python3.11','python3'):
         path=shutil.which(name)
         if path and subprocess.run([path,'-c','import sys; assert (3,11)<=sys.version_info[:2]<=(3,13)'],capture_output=True).returncode==0:candidate=path;break
     if not candidate:raise ValueError('需要Python3.11–3.13；原程序和备份保留')
     env=target/'.venv-studio-research';subprocess.run([candidate,'-m','venv',str(env)],check=True);python=env/'bin/python'
-    subprocess.run([str(python),'-m','pip','install','torch==2.9.1','safetensors==0.6.2'],check=True);return python
+    subprocess.run([str(python),'-m','pip','install','torch==2.9.1','safetensors==0.6.2',*audio_packages],check=True);return python
 def start_service(target):
     if not (target/'training/weights/studio-research/manifest.json').is_file():raise ValueError('请先双击“更新并打开研究Studio.command”安装检查包')
     python=python_for(target);log=target/'desktop/research-ai.log'

@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.22)
 # JUCE adds C sources to targets owned by this directory. Enabling C only in
 # JUCE's subdirectory leaves this scope without CMAKE_C_COMPILE_OBJECT.
-project(MidiStudioDesktop VERSION 0.8.0 LANGUAGES C CXX)
+project(MidiStudioDesktop VERSION 0.9.0 LANGUAGES C CXX)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 add_library(studio_core INTERFACE)
@@ -110,4 +110,11 @@ if(STUDIO_BUILD_HEADLESS_AUDIO_TESTS AND NOT APPLE)
   set_tests_properties(studio_native_ai_protocol PROPERTIES
     WORKING_DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}/.."
     ENVIRONMENT "PYTHONPATH=${CMAKE_CURRENT_SOURCE_DIR}/..")
+endif()
+
+if(STUDIO_BUILD_HEADLESS_AUDIO_TESTS AND NOT APPLE)
+  add_executable(studio_audio_melody_client tests/AudioMelodyClient.cpp
+    "${JUCE_PATH}/modules/juce_events/juce_events.cpp")
+  target_link_libraries(studio_audio_melody_client PRIVATE studio_audio_core)
+  target_compile_definitions(studio_audio_melody_client PRIVATE JUCE_MODAL_LOOPS_PERMITTED=1)
 endif()

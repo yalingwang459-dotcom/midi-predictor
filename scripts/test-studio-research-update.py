@@ -5,6 +5,18 @@ from types import SimpleNamespace
 import io
 spec=importlib.util.spec_from_file_location('update',Path(__file__).with_name('studio_research_update.py'));m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
 class UpdateTests(unittest.TestCase):
+ def test_reuses_existing_torch_and_installs_only_audio_dependencies(self):
+  with tempfile.TemporaryDirectory() as d:
+   root=Path(d);python=root/'.venv-aria/bin/python';python.parent.mkdir(parents=True);python.touch()
+   with patch.object(m.subprocess,'run',side_effect=[SimpleNamespace(returncode=0),SimpleNamespace(returncode=1),SimpleNamespace(returncode=0)]) as runner:
+    self.assertEqual(m.python_for(root),python)
+    install=runner.call_args_list[-1].args[0]
+    self.assertIn('onnxruntime==1.23.2',install);self.assertNotIn('torch==2.9.1',install)
+ def test_ready_environment_does_not_download_again(self):
+  with tempfile.TemporaryDirectory() as d:
+   root=Path(d);python=root/'.venv-aria/bin/python';python.parent.mkdir(parents=True);python.touch()
+   with patch.object(m.subprocess,'run',return_value=SimpleNamespace(returncode=0)) as runner:
+    self.assertEqual(m.python_for(root),python);self.assertEqual(runner.call_count,2)
  def test_unique_download_project_detected_without_dialog(self):
   with tempfile.TemporaryDirectory() as d:
    home=Path(d);target=home/'Downloads/midi-predictor-main';(target/'desktop/.deps/JUCE/.git').mkdir(parents=True);(target/'desktop/build-mac.sh').touch()

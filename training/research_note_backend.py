@@ -62,9 +62,15 @@ class ResearchNoteEngine:
 class ResearchEngines:
     supports_accompaniment=False
     def __init__(self,cache,device='auto'):
-        self.models={};self.lock=threading.Lock();self.cache=cache;self.device=device;self.old=None;self.spec=manifest();engine=ResearchNoteEngine(self.spec['default']);self.models[self.spec['default']]=engine
-        self.info={**engine.info,'instance_pid':os.getpid(),'project_root':str(Path(__file__).resolve().parents[1]),'note_models':list(self.spec['profiles'])+['interval','legacy']}
+        self.audio=None;self.models={};self.lock=threading.Lock();self.cache=cache;self.device=device;self.old=None;self.spec=manifest();engine=ResearchNoteEngine(self.spec['default']);self.models[self.spec['default']]=engine
+        self.info={**engine.info,'audio_melody_protocol':1,'instance_pid':os.getpid(),'project_root':str(Path(__file__).resolve().parents[1]),'note_models':list(self.spec['profiles'])+['interval','legacy']}
     def generate(self,value):
+        if isinstance(value,dict) and value.get('task')=='transcribe_audio':
+            with self.lock:
+                if self.audio is None:
+                    from .audio_melody import AudioMelody
+                    self.audio=AudioMelody()
+            return self.audio.generate(value)
         if not isinstance(value,dict) or value.get('task','next_note')!='next_note':raise ValueError('研究检查服务只提供下一音符；编曲请使用原启动器')
         choice=value.get('note_model',self.spec['default'])
         with self.lock:
