@@ -60,7 +60,7 @@ public:
         for(auto* toggle:{&useGuitar,&useBass,&useStrings,&useDrums, &guideHarmony, &roomSound, &showAdvanced}) addAndMakeVisible(toggle);
         for (auto* label : {&status, &title, &clock, &model, &timelineTitle, &rollTitle, &tempoTitle, &volumeTitle, &panTitle, &autoHint}) addAndMakeVisible(label);
         for (auto* control : std::initializer_list<juce::Component*>{&instrument, &trackChoice, &tempo, &volume, &pan, &arrangeStart, &arrangeLength, &arrangeLabel, &chordEditor, &harmonyReport, &soundLabel}) addAndMakeVisible(control);
-        title.setText(uiText("Midi Studio · 原生桌面开发版 0.9.0 · 研究模型检查（未验收）"), juce::dontSendNotification);
+        title.setText(uiText("Midi Studio · 原生桌面开发版 0.9.1 · 研究模型检查（未验收）"), juce::dontSendNotification);
         arrangeLabel.setText(uiText("编配乐器 / 从小节"),juce::dontSendNotification);
         for(auto* toggle:{&useGuitar,&useBass,&useStrings}) toggle->setToggleState(true,juce::dontSendNotification);
         arrangeStart.setRange(1,64,1); arrangeStart.setValue(1); arrangeStart.setTextBoxStyle(juce::Slider::TextBoxLeft,false,45,24);
@@ -573,26 +573,37 @@ private:
     void chooseAudio() { run([this] {
         if(hasSuggestion || aiBusy) throw std::runtime_error("请先接受或取消当前建议");
         if(history.score().tracks.size()>=16) throw std::runtime_error("最多16轨，请先为音频旋律腾出一轨");
-        chooser=std::make_unique<juce::FileChooser>(uiText("选择音频，提取单声部旋律草稿"),juce::File(),"*.wav;*.mp3;*.flac;*.aiff;*.aif");
+        chooser=std::make_unique<juce::FileChooser>(uiText("选择音频，提取单声部旋律草稿"),juce::File(),"*");
         juce::Component::SafePointer<Studio> safe(this);
         chooser->launchAsync(juce::FileBrowserComponent::openMode|juce::FileBrowserComponent::canSelectFiles,[safe](const juce::FileChooser& c) {
             if(!safe || c.getResult()==juce::File()) return;
-            const auto file=c.getResult();
-            safe->audioOptions=std::make_unique<juce::AlertWindow>(uiText("音频转旋律"),uiText("本机处理，不上传音频。建议清晰独奏或哼唱；完整混音可能选到伴奏。按当前工程BPM换算，不自动识别速度。结果先试听，接受后可编辑。"),juce::MessageBoxIconType::InfoIcon);
-            safe->audioOptions->addTextEditor("start","0",uiText("从第几秒开始"));
-            safe->audioOptions->addTextEditor("duration","30",uiText("提取多少秒（0.1–120）"));
-            safe->audioOptions->addButton(uiText("开始提取"),1);safe->audioOptions->addButton(uiText("取消"),0);
-            safe->audioOptions->enterModalState(true,juce::ModalCallbackFunction::create([safe,file](int result) {
-                if(!safe || result!=1) return;
-                safe->run([&] {
-                    const auto a=safe->audioOptions->getTextEditorContents("start").trim(),b=safe->audioOptions->getTextEditorContents("duration").trim();
-                    const auto valid=[](const juce::String& t) { return t.isNotEmpty() && t.containsOnly("0123456789.") && t.retainCharacters(".").length()<=1 && t!="."; };
-                    if(!valid(a) || !valid(b)) throw std::runtime_error("请输入有效的起始秒数和时长");
-                    safe->transcribeAudio(file,a.getDoubleValue(),b.getDoubleValue());
-                });
-            }),false);
+            safe->run([&] { safe->showAudioOptions(c.getResult()); });
         });
     }); }
+    void showAudioOptions(const juce::File& file) {
+        if(hasSuggestion || aiBusy) throw std::runtime_error("请先接受或取消当前建议");
+        if(history.score().tracks.size()>=16) throw std::runtime_error("最多16轨，请先为音频旋律腾出一轨");
+        const auto ext=file.getFileExtension().toLowerCase();
+        if(ext!=".wav" && ext!=".mp3" && ext!=".flac" && ext!=".aiff" && ext!=".aif")
+            throw std::runtime_error("请选择 MP3、WAV、FLAC 或 AIFF 音频；MIDI 请用“导入文件”");
+        juce::FileInputStream input(file);
+        if(!file.existsAsFile() || !input.openedOk() || file.getSize()<=0)
+            throw std::runtime_error("音频尚不可读取；若文件下方显示Error，请先在Finder下载到本机，再选择本地副本");
+        juce::Component::SafePointer<Studio> safe(this);
+        safe->audioOptions=std::make_unique<juce::AlertWindow>(uiText("音频转旋律"),uiText("本机处理，不上传音频。建议清晰独奏或哼唱；完整混音可能选到伴奏。按当前工程BPM换算，不自动识别速度。结果先试听，接受后可编辑。"),juce::MessageBoxIconType::InfoIcon);
+        safe->audioOptions->addTextEditor("start","0",uiText("从第几秒开始"));
+        safe->audioOptions->addTextEditor("duration","30",uiText("提取多少秒（0.1–120）"));
+        safe->audioOptions->addButton(uiText("开始提取"),1);safe->audioOptions->addButton(uiText("取消"),0);
+        safe->audioOptions->enterModalState(true,juce::ModalCallbackFunction::create([safe,file](int result) {
+            if(!safe || result!=1) return;
+            safe->run([&] {
+                const auto a=safe->audioOptions->getTextEditorContents("start").trim(),b=safe->audioOptions->getTextEditorContents("duration").trim();
+                const auto valid=[](const juce::String& t) { return t.isNotEmpty() && t.containsOnly("0123456789.") && t.retainCharacters(".").length()<=1 && t!="."; };
+                if(!valid(a) || !valid(b)) throw std::runtime_error("请输入有效的起始秒数和时长");
+                safe->transcribeAudio(file,a.getDoubleValue(),b.getDoubleValue());
+            });
+        }),false);
+    }
     void transcribeAudio(const juce::File& file,double start,double seconds) {
         if(hasSuggestion || aiBusy) throw std::runtime_error("请先接受或取消当前建议");
         if(start<0 || seconds<.1 || seconds>120) throw std::runtime_error("时长须为0.1–120秒，起始位置不能为负数");
@@ -619,13 +630,18 @@ private:
         aiBusy=true;refresh();status.setText(uiText("正在本机提取旋律…可取消；原工程保留。此过程不是500毫秒实时预测。"),juce::dontSendNotification);
     }
     void choose(bool writing, bool midi) {
-        chooser=std::make_unique<juce::FileChooser>(writing ? uiText("保存") : uiText("打开"),juce::File(),midi ? "*.mid" : "*.json");
+        // Import accepts audio as well as MIDI. Do not ask macOS to infer UTIs
+        // from extensions: readable MP3s must remain selectable regardless of metadata.
+        chooser=std::make_unique<juce::FileChooser>(writing ? uiText("保存") : midi ? uiText("导入 MIDI / 音频") : uiText("打开工程"),juce::File(),midi ? (writing ? "*.mid" : "*") : "*.json");
         auto flags=writing ? juce::FileBrowserComponent::saveMode|juce::FileBrowserComponent::warnAboutOverwriting : juce::FileBrowserComponent::openMode;
         juce::Component::SafePointer<Studio> safe(this);
         chooser->launchAsync(flags|juce::FileBrowserComponent::canSelectFiles,[safe,writing,midi](const juce::FileChooser& c) {
             if(!safe || c.getResult()==juce::File()) return;
             safe->run([&] {
                 const auto file=c.getResult();
+                if(!writing && midi && file.getFileExtension().toLowerCase()!=".mid" && file.getFileExtension().toLowerCase()!=".midi") {
+                    safe->showAudioOptions(file); return;
+                }
                 if(writing) { if(midi) studio::writeMidi(file,safe->history.score()); else studio::writeProject(file,safe->history.score()); }
                 else { auto score=midi ? studio::readMidi(file) : studio::readProject(file); safe->stopPlayback(); safe->clearAI(); safe->history.commit(score); safe->selected=0; safe->restoreHarmony(); safe->harmonyReport.setText(uiText("工程已打开；点击分析和声可重新查看依据。"),false); safe->refresh(); }
                 safe->status.setText((writing ? uiText("已保存：") : uiText("已打开："))+file.getFileName(),juce::dontSendNotification);
@@ -655,7 +671,7 @@ private:
     studio::StudioEngine engine;
     juce::AudioDeviceManager device;
     juce::AudioSourcePlayer player;
-    juce::TextButton play {uiText("播放")}, stop {uiText("停止")}, add {uiText("添加声部")}, open {uiText("打开工程")}, save {uiText("保存工程")}, importAudio {uiText("音频转旋律")}, importMidi {uiText("导入 MIDI")}, exportMidi {uiText("导出 MIDI")}, undo {uiText("撤销")}, redo {uiText("重做")}, mute {uiText("静音")}, solo {uiText("独奏")};
+    juce::TextButton play {uiText("播放")}, stop {uiText("停止")}, add {uiText("添加声部")}, open {uiText("打开工程")}, save {uiText("保存工程")}, importAudio {uiText("音频转旋律")}, importMidi {uiText("导入文件")}, exportMidi {uiText("导出 MIDI")}, undo {uiText("撤销")}, redo {uiText("重做")}, mute {uiText("静音")}, solo {uiText("独奏")};
     juce::TextButton checkAI {uiText("检查音乐模型")}, continueAI {uiText("AI续写1小节")}, arrangeAI {uiText("多乐器编配")}, previewAI {uiText("试听建议")}, acceptAI {uiText("接受建议")}, cancelAI {uiText("取消AI建议")};
     juce::ToggleButton useGuitar {uiText("吉他")}, useBass {uiText("低音")}, useStrings {uiText("弦乐")}, useDrums {uiText("鼓")};
     juce::ComboBox instrument, trackChoice, arrangeLength, noteModel;
@@ -684,7 +700,7 @@ public:
 class Application final : public juce::JUCEApplication {
 public:
     const juce::String getApplicationName() override { return "Midi Studio"; }
-    const juce::String getApplicationVersion() override { return "0.9.0"; }
+    const juce::String getApplicationVersion() override { return "0.9.1"; }
     void initialise(const juce::String&) override { window=std::make_unique<Window>(); }
     void shutdown() override { window.reset(); }
 private: std::unique_ptr<Window> window;
