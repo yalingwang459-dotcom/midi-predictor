@@ -1,0 +1,46 @@
+{
+  "results": [
+    {
+      "seed": 17,
+      "arm": "control",
+      "raw_probes": 22,
+      "all_head_class_decisions_replayed": 3176,
+      "native_generated_history_queries_checked": 84,
+      "maximum_probability_difference": 6.407499313354492e-07,
+      "observed_count_matches_actual_history": true,
+      "past_column_always_zero": true
+    },
+    {
+      "seed": 17,
+      "arm": "observed_count",
+      "raw_probes": 22,
+      "all_head_class_decisions_replayed": 3312,
+      "native_generated_history_queries_checked": 85,
+      "maximum_probability_difference": 4.172325134277344e-07,
+      "observed_count_matches_actual_history": true,
+      "past_column_always_zero": true
+    },
+    {
+      "seed": 29,
+      "arm": "control",
+      "raw_probes": 22,
+      "all_head_class_decisions_replayed": 3342,
+      "native_generated_history_queries_checked": 85,
+      "maximum_probability_difference": 4.172325134277344e-07,
+      "observed_count_matches_actual_history": true,
+      "past_column_always_zero": true
+    },
+    {
+      "seed": 29,
+      "arm": "observed_count",
+      "raw_probes": 22,
+      "all_head_class_decisions_replayed": 3431,
+      "native_generated_history_queries_checked": 85,
+      "maximum_probability_difference": 6.556510925292969e-07,
+      "observed_count_matches_actual_history": true,
+      "past_column_always_zero": true
+    }
+  ],
+  "optimizer_updates": 0,
+  "scope": "Native/cache checks on own generated histories, no source successor labels or output repair. Probability tolerance and exact argmax required; not bitexact floating point or musicity certification."
+}

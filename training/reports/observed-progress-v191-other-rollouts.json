@@ -1,0 +1,68 @@
+{
+  "results": [
+    {
+      "seed": 17,
+      "arm": "control",
+      "probes": 12,
+      "stops": {
+        "invalid_raw_output": 2,
+        "horizon_completed": 10
+      },
+      "generated_attacks": 1704,
+      "complete160": 10,
+      "same24": 0,
+      "cycle8": 1,
+      "overlaps": 76,
+      "silence_conflicts": 250,
+      "raw_sha256": "d3f2074f1f7a35878981c7ac4c43552dfaebecaa243e0fb58e66bdc70173649e"
+    },
+    {
+      "seed": 17,
+      "arm": "observed_count",
+      "probes": 12,
+      "stops": {
+        "horizon_completed": 10,
+        "invalid_raw_output": 2
+      },
+      "generated_attacks": 1810,
+      "complete160": 10,
+      "same24": 0,
+      "cycle8": 2,
+      "overlaps": 92,
+      "silence_conflicts": 236,
+      "raw_sha256": "05758b2658be56094031b15841566b6c66c6c47b15cd57801fc1651b13651004"
+    },
+    {
+      "seed": 29,
+      "arm": "control",
+      "probes": 12,
+      "stops": {
+        "horizon_completed": 11,
+        "invalid_raw_output": 1
+      },
+      "generated_attacks": 1911,
+      "complete160": 11,
+      "same24": 0,
+      "cycle8": 5,
+      "overlaps": 56,
+      "silence_conflicts": 119,
+      "raw_sha256": "086f76c6b271191d88a2a457dca3fab44a4711883817121d99fd2c7bd537e418"
+    },
+    {
+      "seed": 29,
+      "arm": "observed_count",
+      "probes": 12,
+      "stops": {
+        "horizon_completed": 12
+      },
+      "generated_attacks": 1920,
+      "complete160": 12,
+      "same24": 0,
+      "cycle8": 3,
+      "overlaps": 50,
+      "silence_conflicts": 131,
+      "raw_sha256": "3c024e2ab08b6e107c8156f32fa8c897d1c229407fa7732bc854f48072e9f84d"
+    }
+  ],
+  "scope": "Twelve prefixes of three historically reused works per model (four Bach movements one work). All four works TRAIN for both arms; exact matched normal source sampling; current observed-progress cue versus zero. Reused source probes, not heldout musicality or cross-style certification. No output modification."
+}

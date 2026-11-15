@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-15",
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": [
+    "control",
+    "observed_count"
+  ],
+  "from_step": 2048,
+  "to_step": 2304,
+  "updates_per_run": 256,
+  "batch_size": 64,
+  "durations": [
+    "1/16",
+    "1/8",
+    "1/6",
+    "1/4",
+    "3/8",
+    "1/2",
+    "3/4",
+    "7/8",
+    "1",
+    "9/8",
+    "5/4",
+    "3/2",
+    "2",
+    "9/4",
+    "3"
+  ],
+  "waits": [
+    "0",
+    "1/4",
+    "1/2",
+    "1",
+    "3/2",
+    "3",
+    "7/2",
+    "45/4",
+    "31/2",
+    "83/2",
+    "91/2"
+  ],
+  "deltas": [
+    "1/16",
+    "1/8",
+    "1/6",
+    "1/4",
+    "3/8",
+    "1/2",
+    "3/4",
+    "7/8",
+    "1",
+    "9/8",
+    "5/4",
+    "3/2",
+    "2",
+    "9/4",
+    "4",
+    "9/2",
+    "49/4",
+    "16",
+    "42",
+    "46",
+    "3"
+  ],
+  "parents": {
+    "17": "210304c44bffef6c57532ca0b490478125c875d093b11610df0f5a17e29380dc",
+    "29": "1d3335e2179b72950a43a1aecc16994468336239a3c60b3ab4eb649145f234a7"
+  },
+  "proof_sha256": "68be490893d90d2ce36d73fe7426fd1aba9979ea2c7897f0beb8defe28dcf490",
+  "split_protocol_sha256": "1d67e3a9becc3621e84e0c0ef8cf0c7987e8e24fa4b3d095162b424ae20870de",
+  "comparison": "Both arms same36input48hiddenGRU, one zero-padded input column/AdamW moments from35input v187parent. Exactsamev189uniform queryIDs (16perwork),labels,loss,clip,optimizer,RNG and256updates*64queries. TreatmentCURRENTquerycol35=log1p(preceding observed attack count); controlcol35=0. Completed-past col35zeroalways. Current future tied total cols31:33hidden; current visible first-head/tie33:35retained in botharms. Counts relative to supplied history start,including real grace attacks,excluding ties/rest heads. No total length/end/phrase labels, repeat thresholds or output rules.",
+  "scope": "Four-workTRAINsandbox,GriegOp5prospective development excluded,existingreservedsets unchanged. Existing memory may already encode progress; cue does not prove missing memory. Index can correlate with source position/work and memorize progress,so source fit alone insufficient. No ABA oversampling/negative labels/generated-source successors or runtime repair; fixedfinalcheckpoint,no selection of good seed. Priorv189replay deterioration avoided by using common pre-replay v187parents.",
+  "installed": false
+}

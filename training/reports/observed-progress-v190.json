@@ -1,0 +1,76 @@
+{
+  "complete": true,
+  "mapping": [
+    {
+      "line": "op50",
+      "source_positions": 851,
+      "current_count_from_available_attacks_only": true
+    },
+    {
+      "line": "allemande",
+      "source_positions": 1021,
+      "current_count_from_available_attacks_only": true
+    },
+    {
+      "line": "corrente",
+      "source_positions": 1337,
+      "current_count_from_available_attacks_only": true
+    },
+    {
+      "line": "sarabande",
+      "source_positions": 601,
+      "current_count_from_available_attacks_only": true
+    },
+    {
+      "line": "bouree",
+      "source_positions": 823,
+      "current_count_from_available_attacks_only": true
+    },
+    {
+      "line": "quantz-allegro:staffFlute",
+      "source_positions": 525,
+      "current_count_from_available_attacks_only": true
+    },
+    {
+      "line": "foster-slumber:MEL",
+      "source_positions": 107,
+      "current_count_from_available_attacks_only": true
+    }
+  ],
+  "source_positions_checked": 5265,
+  "results": [
+    {
+      "seed": 17,
+      "progress_enabled": false,
+      "zero_extension_parent_queries_checked": 35,
+      "new_column_gradient": 0.0,
+      "source_argmax_parent_identical": true
+    },
+    {
+      "seed": 17,
+      "progress_enabled": true,
+      "zero_extension_parent_queries_checked": 35,
+      "new_column_gradient": 1636.5126953125,
+      "source_argmax_parent_identical": true,
+      "maximum_initial_probability_difference": 0.0
+    },
+    {
+      "seed": 29,
+      "progress_enabled": false,
+      "zero_extension_parent_queries_checked": 35,
+      "new_column_gradient": 0.0,
+      "source_argmax_parent_identical": true
+    },
+    {
+      "seed": 29,
+      "progress_enabled": true,
+      "zero_extension_parent_queries_checked": 35,
+      "new_column_gradient": 1018.7102661132812,
+      "source_argmax_parent_identical": true,
+      "maximum_initial_probability_difference": 0.0
+    }
+  ],
+  "optimizer_updates": 0,
+  "installed": false,
+  "scope": "Query-only log1p(number of preceding observed attacks),no future length/END/phrase/repeat labels. Count is relative to supplied history start; tie continuations do not increment. Past new feature remains0,current future duration hidden. Existing recurrent memory may already represent progress; this establishes readiness only,not causal necessity, musicity or a cure."
+}
