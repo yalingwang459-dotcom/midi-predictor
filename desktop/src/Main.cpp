@@ -60,7 +60,7 @@ public:
         for(auto* toggle:{&useGuitar,&useBass,&useStrings,&useDrums, &guideHarmony, &roomSound, &showAdvanced}) addAndMakeVisible(toggle);
         for (auto* label : {&status, &title, &clock, &model, &timelineTitle, &rollTitle, &tempoTitle, &volumeTitle, &panTitle, &autoHint}) addAndMakeVisible(label);
         for (auto* control : std::initializer_list<juce::Component*>{&instrument, &trackChoice, &tempo, &volume, &pan, &arrangeStart, &arrangeLength, &arrangeLabel, &chordEditor, &harmonyReport, &soundLabel}) addAndMakeVisible(control);
-        title.setText(uiText("Midi Studio · 原生桌面开发版 0.9.1 · 研究模型检查（未验收）"), juce::dontSendNotification);
+        title.setText(uiText("Midi Studio · 原生桌面开发版 0.9.2 · 研究模型检查（未验收）"), juce::dontSendNotification);
         arrangeLabel.setText(uiText("编配乐器 / 从小节"),juce::dontSendNotification);
         for(auto* toggle:{&useGuitar,&useBass,&useStrings}) toggle->setToggleState(true,juce::dontSendNotification);
         arrangeStart.setRange(1,64,1); arrangeStart.setValue(1); arrangeStart.setTextBoxStyle(juce::Slider::TextBoxLeft,false,45,24);
@@ -353,13 +353,14 @@ private:
                     return;
                 }
                 const auto info=health ? response : response["model"];
+                if(health) safe->phraseContinuation=info["model"].toString()=="aria-medium-gen";
                 if(!info.isObject() || !static_cast<bool>(info["ready"]) || info["sha256"].toString().length()!=64 ||
                    (!studio::verifiedResearchModel(info) && !studio::verifiedMotifModel(info) && info["model"].toString()!="interval-note-gru-v2" && info["model"].toString()!="aria-medium-gen" && info["model"].toString()!="midi-model-tv2o-medium" && (info["model"].toString()!="music-event-transformer" || static_cast<int>(info["trained_steps"])<=0)))
                     throw std::runtime_error("服务没有提供有效音乐权重标识，未接受生成结果");
                 safe->model.setText(info["model"].toString()+uiText(" · 权重 ")+info["sha256"].toString().substring(0,8),juce::dontSendNotification);
                 const auto multi=response["multitrack"];
                 const bool multiReady=multi.isObject() && static_cast<bool>(multi["ready"]) && multi["model"].toString()=="midi-model-tv2o-medium" && multi["sha256"].toString().length()==64;
-                if(health && multiReady) safe->model.setText(uiText("Aria + MIDI-Model · ")+multi["device"].toString()+uiText(" · ")+multi["sha256"].toString().substring(0,8),juce::dontSendNotification);
+                if(health && multiReady) safe->model.setText(uiText("单音 + 多乐器 · ")+multi["device"].toString()+uiText(" · ")+multi["sha256"].toString().substring(0,8),juce::dontSendNotification);
                 if(health && studio::verifiedMotifModel(info)) {
                     safe->loopGuard.setToggleState(false,juce::dontSendNotification);safe->loopGuard.setEnabled(false);safe->loopGuard.setButtonText(uiText("模型预测重复长度"));
                     safe->policyEnabled.setToggleState(false,juce::dontSendNotification);safe->policyEnabled.setEnabled(false);
@@ -384,7 +385,7 @@ private:
         });
         if (!started) throw std::runtime_error("上一次本地请求正在结束，请稍等后再试");
         aiBusy=true; refresh();
-        status.setText(health ? uiText("正在连接音乐模型…") : analyze ? uiText("正在分析整段旋律与候选和弦…") : automatic ? uiText("正在读取你选中的旋律并生成五声部伴奏；原旋律保留…") : accompany ? uiText("正在为选定小节生成独立乐器声部，原旋律保留…") : uiText("音乐模型正在续写，原曲保留；此功能是短句生成，不是实时下一音符预测。"),juce::dontSendNotification);
+        status.setText(health ? uiText("正在连接音乐模型…") : analyze ? uiText("正在分析整段旋律与候选和弦…") : automatic ? uiText("正在准备五声部编配；首次可能下载约468MB模型，已有缓存会复用；原旋律保留…") : accompany ? uiText("正在编配；首次可能下载约468MB独立模型，已有缓存会复用；原旋律保留…") : uiText("音乐模型正在续写，原曲保留；此功能是短句生成，不是实时下一音符预测。"),juce::dontSendNotification);
     }); }
     void restoreAutoSource(const std::string& id) {
         if(id.empty()) return;
@@ -538,7 +539,7 @@ private:
         clock.setText(juce::String(engine.beat(),2)+uiText(" 拍"),juce::dontSendNotification); repaint(); }
     void refresh() {
         updateSuggestionButtons();
-        importAudio.setEnabled(!hasSuggestion && !aiBusy); continueAI.setEnabled(!hasSuggestion && !aiBusy); checkAI.setEnabled(!hasSuggestion && !aiBusy);
+        importAudio.setEnabled(!hasSuggestion && !aiBusy); continueAI.setEnabled(phraseContinuation && !hasSuggestion && !aiBusy); checkAI.setEnabled(!hasSuggestion && !aiBusy);
         arrangeAI.setEnabled(!hasSuggestion && !aiBusy); autoArrange.setEnabled(!hasSuggestion && !aiBusy); analyzeHarmony.setEnabled(!hasSuggestion && !aiBusy);
         chordEditor.setEnabled(!hasSuggestion && !aiBusy); guideHarmony.setEnabled(!hasSuggestion && !aiBusy);
         for(auto* control:std::initializer_list<juce::Component*>{&instrument,&tempo,&volume,&pan,&mute,&solo,&arrangeStart,&arrangeLength,&useGuitar,&useBass,&useStrings,&useDrums}) control->setEnabled(!hasSuggestion && !aiBusy);
@@ -660,7 +661,7 @@ private:
     double noteDue=0, noteEditStarted=0;
     std::string ghostTrack;
     studio::Score suggestion;
-    bool hasSuggestion=false, aiBusy=false, audioDraft=false;
+    bool hasSuggestion=false, aiBusy=false, audioDraft=false, phraseContinuation=false;
     std::unique_ptr<juce::AlertWindow> audioOptions;
     int jobSerial=0, variation=0, arrangeVariation=0;
     std::string autoMelodyId;
@@ -700,7 +701,7 @@ public:
 class Application final : public juce::JUCEApplication {
 public:
     const juce::String getApplicationName() override { return "Midi Studio"; }
-    const juce::String getApplicationVersion() override { return "0.9.1"; }
+    const juce::String getApplicationVersion() override { return "0.9.2"; }
     void initialise(const juce::String&) override { window=std::make_unique<Window>(); }
     void shutdown() override { window.reset(); }
 private: std::unique_ptr<Window> window;

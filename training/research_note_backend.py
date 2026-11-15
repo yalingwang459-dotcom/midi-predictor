@@ -60,18 +60,42 @@ class ResearchNoteEngine:
             return dict(kind='next_note',track_id=track['id'],notes=[dict(pitch=candidate['pitch'],start_beat=start,duration_beats=duration,velocity=notes[-1]['velocity'])],model=self.info,context_notes=len(notes),request_ms=(time.perf_counter()-started)*1000,performance_certified=False,music_quality_verified=False,research_raw_timing=True,explanation=dict(context_pitches=[n['pitch'] for n in notes[-8:]],pitch_candidates=candidates,pitch_context_only=True,research=True,raw_classes=classes,selection='raw five-head argmax; no caps, reranking or repetition correction',backend_mode=mode,observed_attacks=len(history),timing_overlap=overlap,velocity='copied from last observed note; not trained',loop_guard=dict(enabled=False),melody_policy=dict(enabled=False)))
         finally:self.lock.release()
 class ResearchEngines:
-    supports_accompaniment=False
+    supports_accompaniment=True
     def __init__(self,cache,device='auto'):
-        self.audio=None;self.models={};self.lock=threading.Lock();self.cache=cache;self.device=device;self.old=None;self.spec=manifest();engine=ResearchNoteEngine(self.spec['default']);self.models[self.spec['default']]=engine
-        self.info={**engine.info,'audio_melody_protocol':1,'instance_pid':os.getpid(),'project_root':str(Path(__file__).resolve().parents[1]),'note_models':list(self.spec['profiles'])+['interval','legacy']}
+        self.arranger=None;self.arranger_lock=threading.Lock();self.audio=None;self.models={};self.lock=threading.Lock();self.cache=cache;self.device=device;self.old=None;self.spec=manifest();engine=ResearchNoteEngine(self.spec['default']);self.models[self.spec['default']]=engine
+        self.info={**engine.info,'audio_melody_protocol':1,'multitrack_protocol':1,'supports_accompaniment':True,'multitrack_loaded':False,'instance_pid':os.getpid(),'project_root':str(Path(__file__).resolve().parents[1]),'note_models':list(self.spec['profiles'])+['interval','legacy']}
+    def arrange(self,value):
+        # Validate before importing/downloading the independent large model.
+        from .multitrack_backend import prepare_accompaniment,MultitrackEngine,download_model
+        task=value['task']
+        if task=='analyze_harmony':
+            return dict(kind='harmony',harmony=prepare_accompaniment(value)['harmony'])
+        if task=='arrange_melody':
+            from .melody_arranger import prepare_melody_arrangement
+            prepare_melody_arrangement(value)
+        else:prepare_accompaniment(value)
+        if not self.arranger_lock.acquire(blocking=False):raise RuntimeError('多乐器模型正在准备或编配，请等待；原工程保留')
+        try:
+            if self.arranger is None:
+                print('准备独立多乐器模型：复用缓存；首次缺少时下载约468MB，不加载Aria，不训练。',flush=True)
+                try:
+                    try:config,weights=download_model(self.cache,local_only=True)
+                    except Exception:config,weights=download_model(self.cache)
+                except Exception as error:raise ValueError('多乐器模型下载或校验失败，请检查网络后重试；单音预测和原工程保留。详见desktop/research-ai.log') from error
+                self.arranger=MultitrackEngine(config,weights,self.device)
+                self.info['multitrack_loaded']=True
+                self.info['multitrack']=self.arranger.info
+            return self.arranger.generate(value)
+        finally:self.arranger_lock.release()
     def generate(self,value):
+        if isinstance(value,dict) and value.get('task') in ('accompany','arrange_melody','analyze_harmony'):return self.arrange(value)
         if isinstance(value,dict) and value.get('task')=='transcribe_audio':
             with self.lock:
                 if self.audio is None:
                     from .audio_melody import AudioMelody
                     self.audio=AudioMelody()
             return self.audio.generate(value)
-        if not isinstance(value,dict) or value.get('task','next_note')!='next_note':raise ValueError('研究检查服务只提供下一音符；编曲请使用原启动器')
+        if not isinstance(value,dict) or value.get('task','next_note')!='next_note':raise ValueError('此后台支持单音预测、音频转写和多乐器编配；不支持整段钢琴续写')
         choice=value.get('note_model',self.spec['default'])
         with self.lock:
             if choice in ('interval','legacy'):

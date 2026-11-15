@@ -34,7 +34,7 @@ private:
                 data += sent; left -= sent;
             }
             juce::MemoryBlock response;
-            const auto deadline = juce::Time::getMillisecondCounterHiRes() + (checkHealth ? 5000 : body["task"].toString()=="next_note" ? (body["note_model"].toString()=="legacy" ? 30000 : 5000) : 300000);
+            const auto deadline = juce::Time::getMillisecondCounterHiRes() + (checkHealth ? 5000 : body["task"].toString()=="next_note" ? (body["note_model"].toString()=="legacy" ? 30000 : 5000) : (body["task"].toString()=="accompany" || body["task"].toString()=="arrange_melody") ? 1200000 : 300000);
             char chunk[8192];
             while (!threadShouldExit()) {
                 if (juce::Time::getMillisecondCounterHiRes() > deadline) throw std::runtime_error("音乐模型响应超时；原工程已保留");

@@ -62,8 +62,8 @@ def build_update(source,target,runner=subprocess.run):
     except Exception:restore(backup);raise
     return backup
 def python_for(target):
-    audio_probe='import onnxruntime,scipy,soundfile; assert onnxruntime.__version__=="1.23.2" and scipy.__version__=="1.16.3" and soundfile.__version__=="0.13.1"'
-    audio_packages=['onnxruntime==1.23.2','scipy==1.16.3','soundfile==0.13.1']
+    audio_probe='import onnxruntime,scipy,soundfile,transformers,peft,accelerate,huggingface_hub,PIL,mido; assert transformers.__version__=="4.46.3" and peft.__version__=="0.13.2" and huggingface_hub.__version__=="0.36.0" and onnxruntime.__version__=="1.23.2" and scipy.__version__=="1.16.3" and soundfile.__version__=="0.13.1"'
+    audio_packages=['onnxruntime==1.23.2','scipy==1.16.3','soundfile==0.13.1','numpy==2.2.6','mido==1.3.3','huggingface-hub==0.36.0','transformers==4.46.3','peft==0.13.2','accelerate==1.15.0','Pillow==11.3.0']
     for path in (target/'.venv-aria/bin/python',target/'.venv-studio-research/bin/python'):
         if path.is_file() and subprocess.run([str(path),'-c','import torch,safetensors; assert torch.__version__.split("+")[0]=="2.9.1"'],capture_output=True).returncode==0:
             if subprocess.run([str(path),'-c',audio_probe],capture_output=True).returncode:
@@ -79,7 +79,7 @@ def python_for(target):
 def start_service(target):
     if not (target/'training/weights/studio-research/manifest.json').is_file():raise ValueError('请先双击“更新并打开研究Studio.command”安装检查包')
     python=python_for(target);log=target/'desktop/research-ai.log'
-    with log.open('ab') as stream:process=subprocess.Popen([str(python),'-u','-m','training.desktop_service','--backend','research','--replace-existing'],cwd=target,stdout=stream,stderr=subprocess.STDOUT,start_new_session=True)
+    with log.open('ab') as stream:process=subprocess.Popen([str(python),'-u','-m','training.desktop_service','--backend','research','--replace-existing'],cwd=target,stdout=stream,stderr=subprocess.STDOUT,start_new_session=True,env={**os.environ,'HF_HUB_DISABLE_XET':'1'})
     (target/'desktop/research-ai.pid').write_text(str(process.pid))
     for _ in range(600):
         if process.poll() is not None:raise RuntimeError('研究服务未启动，请查看 '+str(log))
