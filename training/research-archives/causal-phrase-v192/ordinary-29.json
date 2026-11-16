@@ -1,0 +1,129 @@
+{
+  "seed": 29,
+  "arm": "ordinary",
+  "new_updates": 128,
+  "curve": [
+    {
+      "update": 32,
+      "main_loss": 1.8332114219665527,
+      "aux_loss": 5.750685691833496
+    },
+    {
+      "update": 64,
+      "main_loss": 1.906446933746338,
+      "aux_loss": 5.768859386444092
+    },
+    {
+      "update": 96,
+      "main_loss": 1.7727690935134888,
+      "aux_loss": 5.734088897705078
+    },
+    {
+      "update": 128,
+      "main_loss": 1.6067733764648438,
+      "aux_loss": 5.740703582763672
+    }
+  ],
+  "initial_source": [
+    {
+      "line": "op50",
+      "rows": 851,
+      "loss": 1.0426136255264282,
+      "pitch_accuracy": 0.7591069340705872
+    },
+    {
+      "line": "allemande",
+      "rows": 1021,
+      "loss": 2.87176775932312,
+      "pitch_accuracy": 0.20763957500457764
+    },
+    {
+      "line": "corrente",
+      "rows": 1337,
+      "loss": 2.8100643157958984,
+      "pitch_accuracy": 0.27449512481689453
+    },
+    {
+      "line": "sarabande",
+      "rows": 601,
+      "loss": 2.729583740234375,
+      "pitch_accuracy": 0.44592344760894775
+    },
+    {
+      "line": "bouree",
+      "rows": 823,
+      "loss": 3.0860092639923096,
+      "pitch_accuracy": 0.23936817049980164
+    },
+    {
+      "line": "quantz-allegro:staffFlute",
+      "rows": 525,
+      "loss": 2.265390396118164,
+      "pitch_accuracy": 0.36761903762817383
+    },
+    {
+      "line": "foster-slumber:MEL",
+      "rows": 107,
+      "loss": 1.2877141237258911,
+      "pitch_accuracy": 0.8317757248878479
+    }
+  ],
+  "final_source": [
+    {
+      "line": "op50",
+      "rows": 851,
+      "loss": 1.020391821861267,
+      "pitch_accuracy": 0.7708578109741211
+    },
+    {
+      "line": "allemande",
+      "rows": 1021,
+      "loss": 2.8904154300689697,
+      "pitch_accuracy": 0.19490694999694824
+    },
+    {
+      "line": "corrente",
+      "rows": 1337,
+      "loss": 2.8033485412597656,
+      "pitch_accuracy": 0.28870606422424316
+    },
+    {
+      "line": "sarabande",
+      "rows": 601,
+      "loss": 2.690962314605713,
+      "pitch_accuracy": 0.44758734107017517
+    },
+    {
+      "line": "bouree",
+      "rows": 823,
+      "loss": 3.043879270553589,
+      "pitch_accuracy": 0.24908870458602905
+    },
+    {
+      "line": "quantz-allegro:staffFlute",
+      "rows": 525,
+      "loss": 2.176105260848999,
+      "pitch_accuracy": 0.40761905908584595
+    },
+    {
+      "line": "foster-slumber:MEL",
+      "rows": 107,
+      "loss": 1.2117727994918823,
+      "pitch_accuracy": 0.8317757248878479
+    }
+  ],
+  "initial_development": {
+    "rows": 119,
+    "pitch_accuracy": 0.13445378839969635,
+    "pitch_cross_entropy": 3.288052558898926
+  },
+  "final_development": {
+    "rows": 119,
+    "pitch_accuracy": 0.1428571492433548,
+    "pitch_cross_entropy": 3.2929887771606445
+  },
+  "rollout_file": "training/research-archives/causal-phrase-v192/ordinary-29-rollouts.json.gz",
+  "checkpoint_sha256": "ed48c14a2c83c4609b9359c360eb4777d7dc064afcfc5b9ba464d1091c6f10e1",
+  "core_parameter_count": 29400,
+  "inference_export_exact": true
+}
