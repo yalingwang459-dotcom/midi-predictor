@@ -1,0 +1,245 @@
+{
+  "seed": 17,
+  "arm": "four_works",
+  "actual_updates": 128,
+  "initial": {
+    "source": [
+      {
+        "line": "op50",
+        "rows": 851,
+        "loss": 1.039921522140503,
+        "pitch_accuracy": 0.7779083251953125
+      },
+      {
+        "line": "allemande",
+        "rows": 1021,
+        "loss": 2.8721396923065186,
+        "pitch_accuracy": 0.19686581194400787
+      },
+      {
+        "line": "corrente",
+        "rows": 1337,
+        "loss": 2.857858657836914,
+        "pitch_accuracy": 0.2415856420993805
+      },
+      {
+        "line": "sarabande",
+        "rows": 601,
+        "loss": 2.6696488857269287,
+        "pitch_accuracy": 0.4326122999191284
+      },
+      {
+        "line": "bouree",
+        "rows": 823,
+        "loss": 3.0951032638549805,
+        "pitch_accuracy": 0.2332928329706192
+      },
+      {
+        "line": "quantz-allegro:staffFlute",
+        "rows": 525,
+        "loss": 2.340404987335205,
+        "pitch_accuracy": 0.32380953431129456
+      },
+      {
+        "line": "foster-slumber:MEL",
+        "rows": 107,
+        "loss": 1.5663812160491943,
+        "pitch_accuracy": 0.7383177280426025
+      },
+      {
+        "line": "division-violin-02:violin",
+        "rows": 1029,
+        "loss": 4.014413833618164,
+        "pitch_accuracy": 0.2215743511915207
+      },
+      {
+        "line": "division-violin-04:violin",
+        "rows": 559,
+        "loss": 4.709207057952881,
+        "pitch_accuracy": 0.1788908839225769
+      },
+      {
+        "line": "division-violin-23:violin",
+        "rows": 1076,
+        "loss": 4.833742618560791,
+        "pitch_accuracy": 0.20910780131816864
+      },
+      {
+        "line": "purcell-cold-song:voice",
+        "rows": 168,
+        "loss": 5.121942043304443,
+        "pitch_accuracy": 0.02380952425301075
+      }
+    ],
+    "development": [
+      {
+        "head": 0,
+        "covered": 119,
+        "total": 119,
+        "accuracy": 0.20168067514896393,
+        "cross_entropy": 2.987467050552368,
+        "unknown_categories": {}
+      },
+      {
+        "head": 2,
+        "covered": 119,
+        "total": 119,
+        "accuracy": 0.26050421595573425,
+        "cross_entropy": 2.2034223079681396,
+        "unknown_categories": {}
+      },
+      {
+        "head": 3,
+        "covered": 114,
+        "total": 119,
+        "accuracy": 0.9298245906829834,
+        "cross_entropy": 0.3939216434955597,
+        "unknown_categories": {
+          "2": 2,
+          "11/2": 2,
+          "17/2": 1
+        }
+      },
+      {
+        "head": 4,
+        "covered": 116,
+        "total": 119,
+        "accuracy": 0.25,
+        "cross_entropy": 2.1468634605407715,
+        "unknown_categories": {
+          "13/2": 2,
+          "19/2": 1
+        }
+      }
+    ]
+  },
+  "final_source": [
+    {
+      "line": "op50",
+      "rows": 851,
+      "loss": 1.020699381828308,
+      "pitch_accuracy": 0.7837837934494019
+    },
+    {
+      "line": "allemande",
+      "rows": 1021,
+      "loss": 2.8549132347106934,
+      "pitch_accuracy": 0.21253672242164612
+    },
+    {
+      "line": "corrente",
+      "rows": 1337,
+      "loss": 2.8358519077301025,
+      "pitch_accuracy": 0.2565445005893707
+    },
+    {
+      "line": "sarabande",
+      "rows": 601,
+      "loss": 2.6326677799224854,
+      "pitch_accuracy": 0.4525790214538574
+    },
+    {
+      "line": "bouree",
+      "rows": 823,
+      "loss": 3.078418254852295,
+      "pitch_accuracy": 0.2551640272140503
+    },
+    {
+      "line": "quantz-allegro:staffFlute",
+      "rows": 525,
+      "loss": 2.27463960647583,
+      "pitch_accuracy": 0.36571428179740906
+    },
+    {
+      "line": "foster-slumber:MEL",
+      "rows": 107,
+      "loss": 1.480574607849121,
+      "pitch_accuracy": 0.7476635575294495
+    },
+    {
+      "line": "division-violin-02:violin",
+      "rows": 1029,
+      "loss": 3.989011287689209,
+      "pitch_accuracy": 0.21768707036972046
+    },
+    {
+      "line": "division-violin-04:violin",
+      "rows": 559,
+      "loss": 4.767519474029541,
+      "pitch_accuracy": 0.1788908839225769
+    },
+    {
+      "line": "division-violin-23:violin",
+      "rows": 1076,
+      "loss": 4.885288238525391,
+      "pitch_accuracy": 0.20817844569683075
+    },
+    {
+      "line": "purcell-cold-song:voice",
+      "rows": 168,
+      "loss": 5.095124244689941,
+      "pitch_accuracy": 0.02976190485060215
+    }
+  ],
+  "final_development": [
+    {
+      "head": 0,
+      "covered": 119,
+      "total": 119,
+      "accuracy": 0.18487395346164703,
+      "cross_entropy": 2.95515513420105,
+      "unknown_categories": {}
+    },
+    {
+      "head": 2,
+      "covered": 119,
+      "total": 119,
+      "accuracy": 0.26050421595573425,
+      "cross_entropy": 2.176238536834717,
+      "unknown_categories": {}
+    },
+    {
+      "head": 3,
+      "covered": 114,
+      "total": 119,
+      "accuracy": 0.9298245906829834,
+      "cross_entropy": 0.4013548791408539,
+      "unknown_categories": {
+        "2": 2,
+        "11/2": 2,
+        "17/2": 1
+      }
+    },
+    {
+      "head": 4,
+      "covered": 116,
+      "total": 119,
+      "accuracy": 0.26724138855934143,
+      "cross_entropy": 2.0881032943725586,
+      "unknown_categories": {
+        "13/2": 2,
+        "19/2": 1
+      }
+    }
+  ],
+  "curve": [
+    {
+      "update": 32,
+      "loss": 2.192483901977539
+    },
+    {
+      "update": 64,
+      "loss": 2.0450351238250732
+    },
+    {
+      "update": 96,
+      "loss": 1.8862251043319702
+    },
+    {
+      "update": 128,
+      "loss": 1.5005463361740112
+    }
+  ],
+  "checkpoint_sha256": "f4094008db2aa3bbd20ca6f7aaa9b7307f0764a5a783d1118ec908e81695c596",
+  "rollout_sha256": "900acb1e550aca7c2d9a05a10914efc20f3caf0d601cfa8a041ed2a5e1dcb480"
+}

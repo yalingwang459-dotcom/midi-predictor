@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-16",
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": [
+    "four_works",
+    "eight_works"
+  ],
+  "updates_per_run": 128,
+  "batch_size": 64,
+  "learning_rate": 0.0003,
+  "parents": {
+    "17": "c61fcf19e2be512ed3c32c6a714e5f0db0becc9dd741e16aa8236423cfd0ce33",
+    "29": "0d5b5e00fbbfeb8108c6e071a4a75633a03e8c8f8428a71e16220bd0b420c5cf"
+  },
+  "source_proof_sha256": "7403c475599f450cc90cb57c36e7824f0ebc4e16db36fdda82448cdb459973a4",
+  "candidate_sha256": "260f8a7637c36a2aad35841c8b80b12b67c00377cba2b481d318234b8d60b166",
+  "durations": [
+    "1/16",
+    "1/8",
+    "1/6",
+    "1/4",
+    "3/8",
+    "1/2",
+    "3/4",
+    "7/8",
+    "1",
+    "9/8",
+    "5/4",
+    "3/2",
+    "2",
+    "9/4",
+    "3",
+    "4"
+  ],
+  "waits": [
+    "0",
+    "1/4",
+    "1/2",
+    "1",
+    "3/2",
+    "3",
+    "7/2",
+    "45/4",
+    "31/2",
+    "83/2",
+    "91/2",
+    "5",
+    "8"
+  ],
+  "deltas": [
+    "1/16",
+    "1/8",
+    "1/6",
+    "1/4",
+    "3/8",
+    "1/2",
+    "3/4",
+    "7/8",
+    "1",
+    "9/8",
+    "5/4",
+    "3/2",
+    "2",
+    "9/4",
+    "4",
+    "9/2",
+    "49/4",
+    "16",
+    "42",
+    "46",
+    "3",
+    "11/2",
+    "9"
+  ],
+  "old_queries": 5265,
+  "additional_queries": 2832,
+  "additional_groups": [
+    "Playford:DivisionViolin:1685",
+    "PurcellH:Z628:complete-opera-all-editions"
+  ],
+  "allocation": "Four work balanced control:16queries each Op50/BWV1013/Quantz/Foster. Eight work treatment:8queries each old work +8each three Playford melodies and PurcellColdSong. Bach movement sampled uniformly. Original common8queryIDs per work shared. Equal64query/update budgets; new works replace half old work exposure. All three Playford tunes same TRAIN collection; Purcell whole opera TRAIN. Separate historical development and all protected families remain excluded.",
+  "comparison": "Same v191 control parent36input48GRU,no auxiliary losses, fresh AdamW in both arms. Both arms receive identical expanded timing categories derived ONLY from additional TRAIN data. Prefix rows of old heads copied exactly; appended class rows zero-initialized in both arms. Current inference architecture unchanged except needed timing head category counts. Fixedfinal128 updates per run, bothseeds retained; no output repairs/caps/negative repeats/seed choice/retrieval. New melodies are historicallyTRAINcandidates, not newly collected blind works; not broad cross-style proof.",
+  "installed": false
+}

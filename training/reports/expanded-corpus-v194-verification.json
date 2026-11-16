@@ -1,0 +1,23 @@
+{
+  "verified": true,
+  "actual_optimizer_updates_checked": 512,
+  "optimizer_step_counters_all_128": true,
+  "initial_old_pitch_logits_exact_queries": 24,
+  "initial_old_timing_logit_prefixes_numerically_equal": true,
+  "tests_passed": 676,
+  "additional_works": 4,
+  "additional_groups": 2,
+  "additional_genuine_source_queries": 2832,
+  "compiler_midi_observer_identity_pairs": 10,
+  "all_additional_editions_public_domain": true,
+  "checkpoint_archive": {
+    "path": "training/research-archives/expanded-corpus-v194/recoverable-checkpoints.tar.gz",
+    "bytes": 2403212,
+    "sha256": "5963ea9e84c5b661a55c6a13ce8544af31f1a84bb7489a4f19e55c58bd39d8dd",
+    "entries_verified": true,
+    "includes": "All four final model/optimizer states, all four inference safetensors, both original v191 parent checkpoints, timing vocabulary and checksums"
+  },
+  "installed": false,
+  "promoted": false,
+  "scope": "TRAIN expansion and controlled short continuation pilot, no user MIDI in training, no final listening/cross-style claim. Long-same and F5 alternating failures remain; no installer."
+}

@@ -1,0 +1,89 @@
+{
+  "complete": true,
+  "optimizer_updates": 0,
+  "protocol_sha256": "4874cc71d5011028acb10d94c505cabd2bfb409636c6bfcae65a26cc1ca37498",
+  "candidate_sha256": "260f8a7637c36a2aad35841c8b80b12b67c00377cba2b481d318234b8d60b166",
+  "evidence": [
+    {
+      "slug": "division-violin-02",
+      "variable": "violin",
+      "group": "Playford:DivisionViolin:1685",
+      "work": "Anonymous:Playford1685:DivisionViolin:02",
+      "domain": "violin_over_separately_notated_ground_bass",
+      "source": {
+        "path": "training/source-candidates/division-violin-02/division-violin-02.ly",
+        "sha256": "37387c69fb94c00781904dfc64d04756c009d601494da736f2ccf4ca9c732750",
+        "edition_license": "Public Domain",
+        "repository_path": "ftp/Anonymous/division-violin-02/division-violin-02.ly"
+      },
+      "attacks": 1030,
+      "queries": 1029,
+      "midi_observer_pairs": 3,
+      "primary_tsv_sha256": "deb4feb6ce196fcad226e5bde633fbf0d60d5f351942c25661cc176478067968",
+      "named_whole_line_match": true,
+      "melody_midi_pitch_order_exact": true
+    },
+    {
+      "slug": "division-violin-04",
+      "variable": "violin",
+      "group": "Playford:DivisionViolin:1685",
+      "work": "Anonymous:Playford1685:DivisionViolin:04",
+      "domain": "violin_over_separately_notated_ground_bass",
+      "source": {
+        "path": "training/source-candidates/division-violin-04/division-violin-04.ly",
+        "sha256": "73240d696e6311e556838c7711652a71dfd11c5b09257cb89ac6c4938be69448",
+        "edition_license": "Public Domain",
+        "repository_path": "ftp/Anonymous/division-violin-04/division-violin-04.ly"
+      },
+      "attacks": 560,
+      "queries": 559,
+      "midi_observer_pairs": 3,
+      "primary_tsv_sha256": "9883b04e25f7a9836126ba60bbfa9af3ce6372571a07039060bef32b1db1879a",
+      "named_whole_line_match": true,
+      "melody_midi_pitch_order_exact": true
+    },
+    {
+      "slug": "division-violin-23",
+      "variable": "violin",
+      "group": "Playford:DivisionViolin:1685",
+      "work": "Anonymous:Playford1685:DivisionViolin:23",
+      "domain": "violin_over_separately_notated_ground_bass",
+      "source": {
+        "path": "training/source-candidates/division-violin-23/division-violin-23.ly",
+        "sha256": "6deb4f85450f71cc206729e3edec1ca34258834021a2ee481bbb8c96fa5b4d98",
+        "edition_license": "Public Domain",
+        "repository_path": "ftp/Anonymous/division-violin-23/division-violin-23.ly"
+      },
+      "attacks": 1077,
+      "queries": 1076,
+      "midi_observer_pairs": 3,
+      "primary_tsv_sha256": "4fcb9021d49e08241d1839b182b9d2ac379631e1e791c8bde22e4f34e31746f2",
+      "named_whole_line_match": true,
+      "melody_midi_pitch_order_exact": true
+    },
+    {
+      "slug": "purcell-cold-song",
+      "variable": "voice",
+      "group": "PurcellH:Z628:complete-opera-all-editions",
+      "work": "PurcellH:Z628:ColdSong",
+      "domain": "accompanied_bass_vocal_line",
+      "source": {
+        "archive": "training/research-archives/complete-vocal-v127/compiler-evidence.tar.gz",
+        "sha256": "f5cf7fc268a44ca1918d0380845afd7ebd6cf29f5b50a4b42d2c6e5994f99894",
+        "edition_license": "Public Domain",
+        "prior_full_score_identity_report": "training/reports/complete-vocal-v127-verification.json"
+      },
+      "attacks": 169,
+      "queries": 168,
+      "midi_observer_pairs": 1,
+      "primary_tsv_sha256": "5f6f25687bfa99a5f3c7199154edb0531733371309c0eb2aca2cd59a579c8611",
+      "named_whole_line_match": true,
+      "melody_midi_pitch_order_exact": true
+    }
+  ],
+  "additional_works": 4,
+  "additional_groups": 2,
+  "additional_queries": 2832,
+  "models_loaded": false,
+  "installed": false
+}

@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-16",
+  "sources": [
+    {
+      "slug": "division-violin-02",
+      "variable": "violin",
+      "group": "Playford:DivisionViolin:1685",
+      "work": "Anonymous:Playford1685:DivisionViolin:02",
+      "domain": "violin_over_separately_notated_ground_bass"
+    },
+    {
+      "slug": "division-violin-04",
+      "variable": "violin",
+      "group": "Playford:DivisionViolin:1685",
+      "work": "Anonymous:Playford1685:DivisionViolin:04",
+      "domain": "violin_over_separately_notated_ground_bass"
+    },
+    {
+      "slug": "division-violin-23",
+      "variable": "violin",
+      "group": "Playford:DivisionViolin:1685",
+      "work": "Anonymous:Playford1685:DivisionViolin:23",
+      "domain": "violin_over_separately_notated_ground_bass"
+    },
+    {
+      "slug": "purcell-cold-song",
+      "variable": "voice",
+      "group": "PurcellH:Z628:complete-opera-all-editions",
+      "work": "PurcellH:Z628:ColdSong",
+      "domain": "accompanied_bass_vocal_line"
+    }
+  ],
+  "protected_groups": [
+    "BoismortierJBd:Op40:complete-collection",
+    "GriegE:Op5:collection",
+    "MozartWA:Lieder:TomasiEdition",
+    "SchubertF:ReservedLieder",
+    "TelemannGP:CanonicSonatas:collection"
+  ],
+  "policy": "Historical TRAIN candidates, all chosen editions explicitly Public Domain; whole Playford collection and Purcell opera stay TRAIN. All development/reserved groups excluded. Select named complete violin/voice, no highest-note extraction or hand-edited successors. Compiler unfolding only explicit source repeats. No models loaded or optimizer updates in preparation. Accompanied melody lines are not certified standalone or cross-style.",
+  "revision": "2144afd6f52d56c5b6995b8b589ef1268b3139f0"
+}

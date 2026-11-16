@@ -1,0 +1,3811 @@
+{
+  "new_optimizer_updates": 512,
+  "summary": {
+    "four_works": {
+      "domains": {
+        "old_train": {
+          "probes": 56,
+          "complete48": 55,
+          "stops": {
+            "completed": 55,
+            "Raw output outside MIDI pitch range": 1
+          },
+          "matched_complete": 55,
+          "matched_flags": {
+            "same8": 0,
+            "same24": 0,
+            "alternating8": 13,
+            "neighbor_cycle8": 7,
+            "constant_interval8": 1,
+            "same_direction12": 4
+          },
+          "all_flags": {
+            "same8": 0,
+            "same24": 0,
+            "alternating8": 13,
+            "neighbor_cycle8": 7,
+            "constant_interval8": 2,
+            "same_direction12": 5
+          },
+          "parent_all_flags": {
+            "same8": 0,
+            "same24": 0,
+            "alternating8": 11,
+            "neighbor_cycle8": 8,
+            "constant_interval8": 1,
+            "same_direction12": 6
+          }
+        },
+        "additional_train": {
+          "probes": 32,
+          "complete48": 31,
+          "stops": {
+            "completed": 31,
+            "unsupported_grace_timing": 1
+          },
+          "matched_complete": 29,
+          "matched_flags": {
+            "same8": 0,
+            "same24": 0,
+            "alternating8": 10,
+            "neighbor_cycle8": 8,
+            "constant_interval8": 0,
+            "same_direction12": 2
+          },
+          "all_flags": {
+            "same8": 0,
+            "same24": 0,
+            "alternating8": 11,
+            "neighbor_cycle8": 9,
+            "constant_interval8": 0,
+            "same_direction12": 2
+          },
+          "parent_all_flags": {
+            "same8": 0,
+            "same24": 0,
+            "alternating8": 8,
+            "neighbor_cycle8": 8,
+            "constant_interval8": 0,
+            "same_direction12": 2
+          }
+        }
+      },
+      "development_mean_accuracy": {
+        "0": 0.15546219050884247,
+        "2": 0.42016808688640594,
+        "3": 0.9254386126995087,
+        "4": 0.4353448301553726
+      },
+      "development_coverage": {
+        "0": 119,
+        "2": 119,
+        "3": 114,
+        "4": 116
+      },
+      "mean_source_pitch_accuracy": {
+        "old_train": 0.3788224114227159,
+        "additional_train": 0.1949152565721717
+      },
+      "cold_synthetic": {
+        "probes": 24,
+        "complete96": 18,
+        "all_flags": {
+          "same8": 0,
+          "same24": 0,
+          "alternating8": 8,
+          "neighbor_cycle8": 4,
+          "constant_interval8": 2,
+          "same_direction12": 6
+        },
+        "stops": {
+          "Raw output outside MIDI pitch range": 5,
+          "completed": 18,
+          "unsupported_grace_timing": 1
+        },
+        "F5": [
+          {
+            "seed": 17,
+            "start_pitch": 77,
+            "pitches": [
+              81,
+              79,
+              82,
+              79,
+              77,
+              76,
+              79,
+              76,
+              72,
+              72,
+              76,
+              77,
+              81,
+              79,
+              77,
+              76,
+              77,
+              78,
+              79,
+              76,
+              72,
+              76,
+              72,
+              76,
+              74,
+              72,
+              76,
+              77,
+              81,
+              79,
+              77,
+              76,
+              74,
+              72,
+              74,
+              75,
+              77,
+              79,
+              80,
+              81,
+              84,
+              79,
+              77,
+              81,
+              79,
+              77,
+              81,
+              79,
+              79,
+              81,
+              82,
+              84,
+              86,
+              88,
+              89,
+              91,
+              93,
+              94,
+              96,
+              93,
+              94,
+              98,
+              97,
+              98,
+              99,
+              101,
+              102,
+              103,
+              104,
+              105,
+              107,
+              108,
+              109,
+              110,
+              111,
+              112,
+              113,
+              117,
+              119,
+              117,
+              119,
+              117,
+              119,
+              117,
+              118,
+              116,
+              118,
+              120,
+              121,
+              123,
+              124,
+              125,
+              127
+            ],
+            "stop": "Raw output outside MIDI pitch range",
+            "complete96": false,
+            "same8": false,
+            "same24": false,
+            "alternating8": false,
+            "neighbor_cycle8": false,
+            "constant_interval8": false,
+            "same_direction12": true
+          },
+          {
+            "seed": 29,
+            "start_pitch": 77,
+            "pitches": [
+              81,
+              79,
+              82,
+              79,
+              77,
+              76,
+              79,
+              76,
+              72,
+              74,
+              76,
+              72,
+              76,
+              74,
+              79,
+              76,
+              72,
+              71,
+              69,
+              67,
+              71,
+              74,
+              72,
+              71,
+              69,
+              71,
+              72,
+              74,
+              76,
+              77,
+              76,
+              74,
+              72,
+              71,
+              69,
+              67,
+              66,
+              64,
+              62,
+              64,
+              65,
+              63,
+              65,
+              67,
+              65,
+              63,
+              65,
+              67,
+              65,
+              63,
+              67,
+              65,
+              63,
+              65,
+              63,
+              65,
+              63,
+              65,
+              67,
+              65,
+              63,
+              65,
+              67,
+              65,
+              63,
+              65,
+              64,
+              62,
+              64,
+              62,
+              66,
+              65,
+              63,
+              65,
+              67,
+              65,
+              63,
+              65,
+              67,
+              65,
+              63,
+              65,
+              67,
+              65,
+              63,
+              67,
+              65,
+              63,
+              65,
+              67,
+              69,
+              71,
+              72,
+              74,
+              76,
+              77
+            ],
+            "stop": "completed",
+            "complete96": true,
+            "same8": false,
+            "same24": false,
+            "alternating8": false,
+            "neighbor_cycle8": false,
+            "constant_interval8": false,
+            "same_direction12": false
+          }
+        ]
+      }
+    },
+    "eight_works": {
+      "domains": {
+        "old_train": {
+          "probes": 56,
+          "complete48": 56,
+          "stops": {
+            "completed": 56
+          },
+          "matched_complete": 55,
+          "matched_flags": {
+            "same8": 6,
+            "same24": 0,
+            "alternating8": 8,
+            "neighbor_cycle8": 7,
+            "constant_interval8": 0,
+            "same_direction12": 4
+          },
+          "all_flags": {
+            "same8": 6,
+            "same24": 0,
+            "alternating8": 8,
+            "neighbor_cycle8": 7,
+            "constant_interval8": 0,
+            "same_direction12": 5
+          },
+          "parent_all_flags": {
+            "same8": 0,
+            "same24": 0,
+            "alternating8": 11,
+            "neighbor_cycle8": 8,
+            "constant_interval8": 1,
+            "same_direction12": 6
+          }
+        },
+        "additional_train": {
+          "probes": 32,
+          "complete48": 30,
+          "stops": {
+            "completed": 30,
+            "Raw output outside MIDI pitch range": 2
+          },
+          "matched_complete": 29,
+          "matched_flags": {
+            "same8": 6,
+            "same24": 2,
+            "alternating8": 5,
+            "neighbor_cycle8": 5,
+            "constant_interval8": 0,
+            "same_direction12": 2
+          },
+          "all_flags": {
+            "same8": 6,
+            "same24": 2,
+            "alternating8": 6,
+            "neighbor_cycle8": 5,
+            "constant_interval8": 0,
+            "same_direction12": 3
+          },
+          "parent_all_flags": {
+            "same8": 0,
+            "same24": 0,
+            "alternating8": 8,
+            "neighbor_cycle8": 8,
+            "constant_interval8": 0,
+            "same_direction12": 2
+          }
+        }
+      },
+      "development_mean_accuracy": {
+        "0": 0.16386555135250092,
+        "2": 0.5714285969734192,
+        "3": 0.9254386126995087,
+        "4": 0.5948275923728943
+      },
+      "development_coverage": {
+        "0": 119,
+        "2": 119,
+        "3": 114,
+        "4": 116
+      },
+      "mean_source_pitch_accuracy": {
+        "old_train": 0.3487179433122093,
+        "additional_train": 0.24629236971117596
+      },
+      "cold_synthetic": {
+        "probes": 24,
+        "complete96": 19,
+        "all_flags": {
+          "same8": 4,
+          "same24": 2,
+          "alternating8": 8,
+          "neighbor_cycle8": 6,
+          "constant_interval8": 0,
+          "same_direction12": 3
+        },
+        "stops": {
+          "completed": 19,
+          "Raw output outside MIDI pitch range": 4,
+          "unsupported_grace_timing": 1
+        },
+        "F5": [
+          {
+            "seed": 17,
+            "start_pitch": 77,
+            "pitches": [
+              81,
+              79,
+              82,
+              79,
+              77,
+              76,
+              79,
+              76,
+              72,
+              72,
+              76,
+              77,
+              81,
+              82,
+              81,
+              84,
+              82,
+              84,
+              86,
+              88,
+              89,
+              91,
+              93,
+              94,
+              95,
+              96,
+              96,
+              91,
+              89,
+              88,
+              86,
+              84,
+              83,
+              84,
+              83,
+              84,
+              83,
+              84,
+              83,
+              84,
+              83,
+              84,
+              83,
+              84,
+              83,
+              84,
+              83,
+              84,
+              83,
+              84,
+              83,
+              84,
+              83,
+              84,
+              83,
+              84,
+              83,
+              84,
+              83,
+              84,
+              83,
+              84,
+              83,
+              84,
+              83,
+              84,
+              83,
+              84,
+              83,
+              84,
+              83,
+              84,
+              83,
+              84,
+              83,
+              84,
+              83,
+              84,
+              83,
+              84,
+              83,
+              84,
+              83,
+              84,
+              83,
+              84,
+              83,
+              84,
+              83,
+              84,
+              83,
+              84,
+              83,
+              84,
+              83,
+              84
+            ],
+            "stop": "completed",
+            "complete96": true,
+            "same8": false,
+            "same24": false,
+            "alternating8": true,
+            "neighbor_cycle8": true,
+            "constant_interval8": false,
+            "same_direction12": false
+          },
+          {
+            "seed": 29,
+            "start_pitch": 77,
+            "pitches": [
+              81,
+              79,
+              82,
+              79,
+              77,
+              76,
+              79,
+              84,
+              88,
+              84,
+              88,
+              84,
+              88,
+              84,
+              88,
+              84,
+              88,
+              84,
+              88,
+              84,
+              88,
+              84,
+              88,
+              84,
+              86,
+              88,
+              89,
+              91,
+              93,
+              94,
+              95,
+              96,
+              98,
+              99,
+              100,
+              98,
+              99,
+              100,
+              101,
+              103,
+              104,
+              106,
+              107,
+              108,
+              109,
+              111,
+              112,
+              113,
+              115,
+              117,
+              115,
+              114,
+              113,
+              111,
+              113,
+              115,
+              114,
+              113,
+              115,
+              117,
+              115,
+              114,
+              113,
+              111,
+              113,
+              115,
+              117,
+              119,
+              120,
+              121,
+              119,
+              120,
+              121,
+              119,
+              120,
+              121,
+              119,
+              120,
+              122,
+              124,
+              126
+            ],
+            "stop": "Raw output outside MIDI pitch range",
+            "complete96": false,
+            "same8": false,
+            "same24": false,
+            "alternating8": true,
+            "neighbor_cycle8": false,
+            "constant_interval8": false,
+            "same_direction12": true
+          }
+        ]
+      }
+    }
+  },
+  "paired_rollouts": [
+    {
+      "seed": 17,
+      "line": "op50",
+      "index": 0,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "op50",
+      "index": 212,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": true
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "op50",
+      "index": 425,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": true,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": true
+      }
+    },
+    {
+      "seed": 17,
+      "line": "op50",
+      "index": 834,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": true
+      },
+      "four_works": {
+        "complete48": false,
+        "stop": "Raw output outside MIDI pitch range",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": true,
+        "same_direction12": true
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": true
+      }
+    },
+    {
+      "seed": 17,
+      "line": "allemande",
+      "index": 0,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": true
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "allemande",
+      "index": 255,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "allemande",
+      "index": 510,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": true,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "allemande",
+      "index": 1004,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "corrente",
+      "index": 0,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "corrente",
+      "index": 334,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "corrente",
+      "index": 668,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "corrente",
+      "index": 1320,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": true,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "sarabande",
+      "index": 0,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": true
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "sarabande",
+      "index": 150,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "sarabande",
+      "index": 300,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "sarabande",
+      "index": 584,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "bouree",
+      "index": 0,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "bouree",
+      "index": 205,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "bouree",
+      "index": 411,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "bouree",
+      "index": 806,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "quantz-allegro:staffFlute",
+      "index": 0,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": true
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": true
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "quantz-allegro:staffFlute",
+      "index": 131,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "quantz-allegro:staffFlute",
+      "index": 262,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "quantz-allegro:staffFlute",
+      "index": 508,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": true,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "foster-slumber:MEL",
+      "index": 0,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "foster-slumber:MEL",
+      "index": 26,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "foster-slumber:MEL",
+      "index": 53,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "foster-slumber:MEL",
+      "index": 90,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "division-violin-02:violin",
+      "index": 0,
+      "domain": "additional_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "division-violin-02:violin",
+      "index": 257,
+      "domain": "additional_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": true,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "division-violin-02:violin",
+      "index": 514,
+      "domain": "additional_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "division-violin-02:violin",
+      "index": 1012,
+      "domain": "additional_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "division-violin-04:violin",
+      "index": 0,
+      "domain": "additional_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "division-violin-04:violin",
+      "index": 139,
+      "domain": "additional_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "division-violin-04:violin",
+      "index": 279,
+      "domain": "additional_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "division-violin-04:violin",
+      "index": 542,
+      "domain": "additional_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": true
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": true
+      }
+    },
+    {
+      "seed": 17,
+      "line": "division-violin-23:violin",
+      "index": 0,
+      "domain": "additional_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": true
+      }
+    },
+    {
+      "seed": 17,
+      "line": "division-violin-23:violin",
+      "index": 269,
+      "domain": "additional_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "division-violin-23:violin",
+      "index": 538,
+      "domain": "additional_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": true,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "division-violin-23:violin",
+      "index": 1059,
+      "domain": "additional_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": true,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "purcell-cold-song:voice",
+      "index": 0,
+      "domain": "additional_train",
+      "parent": {
+        "complete48": false,
+        "stop": "unsupported_grace_timing",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": false,
+        "stop": "unsupported_grace_timing",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "purcell-cold-song:voice",
+      "index": 42,
+      "domain": "additional_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "purcell-cold-song:voice",
+      "index": 84,
+      "domain": "additional_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 17,
+      "line": "purcell-cold-song:voice",
+      "index": 151,
+      "domain": "additional_train",
+      "parent": {
+        "complete48": false,
+        "stop": "Raw output outside MIDI pitch range",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": true
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "op50",
+      "index": 0,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "op50",
+      "index": 212,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": true
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "op50",
+      "index": 425,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": true
+      }
+    },
+    {
+      "seed": 29,
+      "line": "op50",
+      "index": 834,
+      "domain": "old_train",
+      "parent": {
+        "complete48": false,
+        "stop": "Raw output outside MIDI pitch range",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": true
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": true
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": true
+      }
+    },
+    {
+      "seed": 29,
+      "line": "allemande",
+      "index": 0,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "allemande",
+      "index": 255,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "allemande",
+      "index": 510,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": true
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "allemande",
+      "index": 1004,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "corrente",
+      "index": 0,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": true
+      }
+    },
+    {
+      "seed": 29,
+      "line": "corrente",
+      "index": 334,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "corrente",
+      "index": 668,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "corrente",
+      "index": 1320,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "sarabande",
+      "index": 0,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "sarabande",
+      "index": 150,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "sarabande",
+      "index": 300,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "sarabande",
+      "index": 584,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "bouree",
+      "index": 0,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "bouree",
+      "index": 205,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "bouree",
+      "index": 411,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "bouree",
+      "index": 806,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "quantz-allegro:staffFlute",
+      "index": 0,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": true,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "quantz-allegro:staffFlute",
+      "index": 131,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": true,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "quantz-allegro:staffFlute",
+      "index": 262,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": true,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "quantz-allegro:staffFlute",
+      "index": 508,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "foster-slumber:MEL",
+      "index": 0,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": true,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "foster-slumber:MEL",
+      "index": 26,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "foster-slumber:MEL",
+      "index": 53,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "foster-slumber:MEL",
+      "index": 90,
+      "domain": "old_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "division-violin-02:violin",
+      "index": 0,
+      "domain": "additional_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": true
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "division-violin-02:violin",
+      "index": 257,
+      "domain": "additional_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "division-violin-02:violin",
+      "index": 514,
+      "domain": "additional_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "division-violin-02:violin",
+      "index": 1012,
+      "domain": "additional_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "division-violin-04:violin",
+      "index": 0,
+      "domain": "additional_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": true,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "division-violin-04:violin",
+      "index": 139,
+      "domain": "additional_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "division-violin-04:violin",
+      "index": 279,
+      "domain": "additional_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "division-violin-04:violin",
+      "index": 542,
+      "domain": "additional_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "division-violin-23:violin",
+      "index": 0,
+      "domain": "additional_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": true,
+        "same24": true,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "division-violin-23:violin",
+      "index": 269,
+      "domain": "additional_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "division-violin-23:violin",
+      "index": 538,
+      "domain": "additional_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "division-violin-23:violin",
+      "index": 1059,
+      "domain": "additional_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "purcell-cold-song:voice",
+      "index": 0,
+      "domain": "additional_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": false,
+        "stop": "Raw output outside MIDI pitch range",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "purcell-cold-song:voice",
+      "index": 42,
+      "domain": "additional_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": false,
+        "stop": "Raw output outside MIDI pitch range",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": true
+      }
+    },
+    {
+      "seed": 29,
+      "line": "purcell-cold-song:voice",
+      "index": 84,
+      "domain": "additional_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "seed": 29,
+      "line": "purcell-cold-song:voice",
+      "index": 151,
+      "domain": "additional_train",
+      "parent": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": true,
+        "neighbor_cycle8": true,
+        "constant_interval8": false,
+        "same_direction12": false
+      },
+      "four_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": false,
+        "same24": false,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": true
+      },
+      "eight_works": {
+        "complete48": true,
+        "stop": "completed",
+        "same8": true,
+        "same24": true,
+        "alternating8": false,
+        "neighbor_cycle8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    }
+  ],
+  "cold_probe_sha256": "49dc410dd06de69dc0e34d09fefa116f951f0b9439cc0e31d9591bd0b13a3856",
+  "promoted": false,
+  "installed": false,
+  "music_quality_verified": false,
+  "scope": "8 versus4 historicalTRAIN works; same expanded timing classes/parents/updates. All 88 raw48-note probes are TRAIN-source diagnostics; both-complete pairing separates failures from cures. Grieg119-query prospective-development historically reused, not final blind/style/listening acceptance. Periodicity and scales may be musically legitimate; diagnostic flags not universal bans. No runtime repairs."
+}
