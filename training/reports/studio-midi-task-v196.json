@@ -1,0 +1,41 @@
+{
+  "complete": true,
+  "optimizer_updates": 0,
+  "training_ready": false,
+  "installed": false,
+  "promoted": false,
+  "source_audit_sha256": "aa6094dd4f19e50040e84273aa0ffa7a2994d36c579e2d549856e2be84763c3f",
+  "candidate_sha256": "db7c88b6c6043c262c54b2f0fe1662c31808587b5fe01a3389180426ba418dbf",
+  "train_candidate_lines": 8,
+  "train_candidate_works": 5,
+  "train_candidate_queries": 6049,
+  "development_queries": 119,
+  "runtime_prepare_history_parity_checks": 315,
+  "excluded_sources": [
+    {
+      "line": "division-violin-02:violin",
+      "reason": "Existing Studio importer rejects nonzero-tick time-signature events. Whole source preserved; no silent truncation or removal of meter events."
+    },
+    {
+      "line": "purcell-cold-song:voice",
+      "reason": "Existing Studio importer rejects nonzero-tick time-signature events. Whole source preserved; no silent truncation or removal of meter events."
+    }
+  ],
+  "protected_groups": [
+    "BoismortierJBd:Op40:complete-collection",
+    "GriegE:Op5:collection",
+    "MozartWA:Lieder:TomasiEdition",
+    "SchubertF:ReservedLieder",
+    "TelemannGP:CanonicSonatas:collection"
+  ],
+  "history_lengths": [
+    1,
+    2,
+    3,
+    4,
+    8,
+    16,
+    32
+  ],
+  "scope": "Task-alignment candidate only. All target pitches/timings from verified original MIDI ticks; current written rectangles use native-style float end-minus-start and shared Studio encoder. Source-symbol phases/first-tie durations/grace tags are not inserted into MIDI observations. No quantization, note replacement, guessed pickups, invented successor labels, extra music, model changes or optimizer updates. Fixed-meter-compatible observed windows preserve contiguous source order and use only observed notes to rebase. Dev groups never admitted to TRAIN. Existing source-score dataset remains intact. Not a musicality cure."
+}

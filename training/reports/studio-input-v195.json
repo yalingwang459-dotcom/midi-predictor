@@ -1,0 +1,530 @@
+{
+  "optimizer_updates": 0,
+  "protocol_sha256": "6c7273bd6b27d0a26b0eed52191e995d6ea34e6d1b3aefafc28fc62294ab5942",
+  "rollouts_sha256": "a338eb4057d94f3d163021f6d1b8b5cbe5693f3c39f18ead504cc9fc93b288a3",
+  "summary": {
+    "research-control-17": {
+      "probes": 12,
+      "complete24": 12,
+      "cache_mismatched_steps": 0,
+      "max_abs_cache_logit_difference": 1.9073486328125e-06,
+      "all_flags": {
+        "same4": 0,
+        "same8": 0,
+        "same24": 0,
+        "alternating8": 1,
+        "constant_interval8": 0
+      },
+      "complete_flags": {
+        "same4": 0,
+        "same8": 0,
+        "same24": 0,
+        "alternating8": 1,
+        "constant_interval8": 0
+      },
+      "stops": {}
+    },
+    "research-progress-17": {
+      "probes": 12,
+      "complete24": 12,
+      "cache_mismatched_steps": 0,
+      "max_abs_cache_logit_difference": 3.337860107421875e-06,
+      "all_flags": {
+        "same4": 0,
+        "same8": 0,
+        "same24": 0,
+        "alternating8": 1,
+        "constant_interval8": 0
+      },
+      "complete_flags": {
+        "same4": 0,
+        "same8": 0,
+        "same24": 0,
+        "alternating8": 1,
+        "constant_interval8": 0
+      },
+      "stops": {}
+    },
+    "research-aba-17": {
+      "probes": 12,
+      "complete24": 12,
+      "cache_mismatched_steps": 0,
+      "max_abs_cache_logit_difference": 4.76837158203125e-06,
+      "all_flags": {
+        "same4": 0,
+        "same8": 0,
+        "same24": 0,
+        "alternating8": 2,
+        "constant_interval8": 0
+      },
+      "complete_flags": {
+        "same4": 0,
+        "same8": 0,
+        "same24": 0,
+        "alternating8": 2,
+        "constant_interval8": 0
+      },
+      "stops": {}
+    },
+    "research-control-29": {
+      "probes": 12,
+      "complete24": 11,
+      "cache_mismatched_steps": 0,
+      "max_abs_cache_logit_difference": 2.86102294921875e-06,
+      "all_flags": {
+        "same4": 0,
+        "same8": 0,
+        "same24": 0,
+        "alternating8": 3,
+        "constant_interval8": 0
+      },
+      "complete_flags": {
+        "same4": 0,
+        "same8": 0,
+        "same24": 0,
+        "alternating8": 3,
+        "constant_interval8": 0
+      },
+      "stops": {
+        "Raw output outside MIDI pitch range": 1
+      }
+    },
+    "research-progress-29": {
+      "probes": 12,
+      "complete24": 11,
+      "cache_mismatched_steps": 0,
+      "max_abs_cache_logit_difference": 3.337860107421875e-06,
+      "all_flags": {
+        "same4": 0,
+        "same8": 0,
+        "same24": 0,
+        "alternating8": 3,
+        "constant_interval8": 0
+      },
+      "complete_flags": {
+        "same4": 0,
+        "same8": 0,
+        "same24": 0,
+        "alternating8": 3,
+        "constant_interval8": 0
+      },
+      "stops": {
+        "Raw output outside MIDI pitch range": 1
+      }
+    },
+    "research-aba-29": {
+      "probes": 12,
+      "complete24": 12,
+      "cache_mismatched_steps": 0,
+      "max_abs_cache_logit_difference": 3.814697265625e-06,
+      "all_flags": {
+        "same4": 0,
+        "same8": 0,
+        "same24": 0,
+        "alternating8": 0,
+        "constant_interval8": 0
+      },
+      "complete_flags": {
+        "same4": 0,
+        "same8": 0,
+        "same24": 0,
+        "alternating8": 0,
+        "constant_interval8": 0
+      },
+      "stops": {}
+    }
+  },
+  "score_MIDI_feature_audit": [
+    {
+      "line": "allemande",
+      "attacks": 1022,
+      "midi_sha256": "d902ec5d8b1a42acffbf75508f35fb949eb912858f081dcb948a169b10e3885b",
+      "midi_path": "training/runs/cross-work-v184/allemande-baseline.midi",
+      "source_split": "historical_train",
+      "mismatches": {},
+      "examples": [],
+      "nonzero_tick_meter_events": 0,
+      "note": "Score and MIDI pitches identical; features compare their own representations. Not every difference proves a musical error. No training admission or target relabeling here."
+    },
+    {
+      "line": "corrente",
+      "attacks": 1338,
+      "midi_sha256": "fdc84eedc20fa4c6180838957d23d93c95f289d858fcbbdca8344e65469feba7",
+      "midi_path": "training/runs/cross-work-v184/corrente-baseline.midi",
+      "source_split": "historical_train",
+      "mismatches": {
+        "metrical_phase": 1338,
+        "current_duration": 6,
+        "outgoing_tie": 6
+      },
+      "examples": [
+        {
+          "index": 0,
+          "pitch": 76,
+          "score_first_duration": "1/2",
+          "MIDI_duration": "1/2",
+          "mismatches": [
+            "metrical_phase"
+          ]
+        },
+        {
+          "index": 1,
+          "pitch": 69,
+          "score_first_duration": "1/4",
+          "MIDI_duration": "1/4",
+          "mismatches": [
+            "metrical_phase"
+          ]
+        },
+        {
+          "index": 2,
+          "pitch": 71,
+          "score_first_duration": "1/4",
+          "MIDI_duration": "1/4",
+          "mismatches": [
+            "metrical_phase"
+          ]
+        }
+      ],
+      "nonzero_tick_meter_events": 0,
+      "note": "Score and MIDI pitches identical; features compare their own representations. Not every difference proves a musical error. No training admission or target relabeling here."
+    },
+    {
+      "line": "sarabande",
+      "attacks": 602,
+      "midi_sha256": "05686c2863207df5abc99799a692c00eac5c184b54e8e1d5c6f8ca5b07b9cb4e",
+      "midi_path": "training/runs/cross-work-v184/sarabande-baseline.midi",
+      "source_split": "historical_train",
+      "mismatches": {
+        "current_duration": 8,
+        "outgoing_tie": 8
+      },
+      "examples": [
+        {
+          "index": 45,
+          "pitch": 67,
+          "score_first_duration": "1",
+          "MIDI_duration": "5/4",
+          "mismatches": [
+            "current_duration",
+            "outgoing_tie"
+          ]
+        },
+        {
+          "index": 64,
+          "pitch": 69,
+          "score_first_duration": "1",
+          "MIDI_duration": "3/2",
+          "mismatches": [
+            "current_duration",
+            "outgoing_tie"
+          ]
+        },
+        {
+          "index": 148,
+          "pitch": 67,
+          "score_first_duration": "1",
+          "MIDI_duration": "5/4",
+          "mismatches": [
+            "current_duration",
+            "outgoing_tie"
+          ]
+        }
+      ],
+      "nonzero_tick_meter_events": 0,
+      "note": "Score and MIDI pitches identical; features compare their own representations. Not every difference proves a musical error. No training admission or target relabeling here."
+    },
+    {
+      "line": "bouree",
+      "attacks": 824,
+      "midi_sha256": "75f5cd1cf8484a2369f8e2053337cc1ab45df0bd8cb217a9aa0b62c5e4939a8f",
+      "midi_path": "training/runs/cross-work-v184/bouree-baseline.midi",
+      "source_split": "historical_train",
+      "mismatches": {
+        "metrical_phase": 824
+      },
+      "examples": [
+        {
+          "index": 0,
+          "pitch": 76,
+          "score_first_duration": "1/2",
+          "MIDI_duration": "1/2",
+          "mismatches": [
+            "metrical_phase"
+          ]
+        },
+        {
+          "index": 1,
+          "pitch": 69,
+          "score_first_duration": "1/4",
+          "MIDI_duration": "1/4",
+          "mismatches": [
+            "metrical_phase"
+          ]
+        },
+        {
+          "index": 2,
+          "pitch": 71,
+          "score_first_duration": "1/4",
+          "MIDI_duration": "1/4",
+          "mismatches": [
+            "metrical_phase"
+          ]
+        }
+      ],
+      "nonzero_tick_meter_events": 0,
+      "note": "Score and MIDI pitches identical; features compare their own representations. Not every difference proves a musical error. No training admission or target relabeling here."
+    },
+    {
+      "line": "quantz-allegro:staffFlute",
+      "attacks": 526,
+      "midi_sha256": "adf46bcb48c06f2414185ed7b4f623f94e240855cb6ddc3b3f5f2afb44e40e38",
+      "midi_path": "training/runs/cross-composer-v186/quantz-allegro/primary-baseline.midi",
+      "source_split": "train_candidate",
+      "mismatches": {
+        "metrical_phase": 526,
+        "current_duration": 20,
+        "completed_duration": 20,
+        "grace_role": 10,
+        "onset_delta": 20
+      },
+      "examples": [
+        {
+          "index": 0,
+          "pitch": 74,
+          "score_first_duration": "1/2",
+          "MIDI_duration": "1/2",
+          "mismatches": [
+            "metrical_phase"
+          ]
+        },
+        {
+          "index": 1,
+          "pitch": 71,
+          "score_first_duration": "1/2",
+          "MIDI_duration": "1/2",
+          "mismatches": [
+            "metrical_phase"
+          ]
+        },
+        {
+          "index": 2,
+          "pitch": 74,
+          "score_first_duration": "1/2",
+          "MIDI_duration": "1/2",
+          "mismatches": [
+            "metrical_phase"
+          ]
+        }
+      ],
+      "nonzero_tick_meter_events": 0,
+      "note": "Score and MIDI pitches identical; features compare their own representations. Not every difference proves a musical error. No training admission or target relabeling here."
+    },
+    {
+      "line": "grieg-op5-no3:sopNotes",
+      "attacks": 120,
+      "midi_sha256": "4c3c3a9b8875a441bbf0f29f526a373676d574a55451c3bfdffe9aca940ab418",
+      "midi_path": "training/runs/cross-composer-v186/grieg-op5-no3/primary-baseline.midi",
+      "source_split": "development",
+      "mismatches": {
+        "metrical_phase": 120
+      },
+      "examples": [
+        {
+          "index": 0,
+          "pitch": 65,
+          "score_first_duration": "1/2",
+          "MIDI_duration": "1/2",
+          "mismatches": [
+            "metrical_phase"
+          ]
+        },
+        {
+          "index": 1,
+          "pitch": 66,
+          "score_first_duration": "1/2",
+          "MIDI_duration": "1/2",
+          "mismatches": [
+            "metrical_phase"
+          ]
+        },
+        {
+          "index": 2,
+          "pitch": 69,
+          "score_first_duration": "1/2",
+          "MIDI_duration": "1/2",
+          "mismatches": [
+            "metrical_phase"
+          ]
+        }
+      ],
+      "nonzero_tick_meter_events": 0,
+      "note": "Score and MIDI pitches identical; features compare their own representations. Not every difference proves a musical error. No training admission or target relabeling here."
+    },
+    {
+      "line": "foster-slumber:MEL",
+      "attacks": 108,
+      "midi_sha256": "6e1810d378bb4d78c0b1300c5f87742fd16b8057f40e879562fe825b725dbed6",
+      "midi_path": "training/runs/cross-composer-v186/foster-slumber/primary-baseline.midi",
+      "source_split": "train_candidate",
+      "mismatches": {
+        "current_duration": 1,
+        "outgoing_tie": 1
+      },
+      "examples": [
+        {
+          "index": 52,
+          "pitch": 67,
+          "score_first_duration": "3/2",
+          "MIDI_duration": "2",
+          "mismatches": [
+            "current_duration",
+            "outgoing_tie"
+          ]
+        }
+      ],
+      "nonzero_tick_meter_events": 0,
+      "note": "Score and MIDI pitches identical; features compare their own representations. Not every difference proves a musical error. No training admission or target relabeling here."
+    },
+    {
+      "line": "division-violin-02:violin",
+      "attacks": 1030,
+      "midi_sha256": "97f645c096f102ae65b0f9a8b4f8cc91e976343c4ea485648a2a108b2b1bfddd",
+      "midi_path": "training/runs/expanded-sources-v193/division-violin-02/primary-baseline.midi",
+      "source_split": "train_candidate",
+      "mismatches": {
+        "metrical_phase": 1030
+      },
+      "examples": [
+        {
+          "index": 0,
+          "pitch": 76,
+          "score_first_duration": "1/2",
+          "MIDI_duration": "1/2",
+          "mismatches": [
+            "metrical_phase"
+          ]
+        },
+        {
+          "index": 1,
+          "pitch": 77,
+          "score_first_duration": "3/4",
+          "MIDI_duration": "3/4",
+          "mismatches": [
+            "metrical_phase"
+          ]
+        },
+        {
+          "index": 2,
+          "pitch": 76,
+          "score_first_duration": "1/4",
+          "MIDI_duration": "1/4",
+          "mismatches": [
+            "metrical_phase"
+          ]
+        }
+      ],
+      "nonzero_tick_meter_events": 3,
+      "note": "Score and MIDI pitches identical; features compare their own representations. Not every difference proves a musical error. No training admission or target relabeling here."
+    },
+    {
+      "line": "division-violin-04:violin",
+      "attacks": 560,
+      "midi_sha256": "1957012e910e4f052d9d2fa5c28912290bab0ce3ad44420236d681038d9fa08c",
+      "midi_path": "training/runs/expanded-sources-v193/division-violin-04/primary-baseline.midi",
+      "source_split": "train_candidate",
+      "mismatches": {
+        "metrical_phase": 560
+      },
+      "examples": [
+        {
+          "index": 0,
+          "pitch": 67,
+          "score_first_duration": "1",
+          "MIDI_duration": "1",
+          "mismatches": [
+            "metrical_phase"
+          ]
+        },
+        {
+          "index": 1,
+          "pitch": 69,
+          "score_first_duration": "3/2",
+          "MIDI_duration": "3/2",
+          "mismatches": [
+            "metrical_phase"
+          ]
+        },
+        {
+          "index": 2,
+          "pitch": 70,
+          "score_first_duration": "1/2",
+          "MIDI_duration": "1/2",
+          "mismatches": [
+            "metrical_phase"
+          ]
+        }
+      ],
+      "nonzero_tick_meter_events": 0,
+      "note": "Score and MIDI pitches identical; features compare their own representations. Not every difference proves a musical error. No training admission or target relabeling here."
+    },
+    {
+      "line": "division-violin-23:violin",
+      "attacks": 1077,
+      "midi_sha256": "cd1b5b349ed2308494bc54e71350268db5decb2734fb91846305c36d65d629c0",
+      "midi_path": "training/runs/expanded-sources-v193/division-violin-23/primary-baseline.midi",
+      "source_split": "train_candidate",
+      "mismatches": {
+        "metrical_phase": 1077
+      },
+      "examples": [
+        {
+          "index": 0,
+          "pitch": 74,
+          "score_first_duration": "1",
+          "MIDI_duration": "1",
+          "mismatches": [
+            "metrical_phase"
+          ]
+        },
+        {
+          "index": 1,
+          "pitch": 72,
+          "score_first_duration": "2",
+          "MIDI_duration": "2",
+          "mismatches": [
+            "metrical_phase"
+          ]
+        },
+        {
+          "index": 2,
+          "pitch": 65,
+          "score_first_duration": "1",
+          "MIDI_duration": "1",
+          "mismatches": [
+            "metrical_phase"
+          ]
+        }
+      ],
+      "nonzero_tick_meter_events": 0,
+      "note": "Score and MIDI pitches identical; features compare their own representations. Not every difference proves a musical error. No training admission or target relabeling here."
+    },
+    {
+      "line": "purcell-cold-song:voice",
+      "attacks": 169,
+      "midi_sha256": "49c0ac5dcc9eaf1e6e656183d142a993da7d28d70e68763b8eec72abda2e04d9",
+      "midi_path": "training/runs/expanded-sources-v193/purcell-cold-song/primary-baseline.midi",
+      "source_split": "train_candidate",
+      "mismatches": {},
+      "examples": [],
+      "nonzero_tick_meter_events": 1,
+      "note": "Score and MIDI pitches identical; features compare their own representations. Not every difference proves a musical error. No training admission or target relabeling here."
+    }
+  ],
+  "Op50_not_in_feature_audit": "Matching original isolated MIDI not located; not assumed identical.",
+  "mac_app_or_actual_user_process_accessed": false,
+  "music_quality_certified": false,
+  "installed": false,
+  "promoted": false,
+  "scope": "Synthetic user-shaped3/4note sketches, not genuine heldout musicality references. Current installed research weights; actual generate/prepare_history interface; compare incremental cache to full rebuild at each step. No training, model selection, output edits or Studio updates."
+}

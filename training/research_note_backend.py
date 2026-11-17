@@ -14,10 +14,8 @@ def prepare_history(value):
     if track['instrument']=='drums':raise ValueError('研究补全需要有音高的旋律轨道')
     notes=sorted(track['notes'],key=lambda n:(n['start_beat'],n['pitch']))
     if any(b['start_beat']<=a['start_beat'] for a,b in zip(notes,notes[1:])):raise ValueError('当前轨道含同起点和弦；请分轨后检查单音预测，不会抽取最高音')
-    meter=[project['numerator'],project['denominator']];bar=Q(meter[0]*4,meter[1]);history=[]
-    for n in notes:
-        onset=Q(str(n['start_beat']));duration=Q(str(n['duration_beats']))
-        history.append(dict(pitch=n['pitch'],role='note_attack',onset_quarters=str(onset),meter=meter,bar_position_quarters=str(onset%bar),known_duration_quarters=str(duration),visible_local_duration_quarters=str(duration),visible_outgoing_tie=False))
+    from .midi_observation import midi_note_history
+    meter=[project['numerator'],project['denominator']];history=midi_note_history(notes,meter)
     signature=(track['id'],tuple(meter),tuple((n['pitch'],n['start_beat'],n['duration_beats'],n['velocity']) for n in notes))
     return project,track,notes,history,signature
 class ResearchNoteEngine:
