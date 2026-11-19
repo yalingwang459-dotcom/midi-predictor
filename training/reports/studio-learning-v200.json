@@ -1,0 +1,230 @@
+{
+  "protocol_sha256": "95fe4be781fba216e6aec1fe41d3e5e5d0e77c139dc90132a9c9be87279278ad",
+  "new_optimizer_updates": 512,
+  "runs": [
+    {
+      "seed": 17,
+      "initial": {
+        "pitch_correct": 6,
+        "positions": 16,
+        "loss": 2.6327526569366455,
+        "truth_intervals": [
+          -1,
+          1,
+          -1,
+          2,
+          2,
+          -1,
+          0,
+          -3,
+          10,
+          7,
+          2,
+          -2,
+          2,
+          2,
+          2,
+          -4
+        ],
+        "predicted_intervals": [
+          2,
+          1,
+          -1,
+          1,
+          2,
+          -2,
+          2,
+          -2,
+          3,
+          8,
+          2,
+          -2,
+          2,
+          -2,
+          -2,
+          1
+        ]
+      },
+      "final": {
+        "pitch_correct": 16,
+        "positions": 16,
+        "loss": 0.004446642007678747,
+        "truth_intervals": [
+          -1,
+          1,
+          -1,
+          2,
+          2,
+          -1,
+          0,
+          -3,
+          10,
+          7,
+          2,
+          -2,
+          2,
+          2,
+          2,
+          -4
+        ],
+        "predicted_intervals": [
+          -1,
+          1,
+          -1,
+          2,
+          2,
+          -1,
+          0,
+          -3,
+          10,
+          7,
+          2,
+          -2,
+          2,
+          2,
+          2,
+          -4
+        ]
+      },
+      "curve": [
+        {
+          "update": 64,
+          "loss": 0.04562049359083176,
+          "gradient_norm": 0.05055604502558708
+        },
+        {
+          "update": 128,
+          "loss": 0.013102972880005836,
+          "gradient_norm": 0.015335467644035816
+        },
+        {
+          "update": 192,
+          "loss": 0.006964251399040222,
+          "gradient_norm": 0.008408019319176674
+        },
+        {
+          "update": 256,
+          "loss": 0.004474421963095665,
+          "gradient_norm": 0.005516917444765568
+        }
+      ],
+      "checkpoint_sha256": "a1893833093e87ec3232b0ab77437f1976f4e850b81fa3f76c8d798b0b98faf5",
+      "passed": true
+    },
+    {
+      "seed": 29,
+      "initial": {
+        "pitch_correct": 5,
+        "positions": 16,
+        "loss": 2.8230035305023193,
+        "truth_intervals": [
+          -1,
+          1,
+          -1,
+          2,
+          2,
+          -1,
+          0,
+          -3,
+          10,
+          7,
+          2,
+          -2,
+          2,
+          2,
+          2,
+          -4
+        ],
+        "predicted_intervals": [
+          2,
+          1,
+          -1,
+          2,
+          -2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          -2,
+          2,
+          -2,
+          -3,
+          -2
+        ]
+      },
+      "final": {
+        "pitch_correct": 16,
+        "positions": 16,
+        "loss": 0.0036453416105359793,
+        "truth_intervals": [
+          -1,
+          1,
+          -1,
+          2,
+          2,
+          -1,
+          0,
+          -3,
+          10,
+          7,
+          2,
+          -2,
+          2,
+          2,
+          2,
+          -4
+        ],
+        "predicted_intervals": [
+          -1,
+          1,
+          -1,
+          2,
+          2,
+          -1,
+          0,
+          -3,
+          10,
+          7,
+          2,
+          -2,
+          2,
+          2,
+          2,
+          -4
+        ]
+      },
+      "curve": [
+        {
+          "update": 64,
+          "loss": 0.0364038422703743,
+          "gradient_norm": 0.041642121970653534
+        },
+        {
+          "update": 128,
+          "loss": 0.010304376482963562,
+          "gradient_norm": 0.012644651345908642
+        },
+        {
+          "update": 192,
+          "loss": 0.00560774328187108,
+          "gradient_norm": 0.007002994418144226
+        },
+        {
+          "update": 256,
+          "loss": 0.0036664719227701426,
+          "gradient_norm": 0.004626469220966101
+        }
+      ],
+      "checkpoint_sha256": "f6c75c03efc881638a5d32df994b829c80d29c722c64973798c24411435a8d1e",
+      "passed": true
+    }
+  ],
+  "sanity_passed": true,
+  "archive_sha256": "df9981b7af093bcae0094ae384253f53281fb3b48ee134a6168e153b0a044416",
+  "music_quality_verified": false,
+  "promoted": false,
+  "installed": false,
+  "interpretation": "Ability to memorize16TRAINqueries only. This does not resolve loops or establish effective composition training."
+}

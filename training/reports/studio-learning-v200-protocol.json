@@ -1,0 +1,159 @@
+{
+  "updates_per_seed": 256,
+  "seeds": [
+    17,
+    29
+  ],
+  "samples": [
+    {
+      "line": 0,
+      "index": 340,
+      "length": 4
+    },
+    {
+      "line": 0,
+      "index": 680,
+      "length": 4
+    },
+    {
+      "line": 1,
+      "index": 445,
+      "length": 4
+    },
+    {
+      "line": 1,
+      "index": 891,
+      "length": 4
+    },
+    {
+      "line": 2,
+      "index": 200,
+      "length": 4
+    },
+    {
+      "line": 2,
+      "index": 400,
+      "length": 4
+    },
+    {
+      "line": 3,
+      "index": 274,
+      "length": 4
+    },
+    {
+      "line": 3,
+      "index": 548,
+      "length": 4
+    },
+    {
+      "line": 4,
+      "index": 175,
+      "length": 4
+    },
+    {
+      "line": 4,
+      "index": 350,
+      "length": 4
+    },
+    {
+      "line": 5,
+      "index": 35,
+      "length": 4
+    },
+    {
+      "line": 5,
+      "index": 71,
+      "length": 4
+    },
+    {
+      "line": 6,
+      "index": 186,
+      "length": 4
+    },
+    {
+      "line": 6,
+      "index": 372,
+      "length": 4
+    },
+    {
+      "line": 7,
+      "index": 358,
+      "length": 4
+    },
+    {
+      "line": 7,
+      "index": 717,
+      "length": 4
+    }
+  ],
+  "source": "v196 TRAIN only; two fixed positions per line,16total",
+  "learning_rate": 0.003,
+  "optimizer": "AdamW",
+  "loss": "unchanged onset_attack_loss; no fabricated generated targets",
+  "sanity_pass": "Final pitch argmax must equal all16 real targets for BOTHseeds",
+  "scope": "Memorization sanity only, no generalization or music acceptance",
+  "parents": {
+    "17": "59a1eb498a967c2e415fbe1df8e985c84b68b7cb5ebc7210cdcd1e62e0ce65cc",
+    "29": "a22b3575fdf935c4ae1fdbf0dfe5288fdb3b2479c4d4ce2435d853b4c64d525e"
+  },
+  "vocab": {
+    "durations": [
+      "1/16",
+      "1/8",
+      "1/6",
+      "1/4",
+      "3/8",
+      "1/2",
+      "3/4",
+      "7/8",
+      "1",
+      "9/8",
+      "5/4",
+      "3/2",
+      "2",
+      "9/4",
+      "3",
+      "43/384",
+      "37/96"
+    ],
+    "waits": [
+      "0",
+      "1/4",
+      "1/2",
+      "1",
+      "3/2",
+      "3",
+      "7/2",
+      "45/4",
+      "31/2",
+      "83/2",
+      "91/2",
+      "1/384"
+    ],
+    "deltas": [
+      "1/16",
+      "1/8",
+      "1/6",
+      "1/4",
+      "3/8",
+      "1/2",
+      "3/4",
+      "7/8",
+      "1",
+      "9/8",
+      "5/4",
+      "3/2",
+      "2",
+      "9/4",
+      "4",
+      "9/2",
+      "49/4",
+      "16",
+      "42",
+      "46",
+      "3",
+      "11/96",
+      "37/96"
+    ]
+  }
+}
