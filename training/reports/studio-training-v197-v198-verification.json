@@ -1,0 +1,77 @@
+{
+  "actual_optimizer_updates_checked": 768,
+  "runs": [
+    {
+      "experiment": "197",
+      "arm": "full_history",
+      "seed": 17,
+      "actual_updates_checked": 128,
+      "parameter_count": 29645
+    },
+    {
+      "experiment": "197",
+      "arm": "mixed_history",
+      "seed": 17,
+      "actual_updates_checked": 128,
+      "parameter_count": 29645
+    },
+    {
+      "experiment": "197",
+      "arm": "full_history",
+      "seed": 29,
+      "actual_updates_checked": 128,
+      "parameter_count": 29645
+    },
+    {
+      "experiment": "197",
+      "arm": "mixed_history",
+      "seed": 29,
+      "actual_updates_checked": 128,
+      "parameter_count": 29645
+    },
+    {
+      "experiment": "198",
+      "arm": "control48",
+      "seed": 17,
+      "actual_updates_checked": 64,
+      "parameter_count": 29645
+    },
+    {
+      "experiment": "198",
+      "arm": "grown128",
+      "seed": 17,
+      "actual_updates_checked": 64,
+      "parameter_count": 105725
+    },
+    {
+      "experiment": "198",
+      "arm": "control48",
+      "seed": 29,
+      "actual_updates_checked": 64,
+      "parameter_count": 29645
+    },
+    {
+      "experiment": "198",
+      "arm": "grown128",
+      "seed": 29,
+      "actual_updates_checked": 64,
+      "parameter_count": 105725
+    }
+  ],
+  "all_optimizer_step_counters_checked": true,
+  "all_checkpoint_hashes_checked": true,
+  "nonzero_gradient_norms_checked": true,
+  "archive": {
+    "path": "training/research-archives/studio-capacity-v198/recoverable-v197-v198.tar.gz",
+    "bytes": 6419495,
+    "sha256": "4cfbe2978cc9f401c704152881e171a9c89ec5988755beaa261f8eab7d5a4ff8",
+    "entries_verified": true,
+    "contents": "All8finalmodel/optimizer states,8inference tensor exports,both originalv191parents,and both exact protocols/vocabularies; no corpus or user music"
+  },
+  "tests_passed": 695,
+  "pilot_effective": false,
+  "music_quality_verified": false,
+  "promoted": false,
+  "installed": false,
+  "scope": "Training activity independently checked; activity is not effectiveness. Both per-seed gate sets failed. No installer, bestseed selection or runtime pitch correction."
+}

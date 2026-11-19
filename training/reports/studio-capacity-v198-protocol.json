@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-19",
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": {
+    "control48": 48,
+    "grown128": 128
+  },
+  "updates_per_run": 64,
+  "batch_size": 60,
+  "learning_rate": 0.0003,
+  "vocab": {
+    "durations": [
+      "1/16",
+      "1/8",
+      "1/6",
+      "1/4",
+      "3/8",
+      "1/2",
+      "3/4",
+      "7/8",
+      "1",
+      "9/8",
+      "5/4",
+      "3/2",
+      "2",
+      "9/4",
+      "3",
+      "43/384",
+      "37/96"
+    ],
+    "waits": [
+      "0",
+      "1/4",
+      "1/2",
+      "1",
+      "3/2",
+      "3",
+      "7/2",
+      "45/4",
+      "31/2",
+      "83/2",
+      "91/2",
+      "1/384"
+    ],
+    "deltas": [
+      "1/16",
+      "1/8",
+      "1/6",
+      "1/4",
+      "3/8",
+      "1/2",
+      "3/4",
+      "7/8",
+      "1",
+      "9/8",
+      "5/4",
+      "3/2",
+      "2",
+      "9/4",
+      "4",
+      "9/2",
+      "49/4",
+      "16",
+      "42",
+      "46",
+      "3",
+      "11/96",
+      "37/96"
+    ]
+  },
+  "parents": {
+    "17": "2ba344d53267d1947f470f7468d5b7def4208457273fa77637cf7797dc0a4818",
+    "29": "09be66fdc4a76703391aa3748d2ecba037889b30c76cf0250b7a52e3b7e427ef"
+  },
+  "source_protocol_sha256": "6a82efdf22febf848737e22d06377985deab5aebe95f9a197cd9b34f8529bf4a",
+  "gates": {
+    "required_each_seed": true,
+    "all_12_sketches_complete24": true,
+    "zero_same8_and_alternating8": true,
+    "no_new_same4_or_constant_interval8_or_same_direction12_vs_control": true,
+    "dev_lengths": [
+      3,
+      4
+    ],
+    "dev_pitch_CE_not_worse_than_control": true,
+    "dev_pitch_accuracy_max_drop": 0.02,
+    "dev_duration_and_onset_accuracy_max_drop": 0.02,
+    "source_pitch_repeat_and_change_accuracy_max_drop": 0.02,
+    "interpretation": "Pilot screens only; even pass is not broad style/listening certification. Failure is not effective training and never promoted. Comparators share MIDI observation/timing vocab,not identical to installed score-interface parents.",
+    "strict_technical_benefit": "Resolve at least one failed control sketch OR improve short-dev pitch CE by>=0.02; identical results not effective."
+  },
+  "design": "Same v197 mixed-history parent per seed, data/task/sourceIDs/60querybatch/short-length schedule/freshAdamW/clip1,64updates each. Control48 and grown128 keep old network initial outputs numerically equal. Copy oldGRUgate blocks into leading48units; old<-new recurrent links and new output columns start0, new units otherwise seeded random to allow learning. Both use same raw five-head argmax and exact MIDI encoder. No decoding/loop rules, labels, corpus or seed selection changed. Gates unchanged from failed v197 plus explicit stricter no-op benefit check. Fixedfinal64,bothseeds; not equivalent FLOPs.",
+  "installed": false
+}

@@ -1,0 +1,120 @@
+{
+  "complete": true,
+  "new_optimizer_updates": 512,
+  "protocol_sha256": "6a82efdf22febf848737e22d06377985deab5aebe95f9a197cd9b34f8529bf4a",
+  "per_seed": [
+    {
+      "seed": 17,
+      "gate": {
+        "structural_and_retention_checks": {
+          "all_complete24": true,
+          "no_same8_or_AB8": false,
+          "no_new_same4": true,
+          "no_new_constant_interval8": true,
+          "no_new_same_direction12": true,
+          "dev_pitch_CE_not_worse": true,
+          "dev_accuracy_retained_0": true,
+          "dev_accuracy_retained_2": true,
+          "dev_accuracy_retained_4": true,
+          "source_retained_pitch_accuracy": true,
+          "source_retained_repeat_accuracy": true,
+          "source_retained_change_accuracy": true
+        },
+        "all_screen_checks_passed": false,
+        "resolved_sketches": 0,
+        "dev_pitch_CE_gain": 0.0767674446105957,
+        "observed_technical_benefit": true,
+        "pilot_effective": false,
+        "music_quality_verified": false,
+        "interpretation": "Fixed-task technical screen, not proof of listening quality or broad style generalization."
+      }
+    },
+    {
+      "seed": 29,
+      "gate": {
+        "structural_and_retention_checks": {
+          "all_complete24": true,
+          "no_same8_or_AB8": true,
+          "no_new_same4": true,
+          "no_new_constant_interval8": true,
+          "no_new_same_direction12": true,
+          "dev_pitch_CE_not_worse": true,
+          "dev_accuracy_retained_0": false,
+          "dev_accuracy_retained_2": true,
+          "dev_accuracy_retained_4": true,
+          "source_retained_pitch_accuracy": true,
+          "source_retained_repeat_accuracy": true,
+          "source_retained_change_accuracy": true
+        },
+        "all_screen_checks_passed": false,
+        "resolved_sketches": 1,
+        "dev_pitch_CE_gain": 0.2707287073135376,
+        "observed_technical_benefit": true,
+        "pilot_effective": false,
+        "music_quality_verified": false,
+        "interpretation": "Fixed-task technical screen, not proof of listening quality or broad style generalization."
+      }
+    }
+  ],
+  "summary": {
+    "full_history": {
+      "sketch_probes": 24,
+      "complete24": 24,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 2,
+        "constant_interval8": 0,
+        "same_direction12": 2
+      },
+      "stops": {
+        "completed": 24
+      },
+      "dev_short_mean_accuracy": {
+        "0": 0.18487395346164703,
+        "2": 0.4978991746902466,
+        "4": 0.5280172303318977
+      },
+      "dev_short_pitch_CE": 3.3226685523986816,
+      "parent_dev_short_pitch_CE": 3.4080074429512024,
+      "mean_source": {
+        "pitch_accuracy": 0.26177880641428336,
+        "repeat_accuracy": 0.014492753623188406,
+        "change_accuracy": 0.2675520216545424
+      }
+    },
+    "mixed_history": {
+      "sketch_probes": 24,
+      "complete24": 24,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 2,
+        "constant_interval8": 0,
+        "same_direction12": 0
+      },
+      "stops": {
+        "completed": 24
+      },
+      "dev_short_mean_accuracy": {
+        "0": 0.16806723177433014,
+        "2": 0.5483193546533585,
+        "4": 0.5711206942796707
+      },
+      "dev_short_pitch_CE": 3.148920476436615,
+      "parent_dev_short_pitch_CE": 3.4080074429512024,
+      "mean_source": {
+        "pitch_accuracy": 0.25119854521408497,
+        "repeat_accuracy": 0.021739130434782608,
+        "change_accuracy": 0.2565555743529013
+      }
+    }
+  },
+  "pilot_screen_passed": false,
+  "training_activity_verified_separately": true,
+  "accepted_as_musically_effective": false,
+  "music_quality_verified": false,
+  "promoted": false,
+  "installed": false,
+  "scope": "Primary per-seed gates frozen before training. Additional conservative no-op/benefit check rejects identical outputs or negligible numerical drift; no criterion relaxed after outcomes. All synthetic sketches already reused in v195, Grieg119positions historically reused development; not blind cross-style/listening evidence. Same outputs/fewer loop flags alone not accepted musicality; no runtime caps or edited notes."
+}

@@ -1,0 +1,121 @@
+{
+  "complete": true,
+  "new_optimizer_updates": 256,
+  "protocol_sha256": "391a2fb10a24059afdeb7296aaeaf08f2aa17c3afdd691b7a3e90e786e8f0006",
+  "per_seed": [
+    {
+      "seed": 17,
+      "gate": {
+        "structural_and_retention_checks": {
+          "all_complete24": true,
+          "no_same8_or_AB8": false,
+          "no_new_same4": true,
+          "no_new_constant_interval8": true,
+          "no_new_same_direction12": true,
+          "dev_pitch_CE_not_worse": true,
+          "dev_accuracy_retained_0": true,
+          "dev_accuracy_retained_2": true,
+          "dev_accuracy_retained_4": true,
+          "source_retained_pitch_accuracy": true,
+          "source_retained_repeat_accuracy": true,
+          "source_retained_change_accuracy": true
+        },
+        "all_screen_checks_passed": false,
+        "resolved_sketches": 0,
+        "dev_pitch_CE_gain": 0.002980470657348633,
+        "observed_technical_benefit": false,
+        "pilot_effective": false,
+        "music_quality_verified": false,
+        "interpretation": "Fixed-task technical screen, not proof of listening quality or broad style generalization.",
+        "initial_all_sketch_behaviors_equal": true
+      }
+    },
+    {
+      "seed": 29,
+      "gate": {
+        "structural_and_retention_checks": {
+          "all_complete24": true,
+          "no_same8_or_AB8": false,
+          "no_new_same4": true,
+          "no_new_constant_interval8": true,
+          "no_new_same_direction12": true,
+          "dev_pitch_CE_not_worse": true,
+          "dev_accuracy_retained_0": true,
+          "dev_accuracy_retained_2": true,
+          "dev_accuracy_retained_4": true,
+          "source_retained_pitch_accuracy": true,
+          "source_retained_repeat_accuracy": true,
+          "source_retained_change_accuracy": true
+        },
+        "all_screen_checks_passed": false,
+        "resolved_sketches": 0,
+        "dev_pitch_CE_gain": 0.005115985870361328,
+        "observed_technical_benefit": false,
+        "pilot_effective": false,
+        "music_quality_verified": false,
+        "interpretation": "Fixed-task technical screen, not proof of listening quality or broad style generalization.",
+        "initial_all_sketch_behaviors_equal": true
+      }
+    }
+  ],
+  "summary": {
+    "control48": {
+      "parameter_count": 29645,
+      "sketch_probes": 24,
+      "complete24": 24,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 2,
+        "constant_interval8": 0,
+        "same_direction12": 1
+      },
+      "stops": {
+        "completed": 24
+      },
+      "dev_short_mean_accuracy": {
+        "0": 0.20588235557079315,
+        "2": 0.5567227154970169,
+        "4": 0.5840517282485962
+      },
+      "dev_short_pitch_CE": 3.0795668959617615,
+      "mean_source": {
+        "pitch_accuracy": 0.2579765250454621,
+        "repeat_accuracy": 0.03260869565217391,
+        "change_accuracy": 0.2632380307900525
+      }
+    },
+    "grown128": {
+      "parameter_count": 105725,
+      "sketch_probes": 24,
+      "complete24": 24,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 3,
+        "constant_interval8": 0,
+        "same_direction12": 1
+      },
+      "stops": {
+        "completed": 24
+      },
+      "dev_short_mean_accuracy": {
+        "0": 0.20588235557079315,
+        "2": 0.5483193546533585,
+        "4": 0.5840517282485962
+      },
+      "dev_short_pitch_CE": 3.0755186676979065,
+      "mean_source": {
+        "pitch_accuracy": 0.26004298231112577,
+        "repeat_accuracy": 0.036231884057971016,
+        "change_accuracy": 0.2652681441380477
+      }
+    }
+  },
+  "pilot_screen_passed": false,
+  "accepted_as_musically_effective": false,
+  "music_quality_verified": false,
+  "promoted": false,
+  "installed": false,
+  "scope": "Matched seeded48vs128GRU size continuation, same source IDs/MIDI observation/mixed history/decoder, all fixed final checkpoints. Gate pass is technical pilot only, not style/listening acceptance. No forced repeats/exits, hidden clipping, seed choice or updated Studio."
+}
