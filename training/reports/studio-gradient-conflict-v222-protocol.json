@@ -1,0 +1,105 @@
+{
+  "date": "2026-11-20",
+  "models": [
+    {
+      "seed": 17,
+      "stage": "parent",
+      "path": "training/research-archives/studio-relative-v203/relative-17-1024.pt",
+      "sha256": "fdda057af84088d3275de443429d265e94fb2004432ef8e5d16e0291abeacc06"
+    },
+    {
+      "seed": 17,
+      "stage": "control512",
+      "path": "training/research-archives/studio-repertoire-v206/old_only-17-512.pt",
+      "sha256": "e952af52eb781c3a97cf1cf583402947d638ff58ce40775913a6eeeb8d60f2bf"
+    },
+    {
+      "seed": 29,
+      "stage": "parent",
+      "path": "training/research-archives/studio-relative-v203/relative-29-1024.pt",
+      "sha256": "74be03b4f002cbbbca16c9ced45fe6dd6e41457c30a4df9981bc27d0ccde4d5c"
+    },
+    {
+      "seed": 29,
+      "stage": "control512",
+      "path": "training/research-archives/studio-repertoire-v206/old_only-29-512.pt",
+      "sha256": "d015d463b1fca33f2a3624eb5215b731ff56f8534a999b208468e5b6a9de66dd"
+    }
+  ],
+  "batches_per_model": 16,
+  "queries_per_batch": 60,
+  "variants": [
+    "uniform",
+    "low_replay",
+    "high_replay"
+  ],
+  "vocab": {
+    "durations": [
+      "1/16",
+      "1/8",
+      "1/6",
+      "1/4",
+      "3/8",
+      "1/2",
+      "3/4",
+      "7/8",
+      "1",
+      "9/8",
+      "5/4",
+      "3/2",
+      "2",
+      "9/4",
+      "3",
+      "43/384",
+      "37/96",
+      "1/3",
+      "4"
+    ],
+    "waits": [
+      "0",
+      "1/4",
+      "1/2",
+      "1",
+      "3/2",
+      "3",
+      "7/2",
+      "45/4",
+      "31/2",
+      "83/2",
+      "91/2",
+      "1/384",
+      "1/6",
+      "3/4",
+      "2"
+    ],
+    "deltas": [
+      "1/16",
+      "1/8",
+      "1/6",
+      "1/4",
+      "3/8",
+      "1/2",
+      "3/4",
+      "7/8",
+      "1",
+      "9/8",
+      "5/4",
+      "3/2",
+      "2",
+      "9/4",
+      "4",
+      "9/2",
+      "49/4",
+      "16",
+      "42",
+      "46",
+      "3",
+      "11/96",
+      "37/96",
+      "1/3"
+    ]
+  },
+  "design": "TRAIN-only read-only shared-parameter gradients under current causal MIDI inputs. Fixed16work-balanced batches, source and length RNG222000+seed; separate replay RNG223000+seed. Matched original draws, low replaces firstslot/high first3slots only at length>=4using true source exits. Measure pitch CE gradient versus remaining exact weighted role/duration/wait/onset loss gradient on shared non-head parameters. No gradient surgery, optimizer, label alteration, output repair or promotion. Parent is common v203relative checkpoint expanded to existing vocab; control512v206. Revisit historical gradient-conflict family with current input and replay design, not a new proven cause.",
+  "limits": "Negative cosine is local parameter interference, not proof of cause, generalization or musicality. Sixteen correlated TRAIN batches, not population statistics. No dev/Sitt/Arban model queries.",
+  "optimizer_updates": 0
+}
