@@ -1,0 +1,54 @@
+{
+  "actual_optimizer_updates_verified": 2048,
+  "reused_control_updates": 0,
+  "all_archive_hashes_optimizer_counts_initial_states_source_draws_and_gates_verified": true,
+  "runs": [
+    {
+      "seed": 17,
+      "arm": "ratio_10",
+      "updates": 512,
+      "declared_old_queries": 27648,
+      "declared_new_queries": 3072,
+      "all_frozen_sketches_and_old_new_source_scores_reproduced": true
+    },
+    {
+      "seed": 17,
+      "arm": "ratio_25",
+      "updates": 512,
+      "declared_old_queries": 23040,
+      "declared_new_queries": 7680,
+      "all_frozen_sketches_and_old_new_source_scores_reproduced": true
+    },
+    {
+      "seed": 29,
+      "arm": "ratio_10",
+      "updates": 512,
+      "declared_old_queries": 27648,
+      "declared_new_queries": 3072,
+      "all_frozen_sketches_and_old_new_source_scores_reproduced": true
+    },
+    {
+      "seed": 29,
+      "arm": "ratio_25",
+      "updates": 512,
+      "declared_old_queries": 23040,
+      "declared_new_queries": 7680,
+      "all_frozen_sketches_and_old_new_source_scores_reproduced": true
+    }
+  ],
+  "trainer_sha256": "95f073ebdaf976d731a5af158c304946364524c84da3153fe8d4506165b7f120",
+  "per_setting": [
+    {
+      "arm": "ratio_10",
+      "passed": false
+    },
+    {
+      "arm": "ratio_25",
+      "passed": false
+    }
+  ],
+  "reserved_model_queries": 0,
+  "music_quality_verified": false,
+  "promoted": false,
+  "installed": false
+}
