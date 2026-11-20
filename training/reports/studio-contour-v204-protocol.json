@@ -1,0 +1,101 @@
+{
+  "parents": {
+    "17": "fdda057af84088d3275de443429d265e94fb2004432ef8e5d16e0291abeacc06",
+    "29": "74be03b4f002cbbbca16c9ced45fe6dd6e41457c30a4df9981bc27d0ccde4d5c"
+  },
+  "date": "2026-11-20",
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": [
+    "zero",
+    "contour"
+  ],
+  "updates_per_run": 512,
+  "batch_size": 60,
+  "learning_rate": 0.001,
+  "vocab": {
+    "durations": [
+      "1/16",
+      "1/8",
+      "1/6",
+      "1/4",
+      "3/8",
+      "1/2",
+      "3/4",
+      "7/8",
+      "1",
+      "9/8",
+      "5/4",
+      "3/2",
+      "2",
+      "9/4",
+      "3",
+      "43/384",
+      "37/96"
+    ],
+    "waits": [
+      "0",
+      "1/4",
+      "1/2",
+      "1",
+      "3/2",
+      "3",
+      "7/2",
+      "45/4",
+      "31/2",
+      "83/2",
+      "91/2",
+      "1/384"
+    ],
+    "deltas": [
+      "1/16",
+      "1/8",
+      "1/6",
+      "1/4",
+      "3/8",
+      "1/2",
+      "3/4",
+      "7/8",
+      "1",
+      "9/8",
+      "5/4",
+      "3/2",
+      "2",
+      "9/4",
+      "4",
+      "9/2",
+      "49/4",
+      "16",
+      "42",
+      "46",
+      "3",
+      "11/96",
+      "37/96"
+    ]
+  },
+  "gates": {
+    "required_each_seed": true,
+    "all_12_sketches_complete24": true,
+    "zero_same8_and_alternating8": true,
+    "no_new_same4_or_constant_interval8_or_same_direction12_vs_control": true,
+    "dev_lengths": [
+      3,
+      4
+    ],
+    "dev_pitch_CE_not_worse_than_control": true,
+    "dev_pitch_accuracy_max_drop": 0.02,
+    "dev_duration_and_onset_accuracy_max_drop": 0.02,
+    "source_pitch_repeat_and_change_accuracy_max_drop": 0.02,
+    "interpretation": "Pilot screens only; even pass is not broad style/listening certification. Failure is not effective training and never promoted. Comparators share MIDI observation/timing vocab,not identical to installed score-interface parents.",
+    "strict_technical_benefit": "Resolve at least one failed control sketch OR improve short-dev pitch CE by>=0.02; identical results not effective."
+  },
+  "reference_report_sha256": "71d20f3961a67c657ae7ddae17ebc8579f02a8d0402e12bec9859502e8ef4293",
+  "model": "48GRU,44inputs,matched parameter counts; eight causal observed-contour channels active or zero",
+  "initialization": "Each seed corresponding v203relative final; append eight zero input-weight columns. Identical initial states/output logits per seed across both arms.",
+  "design": "Only eight causal contour inputs active versus zero. Relative initial register, distance from observed min/max/mean, past up/down/repeat fractions, log observed count. Source IDs, history lengths, freshAdamW,clip1,512updates,rawdecoder matched. No output pitch repair, forced turn, cap, augmentation or invented labels.",
+  "acceptance": "Both contour seeds must pass old gates against matched zero final AND own v203relative parent; additionally zero same_direction12 and constant_interval8 cases on frozen12sketches. Fixedfinal512, no seed/checkpoint selection. Development/sketches historically reused, not blind/listening acceptance.",
+  "installed": false,
+  "promoted": false
+}
