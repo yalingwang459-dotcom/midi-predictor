@@ -1,0 +1,30 @@
+{
+  "actual_optimizer_updates_verified": 1024,
+  "archive_hashes_optimizer_counts_initial_behavior_source_generator_equality_and_gates_verified": true,
+  "independent_coverage_replays_and_short_context_preservation_verified": true,
+  "runs": [
+    {
+      "seed": 17,
+      "arm": "dense",
+      "updates": 512,
+      "old_queries": 30720,
+      "new_queries": 0,
+      "all_sketches_old_and_new_source_scores_reproduced": true
+    },
+    {
+      "seed": 29,
+      "arm": "dense",
+      "updates": 512,
+      "old_queries": 30720,
+      "new_queries": 0,
+      "all_sketches_old_and_new_source_scores_reproduced": true
+    }
+  ],
+  "reserved_model_queries": 0,
+  "trainer_sha256": "800a9e6bcc09d938ea5fe903f96824eeec54dd3229377db415667d0b39969a61",
+  "sampler_sha256": "12f014022592802deca3175ee7c463a1f9848945413f411cbbc727fb6399a102",
+  "pilot_effective": false,
+  "music_quality_verified": false,
+  "promoted": false,
+  "installed": false
+}
