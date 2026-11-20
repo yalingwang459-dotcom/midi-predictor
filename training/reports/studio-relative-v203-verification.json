@@ -1,0 +1,37 @@
+{
+  "actual_optimizer_updates_verified": 4096,
+  "torch_version": "2.9.1+cpu",
+  "archive_hashes_optimizer_counts_initial_states_query_generator_equality_and_gates_verified": true,
+  "runs": [
+    {
+      "seed": 17,
+      "arm": "absolute",
+      "updates": 1024,
+      "all_sketches_and_source_scores_reproduced": true
+    },
+    {
+      "seed": 17,
+      "arm": "relative",
+      "updates": 1024,
+      "all_sketches_and_source_scores_reproduced": true
+    },
+    {
+      "seed": 29,
+      "arm": "absolute",
+      "updates": 1024,
+      "all_sketches_and_source_scores_reproduced": true
+    },
+    {
+      "seed": 29,
+      "arm": "relative",
+      "updates": 1024,
+      "all_sketches_and_source_scores_reproduced": true
+    }
+  ],
+  "trainer_sha256": "ed08a48f21504ec5afd7e7ac5c7e7864a9f5150da75e0dd76a3048c4140a935a",
+  "model_sha256": "54c779e7affd539f384b9341973b997a03d405b5e17d33cbd3b8cf0141713e75",
+  "pilot_effective": false,
+  "music_quality_verified": false,
+  "promoted": false,
+  "installed": false
+}

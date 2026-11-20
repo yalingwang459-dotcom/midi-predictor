@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-20",
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": [
+    "absolute",
+    "relative"
+  ],
+  "updates_per_run": 1024,
+  "batch_size": 60,
+  "learning_rate": 0.001,
+  "vocab": {
+    "durations": [
+      "1/16",
+      "1/8",
+      "1/6",
+      "1/4",
+      "3/8",
+      "1/2",
+      "3/4",
+      "7/8",
+      "1",
+      "9/8",
+      "5/4",
+      "3/2",
+      "2",
+      "9/4",
+      "3",
+      "43/384",
+      "37/96"
+    ],
+    "waits": [
+      "0",
+      "1/4",
+      "1/2",
+      "1",
+      "3/2",
+      "3",
+      "7/2",
+      "45/4",
+      "31/2",
+      "83/2",
+      "91/2",
+      "1/384"
+    ],
+    "deltas": [
+      "1/16",
+      "1/8",
+      "1/6",
+      "1/4",
+      "3/8",
+      "1/2",
+      "3/4",
+      "7/8",
+      "1",
+      "9/8",
+      "5/4",
+      "3/2",
+      "2",
+      "9/4",
+      "4",
+      "9/2",
+      "49/4",
+      "16",
+      "42",
+      "46",
+      "3",
+      "11/96",
+      "37/96"
+    ]
+  },
+  "gates": {
+    "required_each_seed": true,
+    "all_12_sketches_complete24": true,
+    "zero_same8_and_alternating8": true,
+    "no_new_same4_or_constant_interval8_or_same_direction12_vs_control": true,
+    "dev_lengths": [
+      3,
+      4
+    ],
+    "dev_pitch_CE_not_worse_than_control": true,
+    "dev_pitch_accuracy_max_drop": 0.02,
+    "dev_duration_and_onset_accuracy_max_drop": 0.02,
+    "source_pitch_repeat_and_change_accuracy_max_drop": 0.02,
+    "interpretation": "Pilot screens only; even pass is not broad style/listening certification. Failure is not effective training and never promoted. Comparators share MIDI observation/timing vocab,not identical to installed score-interface parents.",
+    "strict_technical_benefit": "Resolve at least one failed control sketch OR improve short-dev pitch CE by>=0.02; identical results not effective."
+  },
+  "reference_report_sha256": "fe3808041a4a2455c44049934e032b16da6e3bff1331993a46e9cb36d130c67a",
+  "model": "48GRU,256x16pitch embedding both arms, same input width and five heads",
+  "initialization": "Cold-start, identical state tensors per seed across arms; no v200memorization or v201/202weights.",
+  "design": "Only input pitch-token meaning differs: absolute MIDI0..127 versus signed preceding interval+127 and255for unknown initial interval. The existing timing-known flag distinguishes boundaries. Same sourceIDs/historylengths/freshAdamW/clip1/rawdecoder/fixedfinal1024. No augmentation, repeated-note constraint, reranking or generated-history target. One-note relative context deliberately has no absolute pitch token.",
+  "acceptance": "Both relative seeds must pass old gates against their matched absolute final AND prior v198control48 final. No best checkpoint or seed selection. These are reused technical probes, not blind/listening/crossstyle acceptance.",
+  "installed": false,
+  "promoted": false
+}
