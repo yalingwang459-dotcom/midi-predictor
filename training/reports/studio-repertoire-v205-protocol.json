@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-20",
+  "revision": "2144afd6f52d56c5b6995b8b589ef1268b3139f0",
+  "repository": "https://github.com/MutopiaProject/MutopiaProject",
+  "sources": [
+    {
+      "slug": "sitt-op32-book1",
+      "group": "SittH:Op32:complete-collection-all-editions",
+      "composer": "SittH",
+      "split": "train_candidate",
+      "role": "unaccompanied_violin_studies",
+      "license": "Creative Commons Attribution-ShareAlike 2.5",
+      "path": "ftp/SittH/O32/Hans_Sitt-100_Etudes_Op32-Book1/Hans_Sitt-100_Etudes_Op32-Book1-lys/Hans_Sitt-100_Etudes_Op32-Book1.ly"
+    },
+    {
+      "slug": "arban-first",
+      "group": "ArbanJB:Method:first-studies-all-editions",
+      "composer": "ArbanJB",
+      "split": "reserved_candidate",
+      "role": "technical_solo_brass_studies_not_aesthetic_gold",
+      "license": "Public Domain",
+      "path": "ftp/ArbanJB/Arban_first/Arban_first.ly"
+    }
+  ],
+  "protected_existing_groups": [
+    "BoismortierJBd:Op40:complete-collection",
+    "GriegE:Op5:collection",
+    "MozartWA:Lieder:TomasiEdition",
+    "SchubertF:ReservedLieder",
+    "TelemannGP:CanonicSonatas:collection"
+  ],
+  "policy": "Roster and whole-collection split frozen before compiling or loading model outputs. All20Sittstudies grouped together, never split by movement; allArbanfirststudies reserved together. Eligibility audit only; no automatic training admission or music-quality certification. Preserve license/attribution and original files, do not claim share-alike editions are Public Domain or commercially cleared model weights. Fixed-meter complete monophonic compiler MIDI only, no highest-note selection, truncation or deleted meter events. Unfold explicit source repeats in score roots, no invented notes. Arban is technical distribution shift, not a substitute for heldout aesthetic listening."
+}
