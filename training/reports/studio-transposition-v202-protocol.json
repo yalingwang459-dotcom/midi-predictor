@@ -1,0 +1,110 @@
+{
+  "control_report_sha256": "430837728a8edd6e0bbed54d37af4158828d85ec9a66e890af31cad158244c24",
+  "augmentation": "Uniform valid whole-history shifts from -12,-7,-5,0,5,7,12; includes actual TRAIN successor for range validity only. Timing/relative labels unchanged; no clipping.",
+  "control_design": "Exact v201 parents, source-query IDs, batches, history lengths,1024updates and optimizer settings. Only augmentation added, with separate generator. Candidate must pass against BOTH unchanged parent and fixed v201 trained control for each seed.",
+  "date": "2026-11-20",
+  "seeds": [
+    17,
+    29
+  ],
+  "updates_per_seed": 1024,
+  "batch_size": 60,
+  "learning_rate": 0.001,
+  "optimizer": "fresh AdamW; clip1",
+  "history_lengths": [
+    1,
+    2,
+    3,
+    4,
+    8,
+    16,
+    32
+  ],
+  "vocab": {
+    "durations": [
+      "1/16",
+      "1/8",
+      "1/6",
+      "1/4",
+      "3/8",
+      "1/2",
+      "3/4",
+      "7/8",
+      "1",
+      "9/8",
+      "5/4",
+      "3/2",
+      "2",
+      "9/4",
+      "3",
+      "43/384",
+      "37/96"
+    ],
+    "waits": [
+      "0",
+      "1/4",
+      "1/2",
+      "1",
+      "3/2",
+      "3",
+      "7/2",
+      "45/4",
+      "31/2",
+      "83/2",
+      "91/2",
+      "1/384"
+    ],
+    "deltas": [
+      "1/16",
+      "1/8",
+      "1/6",
+      "1/4",
+      "3/8",
+      "1/2",
+      "3/4",
+      "7/8",
+      "1",
+      "9/8",
+      "5/4",
+      "3/2",
+      "2",
+      "9/4",
+      "4",
+      "9/2",
+      "49/4",
+      "16",
+      "42",
+      "46",
+      "3",
+      "11/96",
+      "37/96"
+    ]
+  },
+  "parents": {
+    "17": "59a1eb498a967c2e415fbe1df8e985c84b68b7cb5ebc7210cdcd1e62e0ce65cc",
+    "29": "a22b3575fdf935c4ae1fdbf0dfe5288fdb3b2479c4d4ce2435d853b4c64d525e"
+  },
+  "gates": {
+    "required_each_seed": true,
+    "all_12_sketches_complete24": true,
+    "zero_same8_and_alternating8": true,
+    "no_new_same4_or_constant_interval8_or_same_direction12_vs_control": true,
+    "dev_lengths": [
+      3,
+      4
+    ],
+    "dev_pitch_CE_not_worse_than_control": true,
+    "dev_pitch_accuracy_max_drop": 0.02,
+    "dev_duration_and_onset_accuracy_max_drop": 0.02,
+    "source_pitch_repeat_and_change_accuracy_max_drop": 0.02,
+    "interpretation": "Pilot screens only; even pass is not broad style/listening certification. Failure is not effective training and never promoted. Comparators share MIDI observation/timing vocab,not identical to installed score-interface parents.",
+    "strict_technical_benefit": "Resolve at least one failed control sketch OR improve short-dev pitch CE by>=0.02; identical results not effective."
+  },
+  "train_positions": 6049,
+  "train_works": 5,
+  "dev_positions": 119,
+  "design": "Only whole-history TRAIN transposition differs from fixed v201 controls; no fake generated targets, constraints or decoder edits. All evaluation uses original runtime inputs.",
+  "limitations": "Historically reused Grieg development and v195sketches, not blind or cross-style acceptance. No new corpus collected. The16sample v200 memorization weights are not parents.",
+  "promoted": false,
+  "installed": false
+}

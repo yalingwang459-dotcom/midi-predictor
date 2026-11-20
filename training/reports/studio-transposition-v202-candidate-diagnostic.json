@@ -1,0 +1,159 @@
+{
+  "scope": "Read-only TRAIN per-work and transformed historically reused development; transformed variants are correlated diagnostic queries, not independent test music or acceptance scores.",
+  "results": [
+    {
+      "seed": 17,
+      "train_works": {
+        "BachJS:BWV1013": {
+          "pitch_accuracy": 0.21285034373347436,
+          "positions": 3782,
+          "repeat_accuracy": 0.0,
+          "repeat_positions": 55,
+          "change_accuracy": 0.21599141400590288,
+          "change_positions": 3727
+        },
+        "QuantzJJ:Allegro:GieddesI17": {
+          "pitch_accuracy": 0.20952380952380953,
+          "positions": 525,
+          "repeat_accuracy": 0.0,
+          "repeat_positions": 10,
+          "change_accuracy": 0.21359223300970873,
+          "change_positions": 515
+        },
+        "FosterSC:SlumberMyDarling": {
+          "pitch_accuracy": 0.5514018691588785,
+          "positions": 107,
+          "repeat_accuracy": 0.0,
+          "repeat_positions": 10,
+          "change_accuracy": 0.6082474226804123,
+          "change_positions": 97
+        },
+        "Anonymous:Playford1685:DivisionViolin:04": {
+          "pitch_accuracy": 0.35778175313059035,
+          "positions": 559,
+          "repeat_accuracy": 0.045454545454545456,
+          "repeat_positions": 22,
+          "change_accuracy": 0.37057728119180633,
+          "change_positions": 537
+        },
+        "Anonymous:Playford1685:DivisionViolin:23": {
+          "pitch_accuracy": 0.37267657992565056,
+          "positions": 1076,
+          "repeat_accuracy": 0.04878048780487805,
+          "repeat_positions": 41,
+          "change_accuracy": 0.3855072463768116,
+          "change_positions": 1035
+        }
+      },
+      "development_transpositions": [
+        {
+          "shift": -12,
+          "positions": 119,
+          "accuracy": 0.15126051008701324,
+          "CE": 3.0506420135498047
+        },
+        {
+          "shift": -5,
+          "positions": 119,
+          "accuracy": 0.16806723177433014,
+          "CE": 2.9548239707946777
+        },
+        {
+          "shift": 0,
+          "positions": 119,
+          "accuracy": 0.16806723177433014,
+          "CE": 2.90556263923645
+        },
+        {
+          "shift": 5,
+          "positions": 119,
+          "accuracy": 0.16806723177433014,
+          "CE": 3.0200531482696533
+        },
+        {
+          "shift": 12,
+          "positions": 119,
+          "accuracy": 0.15126051008701324,
+          "CE": 3.039454698562622
+        }
+      ]
+    },
+    {
+      "seed": 29,
+      "train_works": {
+        "BachJS:BWV1013": {
+          "pitch_accuracy": 0.230830248545743,
+          "positions": 3782,
+          "repeat_accuracy": 0.0,
+          "repeat_positions": 55,
+          "change_accuracy": 0.23423665146230213,
+          "change_positions": 3727
+        },
+        "QuantzJJ:Allegro:GieddesI17": {
+          "pitch_accuracy": 0.26857142857142857,
+          "positions": 525,
+          "repeat_accuracy": 0.0,
+          "repeat_positions": 10,
+          "change_accuracy": 0.2737864077669903,
+          "change_positions": 515
+        },
+        "FosterSC:SlumberMyDarling": {
+          "pitch_accuracy": 0.6261682242990654,
+          "positions": 107,
+          "repeat_accuracy": 0.4,
+          "repeat_positions": 10,
+          "change_accuracy": 0.6494845360824743,
+          "change_positions": 97
+        },
+        "Anonymous:Playford1685:DivisionViolin:04": {
+          "pitch_accuracy": 0.38640429338103754,
+          "positions": 559,
+          "repeat_accuracy": 0.0,
+          "repeat_positions": 22,
+          "change_accuracy": 0.4022346368715084,
+          "change_positions": 537
+        },
+        "Anonymous:Playford1685:DivisionViolin:23": {
+          "pitch_accuracy": 0.34851301115241634,
+          "positions": 1076,
+          "repeat_accuracy": 0.04878048780487805,
+          "repeat_positions": 41,
+          "change_accuracy": 0.36038647342995167,
+          "change_positions": 1035
+        }
+      },
+      "development_transpositions": [
+        {
+          "shift": -12,
+          "positions": 119,
+          "accuracy": 0.20168067514896393,
+          "CE": 2.772880792617798
+        },
+        {
+          "shift": -5,
+          "positions": 119,
+          "accuracy": 0.15126051008701324,
+          "CE": 2.8614673614501953
+        },
+        {
+          "shift": 0,
+          "positions": 119,
+          "accuracy": 0.16806723177433014,
+          "CE": 2.762639045715332
+        },
+        {
+          "shift": 5,
+          "positions": 119,
+          "accuracy": 0.15126051008701324,
+          "CE": 2.9555628299713135
+        },
+        {
+          "shift": 12,
+          "positions": 119,
+          "accuracy": 0.13445378839969635,
+          "CE": 2.8065569400787354
+        }
+      ]
+    }
+  ]
+}
