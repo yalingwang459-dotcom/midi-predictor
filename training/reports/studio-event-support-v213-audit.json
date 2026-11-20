@@ -1,0 +1,76 @@
+{
+  "protocol_sha256": "112474523814a1258a18bc768efedd9f42d6722cf801326b2ae2ee5d86ac2be0",
+  "train_positions": 6049,
+  "train_pair_types": 148,
+  "train_triple_types": 291,
+  "position_weighted_pitch_onset_mutual_information_nats": 0.09898363554061995,
+  "models": [
+    {
+      "seed": 17,
+      "trace_sha256": "8b6e107690b68e8ada2303e8e3ff516220af0f4a46f2b2531e7bf3ed76f62dce",
+      "events": 648,
+      "unseen_pitch_onset_pairs": [
+        {
+          "case": "grieg-op5-no3:sopNotes:49:all",
+          "step": 1,
+          "event": [
+            5,
+            "11/96"
+          ]
+        }
+      ],
+      "unseen_pitch_duration_onset_triples": [
+        {
+          "case": "division-violin-23:violin:117:all",
+          "step": 2,
+          "event": [
+            1,
+            "1/2",
+            "1"
+          ]
+        },
+        {
+          "case": "grieg-op5-no3:sopNotes:49:all",
+          "step": 1,
+          "event": [
+            5,
+            "1/2",
+            "11/96"
+          ]
+        }
+      ],
+      "overlap_events": 13,
+      "first_event_overlaps": 6
+    },
+    {
+      "seed": 29,
+      "trace_sha256": "3677ac01de007e668abc62d068daefe2767628b6dbd770093ca25f3a8c2b389c",
+      "events": 648,
+      "unseen_pitch_onset_pairs": [
+        {
+          "case": "quantz-allegro:staffFlute:354:all",
+          "step": 2,
+          "event": [
+            -12,
+            "11/96"
+          ]
+        }
+      ],
+      "unseen_pitch_duration_onset_triples": [
+        {
+          "case": "quantz-allegro:staffFlute:354:all",
+          "step": 2,
+          "event": [
+            -12,
+            "1/2",
+            "11/96"
+          ]
+        }
+      ],
+      "overlap_events": 6,
+      "first_event_overlaps": 4
+    }
+  ],
+  "new_optimizer_updates": 0,
+  "scope": "All latest dense seeds/full-prefix trajectories, not favorable case selection. Event support is not conditional likelihood, aesthetic quality or proof that joint modeling cannot help. Common events can form poor phrases; unseen combinations can be valid. No source retrieval, output filtering or repairs. Historically reused TRAIN/development, not blind."
+}

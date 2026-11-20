@@ -1,0 +1,40 @@
+{
+  "actual_optimizer_updates_verified": 2048,
+  "archive_hashes_optimizer_counts_initial_functions_source_generators_mechanisms_and_gates_verified": true,
+  "runs": [
+    {
+      "seed": 17,
+      "arm": "constant_prior",
+      "updates": 512,
+      "scores_and_all_sketches_reproduced": true,
+      "forecast_mechanism_recomputed_from_individual_caches": true
+    },
+    {
+      "seed": 17,
+      "arm": "conditioned",
+      "updates": 512,
+      "scores_and_all_sketches_reproduced": true,
+      "forecast_mechanism_recomputed_from_individual_caches": true
+    },
+    {
+      "seed": 29,
+      "arm": "constant_prior",
+      "updates": 512,
+      "scores_and_all_sketches_reproduced": true,
+      "forecast_mechanism_recomputed_from_individual_caches": true
+    },
+    {
+      "seed": 29,
+      "arm": "conditioned",
+      "updates": 512,
+      "scores_and_all_sketches_reproduced": true,
+      "forecast_mechanism_recomputed_from_individual_caches": true
+    }
+  ],
+  "trainer_sha256": "a28be0014225e71fa25533f49323a51c8fad196e0884b13980b79807f1ee33b4",
+  "model_sha256": "d2b5952a880435bc305c4678a322f332c00cdc9bf1a8f68184d09e83b63983b1",
+  "pilot_screen_passed": false,
+  "music_quality_verified": false,
+  "promoted": false,
+  "installed": false
+}
