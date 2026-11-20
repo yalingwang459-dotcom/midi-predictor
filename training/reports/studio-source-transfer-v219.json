@@ -1,0 +1,298 @@
+{
+  "complete": true,
+  "protocol_sha256": "70f0f5d6aee76a03a8f5fe8cfb20b11ace0a035d6c6f4938c827a9660b01ad5c",
+  "new_optimizer_updates": 0,
+  "models": 4,
+  "cases_per_model": 90,
+  "actual_history_over32_cases": 120,
+  "actual_history_over32_unique_windows": 30,
+  "summary": [
+    {
+      "label": "control",
+      "seed": 17,
+      "requested_history": 4,
+      "cases": 30,
+      "complete24": 30,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 13
+      },
+      "cases_with_overlap": 11,
+      "cases_with_one_duration_class": 23,
+      "cases_with_one_onset_class": 22,
+      "timing_head_disagreements": 14,
+      "cache_argmax_mismatches": 0,
+      "max_cache_logit_error": 2.86102294921875e-06,
+      "stops": {
+        "completed": 30
+      }
+    },
+    {
+      "label": "control",
+      "seed": 17,
+      "requested_history": 16,
+      "cases": 30,
+      "complete24": 30,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 16
+      },
+      "cases_with_overlap": 12,
+      "cases_with_one_duration_class": 24,
+      "cases_with_one_onset_class": 21,
+      "timing_head_disagreements": 12,
+      "cache_argmax_mismatches": 0,
+      "max_cache_logit_error": 2.86102294921875e-06,
+      "stops": {
+        "completed": 30
+      }
+    },
+    {
+      "label": "control",
+      "seed": 17,
+      "requested_history": "all",
+      "cases": 30,
+      "complete24": 30,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 16
+      },
+      "cases_with_overlap": 12,
+      "cases_with_one_duration_class": 24,
+      "cases_with_one_onset_class": 21,
+      "timing_head_disagreements": 12,
+      "cache_argmax_mismatches": 0,
+      "max_cache_logit_error": 2.384185791015625e-06,
+      "stops": {
+        "completed": 30
+      }
+    },
+    {
+      "label": "control",
+      "seed": 29,
+      "requested_history": 4,
+      "cases": 30,
+      "complete24": 30,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 6
+      },
+      "cases_with_overlap": 9,
+      "cases_with_one_duration_class": 26,
+      "cases_with_one_onset_class": 26,
+      "timing_head_disagreements": 11,
+      "cache_argmax_mismatches": 0,
+      "max_cache_logit_error": 1.9073486328125e-06,
+      "stops": {
+        "completed": 30
+      }
+    },
+    {
+      "label": "control",
+      "seed": 29,
+      "requested_history": 16,
+      "cases": 30,
+      "complete24": 30,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 3
+      },
+      "cases_with_overlap": 12,
+      "cases_with_one_duration_class": 22,
+      "cases_with_one_onset_class": 24,
+      "timing_head_disagreements": 15,
+      "cache_argmax_mismatches": 0,
+      "max_cache_logit_error": 1.9073486328125e-06,
+      "stops": {
+        "completed": 30
+      }
+    },
+    {
+      "label": "control",
+      "seed": 29,
+      "requested_history": "all",
+      "cases": 30,
+      "complete24": 30,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 3
+      },
+      "cases_with_overlap": 11,
+      "cases_with_one_duration_class": 23,
+      "cases_with_one_onset_class": 24,
+      "timing_head_disagreements": 15,
+      "cache_argmax_mismatches": 0,
+      "max_cache_logit_error": 1.9073486328125e-06,
+      "stops": {
+        "completed": 30
+      }
+    },
+    {
+      "label": "source_exits",
+      "seed": 17,
+      "requested_history": 4,
+      "cases": 30,
+      "complete24": 30,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 0
+      },
+      "cases_with_overlap": 12,
+      "cases_with_one_duration_class": 21,
+      "cases_with_one_onset_class": 20,
+      "timing_head_disagreements": 16,
+      "cache_argmax_mismatches": 0,
+      "max_cache_logit_error": 1.9073486328125e-06,
+      "stops": {
+        "completed": 30
+      }
+    },
+    {
+      "label": "source_exits",
+      "seed": 17,
+      "requested_history": 16,
+      "cases": 30,
+      "complete24": 30,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 0
+      },
+      "cases_with_overlap": 11,
+      "cases_with_one_duration_class": 24,
+      "cases_with_one_onset_class": 22,
+      "timing_head_disagreements": 13,
+      "cache_argmax_mismatches": 0,
+      "max_cache_logit_error": 2.86102294921875e-06,
+      "stops": {
+        "completed": 30
+      }
+    },
+    {
+      "label": "source_exits",
+      "seed": 17,
+      "requested_history": "all",
+      "cases": 30,
+      "complete24": 30,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 0
+      },
+      "cases_with_overlap": 11,
+      "cases_with_one_duration_class": 24,
+      "cases_with_one_onset_class": 22,
+      "timing_head_disagreements": 13,
+      "cache_argmax_mismatches": 0,
+      "max_cache_logit_error": 1.9073486328125e-06,
+      "stops": {
+        "completed": 30
+      }
+    },
+    {
+      "label": "source_exits",
+      "seed": 29,
+      "requested_history": 4,
+      "cases": 30,
+      "complete24": 30,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 0
+      },
+      "cases_with_overlap": 18,
+      "cases_with_one_duration_class": 18,
+      "cases_with_one_onset_class": 19,
+      "timing_head_disagreements": 18,
+      "cache_argmax_mismatches": 0,
+      "max_cache_logit_error": 1.9073486328125e-06,
+      "stops": {
+        "completed": 30
+      }
+    },
+    {
+      "label": "source_exits",
+      "seed": 29,
+      "requested_history": 16,
+      "cases": 30,
+      "complete24": 30,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 0
+      },
+      "cases_with_overlap": 16,
+      "cases_with_one_duration_class": 21,
+      "cases_with_one_onset_class": 20,
+      "timing_head_disagreements": 11,
+      "cache_argmax_mismatches": 0,
+      "max_cache_logit_error": 2.86102294921875e-06,
+      "stops": {
+        "completed": 30
+      }
+    },
+    {
+      "label": "source_exits",
+      "seed": 29,
+      "requested_history": "all",
+      "cases": 30,
+      "complete24": 30,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 0
+      },
+      "cases_with_overlap": 16,
+      "cases_with_one_duration_class": 19,
+      "cases_with_one_onset_class": 19,
+      "timing_head_disagreements": 11,
+      "cache_argmax_mismatches": 0,
+      "max_cache_logit_error": 2.86102294921875e-06,
+      "stops": {
+        "completed": 30
+      }
+    }
+  ],
+  "trace_hashes": {
+    "training/research-archives/studio-source-transfer-v219/control-17.json.gz": "a31069f2309a488ac9f3f785111973755e2c03c3db36165695012a840a2e123e",
+    "training/research-archives/studio-source-transfer-v219/control-29.json.gz": "ba7009561eb53bb0775e5b6cb2c8b9be0cb128b9ad88ec77c57ffb347c22c2a3",
+    "training/research-archives/studio-source-transfer-v219/source_exits-17.json.gz": "17083003f461c609ddeb8a24ec555187d669fc8737aadd49013e0b2d6e914092",
+    "training/research-archives/studio-source-transfer-v219/source_exits-29.json.gz": "f454f556aab5c59ca2f1c17158164978bdc875585150522dd807229e89e06a2a"
+  },
+  "music_quality_verified": false,
+  "promoted": false,
+  "installed": false,
+  "reserved_model_queries": 0,
+  "scope": "Sitt exercise transfer regression, one previously reused collection, not blind or musical-quality approval. No optimizer updates, Arban remains unopened."
+}

@@ -1,0 +1,85 @@
+{
+  "complete": true,
+  "report_sha256": "ef93d22f6c234ccdcc83c5b020c98ee896e9e4805a168b561c4bc0bf1cac3f56",
+  "model_and_trace_hashes_verified": true,
+  "full_rebuild_every_step_trajectories_reproduced": 12,
+  "all_history_summary": [
+    {
+      "label": "control",
+      "seed": 17,
+      "cases": 30,
+      "complete24": 30,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 16
+      },
+      "overlap_cases": 12,
+      "one_duration_cases": 24,
+      "one_onset_cases": 21
+    },
+    {
+      "label": "control",
+      "seed": 29,
+      "cases": 30,
+      "complete24": 30,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 3
+      },
+      "overlap_cases": 11,
+      "one_duration_cases": 23,
+      "one_onset_cases": 24
+    },
+    {
+      "label": "source_exits",
+      "seed": 17,
+      "cases": 30,
+      "complete24": 30,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 0
+      },
+      "overlap_cases": 11,
+      "one_duration_cases": 24,
+      "one_onset_cases": 22
+    },
+    {
+      "label": "source_exits",
+      "seed": 29,
+      "cases": 30,
+      "complete24": 30,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 0
+      },
+      "overlap_cases": 16,
+      "one_duration_cases": 19,
+      "one_onset_cases": 19
+    }
+  ],
+  "authored_source_next24_flags_diagnostic": {
+    "same4": 0,
+    "same8": 0,
+    "alternating8": 0,
+    "constant_interval8": 0,
+    "same_direction12": 0
+  },
+  "authored_windows": 30,
+  "interpretation": "Authored source windows are descriptive comparators, not unique correct continuations or standalone aesthetic judgments. Source futures used only here as evaluation, never generation or training.",
+  "optimizer_updates": 0,
+  "reserved_model_queries": 0,
+  "music_quality_verified": false,
+  "promoted": false
+}
