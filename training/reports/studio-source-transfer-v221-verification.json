@@ -1,0 +1,85 @@
+{
+  "complete": true,
+  "report_sha256": "bac3658abfbdd54e9e69925f5befb6bb6218a1001bc1065ab70fa8604bfd7163",
+  "model_and_trace_hashes_verified": true,
+  "full_rebuild_every_step_trajectories_reproduced": 12,
+  "all_history_summary": [
+    {
+      "label": "control",
+      "seed": 17,
+      "cases": 30,
+      "complete24": 30,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 16
+      },
+      "overlap_cases": 12,
+      "one_duration_cases": 24,
+      "one_onset_cases": 21
+    },
+    {
+      "label": "control",
+      "seed": 29,
+      "cases": 30,
+      "complete24": 30,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 3
+      },
+      "overlap_cases": 11,
+      "one_duration_cases": 23,
+      "one_onset_cases": 24
+    },
+    {
+      "label": "low_replay",
+      "seed": 17,
+      "cases": 30,
+      "complete24": 30,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 5
+      },
+      "overlap_cases": 12,
+      "one_duration_cases": 26,
+      "one_onset_cases": 22
+    },
+    {
+      "label": "low_replay",
+      "seed": 29,
+      "cases": 30,
+      "complete24": 30,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 1
+      },
+      "overlap_cases": 14,
+      "one_duration_cases": 22,
+      "one_onset_cases": 22
+    }
+  ],
+  "authored_source_next24_flags_diagnostic": {
+    "same4": 0,
+    "same8": 0,
+    "alternating8": 0,
+    "constant_interval8": 0,
+    "same_direction12": 0
+  },
+  "authored_windows": 30,
+  "interpretation": "Authored source windows are descriptive comparators, not unique correct continuations or standalone aesthetic judgments. Source futures used only here as evaluation, never generation or training.",
+  "optimizer_updates": 0,
+  "reserved_model_queries": 0,
+  "music_quality_verified": false,
+  "promoted": false
+}
