@@ -1,0 +1,40 @@
+{
+  "complete": true,
+  "runs": [
+    {
+      "seed": 17,
+      "arm": "small",
+      "updates": 1024,
+      "sampled_queries": 61440,
+      "actual_scores_and_rollouts_reproduced": true
+    },
+    {
+      "seed": 17,
+      "arm": "large",
+      "updates": 1024,
+      "sampled_queries": 61440,
+      "actual_scores_and_rollouts_reproduced": true
+    },
+    {
+      "seed": 29,
+      "arm": "small",
+      "updates": 1024,
+      "sampled_queries": 61440,
+      "actual_scores_and_rollouts_reproduced": true
+    },
+    {
+      "seed": 29,
+      "arm": "large",
+      "updates": 1024,
+      "sampled_queries": 61440,
+      "actual_scores_and_rollouts_reproduced": true
+    }
+  ],
+  "archive_hashes_and_optimizer_counts_verified": true,
+  "matched_sampling_replayed": true,
+  "small512_exactly_reproduces_v206": true,
+  "source_development_and_all_frozen_rollouts_reproduced": true,
+  "music_quality_verified": false,
+  "promoted": false,
+  "trainer_sha256": "e2c8353a6b46b3fb4f34eb42c0c58cda925bf0ad5528f6c546a07bdb4da4849e"
+}

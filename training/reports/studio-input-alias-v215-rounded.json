@@ -1,0 +1,32 @@
+{
+  "exact_audit_sha256": "dbcca73d696892efad0e4aadb1352f3fdde4b6a7a5591e0aac40f988cbf0bf5e",
+  "round_decimals": 6,
+  "results": [
+    {
+      "requested_history": 1,
+      "distinct_rounded_inputs": 160,
+      "positions": 6049,
+      "empirical_majority_fit_ceiling": 0.29442883121177055
+    },
+    {
+      "requested_history": 4,
+      "distinct_rounded_inputs": 2655,
+      "positions": 6049,
+      "empirical_majority_fit_ceiling": 0.9284179203174079
+    },
+    {
+      "requested_history": 8,
+      "distinct_rounded_inputs": 3352,
+      "positions": 6049,
+      "empirical_majority_fit_ceiling": 0.98346834187469
+    },
+    {
+      "requested_history": 16,
+      "distinct_rounded_inputs": 3828,
+      "positions": 6049,
+      "empirical_majority_fit_ceiling": 0.9937179699123823
+    }
+  ],
+  "new_optimizer_updates": 0,
+  "scope": "Post-audit robustness check on signatures only, including signed-zero normalization. Actual model inputs, notes and labels remain untouched. Tolerance groups are descriptive, not assertions of exact functional identity, population bounds or aesthetic labels."
+}

@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-20",
+  "models": [
+    {
+      "seed": 17,
+      "path": "training/research-archives/studio-repertoire-v206/old_only-17-512.pt",
+      "sha256": "e952af52eb781c3a97cf1cf583402947d638ff58ce40775913a6eeeb8d60f2bf"
+    },
+    {
+      "seed": 29,
+      "path": "training/research-archives/studio-repertoire-v206/old_only-29-512.pt",
+      "sha256": "d015d463b1fca33f2a3624eb5215b731ff56f8534a999b208468e5b6a9de66dd"
+    }
+  ],
+  "requested_lengths": [
+    1,
+    2,
+    3,
+    4,
+    8,
+    16,
+    32
+  ],
+  "positions": 6049,
+  "data_sha256": "db7c88b6c6043c262c54b2f0fe1662c31808587b5fe01a3389180426ba418dbf",
+  "design": "All old TRAIN positions at each genuine runtime suffix length. Hash actual float32 embedded model-input matrices after current duration mask/visible metadata insertion, including shape. Compare relative versus absolute token modes using same injective embedding table; source/work IDs and labels are excluded from signatures. Relative model accuracy measured on these exact same observations for BOTH fixed sparse seeds. All source continuations preserved, no majority relabeling or group sampling.",
+  "limits": "Empirical within-pool majority/entropy are descriptive memorization bounds on these records, not population generalization or unique acceptable music. Transposition-invariant collisions and several valid continuations are natural, not automatically annotation errors. Absolute token grouping is diagnostic only, not an alternate trained decoder. No dev/reserved model queries or optimization."
+}
