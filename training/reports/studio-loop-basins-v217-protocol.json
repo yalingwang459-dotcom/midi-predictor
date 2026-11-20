@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-20",
+  "parent_report_sha256": "a53433490ffaf9f17b553b466b4142ef5142908cb83f2a0b9e5d09a965ce62f0",
+  "models": [
+    {
+      "seed": 17,
+      "arm": "small",
+      "sha256": "e8764c424052c9a23cae769a532e191e0c9f2b8058127feca7d27e4d9b988198"
+    },
+    {
+      "seed": 17,
+      "arm": "large",
+      "sha256": "0312d197024f55635fd1e3d3790cb0c7433314a8c62fc0210694bad7892f457b"
+    },
+    {
+      "seed": 29,
+      "arm": "small",
+      "sha256": "ade086100f8010b18d8cd6b2035adc802f7679050253f18057cfb2ad12c33d20"
+    },
+    {
+      "seed": 29,
+      "arm": "large",
+      "sha256": "269be6dab301e26d756d9070680018e90696eff05af8a0c5b6866b8014da8269"
+    }
+  ],
+  "design": "Read-only raw native64bar continuation of all12 frozen prefixes in each of four fixed final models. Locate first completion and start of each mechanical pattern in generated notes. For every flagged case, branch immediately before earliest pattern begins: edit only the last observed pitch by -2,-1,+1,+2 semitones, plus unchanged replay. Generate24 raw notes per branch with no forced endpoints or repair. Counterfactual edits are diagnostic, NOT proposed runtime modifications or desired labels. Repeated notes and scalar runs can be musically valid; flags are fixed regression proxies, not listening judgments.",
+  "new_optimizer_updates": 0,
+  "installed": false,
+  "promoted": false
+}
