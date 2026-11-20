@@ -1,0 +1,45 @@
+{
+  "actual_optimizer_updates_verified": 2048,
+  "archive_hashes_optimizer_counts_initial_behavior_source_generator_equality_and_gates_verified": true,
+  "runs": [
+    {
+      "seed": 17,
+      "arm": "old_only",
+      "updates": 512,
+      "old_queries": 30720,
+      "new_queries": 0,
+      "all_sketches_old_and_new_source_scores_reproduced": true
+    },
+    {
+      "seed": 17,
+      "arm": "expanded",
+      "updates": 512,
+      "old_queries": 15360,
+      "new_queries": 15360,
+      "all_sketches_old_and_new_source_scores_reproduced": true
+    },
+    {
+      "seed": 29,
+      "arm": "old_only",
+      "updates": 512,
+      "old_queries": 30720,
+      "new_queries": 0,
+      "all_sketches_old_and_new_source_scores_reproduced": true
+    },
+    {
+      "seed": 29,
+      "arm": "expanded",
+      "updates": 512,
+      "old_queries": 15360,
+      "new_queries": 15360,
+      "all_sketches_old_and_new_source_scores_reproduced": true
+    }
+  ],
+  "reserved_model_queries": 0,
+  "trainer_sha256": "f2168619d2e7d79db7f91000028155da71f845ce22858580c1ab32db5e701d34",
+  "admission_helper_sha256": "37578ce4670936714f3ea4a37bd3c9c9844900321dd265c479425a9d6d3b076d",
+  "pilot_effective": false,
+  "music_quality_verified": false,
+  "promoted": false,
+  "installed": false
+}
