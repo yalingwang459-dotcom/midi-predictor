@@ -1,0 +1,110 @@
+{
+  "control_report_sha256": "bd55ee75621135bea45e9b1d8165e78180b2c1fd651a915b6ec60e25909954a8",
+  "direction_audit_sha256": "7b141e00df87bdbdc39179bdd181b8aa5d988fd5b9b1b5e856f264cd3e8622f6",
+  "group_mass_weight": 0.2,
+  "date": "2026-11-21",
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": [
+    "group_mass"
+  ],
+  "updates_per_run": 512,
+  "batch_size": 60,
+  "learning_rate": 0.001,
+  "parents": {
+    "17": "fdda057af84088d3275de443429d265e94fb2004432ef8e5d16e0291abeacc06",
+    "29": "74be03b4f002cbbbca16c9ced45fe6dd6e41457c30a4df9981bc27d0ccde4d5c"
+  },
+  "vocab": {
+    "durations": [
+      "1/16",
+      "1/8",
+      "1/6",
+      "1/4",
+      "3/8",
+      "1/2",
+      "3/4",
+      "7/8",
+      "1",
+      "9/8",
+      "5/4",
+      "3/2",
+      "2",
+      "9/4",
+      "3",
+      "43/384",
+      "37/96",
+      "1/3",
+      "4"
+    ],
+    "waits": [
+      "0",
+      "1/4",
+      "1/2",
+      "1",
+      "3/2",
+      "3",
+      "7/2",
+      "45/4",
+      "31/2",
+      "83/2",
+      "91/2",
+      "1/384",
+      "1/6",
+      "3/4",
+      "2"
+    ],
+    "deltas": [
+      "1/16",
+      "1/8",
+      "1/6",
+      "1/4",
+      "3/8",
+      "1/2",
+      "3/4",
+      "7/8",
+      "1",
+      "9/8",
+      "5/4",
+      "3/2",
+      "2",
+      "9/4",
+      "4",
+      "9/2",
+      "49/4",
+      "16",
+      "42",
+      "46",
+      "3",
+      "11/96",
+      "37/96",
+      "1/3"
+    ]
+  },
+  "gates": {
+    "required_each_seed": true,
+    "all_12_sketches_complete24": true,
+    "zero_same8_and_alternating8": true,
+    "no_new_same4_or_constant_interval8_or_same_direction12_vs_control": true,
+    "dev_lengths": [
+      3,
+      4
+    ],
+    "dev_pitch_CE_not_worse_than_control": true,
+    "dev_pitch_accuracy_max_drop": 0.02,
+    "dev_duration_and_onset_accuracy_max_drop": 0.02,
+    "source_pitch_repeat_and_change_accuracy_max_drop": 0.02,
+    "interpretation": "Pilot screens only; even pass is not broad style/listening certification. Failure is not effective training and never promoted. Comparators share MIDI observation/timing vocab,not identical to installed score-interface parents.",
+    "strict_technical_benefit": "Resolve at least one failed control sketch OR improve short-dev pitch CE by>=0.02; identical results not effective."
+  },
+  "data_sha256": "ef442475d73e90e1fb79b12a91e045e4215c29a3600f1620281601e71fe3dd44",
+  "source_audit_sha256": "86eaadf9cefedf492e5c3717b5e3e51fef6fa4da46af2a4117ee2b62d95605cb",
+  "admission": "Optimize only old6049position pool. Same expanded vocabulary as v206old-only control, built from already designated TRAIN pools. Sitt3998positions scored for transfer, not optimized in this pair; not blind. Arban4833positions excluded from all model queries and training. Existing protected groups intact. Source licenses and prior lineage limits retained; no commercial or aesthetic approval claimed.",
+  "design": "Reuse v206old_only controls, same v203relative parents/vocab/uniformsourceIDs/historylengths/AdamW0.001/clip1/512updates/60queries. Add0.2negative log total pitch probability in the true-source negative/zero/positive interval group to unchanged five-head CE. All three groups treated symmetrically; legitimate repeated source notes remain zero-group targets. No margin, auxiliary head, source replay, group-first decoder, runtime correction, hard turn or invented generated-history labels. This is related to failed v209ranking and historical motion audits, not a new guaranteed cure. Tests distinguish group probability mass from a maximum rival logit.",
+  "acceptance": "BOTHseeds must pass unchanged generic failure/retention/minimum-benefit gates against v206old-only controls AND shared-vocabulary initial parent, plus zero direction12/constant_interval8sketches. Fixedfinal512; group-mass coefficient0.2frozen, no checkpoint/seed selection. Sitt accuracy is diagnostic, no source-expansion-gain criterion because Sitt not optimized. Arban remains unopened during screening. Reused development, no blind/listening claim.",
+  "limitations": "Historical Grieg119positions and12sketches reused; source family isolation not exhaustive beyond recorded audits. Source-fit gain is not music acceptance.",
+  "installed": false,
+  "promoted": false
+}

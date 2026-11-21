@@ -1,0 +1,29 @@
+{
+  "actual_optimizer_updates_verified": 1024,
+  "archive_hashes_optimizer_counts_initial_behavior_source_generator_equality_and_gates_verified": true,
+  "runs": [
+    {
+      "seed": 17,
+      "arm": "group_mass",
+      "updates": 512,
+      "old_queries": 30720,
+      "new_queries": 0,
+      "all_sketches_old_and_new_source_scores_reproduced": true
+    },
+    {
+      "seed": 29,
+      "arm": "group_mass",
+      "updates": 512,
+      "old_queries": 30720,
+      "new_queries": 0,
+      "all_sketches_old_and_new_source_scores_reproduced": true
+    }
+  ],
+  "reserved_model_queries": 0,
+  "trainer_sha256": "bcdf0848842ec7dd3a74843447a6c487e462b37809b33797a2fc6e7f63367989",
+  "loss_sha256": "e234cd0b5092f38db0ad9a05b9bda49ead859827edb331f06e3fa373d6f4215f",
+  "pilot_effective": false,
+  "music_quality_verified": false,
+  "promoted": false,
+  "installed": false
+}
