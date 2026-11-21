@@ -1,0 +1,42 @@
+{
+  "complete": true,
+  "data_sha256": "6fd83a6bc2d1ad7afd7fb3de2776627f67b4dfa81fb48b79ee955308a8014418",
+  "old_train": {
+    "positions": 6049,
+    "same_pitch": 138,
+    "pool_repeat_fraction": 0.022813688212927757
+  },
+  "new_train": {
+    "positions": 73017,
+    "same_pitch": 10530,
+    "pool_repeat_fraction": 0.14421299149513128,
+    "work_uniform_expected_repeat_fraction": 0.15449799291405733
+  },
+  "by_original_part_index": {
+    "0": {
+      "positions": 20426,
+      "same_pitch": 1772,
+      "pool_repeat_fraction": 0.08675217859590718
+    },
+    "1": {
+      "positions": 19027,
+      "same_pitch": 2855,
+      "pool_repeat_fraction": 0.15004992904819467
+    },
+    "2": {
+      "positions": 18416,
+      "same_pitch": 3038,
+      "pool_repeat_fraction": 0.16496524761077325
+    },
+    "3": {
+      "positions": 15148,
+      "same_pitch": 2865,
+      "pool_repeat_fraction": 0.18913387905994192
+    }
+  },
+  "interpretation": "More valid same-note targets are present in the quartet pool. Different staff roles matter; this is NOTproof of causation for model loops, not proof repeated bass/inner voices are bad music, and not permission to filter source targets by desired next pitch. Score part0is an original staff position, not a certified melody annotation. Pilot mixed-data sampling also halves old exposure per run. Each candidate saw only about24kdistinct new positions, not the full73kpool optimized exhaustively.",
+  "optimizer_updates": 0,
+  "model_queries": 0,
+  "reserved_model_queries": 0,
+  "music_quality_verified": false
+}
