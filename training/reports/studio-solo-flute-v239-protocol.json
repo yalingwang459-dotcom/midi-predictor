@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-21",
+  "sources": [
+    {
+      "slug": "cpe-wq132",
+      "work": "BachCPE:Wq132-H562",
+      "source": "training/source-candidates/cpe-wq132/Sonata_solo_flute_a_min-fl.ly",
+      "source_sha256": "503b90dbd78c5f2a4fd203c0bfb90babd8b82bc31f655aefc6093e6e69f68183",
+      "observer_file": "training/source-candidates/cpe-wq132/notation-events-quarantined.json",
+      "observer_sha256": "4480fd9bd1f2770a15947565821e12ab8317f9cfa9421d7049d8a15b2952d0df",
+      "selected_stream": "0",
+      "source_variable": "movA",
+      "license": "Creative Commons Attribution-ShareAlike 2.5",
+      "source_repository": "https://github.com/MutopiaProject/MutopiaProject",
+      "source_revision": "2144afd6f52d56c5b6995b8b589ef1268b3139f0",
+      "source_path": "ftp/BachCPE/Wq132/Sonata_solo_flute_a_min-fl/Sonata_solo_flute_a_min-fl.ly"
+    },
+    {
+      "slug": "quantz-capricio",
+      "work": "QuantzJJ:Capricio:Gieddes-I17-mu6310.0860",
+      "source": "training/source-candidates/quantz-capricio/Capricio.ly",
+      "source_sha256": "10ff319b916cd231d22e168a9fd004452ceb00019e86e43eb77d2d4c0ae2fadf",
+      "observer_file": "training/source-candidates/quantz-capricio/notation-events-quarantined.json",
+      "observer_sha256": "e5a9f046a0399bab85339c712b6c67ed37c0f91d236e48ae2892bf27926dc4bf",
+      "selected_stream": "0",
+      "source_variable": null,
+      "license": "Creative Commons Attribution-ShareAlike 3.0",
+      "source_repository": "https://github.com/MutopiaProject/MutopiaProject",
+      "source_revision": "2144afd6f52d56c5b6995b8b589ef1268b3139f0",
+      "source_path": "ftp/QuantzJJ/Capricio/Capricio.ly"
+    }
+  ],
+  "prior_audit_sha256": "94c9e4154f65d3829951dba7cf1cbaec876dabb37cd8aedbd52e749cf17e3030",
+  "reader_sha256": "cb37c451634e86466cfc3940b13b481770696ac1c960b3474334b97d6cb52360",
+  "minimum_notes": 17,
+  "design": "Historical verified compiler observations of explicitly solo flute sources, NOTnew blind material. CPEselect movA/stream0only; movB/movCwhole work kept same group but excluded from this pass due source repeat-route boundaries not exported. QuantzCapricio stream0has no source repeat command. Preserve every raw event and original notation-event/attack index. Grace/tie/bar/invalid timing/overlap/meter-phase inconsistencies break spans; nonattack slur/articulation metadata and rests do not invent attacks. Never skip a grace to train preceding-to-following main-note transition. Source quarter labels and known first bar phase preserved; no teacher/model calls or source replacements.",
+  "rights": "CPEBY-SA2.5andQuantzBY-SA3.0retain source headers/attribution. Research candidate preparation only, not Public Domain/CC0or commercially cleared weights.",
+  "models_loaded": false,
+  "optimizer_updates": 0,
+  "training_admitted": false
+}
