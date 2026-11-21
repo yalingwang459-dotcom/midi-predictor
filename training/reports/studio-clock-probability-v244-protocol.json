@@ -1,0 +1,206 @@
+{
+  "date": "2026-11-21",
+  "base_report_sha256": "4fe6cd7316956ee1091cad9d0f247fcbfdb915cd8f4f183506913e6c5ddf8b5f",
+  "models": [
+    {
+      "seed": 17,
+      "arm": "consistent",
+      "path": "training/research-archives/studio-clock-consistency-v243/consistent-17-1024.pt",
+      "sha256": "7c5bb196c0969eac8bfefffa5342189eb408471301f4d7e74852d01837b5d479"
+    },
+    {
+      "seed": 29,
+      "arm": "consistent",
+      "path": "training/research-archives/studio-clock-consistency-v243/consistent-29-1024.pt",
+      "sha256": "0dc839c4b431a6fe04539883046d0e0cddae40412c0bbc5beaa75d2d150b4989"
+    }
+  ],
+  "cases": [
+    {
+      "name": "step3",
+      "pitches": [
+        60,
+        62,
+        64
+      ]
+    },
+    {
+      "name": "step4",
+      "pitches": [
+        60,
+        62,
+        64,
+        65
+      ]
+    },
+    {
+      "name": "triad3",
+      "pitches": [
+        60,
+        64,
+        67
+      ]
+    },
+    {
+      "name": "descending4",
+      "pitches": [
+        67,
+        65,
+        64,
+        62
+      ]
+    },
+    {
+      "name": "repeat3",
+      "pitches": [
+        60,
+        60,
+        62
+      ]
+    },
+    {
+      "name": "neighbor4",
+      "pitches": [
+        60,
+        62,
+        60,
+        62
+      ]
+    },
+    {
+      "name": "F5step3",
+      "pitches": [
+        77,
+        79,
+        81
+      ]
+    },
+    {
+      "name": "F5turn4",
+      "pitches": [
+        77,
+        79,
+        81,
+        79
+      ]
+    },
+    {
+      "name": "minor3",
+      "pitches": [
+        69,
+        72,
+        76
+      ]
+    },
+    {
+      "name": "phrase4",
+      "pitches": [
+        60,
+        67,
+        64,
+        65
+      ]
+    },
+    {
+      "name": "same3",
+      "pitches": [
+        65,
+        65,
+        65
+      ]
+    },
+    {
+      "name": "Bb_step4",
+      "pitches": [
+        70,
+        72,
+        74,
+        75
+      ]
+    }
+  ],
+  "vocab": {
+    "durations": [
+      "1/16",
+      "1/8",
+      "1/6",
+      "1/4",
+      "3/8",
+      "1/2",
+      "3/4",
+      "7/8",
+      "1",
+      "9/8",
+      "5/4",
+      "3/2",
+      "2",
+      "9/4",
+      "3",
+      "43/384",
+      "37/96"
+    ],
+    "waits": [
+      "0",
+      "1/4",
+      "1/2",
+      "1",
+      "3/2",
+      "3",
+      "7/2",
+      "45/4",
+      "31/2",
+      "83/2",
+      "91/2",
+      "1/384",
+      "1/8"
+    ],
+    "deltas": [
+      "1/16",
+      "1/8",
+      "1/6",
+      "1/4",
+      "3/8",
+      "1/2",
+      "3/4",
+      "7/8",
+      "1",
+      "9/8",
+      "5/4",
+      "3/2",
+      "2",
+      "9/4",
+      "4",
+      "9/2",
+      "49/4",
+      "16",
+      "42",
+      "46",
+      "3",
+      "11/96",
+      "37/96"
+    ]
+  },
+  "modes": [
+    "greedy",
+    "pitch_sample",
+    "all_sample"
+  ],
+  "draw_seeds": [
+    11,
+    23,
+    37,
+    41,
+    53,
+    67,
+    79,
+    97
+  ],
+  "seed_rule": "241000000+draw_seed*100+case_index, same uniform stream across models and both sampled arms; consume5uniforms/step even pitch-only. Common random numbers, not independent paired draws.",
+  "baseline_probability_report_sha256": "afc637662736402b96235de4322c314d82957c553dfeba297ad35ec475b20ba4",
+  "timing_minimum_relative_event_overlap_reduction": 0.2,
+  "design": "Freeze all models/prefixes/draw seeds before inference. Compare raw5headargmax, full T1pitch categorical with other heads greedy, and independent full T1categorical all5heads. No top-k/p, temperature tuning, range/repeat mask, reroll, hard turn, correction, source future or selected best seed. Existing decoder/frontend validity stops preserved and counted. All failures remain. Sampling is a decoder comparison, NOTnew weights or proof that historical training gates passed.",
+  "limits": "Reused12synthetic4/4prefixes,2clock-consistency candidate models; saved v241expanded matched controls reused,8drawseeds/case. Correlated windows/common random numbers, not broad music or source-blind testing. Zero loops can be random noise; inspect jumps/overlap/invalids but these proxies are not aesthetic gold. No promotion without listening and hardware evidence.",
+  "optimizer_updates": 0,
+  "installed": false,
+  "promoted": false
+}

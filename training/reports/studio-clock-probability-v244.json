@@ -1,0 +1,160 @@
+{
+  "complete": true,
+  "protocol_sha256": "080ac46f55a6e8b2c0fb0793436fe34a6fd762c62386085eaa461c14180f4e2a",
+  "baseline_probability_report_sha256": "afc637662736402b96235de4322c314d82957c553dfeba297ad35ec475b20ba4",
+  "runs": [
+    {
+      "seed": 17,
+      "arm": "consistent",
+      "path": "training/research-archives/studio-clock-consistency-v243/consistent-17-1024.pt",
+      "sha256": "7c5bb196c0969eac8bfefffa5342189eb408471301f4d7e74852d01837b5d479",
+      "trace_path": "training/research-archives/studio-clock-probability-v244/consistent-17.json.gz",
+      "trace_sha256": "5550ef3ef43a197be52268afeadc1283ceb40828550ef1d19b762c01d4f1fbb7",
+      "trajectories": 204
+    },
+    {
+      "seed": 29,
+      "arm": "consistent",
+      "path": "training/research-archives/studio-clock-consistency-v243/consistent-29-1024.pt",
+      "sha256": "0dc839c4b431a6fe04539883046d0e0cddae40412c0bbc5beaa75d2d150b4989",
+      "trace_path": "training/research-archives/studio-clock-probability-v244/consistent-29.json.gz",
+      "trace_sha256": "bff227f9b8ec13ddb250f362d3701dae6d35697e61b70d5d258080ab94c37119",
+      "trajectories": 204
+    }
+  ],
+  "summary": [
+    {
+      "seed": 17,
+      "arm": "consistent",
+      "mode": "greedy",
+      "cases": 12,
+      "complete24": 12,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 3
+      },
+      "overlap_cases": 3,
+      "large_leap_cases": 0,
+      "one_duration_cases": 10,
+      "one_onset_cases": 9,
+      "stops": {
+        "completed": 12
+      }
+    },
+    {
+      "seed": 17,
+      "arm": "consistent",
+      "mode": "pitch_sample",
+      "cases": 96,
+      "complete24": 96,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 0
+      },
+      "overlap_cases": 32,
+      "large_leap_cases": 25,
+      "one_duration_cases": 74,
+      "one_onset_cases": 69,
+      "stops": {
+        "completed": 96
+      }
+    },
+    {
+      "seed": 17,
+      "arm": "consistent",
+      "mode": "all_sample",
+      "cases": 96,
+      "complete24": 96,
+      "flags": {
+        "same4": 1,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 0
+      },
+      "overlap_cases": 96,
+      "large_leap_cases": 26,
+      "one_duration_cases": 0,
+      "one_onset_cases": 1,
+      "stops": {
+        "completed": 96
+      }
+    },
+    {
+      "seed": 29,
+      "arm": "consistent",
+      "mode": "greedy",
+      "cases": 12,
+      "complete24": 12,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 7
+      },
+      "overlap_cases": 0,
+      "large_leap_cases": 0,
+      "one_duration_cases": 11,
+      "one_onset_cases": 12,
+      "stops": {
+        "completed": 12
+      }
+    },
+    {
+      "seed": 29,
+      "arm": "consistent",
+      "mode": "pitch_sample",
+      "cases": 96,
+      "complete24": 96,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 1
+      },
+      "overlap_cases": 12,
+      "large_leap_cases": 17,
+      "one_duration_cases": 78,
+      "one_onset_cases": 78,
+      "stops": {
+        "completed": 96
+      }
+    },
+    {
+      "seed": 29,
+      "arm": "consistent",
+      "mode": "all_sample",
+      "cases": 96,
+      "complete24": 96,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 1
+      },
+      "overlap_cases": 95,
+      "large_leap_cases": 22,
+      "one_duration_cases": 1,
+      "one_onset_cases": 0,
+      "stops": {
+        "completed": 96
+      }
+    }
+  ],
+  "trajectories": 408,
+  "all_greedy_baselines_reproduced": true,
+  "optimizer_updates": 0,
+  "reserved_model_queries": 0,
+  "music_quality_verified": false,
+  "installed": false,
+  "promoted": false
+}

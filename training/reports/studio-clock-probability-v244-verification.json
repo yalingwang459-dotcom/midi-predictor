@@ -1,0 +1,124 @@
+{
+  "complete": true,
+  "report_sha256": "b4e9f0c3ca78e621b625724dc378a56f69815f47dfdea581ae15feb2a03b2140",
+  "paired_timing": [
+    {
+      "seed": 17,
+      "mode": "greedy",
+      "old_events": 288,
+      "new_events": 288,
+      "old_overlap_events": 3,
+      "new_overlap_events": 3,
+      "old_overlap_cases": 3,
+      "new_overlap_cases": 3,
+      "completion_retained": true,
+      "relative_overlap_reduction": 0.0
+    },
+    {
+      "seed": 17,
+      "mode": "pitch_sample",
+      "old_events": 2304,
+      "new_events": 2304,
+      "old_overlap_events": 35,
+      "new_overlap_events": 34,
+      "old_overlap_cases": 32,
+      "new_overlap_cases": 32,
+      "completion_retained": true,
+      "relative_overlap_reduction": 0.02857142857142858
+    },
+    {
+      "seed": 17,
+      "mode": "all_sample",
+      "old_events": 2304,
+      "new_events": 2304,
+      "old_overlap_events": 395,
+      "new_overlap_events": 387,
+      "old_overlap_cases": 95,
+      "new_overlap_cases": 96,
+      "completion_retained": true,
+      "relative_overlap_reduction": 0.02025316455696191
+    },
+    {
+      "seed": 29,
+      "mode": "greedy",
+      "old_events": 288,
+      "new_events": 288,
+      "old_overlap_events": 0,
+      "new_overlap_events": 0,
+      "old_overlap_cases": 0,
+      "new_overlap_cases": 0,
+      "completion_retained": true,
+      "relative_overlap_reduction": null
+    },
+    {
+      "seed": 29,
+      "mode": "pitch_sample",
+      "old_events": 2304,
+      "new_events": 2304,
+      "old_overlap_events": 24,
+      "new_overlap_events": 15,
+      "old_overlap_cases": 21,
+      "new_overlap_cases": 12,
+      "completion_retained": true,
+      "relative_overlap_reduction": 0.3749999999999999
+    },
+    {
+      "seed": 29,
+      "mode": "all_sample",
+      "old_events": 2304,
+      "new_events": 2304,
+      "old_overlap_events": 397,
+      "new_overlap_events": 374,
+      "old_overlap_cases": 93,
+      "new_overlap_cases": 95,
+      "completion_retained": true,
+      "relative_overlap_reduction": 0.057934508816120944
+    }
+  ],
+  "all_precommitted_uniforms_replayed": 46080,
+  "all_attempts_verified": 9792,
+  "independent_python_CDF_full_history_rebuild_trajectories": 18,
+  "all_trace_hashes_and_flags_verified": true,
+  "aggregate": [
+    {
+      "arm": "consistent",
+      "mode": "greedy",
+      "trajectories": 24,
+      "complete24": 24,
+      "direction12": 10,
+      "same8": 0,
+      "AB8": 0,
+      "overlap_cases": 3,
+      "large_leap_cases": 0
+    },
+    {
+      "arm": "consistent",
+      "mode": "pitch_sample",
+      "trajectories": 192,
+      "complete24": 192,
+      "direction12": 1,
+      "same8": 0,
+      "AB8": 0,
+      "overlap_cases": 44,
+      "large_leap_cases": 42
+    },
+    {
+      "arm": "consistent",
+      "mode": "all_sample",
+      "trajectories": 192,
+      "complete24": 192,
+      "direction12": 1,
+      "same8": 0,
+      "AB8": 0,
+      "overlap_cases": 191,
+      "large_leap_cases": 48
+    }
+  ],
+  "optimizer_updates": 0,
+  "reserved_model_queries": 0,
+  "music_quality_verified": false,
+  "promoted": false,
+  "installed": false,
+  "scope": "Finite reused synthetic-prefix decoder audit; loop suppression is not aesthetic quality. Historical raw-greedy training gates unchanged, no best seed selection.",
+  "timing_only_both_seed_screen_passed": false
+}

@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-21",
+  "prior_sha256": "afc637662736402b96235de4322c314d82957c553dfeba297ad35ec475b20ba4",
+  "trace_hashes": {
+    "training/research-archives/studio-probability-selection-v241/old_only-17.json.gz": "69f2cb1a80ed7cb9b365e6df037186b8fc5e5641b774aea5159bede29b30080e",
+    "training/research-archives/studio-probability-selection-v241/expanded-17.json.gz": "309767613f8a8c9b50421d9a6548a1d92ba9b348f6e13264195c7e8269978824",
+    "training/research-archives/studio-probability-selection-v241/old_only-29.json.gz": "a6cdd1148209f2b2796bfbfba887be0ed6f5c225dd89494147a3a0374fd49d85",
+    "training/research-archives/studio-probability-selection-v241/expanded-29.json.gz": "67b05de62478be0cb066611ff0730591965d096fe613efeaea09a4e64b24a863"
+  },
+  "design": "No new model calls. Reconstruct each accepted event using its ACTUALprevious/user-visible rectangle duration, sampled/greedy onset-delta class and silence class. Compare delta=current_duration+wait, distinguish NEXTdurationhead from current duration, count overlap and first-error origin. Independently check actual TRAINsource timing labels for same identity. Diagnostic implied gap-based delta never used to modify output. No optimizer, clipping or repaired continuation.",
+  "limits": "Finite saved research traces, not actual installed GUI failure proof. Monophonic source timing identity does not make all musical overlap invalid. Cause of neural-head errors not determined."
+}
