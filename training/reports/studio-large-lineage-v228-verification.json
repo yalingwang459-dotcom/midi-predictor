@@ -1,0 +1,32 @@
+{
+  "complete": true,
+  "five_artifact_hashes_verified": true,
+  "all_five_size_skips_parsed": true,
+  "independent_jsonl_replays": [
+    {
+      "path": "training/research-archives/horn-studies-v105/review-records.jsonl.gz",
+      "records": 11416,
+      "counts": {
+        "8": 1708,
+        "16": 0
+      }
+    },
+    {
+      "path": "training/research-archives/terminal-contexts-v116/natural-terminal-records.jsonl.gz",
+      "records": 11278,
+      "counts": {
+        "8": 1840,
+        "16": 0
+      }
+    }
+  ],
+  "files_with_recognized_pitch_arrays": 3,
+  "files_without_supported_pitch_arrays": [
+    "training/research-archives/frozen-residuals-v134/traces.json.gz",
+    "training/research-archives/learned-motion-v123/source-fed-audit.json.gz"
+  ],
+  "optimizer_updates": 0,
+  "models_loaded": false,
+  "fresh_blind_certified": false,
+  "limitations": "Two diagnostic files have no supported raw-pitch arrays. No independent full JSON replay for other three files, no universal schema or historical lineage certification."
+}

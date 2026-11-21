@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-21",
+  "prior_sha256": "399def4f42464337361760f4d697ea917dbed7885d25aa3c9b13b3dedd6f68c5",
+  "files": [
+    {
+      "path": "training/research-archives/frozen-residuals-v134/traces.json.gz",
+      "sha256": "e24d9be63d99dfb9874d423a8e93611cad17698ff3e57f2c52b7ac85ae3da963"
+    },
+    {
+      "path": "training/research-archives/horn-studies-v105/review-records.jsonl.gz",
+      "sha256": "e29f6e09920e2486c1938e5c9baffc0e62ab8cdf93d592cc8b5b8c0e1d40e720"
+    },
+    {
+      "path": "training/research-archives/learned-motion-v123/source-fed-audit.json.gz",
+      "sha256": "8160afbb73b4a2da77d7f2e75de08cb19979d7630a4e84544663bd1127fdb859"
+    },
+    {
+      "path": "training/research-archives/source-contexts-v153/candidates.json.gz",
+      "sha256": "dd733be54075735c239534596378a50ff3e46fafc7e86f7d4e83c865fc8e5401"
+    },
+    {
+      "path": "training/research-archives/terminal-contexts-v116/natural-terminal-records.jsonl.gz",
+      "sha256": "028aff4d72d8a5374401352566bbeded10b8f96ef085e285e8067aa904425acc"
+    }
+  ],
+  "ijson_version": "3.4.0.post0",
+  "design": "Streaming JSON/JSONL dictionaries with pitch/pitch_midi fields, direct pitches arrays and observed+target boundary. Retain at most17pitches per active array; no32MiB size skip. Same normalized9/17note-window overlap, case-insensitive source names. No model/optimizer, future-score inference or candidate admission.",
+  "limitations": "Other numeric event schemas and binary/notation-only lineage remain unsupported. Generated traces not equivalent to training exposure; short pitch-only motifs not proof of copying."
+}
