@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-21",
+  "prior_report_sha256": "399def4f42464337361760f4d697ea917dbed7885d25aa3c9b13b3dedd6f68c5",
+  "decoder_source": "training/source_path_model.py",
+  "decoder_sha256": "62f7602aff242cb8e17e941b610c4582f5e3d29ddc397a518c29055ee7ae4f07",
+  "files": [
+    {
+      "path": "training/weights/research/boundary-path-v65-memory.json.gz",
+      "sha256": "53bc1c1f1ca8f92927ab82f78b752b3e0eb0cd5fa1b66a3f9ee23dee5eab81ba"
+    },
+    {
+      "path": "training/weights/research/chroma-path-v67-memory.json.gz",
+      "sha256": "53bc1c1f1ca8f92927ab82f78b752b3e0eb0cd5fa1b66a3f9ee23dee5eab81ba"
+    },
+    {
+      "path": "training/weights/research/long-path-v64-memory.json.gz",
+      "sha256": "53bc1c1f1ca8f92927ab82f78b752b3e0eb0cd5fa1b66a3f9ee23dee5eab81ba"
+    },
+    {
+      "path": "training/weights/research/source-path-v61-memory.json.gz",
+      "sha256": "f3908619e009fd299f39d093455b17540bfb29f34bb556e94a8e916e77d9b502"
+    }
+  ],
+  "design": "Documented source-path context/future numeric rows: onset,channel,pitch,duration,velocity. Screen context plus contiguous future for relative pitch8/16patterns. Strictly validate row types/ranges; record nonmatching schemas. No model or optimizer, no inference, no training admission. Supplemental finite memory-file inventory, not exhaustive numeric-event schema coverage."
+}

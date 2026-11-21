@@ -1,0 +1,38 @@
+{
+  "complete": true,
+  "inventory_files_hash_verified": 1100,
+  "parsed_artifact_count": 1086,
+  "recognized_sequence_count": 118669,
+  "numeric_memory_files_independently_replayed": 4,
+  "unique_numeric_memory_contents": 2,
+  "all_numeric8_and16window_counts_reproduced_by_normalized_pitch_windows": true,
+  "reported_named_hits": 0,
+  "reported16interval_hits": 0,
+  "large_artifact_skips": [
+    {
+      "path": "training/research-archives/frozen-residuals-v134/traces.json.gz",
+      "reason": "decoded_size_over32MiB"
+    },
+    {
+      "path": "training/research-archives/horn-studies-v105/review-records.jsonl.gz",
+      "reason": "decoded_size_over32MiB"
+    },
+    {
+      "path": "training/research-archives/learned-motion-v123/source-fed-audit.json.gz",
+      "reason": "decoded_size_over32MiB"
+    },
+    {
+      "path": "training/research-archives/source-contexts-v153/candidates.json.gz",
+      "reason": "decoded_size_over32MiB"
+    },
+    {
+      "path": "training/research-archives/terminal-contexts-v116/natural-terminal-records.jsonl.gz",
+      "reason": "decoded_size_over32MiB"
+    }
+  ],
+  "optimizer_updates": 0,
+  "models_loaded": false,
+  "fresh_blind_certified": false,
+  "training_admitted": false,
+  "scope": "Inventory and supplemental numeric matching independently verified. Does not independently re-run every v226schema parser or resolve skipped artifacts; finite screening only."
+}
