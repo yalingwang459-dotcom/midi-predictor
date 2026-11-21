@@ -1,0 +1,104 @@
+{
+  "date": "2026-11-21",
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": [
+    "old_only",
+    "expanded"
+  ],
+  "updates_per_run": 1024,
+  "batch_size": 60,
+  "learning_rate": 0.001,
+  "parents": {
+    "17": "fdda057af84088d3275de443429d265e94fb2004432ef8e5d16e0291abeacc06",
+    "29": "74be03b4f002cbbbca16c9ced45fe6dd6e41457c30a4df9981bc27d0ccde4d5c"
+  },
+  "vocab": {
+    "durations": [
+      "1/16",
+      "1/8",
+      "1/6",
+      "1/4",
+      "3/8",
+      "1/2",
+      "3/4",
+      "7/8",
+      "1",
+      "9/8",
+      "5/4",
+      "3/2",
+      "2",
+      "9/4",
+      "3",
+      "43/384",
+      "37/96"
+    ],
+    "waits": [
+      "0",
+      "1/4",
+      "1/2",
+      "1",
+      "3/2",
+      "3",
+      "7/2",
+      "45/4",
+      "31/2",
+      "83/2",
+      "91/2",
+      "1/384",
+      "1/8"
+    ],
+    "deltas": [
+      "1/16",
+      "1/8",
+      "1/6",
+      "1/4",
+      "3/8",
+      "1/2",
+      "3/4",
+      "7/8",
+      "1",
+      "9/8",
+      "5/4",
+      "3/2",
+      "2",
+      "9/4",
+      "4",
+      "9/2",
+      "49/4",
+      "16",
+      "42",
+      "46",
+      "3",
+      "11/96",
+      "37/96"
+    ]
+  },
+  "gates": {
+    "required_each_seed": true,
+    "all_12_sketches_complete24": true,
+    "zero_same8_and_alternating8": true,
+    "no_new_same4_or_constant_interval8_or_same_direction12_vs_control": true,
+    "dev_lengths": [
+      3,
+      4
+    ],
+    "dev_pitch_CE_not_worse_than_control": true,
+    "dev_pitch_accuracy_max_drop": 0.02,
+    "dev_duration_and_onset_accuracy_max_drop": 0.02,
+    "source_pitch_repeat_and_change_accuracy_max_drop": 0.02,
+    "interpretation": "Pilot screens only; even pass is not broad style/listening certification. Failure is not effective training and never promoted. Comparators share MIDI observation/timing vocab,not identical to installed score-interface parents.",
+    "strict_technical_benefit": "Resolve at least one failed control sketch OR improve short-dev pitch CE by>=0.02; identical results not effective."
+  },
+  "data_sha256": "45f11a05b334d6931686d7ed980250992379a86bdf81fb5febfa95452147e405",
+  "source_audit_sha256": "f55c40d340cdb14b13f0a5c5e190b3183097a08aa501d35190ba4ca9e4c315cb",
+  "admission_sha256": "7c4a92cc0f45e3c706047ec20ac03c3dec7b8a37c09702cc017eb6fbab5f87f7",
+  "design": "Same v203relative parents/model, TRAIN-only timing union shared by botharms, semantic old rows retained/newweights0bias-8, source loss, freshAdamW0.001clip1,1024updates,batch60,rawdecoder. Old-only12queries/work5oldworks; expanded keeps first9same queries/work(45old) plus15solo queries(25percent). New source work uniform among2, target uniform within work cumulative span lengths, same suffix distribution. Separate240000+seed RNG; old201000+seed source draws unchanged. Optimizer budget matched, old exposure25percentlower. No new feature/ranking loss, target-repeat filtering, runtime rule or fabricated grace-skipping successors.",
+  "admission": "Only9verified no-repeat solo-flute spans913targets from2canonical works admitted. CPEother movements remain same work but excluded until route boundaries resolved. BY-SA2.5/3headers/credits retained; personal research, no production/commercial weights approval. Earlier codec lineage exposed, NOTnew blind. Do not treat Grieg or existing quartet/Loeillet/Arban reserved groups as TRAIN. No heldout-derived vocabulary.",
+  "acceptance": "BOTHexpanded seeds pass unchanged generic gates versus matched old-only final AND shared-vocab initial parent; zero direction12/constant_interval8 frozen sketches and >=0.02new-source pitch gain. Fixedfinal1024, no checkpoint/seed selection. Reused dev/sketches, no heldout opening to rescue failures. No promotion or music-quality claim from sourcefit. Ratio25percentfrozen, not matched to prior50percentquartet trials: cannot attribute cross-version differences solely to solo source purpose.",
+  "limits": "Two works913targets small Baroque-heavy corpus, not cross-style or guaranteed efficacy. Written observed source timing, not human performance. No new reserved model queries, hardware certification or installer.",
+  "installed": false,
+  "promoted": false
+}

@@ -1,0 +1,60 @@
+{
+  "complete": true,
+  "archive_and_parent_hashes_verified": true,
+  "optimizer_steps_verified": 4096,
+  "independent_uniform_work_target_sampling_replay": true,
+  "TRAIN_only_timing_vocabulary_verified": true,
+  "runs": [
+    {
+      "seed": 17,
+      "arm": "old_only",
+      "optimizer_updates": 1024,
+      "old_queries": 61440,
+      "new_queries": 0,
+      "new_unique_source_positions": 0,
+      "new_work_exposures": {},
+      "source_scores_dev_and_all_raw_rollouts_reproduced": true
+    },
+    {
+      "seed": 17,
+      "arm": "expanded",
+      "optimizer_updates": 1024,
+      "old_queries": 46080,
+      "new_queries": 15360,
+      "new_unique_source_positions": 913,
+      "new_work_exposures": {
+        "BachCPE:Wq132-H562": 7624,
+        "QuantzJJ:Capricio:Gieddes-I17-mu6310.0860": 7736
+      },
+      "source_scores_dev_and_all_raw_rollouts_reproduced": true
+    },
+    {
+      "seed": 29,
+      "arm": "old_only",
+      "optimizer_updates": 1024,
+      "old_queries": 61440,
+      "new_queries": 0,
+      "new_unique_source_positions": 0,
+      "new_work_exposures": {},
+      "source_scores_dev_and_all_raw_rollouts_reproduced": true
+    },
+    {
+      "seed": 29,
+      "arm": "expanded",
+      "optimizer_updates": 1024,
+      "old_queries": 46080,
+      "new_queries": 15360,
+      "new_unique_source_positions": 913,
+      "new_work_exposures": {
+        "QuantzJJ:Capricio:Gieddes-I17-mu6310.0860": 7636,
+        "BachCPE:Wq132-H562": 7724
+      },
+      "source_scores_dev_and_all_raw_rollouts_reproduced": true
+    }
+  ],
+  "pilot_screen_passed": false,
+  "reserved_model_queries": 0,
+  "music_quality_verified": false,
+  "promoted": false,
+  "installed": false
+}
