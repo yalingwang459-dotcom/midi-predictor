@@ -1,0 +1,71 @@
+{
+  "date": "2026-11-21",
+  "datasets": [
+    {
+      "path": "training/research-archives/spacing-events-v90/review-records.jsonl.gz",
+      "sha256": "efa4138f401ce22cff9de6e6a0a6555cc11c3f3a1c69f5e271c3ade5e49a82f1"
+    },
+    {
+      "path": "training/research-archives/division-sources-v96/review-records.jsonl.gz",
+      "sha256": "74e61c3c66627ab0d5749bad1b2f7c3513197a6e167f6da3fa0af38c96ed439d"
+    },
+    {
+      "path": "training/research-archives/horn-studies-v105/review-records.jsonl.gz",
+      "sha256": "e29f6e09920e2486c1938e5c9baffc0e62ab8cdf93d592cc8b5b8c0e1d40e720"
+    },
+    {
+      "path": "training/research-archives/complete-lines-v119/train-candidate-records.jsonl.gz",
+      "sha256": "1d1bf9ff5d08e692a031b93295f28f0933b2c49f05c8df365eadc092e1ba3ca3"
+    },
+    {
+      "path": "training/research-archives/barline-execution-v120/train-candidate-records.jsonl.gz",
+      "sha256": "4fa0d35a8d66deb7a19e898e0ffd622eac93b55f59b4b9faa3922e1bcb7e0d0a"
+    },
+    {
+      "path": "training/research-archives/vocal-expansion-v120/train-candidate-records.jsonl.gz",
+      "sha256": "53ce1e8d636a2d937370450c7283f99ffe5de98a4cdf97aa0c0a6c1742d79747"
+    },
+    {
+      "path": "training/research-archives/vocal-expansion-v120-additional/train-candidate-records.jsonl.gz",
+      "sha256": "86db2dfecd4e71468696e6e4ae28697435d6544f89cd89484c3ea4a94e3a54f4"
+    },
+    {
+      "path": "training/research-archives/complete-vocal-v127/train-candidate-records.jsonl.gz",
+      "sha256": "a845b46b4abdd9a9d0b22acbd1898132267fe46491cc11614d6660f1e1503c08"
+    },
+    {
+      "path": "training/research-archives/fresh-heldout-v112/evaluation-records.jsonl.gz",
+      "sha256": "3e19e50f4d93e6ff27a3b7aa583599819a644d957a0e31acdf4a8fd03a58459b"
+    }
+  ],
+  "diagnostics": [
+    {
+      "path": "training/research-archives/learned-motion-v123/source-fed-audit.json.gz",
+      "prefix": "results.item.details.item",
+      "sha256": "8160afbb73b4a2da77d7f2e75de08cb19979d7630a4e84544663bd1127fdb859"
+    },
+    {
+      "path": "training/research-archives/frozen-residuals-v134/traces.json.gz",
+      "prefix": "results.item.source_details.item",
+      "sha256": "e24d9be63d99dfb9874d423a8e93611cad17698ff3e57f2c52b7ac85ae3da963"
+    },
+    {
+      "path": "training/research-archives/frozen-residuals-v134/traces.json.gz",
+      "prefix": "results.item.reserved_source_details.item",
+      "sha256": "e24d9be63d99dfb9874d423a8e93611cad17698ff3e57f2c52b7ac85ae3da963"
+    }
+  ],
+  "generator_scripts": {
+    "scripts/audit-learned-motion-v123.py": "68dca260227157e3c83dbe5d352f8c7330b80ecf7e92eb65b2cf927d0fa22442",
+    "scripts/audit-frozen-residuals-v134.py": "a5fa68e5ac8ab221f7d7f022ba02268b6e7fab558f877e8f9e746928ac52719c",
+    "scripts/train-complete-expansion-v121.py": "9147e6c6a680c2e0a30bf5d1728c9300a7e671e5e7fe2a8068bebd8cdb7742c2",
+    "scripts/train-prefix-memory-v131.py": "78f26344a30ecd8a39f7d2142d1ed828074c304ccf6c00757063ff07ea3bfbe7",
+    "scripts/train-vocal-expansion-v128.py": "27c03aaeab854aa5dbc1268072399fea5acf2f42fda2d99fbd7ad5a629b2e4dc",
+    "scripts/train-horn-expansion-v106.py": "c194772e76e141dd59763eb22104e57b4f5e4a7724d26c01f7e36ce4cd624b37",
+    "scripts/train-observed-register-v104.py": "40df6b85d7f4023a75237466ca390fdce837d20aecf02a0dc180266ca077a563",
+    "scripts/train-adjacent-intervals-v103.py": "6414448cd3ad1e0c73a1b6a7d07a4828cc3446c60d4417efa1ab76817292b19c",
+    "scripts/evaluate-future-attacks-v113.py": "e3b457d57477cc016e05f28fda306460e1d22344363887fded97b3ebd831528f"
+  },
+  "design": "Read generator import/setup chain, then resolve each source-fed diagnostic work/line/source_target_event_index to actual archived JSONL rows. Verify target_delta and observed anchor equal source row. Source Details and Reserved Source Details remain separate; generated native steps have no true source future and are NOT relabeled. Stream diagnostic arrays, load only row identity/delta/anchor metadata. No generator main/setup execution, model loading or optimizer calls.",
+  "limits": "Links historical diagnostics to existing source archives; not an exhaustive binary checkpoint ancestry proof. Duplicate source/model diagnostics are correlated. New Loeillet remains reserved, unqueried and not certified blind."
+}

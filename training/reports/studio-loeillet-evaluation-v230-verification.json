@@ -1,0 +1,86 @@
+{
+  "complete": true,
+  "report_sha256": "1eab0c779dfbe549a41b2717df1b589a9db827104d6d0daace6c3b2fc0b80115",
+  "model_and_trace_hashes_verified": true,
+  "full_rebuild_every_step_trajectories_reproduced": 12,
+  "all_history_summary": [
+    {
+      "label": "control",
+      "seed": 17,
+      "cases": 12,
+      "complete24": 12,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 7
+      },
+      "overlap_cases": 4,
+      "one_duration_cases": 10,
+      "one_onset_cases": 10
+    },
+    {
+      "label": "control",
+      "seed": 29,
+      "cases": 12,
+      "complete24": 12,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 4
+      },
+      "overlap_cases": 3,
+      "one_duration_cases": 8,
+      "one_onset_cases": 8
+    },
+    {
+      "label": "projected",
+      "seed": 17,
+      "cases": 12,
+      "complete24": 12,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 7
+      },
+      "overlap_cases": 4,
+      "one_duration_cases": 10,
+      "one_onset_cases": 10
+    },
+    {
+      "label": "projected",
+      "seed": 29,
+      "cases": 12,
+      "complete24": 12,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 4
+      },
+      "overlap_cases": 3,
+      "one_duration_cases": 8,
+      "one_onset_cases": 8
+    }
+  ],
+  "authored_source_next24_flags_diagnostic": {
+    "same4": 1,
+    "same8": 0,
+    "alternating8": 0,
+    "constant_interval8": 0,
+    "same_direction12": 0
+  },
+  "authored_windows": 12,
+  "interpretation": "Authored source windows are descriptive comparators, not unique correct continuations or standalone aesthetic judgments. Source futures used only here as evaluation, never generation or training.",
+  "optimizer_updates": 0,
+  "arban_reserved_model_queries": 0,
+  "loeillet_raw_next_event_queries": 3456,
+  "music_quality_verified": false,
+  "promoted": false
+}
