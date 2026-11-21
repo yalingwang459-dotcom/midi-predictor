@@ -1,0 +1,167 @@
+{
+  "complete": true,
+  "original_XML_first_staff_names_verified": [
+    {
+      "score": "26595778",
+      "source_part_id": "P1",
+      "name": "Violin 1"
+    },
+    {
+      "score": "34642829",
+      "source_part_id": "P1",
+      "name": "Violin 1"
+    },
+    {
+      "score": "10675759",
+      "source_part_id": "P1",
+      "name": "Violin 1"
+    },
+    {
+      "score": "7300376",
+      "source_part_id": "P1",
+      "name": "Violin 1"
+    },
+    {
+      "score": "27306670",
+      "source_part_id": "P1",
+      "name": "Violin 1"
+    },
+    {
+      "score": "23739586",
+      "source_part_id": "P1",
+      "name": "Violin 1"
+    },
+    {
+      "score": "10381459",
+      "source_part_id": "P1",
+      "name": "Violin 1"
+    },
+    {
+      "score": "7313978",
+      "source_part_id": "P1",
+      "name": "Violin 1"
+    },
+    {
+      "score": "7434431",
+      "source_part_id": "P1",
+      "name": "Violin 1"
+    },
+    {
+      "score": "9094235",
+      "source_part_id": "P1",
+      "name": "Violin 1"
+    },
+    {
+      "score": "22923826",
+      "source_part_id": "P1",
+      "name": "Violin 1"
+    },
+    {
+      "score": "8482283",
+      "source_part_id": "P1",
+      "name": "Violin 1"
+    }
+  ],
+  "matched_TRAIN_vocabulary_verified": true,
+  "archive_parent_optimizer_hashes_and_steps_verified": true,
+  "independent_source_sampler_replay": true,
+  "runs": [
+    {
+      "seed": 17,
+      "optimizer_updates": 1024,
+      "old_training_queries": 30720,
+      "selected_training_queries": 30720,
+      "selected_unique_source_positions": 15043,
+      "work_exposures": {
+        "OpenScore:StringQuartets:Andr\u00e9e,_Elfrida/String_Quartet_in_A_major": 2527,
+        "OpenScore:StringQuartets:Haydn,_Joseph/String_Quartet_in_B-flat_major,_Hob.III12,_Op.2_No.6": 2634,
+        "OpenScore:StringQuartets:Gounod,_Charles/String_Quartet_No.3_in_A_minor": 2559,
+        "OpenScore:StringQuartets:Mozart,_Wolfgang_Amadeus/String_Quartet_No.5_in_F_major,_K.158": 2550,
+        "OpenScore:StringQuartets:Mozart,_Wolfgang_Amadeus/String_Quartet_No.7_in_E-flat_major,_K.160159a": 2595,
+        "OpenScore:StringQuartets:Haydn,_Joseph/String_Quartet_in_G_major,_Hob.III21,_Op.9_No.3": 2564,
+        "OpenScore:StringQuartets:Bridge,_Frank/String_Quartet_No.2,_H.115": 2536,
+        "OpenScore:StringQuartets:Haydn,_Joseph/String_Quartet_in_E-flat_major,_Hob.III64,_Op.64_No.6": 2636,
+        "OpenScore:StringQuartets:Ravel,_Maurice/String_Quartet_in_F_major": 2583,
+        "OpenScore:StringQuartets:Schubert,_Franz/String_Quartet_in_E_major,_D.353,_No.11": 2507,
+        "OpenScore:StringQuartets:Borodin,_Alexander/String_Quartet_No.2": 2513,
+        "OpenScore:StringQuartets:Haydn,_Joseph/String_Quartet_in_E-flat_major,_Hob.III9,_Op.2_No.3": 2516
+      }
+    },
+    {
+      "seed": 29,
+      "optimizer_updates": 1024,
+      "old_training_queries": 30720,
+      "selected_training_queries": 30720,
+      "selected_unique_source_positions": 15079,
+      "work_exposures": {
+        "OpenScore:StringQuartets:Andr\u00e9e,_Elfrida/String_Quartet_in_A_major": 2634,
+        "OpenScore:StringQuartets:Borodin,_Alexander/String_Quartet_No.2": 2579,
+        "OpenScore:StringQuartets:Haydn,_Joseph/String_Quartet_in_B-flat_major,_Hob.III12,_Op.2_No.6": 2521,
+        "OpenScore:StringQuartets:Schubert,_Franz/String_Quartet_in_E_major,_D.353,_No.11": 2553,
+        "OpenScore:StringQuartets:Bridge,_Frank/String_Quartet_No.2,_H.115": 2469,
+        "OpenScore:StringQuartets:Mozart,_Wolfgang_Amadeus/String_Quartet_No.7_in_E-flat_major,_K.160159a": 2548,
+        "OpenScore:StringQuartets:Gounod,_Charles/String_Quartet_No.3_in_A_minor": 2503,
+        "OpenScore:StringQuartets:Haydn,_Joseph/String_Quartet_in_E-flat_major,_Hob.III64,_Op.64_No.6": 2619,
+        "OpenScore:StringQuartets:Haydn,_Joseph/String_Quartet_in_G_major,_Hob.III21,_Op.9_No.3": 2574,
+        "OpenScore:StringQuartets:Mozart,_Wolfgang_Amadeus/String_Quartet_No.5_in_F_major,_K.158": 2583,
+        "OpenScore:StringQuartets:Ravel,_Maurice/String_Quartet_in_F_major": 2550,
+        "OpenScore:StringQuartets:Haydn,_Joseph/String_Quartet_in_E-flat_major,_Hob.III9,_Op.2_No.3": 2587
+      }
+    }
+  ],
+  "control_selected_source_diagnostics": [
+    {
+      "seed": 17,
+      "arm": "expanded",
+      "selected_source": {
+        "pitch_accuracy": 0.24537354352296092,
+        "positions": 20426,
+        "repeat_accuracy": 0.28386004514672686,
+        "repeat_positions": 1772,
+        "change_accuracy": 0.2417175940816983,
+        "change_positions": 18654
+      }
+    },
+    {
+      "seed": 17,
+      "arm": "old_only",
+      "selected_source": {
+        "pitch_accuracy": 0.21041809458533242,
+        "positions": 20426,
+        "repeat_accuracy": 0.027652370203160272,
+        "repeat_positions": 1772,
+        "change_accuracy": 0.227779564704621,
+        "change_positions": 18654
+      }
+    },
+    {
+      "seed": 29,
+      "arm": "expanded",
+      "selected_source": {
+        "pitch_accuracy": 0.2511504944678351,
+        "positions": 20426,
+        "repeat_accuracy": 0.31094808126410833,
+        "repeat_positions": 1772,
+        "change_accuracy": 0.2454701404524499,
+        "change_positions": 18654
+      }
+    },
+    {
+      "seed": 29,
+      "arm": "old_only",
+      "selected_source": {
+        "pitch_accuracy": 0.20718691863311467,
+        "positions": 20426,
+        "repeat_accuracy": 0.01805869074492099,
+        "repeat_positions": 1772,
+        "change_accuracy": 0.22515278224509488,
+        "change_positions": 18654
+      }
+    }
+  ],
+  "pilot_screen_passed": false,
+  "reserved_model_queries": 0,
+  "music_quality_verified": false,
+  "promoted": false,
+  "installed": false
+}
