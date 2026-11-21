@@ -1,0 +1,154 @@
+{
+  "complete": true,
+  "protocol_sha256": "b7c5af9c2dba46c3bfc5c49886f494e576bcb1a8ccd511a132914983b7460351",
+  "rows": [
+    {
+      "seed": 17,
+      "arm": "gap_only",
+      "scope": "old_train",
+      "positions": 6049,
+      "gap_onset_accuracy": 0.9985121507687221,
+      "gap_onset_MAE": 0.0004554816223067392,
+      "legacy_delta_accuracy": 0.8262522731029922
+    },
+    {
+      "seed": 17,
+      "arm": "gap_only",
+      "scope": "solo_train",
+      "positions": 913,
+      "gap_onset_accuracy": 0.9846659364731654,
+      "gap_onset_MAE": 0.006845564074479745,
+      "legacy_delta_accuracy": 0.864184008762322
+    },
+    {
+      "seed": 17,
+      "arm": "gap_only",
+      "scope": "reused_development_length3",
+      "positions": 119,
+      "gap_onset_accuracy": 0.8907563025210085,
+      "gap_onset_MAE": 0.2310486694677871,
+      "legacy_delta_accuracy": 0.5042016806722689
+    },
+    {
+      "seed": 17,
+      "arm": "gap_only",
+      "scope": "reused_development_length4",
+      "positions": 119,
+      "gap_onset_accuracy": 0.8739495798319328,
+      "gap_onset_MAE": 0.2311362044817927,
+      "legacy_delta_accuracy": 0.48739495798319327
+    },
+    {
+      "seed": 29,
+      "arm": "gap_only",
+      "scope": "old_train",
+      "positions": 6049,
+      "gap_onset_accuracy": 0.9968589849561911,
+      "gap_onset_MAE": 0.0007069005896291347,
+      "legacy_delta_accuracy": 0.8029426351463052
+    },
+    {
+      "seed": 29,
+      "arm": "gap_only",
+      "scope": "solo_train",
+      "positions": 913,
+      "gap_onset_accuracy": 0.9846659364731654,
+      "gap_onset_MAE": 0.006845564074479745,
+      "legacy_delta_accuracy": 0.7995618838992333
+    },
+    {
+      "seed": 29,
+      "arm": "gap_only",
+      "scope": "reused_development_length3",
+      "positions": 119,
+      "gap_onset_accuracy": 0.8907563025210085,
+      "gap_onset_MAE": 0.23109243697478993,
+      "legacy_delta_accuracy": 0.40336134453781514
+    },
+    {
+      "seed": 29,
+      "arm": "gap_only",
+      "scope": "reused_development_length4",
+      "positions": 119,
+      "gap_onset_accuracy": 0.8907563025210085,
+      "gap_onset_MAE": 0.23109243697478993,
+      "legacy_delta_accuracy": 0.3697478991596639
+    },
+    {
+      "seed": 17,
+      "arm": "expanded",
+      "scope": "old_train",
+      "positions": 6049,
+      "gap_onset_accuracy": 0.9978508844437097,
+      "gap_onset_MAE": 0.0007861147848129386,
+      "legacy_delta_accuracy": 0.8732021821788726
+    },
+    {
+      "seed": 17,
+      "arm": "expanded",
+      "scope": "solo_train",
+      "positions": 913,
+      "gap_onset_accuracy": 0.9846659364731654,
+      "gap_onset_MAE": 0.006845564074479745,
+      "legacy_delta_accuracy": 0.8992332968236583
+    },
+    {
+      "seed": 17,
+      "arm": "expanded",
+      "scope": "reused_development_length3",
+      "positions": 119,
+      "gap_onset_accuracy": 0.8739495798319328,
+      "gap_onset_MAE": 0.23109243697478993,
+      "legacy_delta_accuracy": 0.48739495798319327
+    },
+    {
+      "seed": 17,
+      "arm": "expanded",
+      "scope": "reused_development_length4",
+      "positions": 119,
+      "gap_onset_accuracy": 0.8739495798319328,
+      "gap_onset_MAE": 0.2311362044817927,
+      "legacy_delta_accuracy": 0.48739495798319327
+    },
+    {
+      "seed": 29,
+      "arm": "expanded",
+      "scope": "old_train",
+      "positions": 6049,
+      "gap_onset_accuracy": 0.996693668374938,
+      "gap_onset_MAE": 0.0007482297349424097,
+      "legacy_delta_accuracy": 0.867250785253761
+    },
+    {
+      "seed": 29,
+      "arm": "expanded",
+      "scope": "solo_train",
+      "positions": 913,
+      "gap_onset_accuracy": 0.9846659364731654,
+      "gap_onset_MAE": 0.006845564074479745,
+      "legacy_delta_accuracy": 0.8937568455640745
+    },
+    {
+      "seed": 29,
+      "arm": "expanded",
+      "scope": "reused_development_length3",
+      "positions": 119,
+      "gap_onset_accuracy": 0.8907563025210085,
+      "gap_onset_MAE": 0.23109243697478993,
+      "legacy_delta_accuracy": 0.5294117647058824
+    },
+    {
+      "seed": 29,
+      "arm": "expanded",
+      "scope": "reused_development_length4",
+      "positions": 119,
+      "gap_onset_accuracy": 0.8907563025210085,
+      "gap_onset_MAE": 0.23109243697478993,
+      "legacy_delta_accuracy": 0.5294117647058824
+    }
+  ],
+  "reserved_model_queries": 0,
+  "optimizer_updates": 0,
+  "music_quality_verified": false,
+  "note": "Actual gap contract timing accuracy, reused sources/development, no blind evaluation. Unused fifth-head diagnostic never treated as actual timing. No training or model selection from these scores."
+}

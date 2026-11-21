@@ -1,0 +1,218 @@
+{
+  "date": "2026-11-21",
+  "base_report_sha256": "1cc0346cf7777a8be11255f929613df87b6daaf2bd892687243dbbdb9fcafa3b",
+  "models": [
+    {
+      "seed": 17,
+      "arm": "gap_only",
+      "path": "training/research-archives/studio-gap-only-v245/gap_only-17-1024.pt",
+      "sha256": "244a700e901a4915b4862f6d4b25510b7eddaac87aac2b57cbe6fc31d861a6af"
+    },
+    {
+      "seed": 29,
+      "arm": "gap_only",
+      "path": "training/research-archives/studio-gap-only-v245/gap_only-29-1024.pt",
+      "sha256": "c253659cc1f9f7304710375d2000a123088d7ae82b3d05759bc16c6ef091233b"
+    },
+    {
+      "seed": 17,
+      "arm": "expanded",
+      "path": "training/research-archives/studio-solo-flute-v240/expanded-17-1024.pt",
+      "sha256": "1a4ed63a9cdb2a15f099ebd68bdc9ab70fcf5760985546d2ac8b02b6ed3bbe35"
+    },
+    {
+      "seed": 29,
+      "arm": "expanded",
+      "path": "training/research-archives/studio-solo-flute-v240/expanded-29-1024.pt",
+      "sha256": "b75cbd17a77b10a0775579c290fbd7ca824c440029f41a37df09fcadea42c329"
+    }
+  ],
+  "cases": [
+    {
+      "name": "step3",
+      "pitches": [
+        60,
+        62,
+        64
+      ]
+    },
+    {
+      "name": "step4",
+      "pitches": [
+        60,
+        62,
+        64,
+        65
+      ]
+    },
+    {
+      "name": "triad3",
+      "pitches": [
+        60,
+        64,
+        67
+      ]
+    },
+    {
+      "name": "descending4",
+      "pitches": [
+        67,
+        65,
+        64,
+        62
+      ]
+    },
+    {
+      "name": "repeat3",
+      "pitches": [
+        60,
+        60,
+        62
+      ]
+    },
+    {
+      "name": "neighbor4",
+      "pitches": [
+        60,
+        62,
+        60,
+        62
+      ]
+    },
+    {
+      "name": "F5step3",
+      "pitches": [
+        77,
+        79,
+        81
+      ]
+    },
+    {
+      "name": "F5turn4",
+      "pitches": [
+        77,
+        79,
+        81,
+        79
+      ]
+    },
+    {
+      "name": "minor3",
+      "pitches": [
+        69,
+        72,
+        76
+      ]
+    },
+    {
+      "name": "phrase4",
+      "pitches": [
+        60,
+        67,
+        64,
+        65
+      ]
+    },
+    {
+      "name": "same3",
+      "pitches": [
+        65,
+        65,
+        65
+      ]
+    },
+    {
+      "name": "Bb_step4",
+      "pitches": [
+        70,
+        72,
+        74,
+        75
+      ]
+    }
+  ],
+  "vocab": {
+    "durations": [
+      "1/16",
+      "1/8",
+      "1/6",
+      "1/4",
+      "3/8",
+      "1/2",
+      "3/4",
+      "7/8",
+      "1",
+      "9/8",
+      "5/4",
+      "3/2",
+      "2",
+      "9/4",
+      "3",
+      "43/384",
+      "37/96"
+    ],
+    "waits": [
+      "0",
+      "1/4",
+      "1/2",
+      "1",
+      "3/2",
+      "3",
+      "7/2",
+      "45/4",
+      "31/2",
+      "83/2",
+      "91/2",
+      "1/384",
+      "1/8"
+    ],
+    "deltas": [
+      "1/16",
+      "1/8",
+      "1/6",
+      "1/4",
+      "3/8",
+      "1/2",
+      "3/4",
+      "7/8",
+      "1",
+      "9/8",
+      "5/4",
+      "3/2",
+      "2",
+      "9/4",
+      "4",
+      "9/2",
+      "49/4",
+      "16",
+      "42",
+      "46",
+      "3",
+      "11/96",
+      "37/96"
+    ]
+  },
+  "modes": [
+    "greedy",
+    "pitch_sample",
+    "all_sample"
+  ],
+  "draw_seeds": [
+    11,
+    23,
+    37,
+    41,
+    53,
+    67,
+    79,
+    97
+  ],
+  "seed_rule": "241000000+draw_seed*100+case_index, same uniform stream across models and both sampled arms; consume5uniforms/step even pitch-only. Common random numbers, not independent paired draws.",
+  "baseline_probability_report_sha256": "afc637662736402b96235de4322c314d82957c553dfeba297ad35ec475b20ba4",
+  "timing_minimum_relative_event_overlap_reduction": 0.2,
+  "design": "Four frozen models, unchanged v241prefixes, draw seeds and common uniforms. Explicit GAPcontract: current observed full rectangle duration plus selected nonnegative wait; fifth onset head unused, not clamped. Expanded-v240 gap decoding is decode-only control versus saved v241delta traces; gap-only-v245 versus expanded gap is matched training comparison. Zero overlap structural, NOT learned benefit. No new pitch masking, correction, reroll, top-k/p, temperature or best seed. Retain complete failures. Actual onset diversity measured from derived starts, never dormant head.",
+  "limits": "Reused12synthetic4/4prefixes,2clock-consistency candidate models; saved v241expanded matched controls reused,8drawseeds/case. Correlated windows/common random numbers, not broad music or source-blind testing. Zero loops can be random noise; inspect jumps/overlap/invalids but these proxies are not aesthetic gold. No promotion without listening and hardware evidence.",
+  "optimizer_updates": 0,
+  "installed": false,
+  "promoted": false
+}

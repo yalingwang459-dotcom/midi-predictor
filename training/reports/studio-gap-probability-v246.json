@@ -1,0 +1,318 @@
+{
+  "complete": true,
+  "protocol_sha256": "b7c5af9c2dba46c3bfc5c49886f494e576bcb1a8ccd511a132914983b7460351",
+  "baseline_probability_report_sha256": "afc637662736402b96235de4322c314d82957c553dfeba297ad35ec475b20ba4",
+  "runs": [
+    {
+      "seed": 17,
+      "arm": "gap_only",
+      "path": "training/research-archives/studio-gap-only-v245/gap_only-17-1024.pt",
+      "sha256": "244a700e901a4915b4862f6d4b25510b7eddaac87aac2b57cbe6fc31d861a6af",
+      "trace_path": "training/research-archives/studio-gap-probability-v246/gap_only-17.json.gz",
+      "trace_sha256": "cf13f9eb2136349e2c66de1cbf3e34848f663410cd9ba2139dc9d7b79a100fb8",
+      "trajectories": 204
+    },
+    {
+      "seed": 29,
+      "arm": "gap_only",
+      "path": "training/research-archives/studio-gap-only-v245/gap_only-29-1024.pt",
+      "sha256": "c253659cc1f9f7304710375d2000a123088d7ae82b3d05759bc16c6ef091233b",
+      "trace_path": "training/research-archives/studio-gap-probability-v246/gap_only-29.json.gz",
+      "trace_sha256": "a770752e2efa04659e458ca44c526bfec3da4c118898314a11bbd3ce4bb34ae6",
+      "trajectories": 204
+    },
+    {
+      "seed": 17,
+      "arm": "expanded",
+      "path": "training/research-archives/studio-solo-flute-v240/expanded-17-1024.pt",
+      "sha256": "1a4ed63a9cdb2a15f099ebd68bdc9ab70fcf5760985546d2ac8b02b6ed3bbe35",
+      "trace_path": "training/research-archives/studio-gap-probability-v246/expanded-17.json.gz",
+      "trace_sha256": "2e4146bd126e6b2cb76d373319193c8246c5c13e658f85093e8ce24112952965",
+      "trajectories": 204
+    },
+    {
+      "seed": 29,
+      "arm": "expanded",
+      "path": "training/research-archives/studio-solo-flute-v240/expanded-29-1024.pt",
+      "sha256": "b75cbd17a77b10a0775579c290fbd7ca824c440029f41a37df09fcadea42c329",
+      "trace_path": "training/research-archives/studio-gap-probability-v246/expanded-29.json.gz",
+      "trace_sha256": "f9b329dfbb866501a0838bdca6adb4f768a3a5f5b109b5a64aa7a2b20ad84bc7",
+      "trajectories": 204
+    }
+  ],
+  "summary": [
+    {
+      "seed": 17,
+      "arm": "gap_only",
+      "mode": "greedy",
+      "cases": 12,
+      "complete24": 12,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 9
+      },
+      "overlap_cases": 0,
+      "large_leap_cases": 0,
+      "one_duration_cases": 11,
+      "one_onset_cases": 9,
+      "overlap_events": 0,
+      "stops": {
+        "completed": 12
+      }
+    },
+    {
+      "seed": 17,
+      "arm": "gap_only",
+      "mode": "pitch_sample",
+      "cases": 96,
+      "complete24": 96,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 0
+      },
+      "overlap_cases": 0,
+      "large_leap_cases": 25,
+      "one_duration_cases": 69,
+      "one_onset_cases": 56,
+      "overlap_events": 0,
+      "stops": {
+        "completed": 96
+      }
+    },
+    {
+      "seed": 17,
+      "arm": "gap_only",
+      "mode": "all_sample",
+      "cases": 96,
+      "complete24": 96,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 0
+      },
+      "overlap_cases": 0,
+      "large_leap_cases": 29,
+      "one_duration_cases": 0,
+      "one_onset_cases": 0,
+      "overlap_events": 0,
+      "stops": {
+        "completed": 96
+      }
+    },
+    {
+      "seed": 29,
+      "arm": "gap_only",
+      "mode": "greedy",
+      "cases": 12,
+      "complete24": 12,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 10
+      },
+      "overlap_cases": 0,
+      "large_leap_cases": 0,
+      "one_duration_cases": 10,
+      "one_onset_cases": 10,
+      "overlap_events": 0,
+      "stops": {
+        "completed": 12
+      }
+    },
+    {
+      "seed": 29,
+      "arm": "gap_only",
+      "mode": "pitch_sample",
+      "cases": 96,
+      "complete24": 95,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 1,
+        "constant_interval8": 0,
+        "same_direction12": 2
+      },
+      "overlap_cases": 0,
+      "large_leap_cases": 14,
+      "one_duration_cases": 73,
+      "one_onset_cases": 73,
+      "overlap_events": 0,
+      "stops": {
+        "completed": 95,
+        "Raw output outside MIDI pitch range": 1
+      }
+    },
+    {
+      "seed": 29,
+      "arm": "gap_only",
+      "mode": "all_sample",
+      "cases": 96,
+      "complete24": 96,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 0
+      },
+      "overlap_cases": 0,
+      "large_leap_cases": 21,
+      "one_duration_cases": 0,
+      "one_onset_cases": 0,
+      "overlap_events": 0,
+      "stops": {
+        "completed": 96
+      }
+    },
+    {
+      "seed": 17,
+      "arm": "expanded",
+      "mode": "greedy",
+      "cases": 12,
+      "complete24": 12,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 3
+      },
+      "overlap_cases": 0,
+      "large_leap_cases": 0,
+      "one_duration_cases": 10,
+      "one_onset_cases": 8,
+      "overlap_events": 0,
+      "stops": {
+        "completed": 12
+      }
+    },
+    {
+      "seed": 17,
+      "arm": "expanded",
+      "mode": "pitch_sample",
+      "cases": 96,
+      "complete24": 96,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 0
+      },
+      "overlap_cases": 0,
+      "large_leap_cases": 23,
+      "one_duration_cases": 70,
+      "one_onset_cases": 57,
+      "overlap_events": 0,
+      "stops": {
+        "completed": 96
+      }
+    },
+    {
+      "seed": 17,
+      "arm": "expanded",
+      "mode": "all_sample",
+      "cases": 96,
+      "complete24": 96,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 0
+      },
+      "overlap_cases": 0,
+      "large_leap_cases": 25,
+      "one_duration_cases": 0,
+      "one_onset_cases": 0,
+      "overlap_events": 0,
+      "stops": {
+        "completed": 96
+      }
+    },
+    {
+      "seed": 29,
+      "arm": "expanded",
+      "mode": "greedy",
+      "cases": 12,
+      "complete24": 12,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 7
+      },
+      "overlap_cases": 0,
+      "large_leap_cases": 0,
+      "one_duration_cases": 11,
+      "one_onset_cases": 11,
+      "overlap_events": 0,
+      "stops": {
+        "completed": 12
+      }
+    },
+    {
+      "seed": 29,
+      "arm": "expanded",
+      "mode": "pitch_sample",
+      "cases": 96,
+      "complete24": 96,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 0
+      },
+      "overlap_cases": 0,
+      "large_leap_cases": 18,
+      "one_duration_cases": 75,
+      "one_onset_cases": 75,
+      "overlap_events": 0,
+      "stops": {
+        "completed": 96
+      }
+    },
+    {
+      "seed": 29,
+      "arm": "expanded",
+      "mode": "all_sample",
+      "cases": 96,
+      "complete24": 96,
+      "flags": {
+        "same4": 0,
+        "same8": 0,
+        "alternating8": 0,
+        "constant_interval8": 0,
+        "same_direction12": 1
+      },
+      "overlap_cases": 0,
+      "large_leap_cases": 23,
+      "one_duration_cases": 1,
+      "one_onset_cases": 1,
+      "overlap_events": 0,
+      "stops": {
+        "completed": 96
+      }
+    }
+  ],
+  "trajectories": 816,
+  "timing_contract": "gap",
+  "zero_overlap_is_structural": true,
+  "optimizer_updates": 0,
+  "reserved_model_queries": 0,
+  "music_quality_verified": false,
+  "installed": false,
+  "promoted": false
+}

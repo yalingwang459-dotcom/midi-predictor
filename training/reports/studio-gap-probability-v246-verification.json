@@ -1,0 +1,82 @@
+{
+  "complete": true,
+  "report_sha256": "a617075a0d937cb2277ac7718acf9849f86544cd3d92d5acbfb0fd66fdaf63d5",
+  "all_precommitted_uniforms_replayed": 92075,
+  "all_attempts_verified": 19567,
+  "independent_python_CDF_full_history_rebuild_trajectories": 36,
+  "all_trace_hashes_and_flags_verified": true,
+  "aggregate": [
+    {
+      "arm": "expanded",
+      "mode": "greedy",
+      "trajectories": 24,
+      "complete24": 24,
+      "direction12": 10,
+      "same8": 0,
+      "AB8": 0,
+      "overlap_cases": 0,
+      "large_leap_cases": 0
+    },
+    {
+      "arm": "expanded",
+      "mode": "pitch_sample",
+      "trajectories": 192,
+      "complete24": 192,
+      "direction12": 0,
+      "same8": 0,
+      "AB8": 0,
+      "overlap_cases": 0,
+      "large_leap_cases": 41
+    },
+    {
+      "arm": "expanded",
+      "mode": "all_sample",
+      "trajectories": 192,
+      "complete24": 192,
+      "direction12": 1,
+      "same8": 0,
+      "AB8": 0,
+      "overlap_cases": 0,
+      "large_leap_cases": 48
+    },
+    {
+      "arm": "gap_only",
+      "mode": "greedy",
+      "trajectories": 24,
+      "complete24": 24,
+      "direction12": 19,
+      "same8": 0,
+      "AB8": 0,
+      "overlap_cases": 0,
+      "large_leap_cases": 0
+    },
+    {
+      "arm": "gap_only",
+      "mode": "pitch_sample",
+      "trajectories": 192,
+      "complete24": 191,
+      "direction12": 2,
+      "same8": 0,
+      "AB8": 1,
+      "overlap_cases": 0,
+      "large_leap_cases": 39
+    },
+    {
+      "arm": "gap_only",
+      "mode": "all_sample",
+      "trajectories": 192,
+      "complete24": 192,
+      "direction12": 0,
+      "same8": 0,
+      "AB8": 0,
+      "overlap_cases": 0,
+      "large_leap_cases": 50
+    }
+  ],
+  "optimizer_updates": 0,
+  "reserved_model_queries": 0,
+  "music_quality_verified": false,
+  "promoted": false,
+  "installed": false,
+  "scope": "Overlap zero by explicit monophonic gap contract, not learned. Dormant fifth-head selection is replayed only to preserve common uniforms, never used for onset. Legacy protocol timing reduction threshold is inapplicable to this structural comparison; actual four models listed in models field are authoritative."
+}

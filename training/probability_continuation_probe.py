@@ -8,7 +8,7 @@ from .probability_note_selection import select_heads
 
 def project_limit(meter):return 64*meter[0]*4/meter[1]
 
-def probability_probe(model,prefix,meter,vocab,mode,generator=None,steps=24,check_steps=(0,7,15,23)):
+def probability_probe(model,prefix,meter,vocab,mode,generator=None,steps=24,check_steps=(0,7,15,23),timing_contract='delta'):
  if not prefix or steps<1:raise ValueError('Nonempty observed prefix required')
  notes=[dict(n) for n in prefix];limit=project_limit(meter)
  if any(n['start_beat']+n['duration_beats']>limit for n in notes):raise ValueError('Observed prefix outside frontend64bar project')
@@ -19,7 +19,12 @@ def probability_probe(model,prefix,meter,vocab,mode,generator=None,steps=24,chec
   draws=torch.rand(5,dtype=torch.float64,generator=generator).tolist() if mode!='greedy' else None;classes,statistics=select_heads(z,mode,draws);event=cache['event'];attempts.append(dict(step=step,classes=classes,uniforms=draws,heads=statistics))
   if step in check_steps:
    other,_=select_heads(rebuilt,mode,draws);sampling_mismatches+=int(other!=classes)
-  try:pred=decode_onset_candidate(classes,dict(pitch=event['pitch'],is_grace=False,pending_tie=True,onset_quarters=event['onset_quarters']),vocab['durations'],vocab['waits'],vocab['deltas'])
+  try:
+   if timing_contract=='gap':
+    from .gap_only_clock import decode_gap_candidate
+    pred=decode_gap_candidate(classes,event,vocab)
+   elif timing_contract=='delta':pred=decode_onset_candidate(classes,dict(pitch=event['pitch'],is_grace=False,pending_tie=True,onset_quarters=event['onset_quarters']),vocab['durations'],vocab['waits'],vocab['deltas'])
+   else:raise ValueError('Unknown timing contract')
   except ValueError as error:stop=str(error);break
   if pred['onset_quarters'] is None:stop='unsupported_grace_timing';break
   start=float(Q(pred['onset_quarters']));duration=float(Q(pred['notated_duration_quarters']))
@@ -29,4 +34,4 @@ def probability_probe(model,prefix,meter,vocab,mode,generator=None,steps=24,chec
   if step+1<steps:
    new=midi_note_history(notes[-2:],meter)[-1];cache,z=model.cache_advance(cache,new)
  pitches=[n['pitch'] for n in generated]
- return dict(mode=mode,attempts=attempts,sampling_cache_mismatches=sampling_mismatches,pitches=pitches,events=generated,raw=classes_log,stop=stop,complete24=len(generated)==24,generated_count=len(generated),requested_steps=steps,**flags(pitches),overlap_events=sum(x['overlap_with_previous'] for x in classes_log),timing_head_disagreements=sum(x['timing_head_disagreement'] for x in classes_log),duration_class_count=len({x['classes'][2] for x in classes_log}),onset_class_count=len({x['classes'][4] for x in classes_log}),cache_checked_steps=[s for s in check_steps if s<min(len(generated)+1,steps)],cache_argmax_mismatches=mismatches,max_cache_logit_error=max_error,strict_frontend_boundary_rejections=frontend_near_boundary)
+ return dict(mode=mode,attempts=attempts,sampling_cache_mismatches=sampling_mismatches,pitches=pitches,events=generated,raw=classes_log,stop=stop,complete24=len(generated)==24,generated_count=len(generated),requested_steps=steps,**flags(pitches),overlap_events=sum(x['overlap_with_previous'] for x in classes_log),timing_head_disagreements=sum(x['timing_head_disagreement'] for x in classes_log),duration_class_count=len({x['classes'][2] for x in classes_log}),onset_class_count=len({round(n['start_beat']-p['start_beat'],9) for p,n in zip(prefix[-1:]+generated,generated)}) if timing_contract=='gap' else len({x['classes'][4] for x in classes_log}),cache_checked_steps=[s for s in check_steps if s<min(len(generated)+1,steps)],cache_argmax_mismatches=mismatches,max_cache_logit_error=max_error,strict_frontend_boundary_rejections=frontend_near_boundary)

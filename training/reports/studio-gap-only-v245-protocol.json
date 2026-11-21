@@ -1,0 +1,104 @@
+{
+  "date": "2026-11-21",
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": [
+    "gap_only"
+  ],
+  "updates_per_run": 1024,
+  "batch_size": 60,
+  "learning_rate": 0.001,
+  "parents": {
+    "17": "fdda057af84088d3275de443429d265e94fb2004432ef8e5d16e0291abeacc06",
+    "29": "74be03b4f002cbbbca16c9ced45fe6dd6e41457c30a4df9981bc27d0ccde4d5c"
+  },
+  "vocab": {
+    "durations": [
+      "1/16",
+      "1/8",
+      "1/6",
+      "1/4",
+      "3/8",
+      "1/2",
+      "3/4",
+      "7/8",
+      "1",
+      "9/8",
+      "5/4",
+      "3/2",
+      "2",
+      "9/4",
+      "3",
+      "43/384",
+      "37/96"
+    ],
+    "waits": [
+      "0",
+      "1/4",
+      "1/2",
+      "1",
+      "3/2",
+      "3",
+      "7/2",
+      "45/4",
+      "31/2",
+      "83/2",
+      "91/2",
+      "1/384",
+      "1/8"
+    ],
+    "deltas": [
+      "1/16",
+      "1/8",
+      "1/6",
+      "1/4",
+      "3/8",
+      "1/2",
+      "3/4",
+      "7/8",
+      "1",
+      "9/8",
+      "5/4",
+      "3/2",
+      "2",
+      "9/4",
+      "4",
+      "9/2",
+      "49/4",
+      "16",
+      "42",
+      "46",
+      "3",
+      "11/96",
+      "37/96"
+    ]
+  },
+  "gates": {
+    "required_each_seed": true,
+    "all_12_sketches_complete24": true,
+    "zero_same8_and_alternating8": true,
+    "no_new_same4_or_constant_interval8_or_same_direction12_vs_control": true,
+    "dev_lengths": [
+      3,
+      4
+    ],
+    "dev_pitch_CE_not_worse_than_control": true,
+    "dev_pitch_accuracy_max_drop": 0.02,
+    "dev_duration_and_onset_accuracy_max_drop": 0.02,
+    "source_pitch_repeat_and_change_accuracy_max_drop": 0.02,
+    "interpretation": "Pilot screens only; even pass is not broad style/listening certification. Failure is not effective training and never promoted. Comparators share MIDI observation/timing vocab,not identical to installed score-interface parents.",
+    "strict_technical_benefit": "Resolve at least one failed control sketch OR improve short-dev pitch CE by>=0.02; identical results not effective."
+  },
+  "control_report_sha256": "686e3c9c07f66809a1c98973d2422e29b08827f2f096cf2cb09d7ccde388bc69",
+  "clock_audit_sha256": "c4ae937e8f382d270f1ea51c9bb530bde620b51274cb0d5367c0444216029e68",
+  "data_sha256": "45f11a05b334d6931686d7ed980250992379a86bdf81fb5febfa95452147e405",
+  "admission_sha256": "7c4a92cc0f45e3c706047ec20ac03c3dec7b8a37c09702cc017eb6fbab5f87f7",
+  "onset_loss_weight": 0,
+  "design": "Matched v240expanded source mix, seeds, parent, vocab,1024updates,batch60 and RNG. Only remove onset-head CE: masked four-head loss, pitch/role/next duration/nonnegative wait. Fifth head retained dormant for shape compatibility; its logits are not a timing prediction under gap contract. No corrected onset: define next onset as observed CURRENT full duration plus predicted gap. Compare unchanged v240weights gap decoding separately to isolate structural overlap elimination from retraining.",
+  "acceptance": "Compute unchanged generic gates versus matched v240expanded final AND own initial parent; zero direction12/constant_interval8frozen sketches still required. Fixedfinal1024,bothseeds,no seed/checkpoint choice. Full music/production acceptance remains failed unless all old gates pass. Separate timing diagnostic will compare unchanged v241greedy/pitch_sample/all_sample with fixed8drawseeds, no new selection. A timing-only improvement is NOTmusic approval; no relaxing old minimum-benefit requirement.",
+  "limits": "Valid only for current monophonic MIDIrectangle/source task, not a universal rule excluding legato/polyphony. Original current duration is user-observed information. Sourcepurpose narrow, reused dev, no new blind/heldout/model runtime/hardware claims.",
+  "installed": false,
+  "promoted": false
+}
