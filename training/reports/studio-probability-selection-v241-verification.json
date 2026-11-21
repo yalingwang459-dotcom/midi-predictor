@@ -1,0 +1,82 @@
+{
+  "complete": true,
+  "report_sha256": "afc637662736402b96235de4322c314d82957c553dfeba297ad35ec475b20ba4",
+  "all_precommitted_uniforms_replayed": 92160,
+  "all_attempts_verified": 19584,
+  "independent_python_CDF_full_history_rebuild_trajectories": 36,
+  "all_trace_hashes_and_flags_verified": true,
+  "aggregate": [
+    {
+      "arm": "old_only",
+      "mode": "greedy",
+      "trajectories": 24,
+      "complete24": 24,
+      "direction12": 2,
+      "same8": 0,
+      "AB8": 0,
+      "overlap_cases": 2,
+      "large_leap_cases": 0
+    },
+    {
+      "arm": "old_only",
+      "mode": "pitch_sample",
+      "trajectories": 192,
+      "complete24": 192,
+      "direction12": 0,
+      "same8": 0,
+      "AB8": 0,
+      "overlap_cases": 34,
+      "large_leap_cases": 27
+    },
+    {
+      "arm": "old_only",
+      "mode": "all_sample",
+      "trajectories": 192,
+      "complete24": 192,
+      "direction12": 0,
+      "same8": 0,
+      "AB8": 0,
+      "overlap_cases": 185,
+      "large_leap_cases": 34
+    },
+    {
+      "arm": "expanded",
+      "mode": "greedy",
+      "trajectories": 24,
+      "complete24": 24,
+      "direction12": 11,
+      "same8": 0,
+      "AB8": 0,
+      "overlap_cases": 3,
+      "large_leap_cases": 0
+    },
+    {
+      "arm": "expanded",
+      "mode": "pitch_sample",
+      "trajectories": 192,
+      "complete24": 192,
+      "direction12": 0,
+      "same8": 0,
+      "AB8": 0,
+      "overlap_cases": 53,
+      "large_leap_cases": 40
+    },
+    {
+      "arm": "expanded",
+      "mode": "all_sample",
+      "trajectories": 192,
+      "complete24": 192,
+      "direction12": 0,
+      "same8": 0,
+      "AB8": 0,
+      "overlap_cases": 188,
+      "large_leap_cases": 49
+    }
+  ],
+  "optimizer_updates": 0,
+  "reserved_model_queries": 0,
+  "music_quality_verified": false,
+  "promoted": false,
+  "installed": false,
+  "scope": "Finite reused synthetic-prefix decoder audit; loop suppression is not aesthetic quality. Historical raw-greedy training gates unchanged, no best seed selection."
+}
