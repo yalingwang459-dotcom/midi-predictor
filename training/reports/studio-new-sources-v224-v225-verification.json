@@ -1,0 +1,30 @@
+{
+  "complete": true,
+  "evidence": [
+    {
+      "source": "studio-paganini-v224",
+      "archive_sha256": "cdbacd267da3d00c4cede40af4b408294fcda90317b17ef573b0834042ab1191",
+      "eligible_lines": 0,
+      "targets_verified": 0,
+      "rejected_polyphonic_outputs_reproduced": 3
+    },
+    {
+      "source": "studio-loeillet-v225",
+      "archive_sha256": "d04b104c6f475056635f32ed74a7ce75dcfde8ece63677d3a9dae88177e34e93",
+      "eligible_lines": 4,
+      "targets_verified": 1754,
+      "rejected_polyphonic_outputs_reproduced": 0
+    }
+  ],
+  "runtime_prepare_history_parity_checks": 12,
+  "new_candidate_lines": 4,
+  "new_candidate_queries": 1754,
+  "new_work_groups": 1,
+  "whole_line_duplicates_vs_current_pools": [],
+  "overlapping_16transition_rhythm_windows": [],
+  "models_loaded": false,
+  "optimizer_updates": 0,
+  "training_admitted": false,
+  "music_quality_verified": false,
+  "limitations": "Named-source search and current-pool overlap audit do not exhaust older notation-based archives, alternate editions, or protected families. No fresh-blind claim. Loeillet is an accompanied trio flute part, not unaccompanied solo gold; all movements reserved together. 16transition matches are descriptive, not legal/plagiarism thresholds."
+}
