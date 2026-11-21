@@ -10,8 +10,8 @@ No Sitt optimization; its3998positions are transfer diagnostics. Arban4833positi
 
 |Seed|TRAIN pitch control → replay|Dev length4 pitch control → replay|Dev length4 CE replay|Direction12 cases control → replay|
 |---|---|---|---|---|
-|17|34.30% →31.76%|15.97% →10.08%|3.09084|1 →0|
-|29|34.62% →32.37%|17.65% →10.08%|3.01962|0 →0|
+|17|34.30% →31.76%|11.76% →10.08%|3.09084|1 →0|
+|29|34.62% →32.37%|16.81% →10.08%|3.01962|0 →0|
 
 All24candidate sketches complete24raw notes, with zero same4/same8/AB8/equal-interval8/direction12 flags. Both seeds fail pitch, duration and onset validation retention and source pitch/change retention; mean short-context pitch CE worsens. Thus no technical pass and no music-quality approval. It is incorrect to claim same-note or musicality problems solved from this frozen sketch result. Relative to controls only one direction-failure case was actually removed; most control sketches already had no such flags.
 

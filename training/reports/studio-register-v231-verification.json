@@ -1,0 +1,46 @@
+{
+  "complete": true,
+  "runs": [
+    {
+      "seed": 17,
+      "arm": "zero",
+      "updates": 512,
+      "sampled_queries": 30720,
+      "source_development_and_all_rollouts_reproduced": true,
+      "register_column_norm": 0.0
+    },
+    {
+      "seed": 17,
+      "arm": "register",
+      "updates": 512,
+      "sampled_queries": 30720,
+      "source_development_and_all_rollouts_reproduced": true,
+      "register_column_norm": 1.2344934940338135
+    },
+    {
+      "seed": 29,
+      "arm": "zero",
+      "updates": 512,
+      "sampled_queries": 30720,
+      "source_development_and_all_rollouts_reproduced": true,
+      "register_column_norm": 0.0
+    },
+    {
+      "seed": 29,
+      "arm": "register",
+      "updates": 512,
+      "sampled_queries": 30720,
+      "source_development_and_all_rollouts_reproduced": true,
+      "register_column_norm": 1.005030632019043
+    }
+  ],
+  "actual_optimizer_updates": 2048,
+  "archive_hashes_and_optimizer_steps_verified": true,
+  "source_sampling_replayed": true,
+  "zero_controls_exactly_reproduce_v206_scores_and_events": true,
+  "initial_raw_behavior_equal": true,
+  "pilot_effective": false,
+  "music_quality_verified": false,
+  "promoted": false,
+  "installed": false
+}

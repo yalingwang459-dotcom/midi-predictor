@@ -15,7 +15,7 @@ Source future is used to select a supervised example and its real label; it neve
 |17|33.92%|11.76%|3.09011|1|
 |29|33.61%|16.81%|2.99308|0|
 
-Both candidates pass the unchanged aggregate short-context pitch and duration accuracy retention gates versus controls, but fail onset accuracy retention and strict pitch CE retention. Seed29also fails legitimate-repeat source accuracy retention. Seed17retains a directional failure. Lower-dose replay avoids some of v218's losses but does not pass overall. A retained aggregate gate does not mean every individual history length improved: seed17length4pitch drops from15.97to11.76%. Source-fit and zero-loop proxies are not musical quality.
+Both candidates pass the unchanged aggregate short-context pitch and duration accuracy retention gates versus controls, but fail onset accuracy retention and strict pitch CE retention. Seed29also fails legitimate-repeat source accuracy retention. Seed17retains a directional failure. Lower-dose replay avoids some of v218's losses but does not pass overall. The gate aggregates histories3/4; at length4alone seed17is11.76%in both ordinary and low-replay models. Earlier prose incorrectly compared an aggregate value to this individual length; corrected against the saved reports. Source-fit and zero-loop proxies are not musical quality.
 
 ## v221 transfer result
 
