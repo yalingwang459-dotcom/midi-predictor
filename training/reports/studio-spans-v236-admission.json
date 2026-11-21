@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-21",
+  "decision": "ADMIT_TRAIN_CANDIDATES_FOR_FIXED_RESEARCH_COMPARISON_ONLY",
+  "candidate_sha256": "6fd83a6bc2d1ad7afd7fb3de2776627f67b4dfa81fb48b79ee955308a8014418",
+  "trace_sha256": "452d30e9d5dab5067fd97f6ffb86e2899e60773e445e3421394ca304f2d49e24",
+  "protocol_sha256": "21ff6e9d46504bab1a629f389937634159a83d71d29805ce6dceb1343c0e56d1",
+  "verification_sha256": "52cbe5c610987409f467719a23898fcc2935249656d0afcf87f92c258a717c19",
+  "train_work_groups": [
+    "OpenScore:StringQuartets:Haydn,_Joseph/String_Quartet_in_E-flat_major,_Hob.III9,_Op.2_No.3",
+    "OpenScore:StringQuartets:Haydn,_Joseph/String_Quartet_in_B-flat_major,_Hob.III12,_Op.2_No.6",
+    "OpenScore:StringQuartets:Borodin,_Alexander/String_Quartet_No.2",
+    "OpenScore:StringQuartets:Haydn,_Joseph/String_Quartet_in_E-flat_major,_Hob.III64,_Op.64_No.6",
+    "OpenScore:StringQuartets:Schubert,_Franz/String_Quartet_in_E_major,_D.353,_No.11",
+    "OpenScore:StringQuartets:Mozart,_Wolfgang_Amadeus/String_Quartet_No.7_in_E-flat_major,_K.160159a",
+    "OpenScore:StringQuartets:Haydn,_Joseph/String_Quartet_in_G_major,_Hob.III21,_Op.9_No.3",
+    "OpenScore:StringQuartets:Andr\u00e9e,_Elfrida/String_Quartet_in_A_major",
+    "OpenScore:StringQuartets:Gounod,_Charles/String_Quartet_No.3_in_A_minor",
+    "OpenScore:StringQuartets:Bridge,_Frank/String_Quartet_No.2,_H.115",
+    "OpenScore:StringQuartets:Mozart,_Wolfgang_Amadeus/String_Quartet_No.5_in_F_major,_K.158",
+    "OpenScore:StringQuartets:Ravel,_Maurice/String_Quartet_in_F_major"
+  ],
+  "reserved_work_groups": [
+    "OpenScore:StringQuartets:Beach,_Amy/String_Quartet,_Op._89",
+    "OpenScore:StringQuartets:Mozart,_Wolfgang_Amadeus/String_Quartet_No.18_in_A_major,_K.464_(Op._10,_No._5)",
+    "OpenScore:StringQuartets:Mayer,_Emilie/String_Quartet_in_D_Minor",
+    "OpenScore:StringQuartets:Saint-Georges,_Joseph_Bologne/String_Quartet_in_C_minor,_Op.1_No.4"
+  ],
+  "eligible": {
+    "train_candidate": {
+      "spans": 1312,
+      "works": 12,
+      "targets": 73017
+    },
+    "reserved_candidate": {
+      "spans": 118,
+      "works": 3,
+      "targets": 5116
+    }
+  },
+  "research_training_admitted": true,
+  "model_training_started": false,
+  "optimizer_updates": 0,
+  "production_admitted": false,
+  "music_quality_verified": false,
+  "fresh_blind_certified": false,
+  "requirements": "Keep frozen whole-work split, including originally reserved work with parsing failure. Never train on reserved labels or fit timing vocabulary using them. Only TRAINtiming union; matched controls share same vocabulary and initialization. Retain real same-note targets, gaps and unsupported-event cuts; never treat span ends as composed endings. Work-balanced comparison, fixed budget and both seeds, unchanged raw decoder/retention gates. No promotion without independent listening and hardware checks.",
+  "limits": "Quartet-part segments, not unaccompanied melody annotations; legacy OpenScore exposure possible. Raw original work remains recoverable. Whole-span duplicate screen not exhaustive short motif/edition ancestry proof; no new blind claim. Candidate metrics are source correctness evidence, not music-quality evidence."
+}
