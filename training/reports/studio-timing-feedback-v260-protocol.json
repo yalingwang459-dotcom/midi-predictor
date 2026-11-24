@@ -1,0 +1,64 @@
+{
+  "date": "2026-11-24",
+  "models": [
+    {
+      "arm": "source_ce",
+      "seed": 17,
+      "path": "training/research-archives/studio-prefix-contrast-v258/source_ce-17-256.pt",
+      "sha256": "a9f3e417029962ff31facb7f1d45b1238bb4aa6caa928ae2c035ee92b623240e",
+      "baseline_trace_path": "training/research-archives/studio-prefix-contrast-v259/source_ce-17.json.gz",
+      "baseline_trace_sha256": "4c9132cf774c9bd0b0e3aeee2379d31dd66c8b7221667e03314d63325903cc3f"
+    },
+    {
+      "arm": "paired_contrast",
+      "seed": 17,
+      "path": "training/research-archives/studio-prefix-contrast-v258/paired_contrast-17-256.pt",
+      "sha256": "0e3719c28c5c23a91f83673d29a7ac82587b408638b6f1744c2bd12f107e725c",
+      "baseline_trace_path": "training/research-archives/studio-prefix-contrast-v259/paired_contrast-17.json.gz",
+      "baseline_trace_sha256": "8aabad952a6d682642052ed6f5486d1e7347b9d5f7399b94f048dd6ed51fd25e"
+    },
+    {
+      "arm": "source_ce",
+      "seed": 29,
+      "path": "training/research-archives/studio-prefix-contrast-v258/source_ce-29-256.pt",
+      "sha256": "b672e69f1ede11b8f1fb3878b910d0d0cd34a30ea8f15648139040a7768da9c0",
+      "baseline_trace_path": "training/research-archives/studio-prefix-contrast-v259/source_ce-29.json.gz",
+      "baseline_trace_sha256": "466e78ffe1c9a6a4de9150dd5a9ad2323825322124cbee22035b7b1acfebb1a4"
+    },
+    {
+      "arm": "paired_contrast",
+      "seed": 29,
+      "path": "training/research-archives/studio-prefix-contrast-v258/paired_contrast-29-256.pt",
+      "sha256": "b673ef91f1c8e50522ccee293315bebd18b7a85eb9c4d178aa733620478ecc20",
+      "baseline_trace_path": "training/research-archives/studio-prefix-contrast-v259/paired_contrast-29.json.gz",
+      "baseline_trace_sha256": "295b0672d543393f3b07d6cf2fd89f6585e5692c89be393ff6cb7bdcac2b0c22"
+    }
+  ],
+  "baseline_report_sha256": "9833189c49ead60d32df83d30b913c22d193d09ad22f63dbe525c8b83b76e485",
+  "vocab_protocol_sha256": "b2cadfdcc5a5805df3e6fb98711781f2bc867a119ac8f55ffcad99b718ead3ff",
+  "arms": [
+    "native",
+    "gap_replay",
+    "grid_four_four",
+    "native_six_eight",
+    "grid_six_eight"
+  ],
+  "steps": 24,
+  "prefix_lengths": [
+    1,
+    4,
+    12
+  ],
+  "source_positions": 18266,
+  "source_candidate_sha256": [
+    "db7c88b6c6043c262c54b2f0fe1662c31808587b5fe01a3389180426ba418dbf",
+    "45f11a05b334d6931686d7ed980250992379a86bdf81fb5febfa95452147e405",
+    "4bbbda5284f301d042df481d82075a3b3e5807d056d43a81d50062e5efe9af68"
+  ],
+  "design": "Replay all accepted prior F5pitches without choosing any new counterfactual notes. At each decision, construct history ONLYfrom given prefix and already accepted source-trace events<step. Native retains all timing/meter. gap_replay replaces prior generated onsets by preceding known duration plus ORIGINALtrace wait-head gap, keeps actual pitch/duration. grid arms use supplied half-beat grid for generated onsets/durations; meter arms use6/8only as an explicit diagnostic. Same pitch history in every arm, no future trace access or invented correct successor, no model update/retry/runtime intervention. Query full history once perarm/model/decision. Native classes and probabilities must reproduce saved traces. Diagnose relative local4observed-input support using reference source_ce17embedding and all18266current TRAINpositions (only windows with4realnotes). Exact and rounded6fingerprints are signatures only; no actual rounding. Separately count current source-positive timing vocabulary labels, not all historical training.",
+  "limits": "Counterfactual input sensitivity is not a recommendation to force a grid/meter or a proof of aesthetic correctness/sole loop cause. No independent source or listening result. Local4support ignores older context and is not full-state support; no exact match is not proof of generalization failure. Current source-positive class count0does not mean a category never occurred in ancestral model training/vocabulary.",
+  "optimizer_updates": 0,
+  "reserved_model_queries": 0,
+  "installed": false,
+  "promoted": false
+}

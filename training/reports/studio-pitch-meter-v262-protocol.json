@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-24",
+  "parent_sha256": "94e8bf32d0956af9f0ac56479d729c702ee03ce6d9e2c061b9410d31f0206918",
+  "prefix_pair_protocol_sha256": "0516686d7b1b706441fd6ae8fef5fadd5a0742937b30f60a7c2fbc71cd1eab2c",
+  "horn_candidate_sha256": "4bbbda5284f301d042df481d82075a3b3e5807d056d43a81d50062e5efe9af68",
+  "source_history_length": 16,
+  "F5_prefix_lengths": [
+    1,
+    4,
+    12
+  ],
+  "F5_MIDI_pitch": 77,
+  "greedy_steps": 24,
+  "timing_contracts": [
+    "delta",
+    "gap"
+  ],
+  "design": "Freeze all four v261final models, all62genuine four-same source continuation/exit positions, and three ordinary half-beat F5prefixes before queries. F5pitches reflect user report, with no assumed golden continuation or universal repeat limit. Primary unchanged delta decoder/rawargmax. Separate explicit nonoverlap gap-contract rollout, with onset=current observed duration plus predicted wait, as v246. Gap zero-overlap structural not learned quality. No pitch correction/reroll. Fixed source/meter counterfactuals are never runtime repairs. Source labels evaluate actual next pitch only, never condition runtime inputs. Reused finite TRAIN/probe diagnostic, not listening approval or installed Studio instrumentation.",
+  "optimizer_updates": 0,
+  "reserved_model_queries": 0,
+  "installed": false,
+  "promoted": false
+}

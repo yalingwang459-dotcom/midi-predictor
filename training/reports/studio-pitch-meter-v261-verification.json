@@ -1,0 +1,85 @@
+{
+  "complete": true,
+  "protocol_sha256": "9a58dcc40b34be0cc5e5ffd2c85718fa8bff296e4b7fe707a078c29afc6f9f48",
+  "report_sha256": "94e8bf32d0956af9f0ac56479d729c702ee03ce6d9e2c061b9410d31f0206918",
+  "independent_source_pool_and_sampler_replay": true,
+  "parent_archive_optimizer_and_rng_verified": true,
+  "source_dev_and_all_sketches_reproduced": true,
+  "runs": [
+    {
+      "seed": 17,
+      "arm": "full_meter",
+      "optimizer_steps": 256,
+      "supervised_samples": 16384,
+      "sample_counts": {
+        "base_uniform": 14879,
+        "direction_exit": 71,
+        "repeat_exit": 71,
+        "short_context_kept": 205,
+        "matched_source_pair": 1024,
+        "direction_continue": 68,
+        "repeat_continue": 66
+      },
+      "parameter_count": 44649,
+      "pitch_meter_weight_norm": 1.2126466035842896
+    },
+    {
+      "seed": 17,
+      "arm": "pitch_blind",
+      "optimizer_steps": 256,
+      "supervised_samples": 16384,
+      "sample_counts": {
+        "base_uniform": 14879,
+        "direction_exit": 71,
+        "repeat_exit": 71,
+        "short_context_kept": 205,
+        "matched_source_pair": 1024,
+        "direction_continue": 68,
+        "repeat_continue": 66
+      },
+      "parameter_count": 44649,
+      "pitch_meter_weight_norm": 0.0
+    },
+    {
+      "seed": 29,
+      "arm": "full_meter",
+      "optimizer_steps": 256,
+      "supervised_samples": 16384,
+      "sample_counts": {
+        "base_uniform": 14943,
+        "repeat_exit": 69,
+        "short_context_kept": 180,
+        "matched_source_pair": 1024,
+        "direction_continue": 59,
+        "direction_exit": 58,
+        "repeat_continue": 51
+      },
+      "parameter_count": 44649,
+      "pitch_meter_weight_norm": 1.1750411987304688
+    },
+    {
+      "seed": 29,
+      "arm": "pitch_blind",
+      "optimizer_steps": 256,
+      "supervised_samples": 16384,
+      "sample_counts": {
+        "base_uniform": 14943,
+        "repeat_exit": 69,
+        "short_context_kept": 180,
+        "matched_source_pair": 1024,
+        "direction_continue": 59,
+        "direction_exit": 58,
+        "repeat_continue": 51
+      },
+      "parameter_count": 44649,
+      "pitch_meter_weight_norm": 0.0
+    }
+  ],
+  "main_replay_repetition_sample_exposures": 514,
+  "matched_pair_repetition_sample_exposures": 4096,
+  "actual_repetition_sample_exposures": 4610,
+  "pilot_screen_passed": false,
+  "music_quality_verified": false,
+  "installed": false,
+  "promoted": false
+}
