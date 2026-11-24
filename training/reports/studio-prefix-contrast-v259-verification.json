@@ -1,0 +1,30 @@
+{
+  "complete": true,
+  "report_sha256": "9833189c49ead60d32df83d30b913c22d193d09ad22f63dbe525c8b83b76e485",
+  "all_source_repeat_positions_replayed": 248,
+  "all_F5_full_history_trajectories_replayed": 12,
+  "F5_decisions": 288,
+  "source_and_F5_retention": [
+    {
+      "seed": 17,
+      "exit_exact_retained": true,
+      "continue_exact_retained": true,
+      "wrong_same_on_source_exit_reduced": true,
+      "no_new_F5_same8": false
+    },
+    {
+      "seed": 29,
+      "exit_exact_retained": true,
+      "continue_exact_retained": false,
+      "wrong_same_on_source_exit_reduced": true,
+      "no_new_F5_same8": true
+    }
+  ],
+  "maximum_full_vs_cached_selected_probability_error": 2.5606516829146386e-07,
+  "probability_atol": 2e-05,
+  "optimizer_updates": 0,
+  "reserved_model_queries": 0,
+  "music_quality_verified": false,
+  "installed": false,
+  "promoted": false
+}

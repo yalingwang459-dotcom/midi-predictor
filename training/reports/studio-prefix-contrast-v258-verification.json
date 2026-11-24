@@ -1,0 +1,77 @@
+{
+  "complete": true,
+  "protocol_sha256": "b2cadfdcc5a5805df3e6fb98711781f2bc867a119ac8f55ffcad99b718ead3ff",
+  "report_sha256": "0bc9e1e9856273fdca9b27f6a7279179945bb3a671a38cd0db922c64ea54d08e",
+  "independent_source_pool_and_sampler_replay": true,
+  "parent_archive_optimizer_and_rng_verified": true,
+  "source_dev_and_all_sketches_reproduced": true,
+  "runs": [
+    {
+      "seed": 17,
+      "arm": "source_ce",
+      "optimizer_steps": 256,
+      "supervised_samples": 16384,
+      "sample_counts": {
+        "base_uniform": 14948,
+        "matched_source_pair": 1024,
+        "direction_continue": 48,
+        "repeat_continue": 56,
+        "direction_exit": 54,
+        "short_context_kept": 197,
+        "repeat_exit": 57
+      }
+    },
+    {
+      "seed": 17,
+      "arm": "paired_contrast",
+      "optimizer_steps": 256,
+      "supervised_samples": 16384,
+      "sample_counts": {
+        "base_uniform": 14948,
+        "matched_source_pair": 1024,
+        "direction_continue": 48,
+        "repeat_continue": 56,
+        "direction_exit": 54,
+        "short_context_kept": 197,
+        "repeat_exit": 57
+      }
+    },
+    {
+      "seed": 29,
+      "arm": "source_ce",
+      "optimizer_steps": 256,
+      "supervised_samples": 16384,
+      "sample_counts": {
+        "base_uniform": 14921,
+        "direction_exit": 54,
+        "matched_source_pair": 1024,
+        "short_context_kept": 200,
+        "direction_continue": 64,
+        "repeat_continue": 67,
+        "repeat_exit": 54
+      }
+    },
+    {
+      "seed": 29,
+      "arm": "paired_contrast",
+      "optimizer_steps": 256,
+      "supervised_samples": 16384,
+      "sample_counts": {
+        "base_uniform": 14921,
+        "direction_exit": 54,
+        "matched_source_pair": 1024,
+        "short_context_kept": 200,
+        "direction_continue": 64,
+        "repeat_continue": 67,
+        "repeat_exit": 54
+      }
+    }
+  ],
+  "main_replay_repetition_sample_exposures": 468,
+  "matched_pair_repetition_sample_exposures": 4096,
+  "actual_repetition_sample_exposures": 4564,
+  "pilot_screen_passed": false,
+  "music_quality_verified": false,
+  "installed": false,
+  "promoted": false
+}

@@ -1,0 +1,89 @@
+{
+  "complete": true,
+  "protocol_sha256": "0516686d7b1b706441fd6ae8fef5fadd5a0742937b30f60a7c2fbc71cd1eab2c",
+  "contexts": 54,
+  "pairs": 66,
+  "runs": [
+    {
+      "arm": "zero_cue",
+      "seed": 17,
+      "path": "training/research-archives/studio-repeat-run-v255/zero_cue-17-256.pt",
+      "sha256": "4fca1813cc40d8406558e081f6d9bfee6ef07592c2ea5b290fd0d3fe56b3a377",
+      "trace_path": "training/research-archives/studio-prefix-pairs-v257/zero_cue-17.json.gz",
+      "trace_sha256": "3c7098b8641ecd96bfa02ee1afb9613e78fdb51fd36b3d7dd6c74d87130bbf71",
+      "summary": {
+        "pair_count": 66,
+        "positive_source_repeat_contrasts": 44,
+        "near_zero_contrasts": 0,
+        "negative_contrasts": 22,
+        "median_source_repeat_probability_contrast": 0.02576982554881431,
+        "both_source_binary_modes_correct": 24,
+        "positive_source_pair_log_preference": 41,
+        "median_hidden_distance_retention_after4": 0.11467800940020809,
+        "maximum_native_probability_error": 1.3224005351863966e-07
+      }
+    },
+    {
+      "arm": "run_cue",
+      "seed": 17,
+      "path": "training/research-archives/studio-repeat-run-v255/run_cue-17-256.pt",
+      "sha256": "4f8b61cc17de3312513b54599f2fbee478b1aaab49f3c7d4118f8e50bd54667c",
+      "trace_path": "training/research-archives/studio-prefix-pairs-v257/run_cue-17.json.gz",
+      "trace_sha256": "d31fbcc3b88328ee1603e66da44e848e8a47efd8f6c4634e544bd82c73e062ab",
+      "summary": {
+        "pair_count": 66,
+        "positive_source_repeat_contrasts": 44,
+        "near_zero_contrasts": 0,
+        "negative_contrasts": 22,
+        "median_source_repeat_probability_contrast": 0.025287655481089924,
+        "both_source_binary_modes_correct": 24,
+        "positive_source_pair_log_preference": 41,
+        "median_hidden_distance_retention_after4": 0.11531640471743898,
+        "maximum_native_probability_error": 1.6979251210580415e-07
+      }
+    },
+    {
+      "arm": "zero_cue",
+      "seed": 29,
+      "path": "training/research-archives/studio-repeat-run-v255/zero_cue-29-256.pt",
+      "sha256": "fc1e4a245e5b3aeab48aaa2fe179a54ec216ce865707fcb12e93bd7de489b776",
+      "trace_path": "training/research-archives/studio-prefix-pairs-v257/zero_cue-29.json.gz",
+      "trace_sha256": "fd3df44ce8e3a8e684cc4726df5bf4a1aaae378ba78c705f5709ddfec0096620",
+      "summary": {
+        "pair_count": 66,
+        "positive_source_repeat_contrasts": 38,
+        "near_zero_contrasts": 0,
+        "negative_contrasts": 28,
+        "median_source_repeat_probability_contrast": 0.01843768673698376,
+        "both_source_binary_modes_correct": 0,
+        "positive_source_pair_log_preference": 28,
+        "median_hidden_distance_retention_after4": 0.13978444991423408,
+        "maximum_native_probability_error": 1.9216658320164726e-07
+      }
+    },
+    {
+      "arm": "run_cue",
+      "seed": 29,
+      "path": "training/research-archives/studio-repeat-run-v255/run_cue-29-256.pt",
+      "sha256": "aab0d1ba993700abc4ecd5f2dacc25a0f3ba394b4b0e994fa64c80eb65a30f55",
+      "trace_path": "training/research-archives/studio-prefix-pairs-v257/run_cue-29.json.gz",
+      "trace_sha256": "3ac11fc032b3a49086d6ea0a23ea41b0d8906017a723edb1ce5f11ce57c856af",
+      "summary": {
+        "pair_count": 66,
+        "positive_source_repeat_contrasts": 38,
+        "near_zero_contrasts": 0,
+        "negative_contrasts": 28,
+        "median_source_repeat_probability_contrast": 0.01798575574312286,
+        "both_source_binary_modes_correct": 0,
+        "positive_source_pair_log_preference": 28,
+        "median_hidden_distance_retention_after4": 0.13831086252504893,
+        "maximum_native_probability_error": 2.0093613894989204e-07
+      }
+    }
+  ],
+  "optimizer_updates": 0,
+  "reserved_model_queries": 0,
+  "music_quality_verified": false,
+  "installed": false,
+  "promoted": false
+}
