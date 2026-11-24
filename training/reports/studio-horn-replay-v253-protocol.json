@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-24",
+  "parent_sha256": "a727ce2f3d69f5ae0a7403513bfaf6d3c94e76749e16ea2ad7209ddf4054d26d",
+  "horn_candidate_sha256": "4bbbda5284f301d042df481d82075a3b3e5807d056d43a81d50062e5efe9af68",
+  "source_history_length": 16,
+  "F5_prefix_lengths": [
+    1,
+    4,
+    12
+  ],
+  "F5_MIDI_pitch": 77,
+  "greedy_steps": 24,
+  "design": "Freeze all four v252final models, all62genuine four-same source continuation/exit positions, and three ordinary half-beat F5prefixes before queries. F5pitches reflect user report, with no assumed golden continuation or universal repeat limit. Unchanged delta decoder/rawargmax/no corrections/rerolls. Source labels evaluate actual next pitch only, never condition runtime inputs. Reused finite TRAIN/probe diagnostic, not listening approval or installed Studio instrumentation.",
+  "optimizer_updates": 0,
+  "reserved_model_queries": 0,
+  "installed": false,
+  "promoted": false
+}
