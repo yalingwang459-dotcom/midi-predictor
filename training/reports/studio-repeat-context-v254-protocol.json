@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-24",
+  "models": [
+    {
+      "arm": "uniform",
+      "seed": 17,
+      "path": "training/research-archives/studio-horn-replay-v252/uniform-17-256.pt",
+      "sha256": "2704b09a31205db1a0cbf51e372b71d566bd0c9d8d8b4fdf1cb34bede63160e4"
+    },
+    {
+      "arm": "balanced",
+      "seed": 17,
+      "path": "training/research-archives/studio-horn-replay-v252/balanced-17-256.pt",
+      "sha256": "7068b0d68ce792d84ec1bb8aa1c765ea64085873eaa58ecceebcc4040d09ef9e"
+    },
+    {
+      "arm": "uniform",
+      "seed": 29,
+      "path": "training/research-archives/studio-horn-replay-v252/uniform-29-256.pt",
+      "sha256": "d30f959ad4c326cee76cc8f6bccf34127e70af94df3b56a89d5e727e70de007f"
+    },
+    {
+      "arm": "balanced",
+      "seed": 29,
+      "path": "training/research-archives/studio-horn-replay-v252/balanced-29-256.pt",
+      "sha256": "289d5132128fd98aaad458e978657ab85d1b508570780e94bca03be569f1cbe6"
+    }
+  ],
+  "parent_sha256": "a727ce2f3d69f5ae0a7403513bfaf6d3c94e76749e16ea2ad7209ddf4054d26d",
+  "horn_candidate_sha256": "4bbbda5284f301d042df481d82075a3b3e5807d056d43a81d50062e5efe9af68",
+  "requested_lengths": [
+    1,
+    2,
+    3,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "positions": 62,
+  "design": "All62previously audited true four-equal-note source contexts. Hash actual float32 embedded input AFTERcurrent duration mask and visible-duration insertion; no work/study/target in input. Also rounded6signature-only sensitivity (never round model values). Group both actual interval and repeat/change labels; retain all source continuations, no majority relabeling. Compare all four fixed models on same causal runtime suffixes. Audit whether visible equal-pitch tail-run cue adds information: compute ONLYfrom the supplied suffix, not earlier source notes. It must not split an exact input group. Not a decoder modification, run cap, recommendation to use majority labels or proof that all valid musical answers are captured.",
+  "limits": "62overlapping TRAINpositions from two technical studies, unweighted empirical within-pool ceilings only; neither generalization bounds nor aesthetic gold nor literal reproduction of work-uniform/replay training mixture. No new heldout/source label invention/model selection/optimization. Related v215whole-source ambiguity and v204contour/progress features already audited; this narrower repetition-specific diagnosis is not a new cure.",
+  "optimizer_updates": 0,
+  "reserved_model_queries": 0,
+  "installed": false,
+  "promoted": false
+}

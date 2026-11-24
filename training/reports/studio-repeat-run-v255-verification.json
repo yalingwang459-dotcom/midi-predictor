@@ -1,0 +1,71 @@
+{
+  "complete": true,
+  "protocol_sha256": "f2047ab3efe6f742c212cf9431c4961d422dca86fcb8636ad9cd40aaf76a0daf",
+  "report_sha256": "3dd5b02633bf9e8b3903d27e4d928709a06c3cddd7aa36ce3b1709f7161a2705",
+  "independent_source_pool_and_sampler_replay": true,
+  "parent_archive_optimizer_and_rng_verified": true,
+  "source_dev_and_all_sketches_reproduced": true,
+  "runs": [
+    {
+      "seed": 17,
+      "arm": "zero_cue",
+      "optimizer_steps": 256,
+      "supervised_samples": 15360,
+      "sample_counts": {
+        "base_uniform": 14931,
+        "direction_exit": 57,
+        "short_context_kept": 190,
+        "direction_continue": 61,
+        "repeat_exit": 61,
+        "repeat_continue": 60
+      }
+    },
+    {
+      "seed": 17,
+      "arm": "run_cue",
+      "optimizer_steps": 256,
+      "supervised_samples": 15360,
+      "sample_counts": {
+        "base_uniform": 14931,
+        "direction_exit": 57,
+        "short_context_kept": 190,
+        "direction_continue": 61,
+        "repeat_exit": 61,
+        "repeat_continue": 60
+      }
+    },
+    {
+      "seed": 29,
+      "arm": "zero_cue",
+      "optimizer_steps": 256,
+      "supervised_samples": 15360,
+      "sample_counts": {
+        "base_uniform": 14910,
+        "direction_continue": 66,
+        "repeat_continue": 66,
+        "short_context_kept": 178,
+        "repeat_exit": 62,
+        "direction_exit": 78
+      }
+    },
+    {
+      "seed": 29,
+      "arm": "run_cue",
+      "optimizer_steps": 256,
+      "supervised_samples": 15360,
+      "sample_counts": {
+        "base_uniform": 14910,
+        "direction_continue": 66,
+        "repeat_continue": 66,
+        "short_context_kept": 178,
+        "repeat_exit": 62,
+        "direction_exit": 78
+      }
+    }
+  ],
+  "actual_repetition_sample_exposures": 498,
+  "pilot_screen_passed": false,
+  "music_quality_verified": false,
+  "installed": false,
+  "promoted": false
+}
