@@ -1,0 +1,268 @@
+{
+  "complete": true,
+  "protocol_sha256": "09132ed61719ed6b93b69f19a68cdd7b9fece9ce2144132f13884dff65812817",
+  "candidate_sha256": "fa78c87de5408914fc037f6f1a0b9445ec526845df9278a7775a8abf993d3c8f",
+  "archive_sha256": "4f448dc656daf596888656f4febcc4b03b79d21b4d632231112c61a7329e5fa4",
+  "parent_report_sha256": "f5f15bebdbdc12189fba80ecd51d7313e5d3ab3c22323cd7ee666dbe68816a88",
+  "compatible_sources": [
+    {
+      "title": "Thirty Caprices: No. 1",
+      "MIDI_identity_verified": true,
+      "original_input_sha256": "78f9810fa58cd38d8b3d3f264c1926ef831a3aa06f00ba90b69d7c83ae6b4eb6",
+      "compatible_input_sha256": "12c3558547d151ea8a8a8d6c24961652a4ba73ac09043f614b3cef99d7e28180",
+      "original_MIDI_sha256": "63e222eae396945ddb9655f464c2e84b371f410ceb710269f05ec60fc75ee54d",
+      "compatible_MIDI_sha256": "63e222eae396945ddb9655f464c2e84b371f410ceb710269f05ec60fc75ee54d",
+      "coverage": {
+        "direction_exit": 56,
+        "direction_continue": 78,
+        "repeat_exit": 0,
+        "repeat_continue": 0,
+        "attacks": 496,
+        "targets": 495,
+        "immediate_repeat_targets": 8,
+        "maximum_identical_pitch_run": 2,
+        "same_pitch_run_histogram": {
+          "1": 480,
+          "2": 8
+        }
+      }
+    },
+    {
+      "title": "Thirty Caprices: No. 3",
+      "MIDI_identity_verified": true,
+      "original_input_sha256": "441c1134b0dfac572a7926230aac0daeb000ed7d73b0ecbb91cf8bfcd40cc931",
+      "compatible_input_sha256": "2d4328b1e4fba79984efbb59028721bc4f3c11788131b2f4f1b9da2bfadf98dd",
+      "original_MIDI_sha256": "0366ac819e09edc3443a7739c359b19de187e9ea98de4b40f67c9cc02aac9fc1",
+      "compatible_MIDI_sha256": "0366ac819e09edc3443a7739c359b19de187e9ea98de4b40f67c9cc02aac9fc1",
+      "coverage": {
+        "direction_exit": 78,
+        "direction_continue": 261,
+        "repeat_exit": 0,
+        "repeat_continue": 0,
+        "attacks": 625,
+        "targets": 624,
+        "immediate_repeat_targets": 0,
+        "maximum_identical_pitch_run": 1,
+        "same_pitch_run_histogram": {
+          "1": 625
+        }
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "line": "CavalliniNo1",
+      "direction_exit": 56,
+      "direction_continue": 78,
+      "repeat_exit": 0,
+      "repeat_continue": 0,
+      "attacks": 496,
+      "targets": 495,
+      "immediate_repeat_targets": 8,
+      "maximum_identical_pitch_run": 2,
+      "same_pitch_run_histogram": {
+        "1": 480,
+        "2": 8
+      },
+      "repeat_contexts": {
+        "2": {
+          "exit": 8,
+          "continue_": 0
+        },
+        "3": {
+          "exit": 0,
+          "continue_": 0
+        },
+        "4": {
+          "exit": 0,
+          "continue_": 0
+        },
+        "8": {
+          "exit": 0,
+          "continue_": 0
+        }
+      }
+    },
+    {
+      "line": "CavalliniNo3",
+      "direction_exit": 78,
+      "direction_continue": 261,
+      "repeat_exit": 0,
+      "repeat_continue": 0,
+      "attacks": 625,
+      "targets": 624,
+      "immediate_repeat_targets": 0,
+      "maximum_identical_pitch_run": 1,
+      "same_pitch_run_histogram": {
+        "1": 625
+      },
+      "repeat_contexts": {
+        "2": {
+          "exit": 0,
+          "continue_": 0
+        },
+        "3": {
+          "exit": 0,
+          "continue_": 0
+        },
+        "4": {
+          "exit": 0,
+          "continue_": 0
+        },
+        "8": {
+          "exit": 0,
+          "continue_": 0
+        }
+      }
+    },
+    {
+      "line": "CavalliniNo4",
+      "direction_exit": 167,
+      "direction_continue": 97,
+      "repeat_exit": 0,
+      "repeat_continue": 0,
+      "attacks": 809,
+      "targets": 808,
+      "immediate_repeat_targets": 4,
+      "maximum_identical_pitch_run": 2,
+      "same_pitch_run_histogram": {
+        "1": 801,
+        "2": 4
+      },
+      "repeat_contexts": {
+        "2": {
+          "exit": 4,
+          "continue_": 0
+        },
+        "3": {
+          "exit": 0,
+          "continue_": 0
+        },
+        "4": {
+          "exit": 0,
+          "continue_": 0
+        },
+        "8": {
+          "exit": 0,
+          "continue_": 0
+        }
+      }
+    },
+    {
+      "line": "CavalliniNo7",
+      "direction_exit": 85,
+      "direction_continue": 177,
+      "repeat_exit": 0,
+      "repeat_continue": 0,
+      "attacks": 841,
+      "targets": 840,
+      "immediate_repeat_targets": 0,
+      "maximum_identical_pitch_run": 1,
+      "same_pitch_run_histogram": {
+        "1": 841
+      },
+      "repeat_contexts": {
+        "2": {
+          "exit": 0,
+          "continue_": 0
+        },
+        "3": {
+          "exit": 0,
+          "continue_": 0
+        },
+        "4": {
+          "exit": 0,
+          "continue_": 0
+        },
+        "8": {
+          "exit": 0,
+          "continue_": 0
+        }
+      }
+    },
+    {
+      "line": "CavalliniNo8",
+      "direction_exit": 78,
+      "direction_continue": 529,
+      "repeat_exit": 0,
+      "repeat_continue": 0,
+      "attacks": 802,
+      "targets": 801,
+      "immediate_repeat_targets": 0,
+      "maximum_identical_pitch_run": 1,
+      "same_pitch_run_histogram": {
+        "1": 802
+      },
+      "repeat_contexts": {
+        "2": {
+          "exit": 0,
+          "continue_": 0
+        },
+        "3": {
+          "exit": 0,
+          "continue_": 0
+        },
+        "4": {
+          "exit": 0,
+          "continue_": 0
+        },
+        "8": {
+          "exit": 0,
+          "continue_": 0
+        }
+      }
+    }
+  ],
+  "counts": {
+    "targets": 3568,
+    "immediate_repeat_targets": 12,
+    "repeat_exit": 0,
+    "repeat_continue": 0,
+    "direction_exit": 464,
+    "direction_continue": 1142
+  },
+  "eligible_pieces": 5,
+  "collection_groups": 1,
+  "repeat_coverage_requirement_met": false,
+  "collision_inputs": [
+    {
+      "archive": "studio-midi-v196",
+      "sha256": "db7c88b6c6043c262c54b2f0fe1662c31808587b5fe01a3389180426ba418dbf",
+      "lines": 9
+    },
+    {
+      "archive": "studio-repertoire-v205",
+      "sha256": "ef442475d73e90e1fb79b12a91e045e4215c29a3600f1620281601e71fe3dd44",
+      "lines": 60
+    },
+    {
+      "archive": "studio-spans-v236",
+      "sha256": "6fd83a6bc2d1ad7afd7fb3de2776627f67b4dfa81fb48b79ee955308a8014418",
+      "lines": 1430
+    },
+    {
+      "archive": "studio-loeillet-v225",
+      "sha256": "557dc49895f265ed352566033091398f9d6e6f22e59609e03785e24aa12b6775",
+      "lines": 4
+    },
+    {
+      "archive": "studio-paganini-v224",
+      "sha256": "d15254cd9d142b950433cb8d1c0efb328352fa04db90c0f4d6eb2a68dead445f",
+      "lines": 0
+    },
+    {
+      "archive": "studio-solo-flute-v239",
+      "sha256": "45f11a05b334d6931686d7ed980250992379a86bdf81fb5febfa95452147e405",
+      "lines": 9
+    }
+  ],
+  "exact_whole_span_pairs_checked": 7560,
+  "exact_whole_span_collisions": [],
+  "limits": "Exact full-span equality only, not a short-motif, approximate or exhaustive plagiarism/lineage certificate. Compiled performance event labels, not written attack/tie/grace annotations. Original source roles/PDheaders retained. No training admission, optimizer/model calls, installer or musicality claim.",
+  "models_loaded": false,
+  "optimizer_updates": 0,
+  "training_admitted": false,
+  "music_quality_verified": false,
+  "installed": false,
+  "promoted": false
+}

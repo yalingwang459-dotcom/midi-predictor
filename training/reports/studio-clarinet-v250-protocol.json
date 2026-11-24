@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-24",
+  "parent_report_sha256": "f5f15bebdbdc12189fba80ecd51d7313e5d3ab3c22323cd7ee666dbe68816a88",
+  "parent_source_archive_sha256": "fc9efb7b79e1ced8f42464d9fd406322eea440afac7767894507f7412552fd38",
+  "repair": "Remove ONLY one obsolete Scheme override-auto-beam-setting call in each failed converted score. This call sets visual beaming, never edits pitch/rhythm/tempo/ties/repeats. Require exact full MIDI-message and tick-resolution identity with original conversion attempt emitted MIDI, despite original fatal engraving diagnostic. Keep both failures and witnesses in v249 archive. No silent source substitution.",
+  "sources": [
+    {
+      "title": "Thirty Caprices: No. 1",
+      "converted_sha256": "0ea2f8c5352c50d1ef68fcea128ec3baca06f281e98755173adcca833e14cfca",
+      "original_emitted_MIDI_sha256": "63e222eae396945ddb9655f464c2e84b371f410ceb710269f05ec60fc75ee54d"
+    },
+    {
+      "title": "Thirty Caprices: No. 3",
+      "converted_sha256": "44946c4a889a9e6656651ca2a2c65fb00f5b6d82796e1e2d399bb3fc044134ad",
+      "original_emitted_MIDI_sha256": "0366ac819e09edc3443a7739c359b19de187e9ea98de4b40f67c9cc02aac9fc1"
+    }
+  ],
+  "split": "Entire Thirty Caprices collection remains one quarantined_training_candidate_NOT_admitted group, including all five acquired numbers/editions; no fresh blind claim",
+  "models_loaded": false,
+  "optimizer_updates": 0,
+  "training_admitted": false
+}
