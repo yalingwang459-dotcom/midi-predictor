@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-24",
+  "models": [
+    {
+      "seed": 17,
+      "arm": "gap_only",
+      "path": "training/research-archives/studio-gap-only-v245/gap_only-17-1024.pt",
+      "sha256": "244a700e901a4915b4862f6d4b25510b7eddaac87aac2b57cbe6fc31d861a6af"
+    },
+    {
+      "seed": 29,
+      "arm": "gap_only",
+      "path": "training/research-archives/studio-gap-only-v245/gap_only-29-1024.pt",
+      "sha256": "c253659cc1f9f7304710375d2000a123088d7ae82b3d05759bc16c6ef091233b"
+    },
+    {
+      "seed": 17,
+      "arm": "expanded",
+      "path": "training/research-archives/studio-solo-flute-v240/expanded-17-1024.pt",
+      "sha256": "1a4ed63a9cdb2a15f099ebd68bdc9ab70fcf5760985546d2ac8b02b6ed3bbe35"
+    },
+    {
+      "seed": 29,
+      "arm": "expanded",
+      "path": "training/research-archives/studio-solo-flute-v240/expanded-29-1024.pt",
+      "sha256": "b75cbd17a77b10a0775579c290fbd7ca824c440029f41a37df09fcadea42c329"
+    }
+  ],
+  "baseline_sha256": "b7c5af9c2dba46c3bfc5c49886f494e576bcb1a8ccd511a132914983b7460351",
+  "trace_report_sha256": "a617075a0d937cb2277ac7718acf9849f86544cd3d92d5acbfb0fd66fdaf63d5",
+  "source_sha256": [
+    "db7c88b6c6043c262c54b2f0fe1662c31808587b5fe01a3389180426ba418dbf",
+    "45f11a05b334d6931686d7ed980250992379a86bdf81fb5febfa95452147e405"
+  ],
+  "source_query_history_length": 16,
+  "source_positions": 6962,
+  "generated_cases": 12,
+  "generated_steps": 24,
+  "context_ablations": [
+    1,
+    4,
+    16
+  ],
+  "design": "Freeze existing four model checkpoints. Teacher-forced ordinary MIDI source histories of up to16observed notes; genuine next pitch is evaluation label ONLY. Compare saved greedy gap-clock self-feedback traces. Compute true source continuation/exit counts by strict signed tail run, predicted modal note and summed negative/zero/positive probability. At generated histories compare full history versus suffix1/4/16, preserving known durations and meter/phase. Each suffix is a diagnostic query, never substituted for original events or trained as teacher targets. Source spans remain separate. No direction-first decode, new masking, probability resampling, forced turn, invented gold targets, training or reserved/dev queries.",
+  "interpretation": "Descriptive diagnosis, not causal proof, universal run cap or music acceptance. Comparing self-generated and source histories has distribution/context differences. Source correctness is only fidelity to one composed answer; sign mass disagreement does not make direction-first selection musically correct.",
+  "optimizer_updates": 0,
+  "reserved_model_queries": 0,
+  "installed": false,
+  "promoted": false
+}

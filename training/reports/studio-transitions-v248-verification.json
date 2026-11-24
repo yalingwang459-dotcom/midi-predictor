@@ -1,0 +1,59 @@
+{
+  "complete": true,
+  "protocol_sha256": "4e6393140634fd073fc2f857e47f08d05297f456f6a554cfc123c9025edda933",
+  "report_sha256": "f89392008bd1ad33916c215c2051650045561741738e5cd2aa35f4df6ad66e17",
+  "independent_source_pool_and_sampler_replay": true,
+  "parent_archive_optimizer_and_rng_verified": true,
+  "source_dev_and_all_sketches_reproduced": true,
+  "runs": [
+    {
+      "seed": 17,
+      "arm": "uniform",
+      "optimizer_steps": 256,
+      "supervised_samples": 15360,
+      "sample_counts": {
+        "base_uniform": 15360
+      }
+    },
+    {
+      "seed": 17,
+      "arm": "balanced",
+      "optimizer_steps": 256,
+      "supervised_samples": 15360,
+      "sample_counts": {
+        "short_context_kept": 2139,
+        "direction_continue": 734,
+        "empty_pool_kept": 1503,
+        "base_uniform": 10240,
+        "direction_exit": 744
+      }
+    },
+    {
+      "seed": 29,
+      "arm": "uniform",
+      "optimizer_steps": 256,
+      "supervised_samples": 15360,
+      "sample_counts": {
+        "base_uniform": 15360
+      }
+    },
+    {
+      "seed": 29,
+      "arm": "balanced",
+      "optimizer_steps": 256,
+      "supervised_samples": 15360,
+      "sample_counts": {
+        "direction_exit": 711,
+        "direction_continue": 685,
+        "empty_pool_kept": 1529,
+        "base_uniform": 10240,
+        "short_context_kept": 2195
+      }
+    }
+  ],
+  "actual_replayed_repetition_positions": 0,
+  "pilot_screen_passed": false,
+  "music_quality_verified": false,
+  "installed": false,
+  "promoted": false
+}
