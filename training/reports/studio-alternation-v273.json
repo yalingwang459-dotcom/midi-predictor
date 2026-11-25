@@ -1,0 +1,113 @@
+{
+  "complete": true,
+  "protocol_sha256": "e3305eb1276d023aa159e12c6ef64798996e618ba9c4c04bfe7d407c64aa4b18",
+  "trace_sha256": "f1c6d482db3a4cf05933ed60f21693000385def0ca68bfc955d93c6cf8bb9385",
+  "contexts": 309,
+  "coverage_by_pool": {
+    "old": {
+      "exit": 79,
+      "continue": 3
+    },
+    "solo": {
+      "continue": 4,
+      "exit": 7
+    },
+    "horn": {
+      "exit": 186,
+      "continue": 22
+    },
+    "vocal": {
+      "exit": 8
+    }
+  },
+  "runs": [
+    {
+      "seed": 17,
+      "arm": "uniform",
+      "source_contexts": 309,
+      "source_exits": 280,
+      "source_continues": 29,
+      "exit_wrongly_continues": 24,
+      "exit_exact": 124,
+      "continue_exact": 8,
+      "free_ab_contexts": 3,
+      "free_ab_continues": 1,
+      "free_ab_contexts_with_exact_source_tail": 0,
+      "saved_events_reproduced": 288
+    },
+    {
+      "seed": 17,
+      "arm": "scheduled_positions",
+      "source_contexts": 309,
+      "source_exits": 280,
+      "source_continues": 29,
+      "exit_wrongly_continues": 23,
+      "exit_exact": 130,
+      "continue_exact": 8,
+      "free_ab_contexts": 6,
+      "free_ab_continues": 5,
+      "free_ab_contexts_with_exact_source_tail": 0,
+      "saved_events_reproduced": 288
+    },
+    {
+      "seed": 17,
+      "arm": "covered_context",
+      "source_contexts": 309,
+      "source_exits": 280,
+      "source_continues": 29,
+      "exit_wrongly_continues": 21,
+      "exit_exact": 132,
+      "continue_exact": 8,
+      "free_ab_contexts": 6,
+      "free_ab_continues": 5,
+      "free_ab_contexts_with_exact_source_tail": 0,
+      "saved_events_reproduced": 288
+    },
+    {
+      "seed": 29,
+      "arm": "uniform",
+      "source_contexts": 309,
+      "source_exits": 280,
+      "source_continues": 29,
+      "exit_wrongly_continues": 26,
+      "exit_exact": 121,
+      "continue_exact": 2,
+      "free_ab_contexts": 3,
+      "free_ab_continues": 0,
+      "free_ab_contexts_with_exact_source_tail": 0,
+      "saved_events_reproduced": 288
+    },
+    {
+      "seed": 29,
+      "arm": "scheduled_positions",
+      "source_contexts": 309,
+      "source_exits": 280,
+      "source_continues": 29,
+      "exit_wrongly_continues": 29,
+      "exit_exact": 122,
+      "continue_exact": 3,
+      "free_ab_contexts": 4,
+      "free_ab_continues": 0,
+      "free_ab_contexts_with_exact_source_tail": 0,
+      "saved_events_reproduced": 288
+    },
+    {
+      "seed": 29,
+      "arm": "covered_context",
+      "source_contexts": 309,
+      "source_exits": 280,
+      "source_continues": 29,
+      "exit_wrongly_continues": 28,
+      "exit_exact": 122,
+      "continue_exact": 3,
+      "free_ab_contexts": 3,
+      "free_ab_continues": 0,
+      "free_ab_contexts_with_exact_source_tail": 0,
+      "saved_events_reproduced": 288
+    }
+  ],
+  "maximum_native_probability_error": 5.662441253662109e-07,
+  "optimizer_updates": 0,
+  "installed": false,
+  "music_quality_verified": false
+}
