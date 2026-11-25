@@ -1,0 +1,65 @@
+{
+  "complete": true,
+  "source_bodies_verified": 37,
+  "optimizer_counters": [
+    {
+      "arm": "legacy_only",
+      "seed": 17,
+      "updates": 256
+    },
+    {
+      "arm": "expanded",
+      "seed": 17,
+      "updates": 256
+    },
+    {
+      "arm": "legacy_only",
+      "seed": 29,
+      "updates": 256
+    },
+    {
+      "arm": "expanded",
+      "seed": 29,
+      "updates": 256
+    }
+  ],
+  "all_finals_and_parents_recoverable": true,
+  "pilot_screen_passed": false,
+  "per_seed": [
+    {
+      "seed": 17,
+      "legacy_only": {
+        "new_source_pitch_accuracy": 0.21669793621013134,
+        "same8": 0,
+        "ab8": 0,
+        "direction12": 6,
+        "constant8": 0
+      },
+      "expanded": {
+        "new_source_pitch_accuracy": 0.2795497185741088,
+        "same8": 0,
+        "ab8": 0,
+        "direction12": 9,
+        "constant8": 0
+      }
+    },
+    {
+      "seed": 29,
+      "legacy_only": {
+        "new_source_pitch_accuracy": 0.20825515947467166,
+        "same8": 0,
+        "ab8": 0,
+        "direction12": 9,
+        "constant8": 0
+      },
+      "expanded": {
+        "new_source_pitch_accuracy": 0.2673545966228893,
+        "same8": 1,
+        "ab8": 0,
+        "direction12": 10,
+        "constant8": 0
+      }
+    }
+  ],
+  "music_quality_verified": false
+}
