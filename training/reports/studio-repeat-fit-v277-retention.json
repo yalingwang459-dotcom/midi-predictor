@@ -1,0 +1,2033 @@
+{
+  "complete": true,
+  "runs": [
+    {
+      "seed": 17,
+      "arm": "pitch_head_only",
+      "parent": {
+        "source": {
+          "pitch_accuracy": 0.30286571487688807,
+          "positions": 19332,
+          "repeat_accuracy": 0.30392156862745096,
+          "repeat_positions": 714,
+          "change_accuracy": 0.3028252229025674,
+          "change_positions": 18618
+        },
+        "added_source": {
+          "pitch_accuracy": 0.3041328152596256,
+          "positions": 5662,
+          "repeat_accuracy": 0.3092105263157895,
+          "repeat_positions": 1064,
+          "change_accuracy": 0.30295780774249675,
+          "change_positions": 4598
+        },
+        "development": [
+          {
+            "requested_length": 1,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.13445378839969635,
+                "cross_entropy": 2.791187047958374
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.5462185144424438,
+                "cross_entropy": 1.7388668060302734
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.5131000280380249
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.7758620977401733,
+                "cross_entropy": 1.054131031036377
+              }
+            ]
+          },
+          {
+            "requested_length": 2,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.11764705926179886,
+                "cross_entropy": 2.9311463832855225
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.4285714328289032,
+                "cross_entropy": 1.6688423156738281
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.5584319829940796
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5775862336158752,
+                "cross_entropy": 1.1574451923370361
+              }
+            ]
+          },
+          {
+            "requested_length": 3,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.16806723177433014,
+                "cross_entropy": 2.9478464126586914
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.3949579894542694,
+                "cross_entropy": 1.8699232339859009
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.624382495880127
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5603448152542114,
+                "cross_entropy": 1.2615188360214233
+              }
+            ]
+          },
+          {
+            "requested_length": 4,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.16806723177433014,
+                "cross_entropy": 2.9969780445098877
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.462184876203537,
+                "cross_entropy": 1.7302861213684082
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.5923898220062256
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5086206793785095,
+                "cross_entropy": 1.331671118736267
+              }
+            ]
+          },
+          {
+            "requested_length": 8,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.18487395346164703,
+                "cross_entropy": 3.0006439685821533
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.5546218752861023,
+                "cross_entropy": 1.7124345302581787
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.6561419367790222
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5948275923728943,
+                "cross_entropy": 1.3052510023117065
+              }
+            ]
+          },
+          {
+            "requested_length": 16,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.16806723177433014,
+                "cross_entropy": 3.006303310394287
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.5546218752861023,
+                "cross_entropy": 1.710300087928772
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.6534554958343506
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.6120689511299133,
+                "cross_entropy": 1.3015797138214111
+              }
+            ]
+          },
+          {
+            "requested_length": 32,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.16806723177433014,
+                "cross_entropy": 3.0062196254730225
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.5546218752861023,
+                "cross_entropy": 1.7113579511642456
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.6535193920135498
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.6120689511299133,
+                "cross_entropy": 1.3034369945526123
+              }
+            ]
+          }
+        ]
+      },
+      "after": {
+        "source": {
+          "pitch_accuracy": 0.22817090833850612,
+          "positions": 19332,
+          "repeat_accuracy": 0.23109243697478993,
+          "repeat_positions": 714,
+          "change_accuracy": 0.2280588677623805,
+          "change_positions": 18618
+        },
+        "added_source": {
+          "pitch_accuracy": 0.2640409749205228,
+          "positions": 5662,
+          "repeat_accuracy": 0.21334586466165414,
+          "repeat_positions": 1064,
+          "change_accuracy": 0.275772074815137,
+          "change_positions": 4598
+        },
+        "development": [
+          {
+            "requested_length": 1,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.03361344709992409,
+                "cross_entropy": 2.8710198402404785
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.5462185144424438,
+                "cross_entropy": 1.7388668060302734
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.5131000280380249
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.7758620977401733,
+                "cross_entropy": 1.054131031036377
+              }
+            ]
+          },
+          {
+            "requested_length": 2,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.10084033757448196,
+                "cross_entropy": 3.1164560317993164
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.4285714328289032,
+                "cross_entropy": 1.6688423156738281
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.5584319829940796
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5775862336158752,
+                "cross_entropy": 1.1574451923370361
+              }
+            ]
+          },
+          {
+            "requested_length": 3,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.18487395346164703,
+                "cross_entropy": 3.159196615219116
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.3949579894542694,
+                "cross_entropy": 1.8699232339859009
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.624382495880127
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5603448152542114,
+                "cross_entropy": 1.2615188360214233
+              }
+            ]
+          },
+          {
+            "requested_length": 4,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.20168067514896393,
+                "cross_entropy": 3.169973850250244
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.462184876203537,
+                "cross_entropy": 1.7302861213684082
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.5923898220062256
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5086206793785095,
+                "cross_entropy": 1.331671118736267
+              }
+            ]
+          },
+          {
+            "requested_length": 8,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.16806723177433014,
+                "cross_entropy": 3.1868882179260254
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.5546218752861023,
+                "cross_entropy": 1.7124345302581787
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.6561419367790222
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5948275923728943,
+                "cross_entropy": 1.3052510023117065
+              }
+            ]
+          },
+          {
+            "requested_length": 16,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.16806723177433014,
+                "cross_entropy": 3.194598913192749
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.5546218752861023,
+                "cross_entropy": 1.710300087928772
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.6534554958343506
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.6120689511299133,
+                "cross_entropy": 1.3015797138214111
+              }
+            ]
+          },
+          {
+            "requested_length": 32,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.16806723177433014,
+                "cross_entropy": 3.1942920684814453
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.5546218752861023,
+                "cross_entropy": 1.7113579511642456
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.6535193920135498
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.6120689511299133,
+                "cross_entropy": 1.3034369945526123
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 17,
+      "arm": "pitch_path",
+      "parent": {
+        "source": {
+          "pitch_accuracy": 0.30286571487688807,
+          "positions": 19332,
+          "repeat_accuracy": 0.30392156862745096,
+          "repeat_positions": 714,
+          "change_accuracy": 0.3028252229025674,
+          "change_positions": 18618
+        },
+        "added_source": {
+          "pitch_accuracy": 0.3041328152596256,
+          "positions": 5662,
+          "repeat_accuracy": 0.3092105263157895,
+          "repeat_positions": 1064,
+          "change_accuracy": 0.30295780774249675,
+          "change_positions": 4598
+        },
+        "development": [
+          {
+            "requested_length": 1,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.13445378839969635,
+                "cross_entropy": 2.791187047958374
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.5462185144424438,
+                "cross_entropy": 1.7388668060302734
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.5131000280380249
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.7758620977401733,
+                "cross_entropy": 1.054131031036377
+              }
+            ]
+          },
+          {
+            "requested_length": 2,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.11764705926179886,
+                "cross_entropy": 2.9311463832855225
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.4285714328289032,
+                "cross_entropy": 1.6688423156738281
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.5584319829940796
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5775862336158752,
+                "cross_entropy": 1.1574451923370361
+              }
+            ]
+          },
+          {
+            "requested_length": 3,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.16806723177433014,
+                "cross_entropy": 2.9478464126586914
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.3949579894542694,
+                "cross_entropy": 1.8699232339859009
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.624382495880127
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5603448152542114,
+                "cross_entropy": 1.2615188360214233
+              }
+            ]
+          },
+          {
+            "requested_length": 4,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.16806723177433014,
+                "cross_entropy": 2.9969780445098877
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.462184876203537,
+                "cross_entropy": 1.7302861213684082
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.5923898220062256
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5086206793785095,
+                "cross_entropy": 1.331671118736267
+              }
+            ]
+          },
+          {
+            "requested_length": 8,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.18487395346164703,
+                "cross_entropy": 3.0006439685821533
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.5546218752861023,
+                "cross_entropy": 1.7124345302581787
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.6561419367790222
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5948275923728943,
+                "cross_entropy": 1.3052510023117065
+              }
+            ]
+          },
+          {
+            "requested_length": 16,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.16806723177433014,
+                "cross_entropy": 3.006303310394287
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.5546218752861023,
+                "cross_entropy": 1.710300087928772
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.6534554958343506
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.6120689511299133,
+                "cross_entropy": 1.3015797138214111
+              }
+            ]
+          },
+          {
+            "requested_length": 32,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.16806723177433014,
+                "cross_entropy": 3.0062196254730225
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.5546218752861023,
+                "cross_entropy": 1.7113579511642456
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.6535193920135498
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.6120689511299133,
+                "cross_entropy": 1.3034369945526123
+              }
+            ]
+          }
+        ]
+      },
+      "after": {
+        "source": {
+          "pitch_accuracy": 0.1627870887647424,
+          "positions": 19332,
+          "repeat_accuracy": 0.14705882352941177,
+          "repeat_positions": 714,
+          "change_accuracy": 0.1633902674830809,
+          "change_positions": 18618
+        },
+        "added_source": {
+          "pitch_accuracy": 0.2560932532673967,
+          "positions": 5662,
+          "repeat_accuracy": 0.25375939849624063,
+          "repeat_positions": 1064,
+          "change_accuracy": 0.25663331883427576,
+          "change_positions": 4598
+        },
+        "development": [
+          {
+            "requested_length": 1,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.11764705926179886,
+                "cross_entropy": 2.9260518550872803
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.32773110270500183,
+                "cross_entropy": 1.9267635345458984
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.4912540912628174
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.3448275923728943,
+                "cross_entropy": 1.3938771486282349
+              }
+            ]
+          },
+          {
+            "requested_length": 2,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.20168067514896393,
+                "cross_entropy": 3.406639814376831
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.4789915978908539,
+                "cross_entropy": 1.7700910568237305
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.8793103694915771,
+                "cross_entropy": 0.47917893528938293
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.37068966031074524,
+                "cross_entropy": 1.3800098896026611
+              }
+            ]
+          },
+          {
+            "requested_length": 3,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.18487395346164703,
+                "cross_entropy": 3.567384958267212
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.4453781545162201,
+                "cross_entropy": 2.075385570526123
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.8793103694915771,
+                "cross_entropy": 0.5840965509414673
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.47413793206214905,
+                "cross_entropy": 1.413369059562683
+              }
+            ]
+          },
+          {
+            "requested_length": 4,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.15126051008701324,
+                "cross_entropy": 3.794494152069092
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.3613445460796356,
+                "cross_entropy": 2.0024454593658447
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.8965517282485962,
+                "cross_entropy": 0.5824217796325684
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.4482758641242981,
+                "cross_entropy": 1.5298714637756348
+              }
+            ]
+          },
+          {
+            "requested_length": 8,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.1764705926179886,
+                "cross_entropy": 3.859168291091919
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.43697479367256165,
+                "cross_entropy": 2.0291593074798584
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.8793103694915771,
+                "cross_entropy": 0.7244930267333984
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5344827771186829,
+                "cross_entropy": 1.6623713970184326
+              }
+            ]
+          },
+          {
+            "requested_length": 16,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.18487395346164703,
+                "cross_entropy": 3.8177878856658936
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.40336135029792786,
+                "cross_entropy": 1.9557557106018066
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.8793103694915771,
+                "cross_entropy": 0.7084096670150757
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5344827771186829,
+                "cross_entropy": 1.669605016708374
+              }
+            ]
+          },
+          {
+            "requested_length": 32,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.18487395346164703,
+                "cross_entropy": 3.876716375350952
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.42016807198524475,
+                "cross_entropy": 2.0216798782348633
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.8620689511299133,
+                "cross_entropy": 0.7976453304290771
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5344827771186829,
+                "cross_entropy": 1.7301697731018066
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 29,
+      "arm": "pitch_head_only",
+      "parent": {
+        "source": {
+          "pitch_accuracy": 0.30079660666252844,
+          "positions": 19332,
+          "repeat_accuracy": 0.33473389355742295,
+          "repeat_positions": 714,
+          "change_accuracy": 0.29949511225695563,
+          "change_positions": 18618
+        },
+        "added_source": {
+          "pitch_accuracy": 0.31261038502296007,
+          "positions": 5662,
+          "repeat_accuracy": 0.3458646616541353,
+          "repeat_positions": 1064,
+          "change_accuracy": 0.30491518051326666,
+          "change_positions": 4598
+        },
+        "development": [
+          {
+            "requested_length": 1,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.05042016878724098,
+                "cross_entropy": 2.7824625968933105
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.5462185144424438,
+                "cross_entropy": 1.754364252090454
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.4952846169471741
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.7758620977401733,
+                "cross_entropy": 1.053932547569275
+              }
+            ]
+          },
+          {
+            "requested_length": 2,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.15126051008701324,
+                "cross_entropy": 2.861992597579956
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.5462185144424438,
+                "cross_entropy": 1.7018465995788574
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.4865191578865051
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5948275923728943,
+                "cross_entropy": 1.1379314661026
+              }
+            ]
+          },
+          {
+            "requested_length": 3,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.21848739683628082,
+                "cross_entropy": 2.8579070568084717
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.45378151535987854,
+                "cross_entropy": 1.8653968572616577
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.4998067021369934
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5775862336158752,
+                "cross_entropy": 1.216489315032959
+              }
+            ]
+          },
+          {
+            "requested_length": 4,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.20168067514896393,
+                "cross_entropy": 2.8278145790100098
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.5042017102241516,
+                "cross_entropy": 1.7237192392349243
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.5048055052757263
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5431034564971924,
+                "cross_entropy": 1.3108962774276733
+              }
+            ]
+          },
+          {
+            "requested_length": 8,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.15126051008701324,
+                "cross_entropy": 2.8868939876556396
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.5378151535987854,
+                "cross_entropy": 1.7401520013809204
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.5434475541114807
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5775862336158752,
+                "cross_entropy": 1.243773341178894
+              }
+            ]
+          },
+          {
+            "requested_length": 16,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.15126051008701324,
+                "cross_entropy": 2.8890888690948486
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.5378151535987854,
+                "cross_entropy": 1.7298740148544312
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.55489581823349
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5775862336158752,
+                "cross_entropy": 1.246537208557129
+              }
+            ]
+          },
+          {
+            "requested_length": 32,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.15126051008701324,
+                "cross_entropy": 2.8912367820739746
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.5210084319114685,
+                "cross_entropy": 1.7347952127456665
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.5562549233436584
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5775862336158752,
+                "cross_entropy": 1.2497633695602417
+              }
+            ]
+          }
+        ]
+      },
+      "after": {
+        "source": {
+          "pitch_accuracy": 0.2026691495965239,
+          "positions": 19332,
+          "repeat_accuracy": 0.23529411764705882,
+          "repeat_positions": 714,
+          "change_accuracy": 0.2014179825974863,
+          "change_positions": 18618
+        },
+        "added_source": {
+          "pitch_accuracy": 0.2543270929000353,
+          "positions": 5662,
+          "repeat_accuracy": 0.3157894736842105,
+          "repeat_positions": 1064,
+          "change_accuracy": 0.24010439321444105,
+          "change_positions": 4598
+        },
+        "development": [
+          {
+            "requested_length": 1,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.05042016878724098,
+                "cross_entropy": 2.7625467777252197
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.5462185144424438,
+                "cross_entropy": 1.754364252090454
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.4952846169471741
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.7758620977401733,
+                "cross_entropy": 1.053932547569275
+              }
+            ]
+          },
+          {
+            "requested_length": 2,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.03361344709992409,
+                "cross_entropy": 3.116257429122925
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.5462185144424438,
+                "cross_entropy": 1.7018465995788574
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.4865191578865051
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5948275923728943,
+                "cross_entropy": 1.1379314661026
+              }
+            ]
+          },
+          {
+            "requested_length": 3,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.08403361588716507,
+                "cross_entropy": 3.164971351623535
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.45378151535987854,
+                "cross_entropy": 1.8653968572616577
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.4998067021369934
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5775862336158752,
+                "cross_entropy": 1.216489315032959
+              }
+            ]
+          },
+          {
+            "requested_length": 4,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.11764705926179886,
+                "cross_entropy": 3.1007628440856934
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.5042017102241516,
+                "cross_entropy": 1.7237192392349243
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.5048055052757263
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5431034564971924,
+                "cross_entropy": 1.3108962774276733
+              }
+            ]
+          },
+          {
+            "requested_length": 8,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.11764705926179886,
+                "cross_entropy": 3.1365396976470947
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.5378151535987854,
+                "cross_entropy": 1.7401520013809204
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.5434475541114807
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5775862336158752,
+                "cross_entropy": 1.243773341178894
+              }
+            ]
+          },
+          {
+            "requested_length": 16,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.11764705926179886,
+                "cross_entropy": 3.1310737133026123
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.5378151535987854,
+                "cross_entropy": 1.7298740148544312
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.55489581823349
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5775862336158752,
+                "cross_entropy": 1.246537208557129
+              }
+            ]
+          },
+          {
+            "requested_length": 32,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.13445378839969635,
+                "cross_entropy": 3.1322243213653564
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.5210084319114685,
+                "cross_entropy": 1.7347952127456665
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.5562549233436584
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5775862336158752,
+                "cross_entropy": 1.2497633695602417
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 29,
+      "arm": "pitch_path",
+      "parent": {
+        "source": {
+          "pitch_accuracy": 0.30079660666252844,
+          "positions": 19332,
+          "repeat_accuracy": 0.33473389355742295,
+          "repeat_positions": 714,
+          "change_accuracy": 0.29949511225695563,
+          "change_positions": 18618
+        },
+        "added_source": {
+          "pitch_accuracy": 0.31261038502296007,
+          "positions": 5662,
+          "repeat_accuracy": 0.3458646616541353,
+          "repeat_positions": 1064,
+          "change_accuracy": 0.30491518051326666,
+          "change_positions": 4598
+        },
+        "development": [
+          {
+            "requested_length": 1,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.05042016878724098,
+                "cross_entropy": 2.7824625968933105
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.5462185144424438,
+                "cross_entropy": 1.754364252090454
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.4952846169471741
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.7758620977401733,
+                "cross_entropy": 1.053932547569275
+              }
+            ]
+          },
+          {
+            "requested_length": 2,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.15126051008701324,
+                "cross_entropy": 2.861992597579956
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.5462185144424438,
+                "cross_entropy": 1.7018465995788574
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.4865191578865051
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5948275923728943,
+                "cross_entropy": 1.1379314661026
+              }
+            ]
+          },
+          {
+            "requested_length": 3,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.21848739683628082,
+                "cross_entropy": 2.8579070568084717
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.45378151535987854,
+                "cross_entropy": 1.8653968572616577
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.4998067021369934
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5775862336158752,
+                "cross_entropy": 1.216489315032959
+              }
+            ]
+          },
+          {
+            "requested_length": 4,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.20168067514896393,
+                "cross_entropy": 2.8278145790100098
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.5042017102241516,
+                "cross_entropy": 1.7237192392349243
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.5048055052757263
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5431034564971924,
+                "cross_entropy": 1.3108962774276733
+              }
+            ]
+          },
+          {
+            "requested_length": 8,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.15126051008701324,
+                "cross_entropy": 2.8868939876556396
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.5378151535987854,
+                "cross_entropy": 1.7401520013809204
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.5434475541114807
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5775862336158752,
+                "cross_entropy": 1.243773341178894
+              }
+            ]
+          },
+          {
+            "requested_length": 16,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.15126051008701324,
+                "cross_entropy": 2.8890888690948486
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.5378151535987854,
+                "cross_entropy": 1.7298740148544312
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.55489581823349
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5775862336158752,
+                "cross_entropy": 1.246537208557129
+              }
+            ]
+          },
+          {
+            "requested_length": 32,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.15126051008701324,
+                "cross_entropy": 2.8912367820739746
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.5210084319114685,
+                "cross_entropy": 1.7347952127456665
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.5562549233436584
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5775862336158752,
+                "cross_entropy": 1.2497633695602417
+              }
+            ]
+          }
+        ]
+      },
+      "after": {
+        "source": {
+          "pitch_accuracy": 0.21042830540037244,
+          "positions": 19332,
+          "repeat_accuracy": 0.35714285714285715,
+          "repeat_positions": 714,
+          "change_accuracy": 0.20480180470512407,
+          "change_positions": 18618
+        },
+        "added_source": {
+          "pitch_accuracy": 0.26774991169198165,
+          "positions": 5662,
+          "repeat_accuracy": 0.2424812030075188,
+          "repeat_positions": 1064,
+          "change_accuracy": 0.27359721618094823,
+          "change_positions": 4598
+        },
+        "development": [
+          {
+            "requested_length": 1,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.20168067514896393,
+                "cross_entropy": 3.1088881492614746
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.5462185144424438,
+                "cross_entropy": 1.7166850566864014
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.5167308449745178
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.7758620977401733,
+                "cross_entropy": 1.2579927444458008
+              }
+            ]
+          },
+          {
+            "requested_length": 2,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.21848739683628082,
+                "cross_entropy": 3.296243906021118
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.5798319578170776,
+                "cross_entropy": 1.6619964838027954
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.520244300365448
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.6120689511299133,
+                "cross_entropy": 1.6363540887832642
+              }
+            ]
+          },
+          {
+            "requested_length": 3,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.18487395346164703,
+                "cross_entropy": 3.7624740600585938
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.45378151535987854,
+                "cross_entropy": 2.0698089599609375
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.5759378671646118
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.5086206793785095,
+                "cross_entropy": 1.892987608909607
+              }
+            ]
+          },
+          {
+            "requested_length": 4,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.16806723177433014,
+                "cross_entropy": 3.735604763031006
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.462184876203537,
+                "cross_entropy": 2.0045406818389893
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.5467957854270935
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.4655172526836395,
+                "cross_entropy": 2.137277603149414
+              }
+            ]
+          },
+          {
+            "requested_length": 8,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.20168067514896393,
+                "cross_entropy": 3.823953151702881
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.462184876203537,
+                "cross_entropy": 2.1012656688690186
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.5469667315483093
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.47413793206214905,
+                "cross_entropy": 2.233339548110962
+              }
+            ]
+          },
+          {
+            "requested_length": 16,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.21848739683628082,
+                "cross_entropy": 3.736393928527832
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.45378151535987854,
+                "cross_entropy": 2.013216257095337
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.5441808104515076
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.4655172526836395,
+                "cross_entropy": 2.105778217315674
+              }
+            ]
+          },
+          {
+            "requested_length": 32,
+            "heads": [
+              {
+                "head": 0,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.20168067514896393,
+                "cross_entropy": 3.733560562133789
+              },
+              {
+                "head": 2,
+                "covered": 119,
+                "total": 119,
+                "accuracy": 0.4453781545162201,
+                "cross_entropy": 1.9950006008148193
+              },
+              {
+                "head": 3,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.9137930870056152,
+                "cross_entropy": 0.525052011013031
+              },
+              {
+                "head": 4,
+                "covered": 116,
+                "total": 119,
+                "accuracy": 0.47413793206214905,
+                "cross_entropy": 2.055935859680176
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "optimizer_updates": 0,
+  "scope": "Reused TRAINsource and119-note development regression, no fresh blind/listening approval. Source full-prefix metrics use established helper; differ from fixed16context overfit metric. All181fit contexts included in these pools, no transfer claim.",
+  "installed": false,
+  "music_quality_verified": false
+}
