@@ -1,0 +1,24 @@
+{
+  "complete": true,
+  "protocol_sha256": "5eeb7cad2f0a9598f9316c0264f9595e5850747eb136a4a268892fb46dec9de8",
+  "results": [
+    {
+      "seed": 17,
+      "arm": "old_vocal",
+      "replayed_verification_updates": 512,
+      "model_and_optimizer_bit_exact": true,
+      "sampling_states_bit_exact": true
+    },
+    {
+      "seed": 17,
+      "arm": "expanded",
+      "replayed_verification_updates": 512,
+      "model_and_optimizer_bit_exact": true,
+      "sampling_states_bit_exact": true
+    }
+  ],
+  "verification_only_optimizer_replays": 1024,
+  "new_experimental_optimizer_updates": 0,
+  "scope": "Independent sampler reconstruction, exact replay from1024to1536for both seed17arms. Not a new candidate run or complete all-arm3072replay.",
+  "music_quality_verified": false
+}

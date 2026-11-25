@@ -1,0 +1,208 @@
+{
+  "complete": true,
+  "actual_new_optimizer_updates_verified": 8192,
+  "verification_only_optimizer_replays": 1024,
+  "all16continued_checkpoints_and4parents_recoverable": true,
+  "milestones": [
+    {
+      "arm": "old_vocal",
+      "seed": 17,
+      "absolute_update": 1536,
+      "optimizer_counters_verified": true
+    },
+    {
+      "arm": "old_vocal",
+      "seed": 17,
+      "absolute_update": 2048,
+      "optimizer_counters_verified": true
+    },
+    {
+      "arm": "old_vocal",
+      "seed": 17,
+      "absolute_update": 2560,
+      "optimizer_counters_verified": true
+    },
+    {
+      "arm": "old_vocal",
+      "seed": 17,
+      "absolute_update": 3072,
+      "optimizer_counters_verified": true
+    },
+    {
+      "arm": "expanded",
+      "seed": 17,
+      "absolute_update": 1536,
+      "optimizer_counters_verified": true
+    },
+    {
+      "arm": "expanded",
+      "seed": 17,
+      "absolute_update": 2048,
+      "optimizer_counters_verified": true
+    },
+    {
+      "arm": "expanded",
+      "seed": 17,
+      "absolute_update": 2560,
+      "optimizer_counters_verified": true
+    },
+    {
+      "arm": "expanded",
+      "seed": 17,
+      "absolute_update": 3072,
+      "optimizer_counters_verified": true
+    },
+    {
+      "arm": "old_vocal",
+      "seed": 29,
+      "absolute_update": 1536,
+      "optimizer_counters_verified": true
+    },
+    {
+      "arm": "old_vocal",
+      "seed": 29,
+      "absolute_update": 2048,
+      "optimizer_counters_verified": true
+    },
+    {
+      "arm": "old_vocal",
+      "seed": 29,
+      "absolute_update": 2560,
+      "optimizer_counters_verified": true
+    },
+    {
+      "arm": "old_vocal",
+      "seed": 29,
+      "absolute_update": 3072,
+      "optimizer_counters_verified": true
+    },
+    {
+      "arm": "expanded",
+      "seed": 29,
+      "absolute_update": 1536,
+      "optimizer_counters_verified": true
+    },
+    {
+      "arm": "expanded",
+      "seed": 29,
+      "absolute_update": 2048,
+      "optimizer_counters_verified": true
+    },
+    {
+      "arm": "expanded",
+      "seed": 29,
+      "absolute_update": 2560,
+      "optimizer_counters_verified": true
+    },
+    {
+      "arm": "expanded",
+      "seed": 29,
+      "absolute_update": 3072,
+      "optimizer_counters_verified": true
+    }
+  ],
+  "exposure": [
+    {
+      "arm": "old_vocal",
+      "seed": 17,
+      "total_vocal_draws": 36864,
+      "distinct_targets": 1066,
+      "minimum_exposures": 34,
+      "maximum_exposures": 35,
+      "cumulative_vocal_epochs": 34.58161350844278
+    },
+    {
+      "arm": "expanded",
+      "seed": 17,
+      "total_vocal_draws": 36864,
+      "distinct_targets": 6728,
+      "minimum_exposures": 5,
+      "maximum_exposures": 6,
+      "cumulative_vocal_epochs": 5.479191438763377
+    },
+    {
+      "arm": "old_vocal",
+      "seed": 29,
+      "total_vocal_draws": 36864,
+      "distinct_targets": 1066,
+      "minimum_exposures": 34,
+      "maximum_exposures": 35,
+      "cumulative_vocal_epochs": 34.58161350844278
+    },
+    {
+      "arm": "expanded",
+      "seed": 29,
+      "total_vocal_draws": 36864,
+      "distinct_targets": 6728,
+      "minimum_exposures": 5,
+      "maximum_exposures": 6,
+      "cumulative_vocal_epochs": 5.479191438763377
+    }
+  ],
+  "boundary_verification_sha256": "73dd14415db3a9845ab1ecb13a2d2b4ba3dfc7f5daa5b9787fa5c5243eb96337",
+  "source_gates": [
+    {
+      "seed": 17,
+      "control": {
+        "exits": 85,
+        "continues": 67,
+        "exit_exact": 5,
+        "exit_wrongly_same": 69,
+        "continue_exact": 52
+      },
+      "expanded": {
+        "exits": 85,
+        "continues": 67,
+        "exit_exact": 1,
+        "exit_wrongly_same": 84,
+        "continue_exact": 67
+      },
+      "passed": false
+    },
+    {
+      "seed": 29,
+      "control": {
+        "exits": 85,
+        "continues": 67,
+        "exit_exact": 8,
+        "exit_wrongly_same": 57,
+        "continue_exact": 55
+      },
+      "expanded": {
+        "exits": 85,
+        "continues": 67,
+        "exit_exact": 5,
+        "exit_wrongly_same": 80,
+        "continue_exact": 66
+      },
+      "passed": false
+    }
+  ],
+  "real_prefix_gates": [
+    {
+      "seed": 17,
+      "complete24": 26,
+      "new_vs_reference_counts": {
+        "same8": 4,
+        "alternating8": 1,
+        "same_direction12": 6,
+        "constant_interval8": 0
+      },
+      "passed": false
+    },
+    {
+      "seed": 29,
+      "complete24": 26,
+      "new_vs_reference_counts": {
+        "same8": 8,
+        "alternating8": 0,
+        "same_direction12": 7,
+        "constant_interval8": 0
+      },
+      "passed": false
+    }
+  ],
+  "pilot_screen_passed": false,
+  "music_quality_verified": false,
+  "installed": false
+}

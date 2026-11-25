@@ -1,0 +1,131 @@
+{
+  "date": "2026-11-25",
+  "ancestor_report_sha256": "a48f12edde47f28cd8dc7fb00d4257d6c98c3515dc8c46978cd6a6516dcae72a",
+  "ancestor_protocol_sha256": "e2d423f9f10eec9d6cdec1e45527ba8283eb89cacfa5a80862f527dbe850e203",
+  "parents": {
+    "old_vocal:17": {
+      "path": "training/research-archives/studio-lieder-v276/old_vocal-17-1024.pt",
+      "sha256": "9c35eb6e29340cc85d132b3fcbfd84533441b335ea8ca233106e25d7179bb6ec"
+    },
+    "expanded:17": {
+      "path": "training/research-archives/studio-lieder-v276/expanded-17-1024.pt",
+      "sha256": "b7c9ec9f45387a670928d2c0a97742fbb84eb610631d1176d9f6429e001560d9"
+    },
+    "old_vocal:29": {
+      "path": "training/research-archives/studio-lieder-v276/old_vocal-29-1024.pt",
+      "sha256": "57d2562831c8b9323275663b52e3f6ab5e8a85eea0ed8ad73bb8fdae597d16dc"
+    },
+    "expanded:29": {
+      "path": "training/research-archives/studio-lieder-v276/expanded-29-1024.pt",
+      "sha256": "afe77c59416aec55903d622b65e8c37fed8bab461369ec94a199389d81a2a3b6"
+    }
+  },
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": [
+    "old_vocal",
+    "expanded"
+  ],
+  "start_update": 1024,
+  "end_update": 3072,
+  "new_updates_per_run": 2048,
+  "actual_new_updates_planned": 8192,
+  "vocab": {
+    "durations": [
+      "1/16",
+      "1/8",
+      "1/6",
+      "1/4",
+      "3/8",
+      "1/2",
+      "3/4",
+      "7/8",
+      "1",
+      "9/8",
+      "5/4",
+      "3/2",
+      "2",
+      "9/4",
+      "3",
+      "43/384",
+      "37/96",
+      "1/3",
+      "4"
+    ],
+    "waits": [
+      "0",
+      "1/4",
+      "1/2",
+      "1",
+      "3/2",
+      "3",
+      "7/2",
+      "45/4",
+      "31/2",
+      "83/2",
+      "91/2",
+      "1/384",
+      "1/8",
+      "1/6",
+      "2/3",
+      "2",
+      "4"
+    ],
+    "deltas": [
+      "1/16",
+      "1/8",
+      "1/6",
+      "1/4",
+      "3/8",
+      "1/2",
+      "3/4",
+      "7/8",
+      "1",
+      "9/8",
+      "5/4",
+      "3/2",
+      "2",
+      "9/4",
+      "4",
+      "9/2",
+      "49/4",
+      "16",
+      "42",
+      "46",
+      "3",
+      "11/96",
+      "37/96",
+      "1/3",
+      "5/6",
+      "7/4",
+      "7/2",
+      "17/4"
+    ]
+  },
+  "gates": {
+    "required_each_seed": true,
+    "all_12_sketches_complete24": true,
+    "zero_same8_and_alternating8": true,
+    "no_new_same4_or_constant_interval8_or_same_direction12_vs_control": true,
+    "dev_lengths": [
+      3,
+      4
+    ],
+    "dev_pitch_CE_not_worse_than_control": true,
+    "dev_pitch_accuracy_max_drop": 0.02,
+    "dev_duration_and_onset_accuracy_max_drop": 0.02,
+    "source_pitch_repeat_and_change_accuracy_max_drop": 0.02,
+    "interpretation": "Pilot screens only; even pass is not broad style/listening certification. Failure is not effective training and never promoted. Comparators share MIDI observation/timing vocab,not identical to installed score-interface parents.",
+    "strict_technical_benefit": "Resolve at least one failed control sketch OR improve short-dev pitch CE by>=0.02; identical results not effective."
+  },
+  "vocal_data_sha256": "3f4d380f89e3a775bef99ddd339ad2bc1a5fd010ea630a1b9717131ac824ecd8",
+  "new_data_sha256": "caff4b51ba65d2cd43775e3f22c06cd1f352158106629f0e1b1181393cab3b75",
+  "real_roster_sha256": "d3cb85a3df04b293987d9120f4fed00060387eeaeb458362cde089774f8f9640",
+  "design": "Continue ALL4actualv276finals including matched controls. Restore model,fullAdamWmoments/counters,oldsourceRNG,complete-source permutation/cursor/RNG,history-lengthRNG,TorchRNG. Same sources/weights/60querymixture/5headloss/lr0.001/clip1/rawargmax. No fresh optimizer or head reset, new feature/data, target replay or decoding change. Fixed3072final;512step recovery checkpoints never selected for outcome. Expanded vocal draws36864total=5.48epochs, control34.58epochs; equal updates not equal source epochs. Prior v159budget continuation improved some source fit but did not solve musicality, not a new universal cure.",
+  "acceptance": "Inherited v276generic gates against matched control, own1024parent and original ancestralinitial, zero direction12/constant8,>=.02added-sourcepitchgain. Same152newrepeat-context16source gate: fewer wrongsame exits than control,continuedaccuracydrop<=.02,no exact exit loss. Additionally frozen26TRAINrealprefix roster fromv279: allcomplete24,no new-vs-referenceSame8/AB8/Direction12/constant8. BOTHseeds, fixedfinal,no gate relaxation/listening claims/installer. Reused source/dev cases not blind.",
+  "limits": "Tests optimization budget in this specific recipe, not proof that more epochs suffice or architecture/dataalone cause failure. All earlier replay/attention/PCGrad/hierarchy failures retained. Existing personal-source rights/canonical alias/exact-only dedup limitations remain.",
+  "installed": false,
+  "promoted": false
+}
