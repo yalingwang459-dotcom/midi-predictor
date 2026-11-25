@@ -1,0 +1,1462 @@
+{
+  "context_length": 16,
+  "positions": 29,
+  "repeat_exit": 16,
+  "repeat_continue": 13,
+  "runs": [
+    {
+      "seed": 17,
+      "arm": "uniform",
+      "checkpoint_sha256": "56fbffc496ba164689143ec9642b98d921f9ac12dd6d7328568f14de942916d1",
+      "exit_exact": 1,
+      "exit_wrongly_same": 13,
+      "continued_exact": 13,
+      "decisions": [
+        {
+          "line": 9,
+          "index": 7,
+          "kind": "repeat_exit",
+          "target": 7,
+          "predicted_interval": 5,
+          "repeat_probability": 0.16545070707798004
+        },
+        {
+          "line": 9,
+          "index": 14,
+          "kind": "repeat_exit",
+          "target": 7,
+          "predicted_interval": 0,
+          "repeat_probability": 0.26401814818382263
+        },
+        {
+          "line": 10,
+          "index": 3,
+          "kind": "repeat_exit",
+          "target": 3,
+          "predicted_interval": 0,
+          "repeat_probability": 0.2137700617313385
+        },
+        {
+          "line": 10,
+          "index": 7,
+          "kind": "repeat_exit",
+          "target": 2,
+          "predicted_interval": 0,
+          "repeat_probability": 0.38626009225845337
+        },
+        {
+          "line": 10,
+          "index": 11,
+          "kind": "repeat_exit",
+          "target": 2,
+          "predicted_interval": -2,
+          "repeat_probability": 0.21729828417301178
+        },
+        {
+          "line": 10,
+          "index": 15,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.4196068048477173
+        },
+        {
+          "line": 10,
+          "index": 16,
+          "kind": "repeat_exit",
+          "target": -2,
+          "predicted_interval": -2,
+          "repeat_probability": 0.23518481850624084
+        },
+        {
+          "line": 11,
+          "index": 35,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.23684178292751312
+        },
+        {
+          "line": 11,
+          "index": 36,
+          "kind": "repeat_exit",
+          "target": 3,
+          "predicted_interval": 0,
+          "repeat_probability": 0.2794504463672638
+        },
+        {
+          "line": 11,
+          "index": 41,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.323265016078949
+        },
+        {
+          "line": 11,
+          "index": 42,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.2816298007965088
+        },
+        {
+          "line": 11,
+          "index": 43,
+          "kind": "repeat_exit",
+          "target": 5,
+          "predicted_interval": 0,
+          "repeat_probability": 0.34305644035339355
+        },
+        {
+          "line": 11,
+          "index": 49,
+          "kind": "repeat_exit",
+          "target": 2,
+          "predicted_interval": 0,
+          "repeat_probability": 0.29444193840026855
+        },
+        {
+          "line": 13,
+          "index": 5,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.3948700726032257
+        },
+        {
+          "line": 13,
+          "index": 6,
+          "kind": "repeat_exit",
+          "target": -1,
+          "predicted_interval": 0,
+          "repeat_probability": 0.3460238575935364
+        },
+        {
+          "line": 17,
+          "index": 6,
+          "kind": "repeat_exit",
+          "target": 5,
+          "predicted_interval": 0,
+          "repeat_probability": 0.3871740400791168
+        },
+        {
+          "line": 20,
+          "index": 35,
+          "kind": "repeat_exit",
+          "target": -5,
+          "predicted_interval": 0,
+          "repeat_probability": 0.2772141098976135
+        },
+        {
+          "line": 20,
+          "index": 52,
+          "kind": "repeat_exit",
+          "target": 5,
+          "predicted_interval": 0,
+          "repeat_probability": 0.389055073261261
+        },
+        {
+          "line": 28,
+          "index": 19,
+          "kind": "repeat_exit",
+          "target": 4,
+          "predicted_interval": 0,
+          "repeat_probability": 0.3060537278652191
+        },
+        {
+          "line": 29,
+          "index": 6,
+          "kind": "repeat_exit",
+          "target": -1,
+          "predicted_interval": 0,
+          "repeat_probability": 0.41442620754241943
+        },
+        {
+          "line": 30,
+          "index": 4,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.427977979183197
+        },
+        {
+          "line": 30,
+          "index": 5,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.40856388211250305
+        },
+        {
+          "line": 30,
+          "index": 6,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.4299421012401581
+        },
+        {
+          "line": 30,
+          "index": 7,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.4161597490310669
+        },
+        {
+          "line": 30,
+          "index": 8,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.43276822566986084
+        },
+        {
+          "line": 30,
+          "index": 9,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.41677913069725037
+        },
+        {
+          "line": 30,
+          "index": 10,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.43256324529647827
+        },
+        {
+          "line": 30,
+          "index": 11,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.4161554276943207
+        },
+        {
+          "line": 30,
+          "index": 12,
+          "kind": "repeat_exit",
+          "target": -1,
+          "predicted_interval": 0,
+          "repeat_probability": 0.43188536167144775
+        }
+      ]
+    },
+    {
+      "seed": 17,
+      "arm": "scheduled_positions",
+      "checkpoint_sha256": "02730a205e9ce7849fa3028ef3f1b8d1fb03476c5f631f97c2a93898e6daa1ba",
+      "exit_exact": 2,
+      "exit_wrongly_same": 8,
+      "continued_exact": 13,
+      "decisions": [
+        {
+          "line": 9,
+          "index": 7,
+          "kind": "repeat_exit",
+          "target": 7,
+          "predicted_interval": 5,
+          "repeat_probability": 0.12280652672052383
+        },
+        {
+          "line": 9,
+          "index": 14,
+          "kind": "repeat_exit",
+          "target": 7,
+          "predicted_interval": 0,
+          "repeat_probability": 0.22217631340026855
+        },
+        {
+          "line": 10,
+          "index": 3,
+          "kind": "repeat_exit",
+          "target": 3,
+          "predicted_interval": 2,
+          "repeat_probability": 0.17928294837474823
+        },
+        {
+          "line": 10,
+          "index": 7,
+          "kind": "repeat_exit",
+          "target": 2,
+          "predicted_interval": 0,
+          "repeat_probability": 0.31928226351737976
+        },
+        {
+          "line": 10,
+          "index": 11,
+          "kind": "repeat_exit",
+          "target": 2,
+          "predicted_interval": 2,
+          "repeat_probability": 0.1588371992111206
+        },
+        {
+          "line": 10,
+          "index": 15,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.3092239797115326
+        },
+        {
+          "line": 10,
+          "index": 16,
+          "kind": "repeat_exit",
+          "target": -2,
+          "predicted_interval": 2,
+          "repeat_probability": 0.13913175463676453
+        },
+        {
+          "line": 11,
+          "index": 35,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.18691454827785492
+        },
+        {
+          "line": 11,
+          "index": 36,
+          "kind": "repeat_exit",
+          "target": 3,
+          "predicted_interval": 5,
+          "repeat_probability": 0.15099722146987915
+        },
+        {
+          "line": 11,
+          "index": 41,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.36341992020606995
+        },
+        {
+          "line": 11,
+          "index": 42,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.17014877498149872
+        },
+        {
+          "line": 11,
+          "index": 43,
+          "kind": "repeat_exit",
+          "target": 5,
+          "predicted_interval": 5,
+          "repeat_probability": 0.13822923600673676
+        },
+        {
+          "line": 11,
+          "index": 49,
+          "kind": "repeat_exit",
+          "target": 2,
+          "predicted_interval": -1,
+          "repeat_probability": 0.2224392592906952
+        },
+        {
+          "line": 13,
+          "index": 5,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.3234007954597473
+        },
+        {
+          "line": 13,
+          "index": 6,
+          "kind": "repeat_exit",
+          "target": -1,
+          "predicted_interval": 0,
+          "repeat_probability": 0.2996232807636261
+        },
+        {
+          "line": 17,
+          "index": 6,
+          "kind": "repeat_exit",
+          "target": 5,
+          "predicted_interval": 0,
+          "repeat_probability": 0.2845287621021271
+        },
+        {
+          "line": 20,
+          "index": 35,
+          "kind": "repeat_exit",
+          "target": -5,
+          "predicted_interval": 5,
+          "repeat_probability": 0.19296377897262573
+        },
+        {
+          "line": 20,
+          "index": 52,
+          "kind": "repeat_exit",
+          "target": 5,
+          "predicted_interval": 0,
+          "repeat_probability": 0.2807808518409729
+        },
+        {
+          "line": 28,
+          "index": 19,
+          "kind": "repeat_exit",
+          "target": 4,
+          "predicted_interval": 0,
+          "repeat_probability": 0.24055325984954834
+        },
+        {
+          "line": 29,
+          "index": 6,
+          "kind": "repeat_exit",
+          "target": -1,
+          "predicted_interval": 0,
+          "repeat_probability": 0.43302541971206665
+        },
+        {
+          "line": 30,
+          "index": 4,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.5716480612754822
+        },
+        {
+          "line": 30,
+          "index": 5,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.44577181339263916
+        },
+        {
+          "line": 30,
+          "index": 6,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.49004682898521423
+        },
+        {
+          "line": 30,
+          "index": 7,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.3774089813232422
+        },
+        {
+          "line": 30,
+          "index": 8,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.4561782479286194
+        },
+        {
+          "line": 30,
+          "index": 9,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.35904794931411743
+        },
+        {
+          "line": 30,
+          "index": 10,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.4503932297229767
+        },
+        {
+          "line": 30,
+          "index": 11,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.3568781614303589
+        },
+        {
+          "line": 30,
+          "index": 12,
+          "kind": "repeat_exit",
+          "target": -1,
+          "predicted_interval": 0,
+          "repeat_probability": 0.4513700604438782
+        }
+      ]
+    },
+    {
+      "seed": 17,
+      "arm": "covered_context",
+      "checkpoint_sha256": "e2d0e158bcfcac248840f9c61fc7cefc0c00347a75e36ba1b2b2e2518f6238bd",
+      "exit_exact": 3,
+      "exit_wrongly_same": 6,
+      "continued_exact": 11,
+      "decisions": [
+        {
+          "line": 9,
+          "index": 7,
+          "kind": "repeat_exit",
+          "target": 7,
+          "predicted_interval": 5,
+          "repeat_probability": 0.11914335936307907
+        },
+        {
+          "line": 9,
+          "index": 14,
+          "kind": "repeat_exit",
+          "target": 7,
+          "predicted_interval": 0,
+          "repeat_probability": 0.2137615829706192
+        },
+        {
+          "line": 10,
+          "index": 3,
+          "kind": "repeat_exit",
+          "target": 3,
+          "predicted_interval": 2,
+          "repeat_probability": 0.14719022810459137
+        },
+        {
+          "line": 10,
+          "index": 7,
+          "kind": "repeat_exit",
+          "target": 2,
+          "predicted_interval": 0,
+          "repeat_probability": 0.2865906357765198
+        },
+        {
+          "line": 10,
+          "index": 11,
+          "kind": "repeat_exit",
+          "target": 2,
+          "predicted_interval": 2,
+          "repeat_probability": 0.1275102198123932
+        },
+        {
+          "line": 10,
+          "index": 15,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.30836039781570435
+        },
+        {
+          "line": 10,
+          "index": 16,
+          "kind": "repeat_exit",
+          "target": -2,
+          "predicted_interval": 2,
+          "repeat_probability": 0.11065889894962311
+        },
+        {
+          "line": 11,
+          "index": 35,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 5,
+          "repeat_probability": 0.17854838073253632
+        },
+        {
+          "line": 11,
+          "index": 36,
+          "kind": "repeat_exit",
+          "target": 3,
+          "predicted_interval": 5,
+          "repeat_probability": 0.13665321469306946
+        },
+        {
+          "line": 11,
+          "index": 41,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.35922062397003174
+        },
+        {
+          "line": 11,
+          "index": 42,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 3,
+          "repeat_probability": 0.1363941878080368
+        },
+        {
+          "line": 11,
+          "index": 43,
+          "kind": "repeat_exit",
+          "target": 5,
+          "predicted_interval": 5,
+          "repeat_probability": 0.10902219265699387
+        },
+        {
+          "line": 11,
+          "index": 49,
+          "kind": "repeat_exit",
+          "target": 2,
+          "predicted_interval": -1,
+          "repeat_probability": 0.19068637490272522
+        },
+        {
+          "line": 13,
+          "index": 5,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.30339112877845764
+        },
+        {
+          "line": 13,
+          "index": 6,
+          "kind": "repeat_exit",
+          "target": -1,
+          "predicted_interval": 0,
+          "repeat_probability": 0.2632081210613251
+        },
+        {
+          "line": 17,
+          "index": 6,
+          "kind": "repeat_exit",
+          "target": 5,
+          "predicted_interval": 0,
+          "repeat_probability": 0.24321889877319336
+        },
+        {
+          "line": 20,
+          "index": 35,
+          "kind": "repeat_exit",
+          "target": -5,
+          "predicted_interval": 5,
+          "repeat_probability": 0.16494058072566986
+        },
+        {
+          "line": 20,
+          "index": 52,
+          "kind": "repeat_exit",
+          "target": 5,
+          "predicted_interval": 5,
+          "repeat_probability": 0.23137369751930237
+        },
+        {
+          "line": 28,
+          "index": 19,
+          "kind": "repeat_exit",
+          "target": 4,
+          "predicted_interval": 2,
+          "repeat_probability": 0.21093593537807465
+        },
+        {
+          "line": 29,
+          "index": 6,
+          "kind": "repeat_exit",
+          "target": -1,
+          "predicted_interval": 0,
+          "repeat_probability": 0.4564957916736603
+        },
+        {
+          "line": 30,
+          "index": 4,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.6427035927772522
+        },
+        {
+          "line": 30,
+          "index": 5,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.5467340350151062
+        },
+        {
+          "line": 30,
+          "index": 6,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.587547242641449
+        },
+        {
+          "line": 30,
+          "index": 7,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.4759451746940613
+        },
+        {
+          "line": 30,
+          "index": 8,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.5313830375671387
+        },
+        {
+          "line": 30,
+          "index": 9,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.42730504274368286
+        },
+        {
+          "line": 30,
+          "index": 10,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.5055292844772339
+        },
+        {
+          "line": 30,
+          "index": 11,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.4100477695465088
+        },
+        {
+          "line": 30,
+          "index": 12,
+          "kind": "repeat_exit",
+          "target": -1,
+          "predicted_interval": 0,
+          "repeat_probability": 0.5000973343849182
+        }
+      ]
+    },
+    {
+      "seed": 29,
+      "arm": "uniform",
+      "checkpoint_sha256": "84dac242b1b824b7c167f997ecbaa04ae23249fd09563bba64609a7486b70649",
+      "exit_exact": 1,
+      "exit_wrongly_same": 14,
+      "continued_exact": 11,
+      "decisions": [
+        {
+          "line": 9,
+          "index": 7,
+          "kind": "repeat_exit",
+          "target": 7,
+          "predicted_interval": 0,
+          "repeat_probability": 0.3160940110683441
+        },
+        {
+          "line": 9,
+          "index": 14,
+          "kind": "repeat_exit",
+          "target": 7,
+          "predicted_interval": 0,
+          "repeat_probability": 0.4436195492744446
+        },
+        {
+          "line": 10,
+          "index": 3,
+          "kind": "repeat_exit",
+          "target": 3,
+          "predicted_interval": 0,
+          "repeat_probability": 0.25446411967277527
+        },
+        {
+          "line": 10,
+          "index": 7,
+          "kind": "repeat_exit",
+          "target": 2,
+          "predicted_interval": 0,
+          "repeat_probability": 0.4497738480567932
+        },
+        {
+          "line": 10,
+          "index": 11,
+          "kind": "repeat_exit",
+          "target": 2,
+          "predicted_interval": -2,
+          "repeat_probability": 0.22605076432228088
+        },
+        {
+          "line": 10,
+          "index": 15,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.38700082898139954
+        },
+        {
+          "line": 10,
+          "index": 16,
+          "kind": "repeat_exit",
+          "target": -2,
+          "predicted_interval": -2,
+          "repeat_probability": 0.18554618954658508
+        },
+        {
+          "line": 11,
+          "index": 35,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": -2,
+          "repeat_probability": 0.21337097883224487
+        },
+        {
+          "line": 11,
+          "index": 36,
+          "kind": "repeat_exit",
+          "target": 3,
+          "predicted_interval": 0,
+          "repeat_probability": 0.32045093178749084
+        },
+        {
+          "line": 11,
+          "index": 41,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.3089791238307953
+        },
+        {
+          "line": 11,
+          "index": 42,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": -2,
+          "repeat_probability": 0.20911607146263123
+        },
+        {
+          "line": 11,
+          "index": 43,
+          "kind": "repeat_exit",
+          "target": 5,
+          "predicted_interval": 0,
+          "repeat_probability": 0.2999013662338257
+        },
+        {
+          "line": 11,
+          "index": 49,
+          "kind": "repeat_exit",
+          "target": 2,
+          "predicted_interval": 0,
+          "repeat_probability": 0.26819950342178345
+        },
+        {
+          "line": 13,
+          "index": 5,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.30263978242874146
+        },
+        {
+          "line": 13,
+          "index": 6,
+          "kind": "repeat_exit",
+          "target": -1,
+          "predicted_interval": 0,
+          "repeat_probability": 0.3015736937522888
+        },
+        {
+          "line": 17,
+          "index": 6,
+          "kind": "repeat_exit",
+          "target": 5,
+          "predicted_interval": 0,
+          "repeat_probability": 0.34060537815093994
+        },
+        {
+          "line": 20,
+          "index": 35,
+          "kind": "repeat_exit",
+          "target": -5,
+          "predicted_interval": 0,
+          "repeat_probability": 0.4115632176399231
+        },
+        {
+          "line": 20,
+          "index": 52,
+          "kind": "repeat_exit",
+          "target": 5,
+          "predicted_interval": 0,
+          "repeat_probability": 0.3559229373931885
+        },
+        {
+          "line": 28,
+          "index": 19,
+          "kind": "repeat_exit",
+          "target": 4,
+          "predicted_interval": 0,
+          "repeat_probability": 0.32372093200683594
+        },
+        {
+          "line": 29,
+          "index": 6,
+          "kind": "repeat_exit",
+          "target": -1,
+          "predicted_interval": 0,
+          "repeat_probability": 0.5403848886489868
+        },
+        {
+          "line": 30,
+          "index": 4,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.5016846060752869
+        },
+        {
+          "line": 30,
+          "index": 5,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.6435538530349731
+        },
+        {
+          "line": 30,
+          "index": 6,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.5492810606956482
+        },
+        {
+          "line": 30,
+          "index": 7,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.6573222875595093
+        },
+        {
+          "line": 30,
+          "index": 8,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.543145477771759
+        },
+        {
+          "line": 30,
+          "index": 9,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.6562145948410034
+        },
+        {
+          "line": 30,
+          "index": 10,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.5429775714874268
+        },
+        {
+          "line": 30,
+          "index": 11,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.6571601629257202
+        },
+        {
+          "line": 30,
+          "index": 12,
+          "kind": "repeat_exit",
+          "target": -1,
+          "predicted_interval": 0,
+          "repeat_probability": 0.5444937348365784
+        }
+      ]
+    },
+    {
+      "seed": 29,
+      "arm": "scheduled_positions",
+      "checkpoint_sha256": "585df36e85471bfcb8591c156a66ca3a92e93029dbb0ed222c04bb9a7c37af6c",
+      "exit_exact": 1,
+      "exit_wrongly_same": 13,
+      "continued_exact": 11,
+      "decisions": [
+        {
+          "line": 9,
+          "index": 7,
+          "kind": "repeat_exit",
+          "target": 7,
+          "predicted_interval": 0,
+          "repeat_probability": 0.22718170285224915
+        },
+        {
+          "line": 9,
+          "index": 14,
+          "kind": "repeat_exit",
+          "target": 7,
+          "predicted_interval": 0,
+          "repeat_probability": 0.3903789222240448
+        },
+        {
+          "line": 10,
+          "index": 3,
+          "kind": "repeat_exit",
+          "target": 3,
+          "predicted_interval": -2,
+          "repeat_probability": 0.17625676095485687
+        },
+        {
+          "line": 10,
+          "index": 7,
+          "kind": "repeat_exit",
+          "target": 2,
+          "predicted_interval": 0,
+          "repeat_probability": 0.4389003813266754
+        },
+        {
+          "line": 10,
+          "index": 11,
+          "kind": "repeat_exit",
+          "target": 2,
+          "predicted_interval": -2,
+          "repeat_probability": 0.1600932776927948
+        },
+        {
+          "line": 10,
+          "index": 15,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.3430645763874054
+        },
+        {
+          "line": 10,
+          "index": 16,
+          "kind": "repeat_exit",
+          "target": -2,
+          "predicted_interval": -2,
+          "repeat_probability": 0.14214089512825012
+        },
+        {
+          "line": 11,
+          "index": 35,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": -2,
+          "repeat_probability": 0.18091893196105957
+        },
+        {
+          "line": 11,
+          "index": 36,
+          "kind": "repeat_exit",
+          "target": 3,
+          "predicted_interval": 0,
+          "repeat_probability": 0.22352828085422516
+        },
+        {
+          "line": 11,
+          "index": 41,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.3631373643875122
+        },
+        {
+          "line": 11,
+          "index": 42,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": -2,
+          "repeat_probability": 0.20840458571910858
+        },
+        {
+          "line": 11,
+          "index": 43,
+          "kind": "repeat_exit",
+          "target": 5,
+          "predicted_interval": 0,
+          "repeat_probability": 0.28838151693344116
+        },
+        {
+          "line": 11,
+          "index": 49,
+          "kind": "repeat_exit",
+          "target": 2,
+          "predicted_interval": 0,
+          "repeat_probability": 0.1946830451488495
+        },
+        {
+          "line": 13,
+          "index": 5,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.31197309494018555
+        },
+        {
+          "line": 13,
+          "index": 6,
+          "kind": "repeat_exit",
+          "target": -1,
+          "predicted_interval": 0,
+          "repeat_probability": 0.2639712691307068
+        },
+        {
+          "line": 17,
+          "index": 6,
+          "kind": "repeat_exit",
+          "target": 5,
+          "predicted_interval": 0,
+          "repeat_probability": 0.30158355832099915
+        },
+        {
+          "line": 20,
+          "index": 35,
+          "kind": "repeat_exit",
+          "target": -5,
+          "predicted_interval": 0,
+          "repeat_probability": 0.4078507125377655
+        },
+        {
+          "line": 20,
+          "index": 52,
+          "kind": "repeat_exit",
+          "target": 5,
+          "predicted_interval": 0,
+          "repeat_probability": 0.31932199001312256
+        },
+        {
+          "line": 28,
+          "index": 19,
+          "kind": "repeat_exit",
+          "target": 4,
+          "predicted_interval": 0,
+          "repeat_probability": 0.35498473048210144
+        },
+        {
+          "line": 29,
+          "index": 6,
+          "kind": "repeat_exit",
+          "target": -1,
+          "predicted_interval": 0,
+          "repeat_probability": 0.6226425766944885
+        },
+        {
+          "line": 30,
+          "index": 4,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.6117803454399109
+        },
+        {
+          "line": 30,
+          "index": 5,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.7154675126075745
+        },
+        {
+          "line": 30,
+          "index": 6,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.6521662473678589
+        },
+        {
+          "line": 30,
+          "index": 7,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.727034330368042
+        },
+        {
+          "line": 30,
+          "index": 8,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.6502158641815186
+        },
+        {
+          "line": 30,
+          "index": 9,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.725532054901123
+        },
+        {
+          "line": 30,
+          "index": 10,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.6485170125961304
+        },
+        {
+          "line": 30,
+          "index": 11,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.7244632244110107
+        },
+        {
+          "line": 30,
+          "index": 12,
+          "kind": "repeat_exit",
+          "target": -1,
+          "predicted_interval": 0,
+          "repeat_probability": 0.647046685218811
+        }
+      ]
+    },
+    {
+      "seed": 29,
+      "arm": "covered_context",
+      "checkpoint_sha256": "84bcefb876c5e77e28580f6f41b8ec21912d8f41357a883e6dd185252d7acc12",
+      "exit_exact": 2,
+      "exit_wrongly_same": 11,
+      "continued_exact": 11,
+      "decisions": [
+        {
+          "line": 9,
+          "index": 7,
+          "kind": "repeat_exit",
+          "target": 7,
+          "predicted_interval": 0,
+          "repeat_probability": 0.18248552083969116
+        },
+        {
+          "line": 9,
+          "index": 14,
+          "kind": "repeat_exit",
+          "target": 7,
+          "predicted_interval": 0,
+          "repeat_probability": 0.3204469084739685
+        },
+        {
+          "line": 10,
+          "index": 3,
+          "kind": "repeat_exit",
+          "target": 3,
+          "predicted_interval": 2,
+          "repeat_probability": 0.14596238732337952
+        },
+        {
+          "line": 10,
+          "index": 7,
+          "kind": "repeat_exit",
+          "target": 2,
+          "predicted_interval": 0,
+          "repeat_probability": 0.3908117115497589
+        },
+        {
+          "line": 10,
+          "index": 11,
+          "kind": "repeat_exit",
+          "target": 2,
+          "predicted_interval": -2,
+          "repeat_probability": 0.12132163345813751
+        },
+        {
+          "line": 10,
+          "index": 15,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.302259624004364
+        },
+        {
+          "line": 10,
+          "index": 16,
+          "kind": "repeat_exit",
+          "target": -2,
+          "predicted_interval": -2,
+          "repeat_probability": 0.13383281230926514
+        },
+        {
+          "line": 11,
+          "index": 35,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": -2,
+          "repeat_probability": 0.12939774990081787
+        },
+        {
+          "line": 11,
+          "index": 36,
+          "kind": "repeat_exit",
+          "target": 3,
+          "predicted_interval": -2,
+          "repeat_probability": 0.13197804987430573
+        },
+        {
+          "line": 11,
+          "index": 41,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.3013356924057007
+        },
+        {
+          "line": 11,
+          "index": 42,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": -2,
+          "repeat_probability": 0.1891794353723526
+        },
+        {
+          "line": 11,
+          "index": 43,
+          "kind": "repeat_exit",
+          "target": 5,
+          "predicted_interval": 0,
+          "repeat_probability": 0.21320568025112152
+        },
+        {
+          "line": 11,
+          "index": 49,
+          "kind": "repeat_exit",
+          "target": 2,
+          "predicted_interval": 2,
+          "repeat_probability": 0.14525364339351654
+        },
+        {
+          "line": 13,
+          "index": 5,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.28736159205436707
+        },
+        {
+          "line": 13,
+          "index": 6,
+          "kind": "repeat_exit",
+          "target": -1,
+          "predicted_interval": 0,
+          "repeat_probability": 0.22284600138664246
+        },
+        {
+          "line": 17,
+          "index": 6,
+          "kind": "repeat_exit",
+          "target": 5,
+          "predicted_interval": 0,
+          "repeat_probability": 0.22847221791744232
+        },
+        {
+          "line": 20,
+          "index": 35,
+          "kind": "repeat_exit",
+          "target": -5,
+          "predicted_interval": 0,
+          "repeat_probability": 0.36662405729293823
+        },
+        {
+          "line": 20,
+          "index": 52,
+          "kind": "repeat_exit",
+          "target": 5,
+          "predicted_interval": 0,
+          "repeat_probability": 0.23760315775871277
+        },
+        {
+          "line": 28,
+          "index": 19,
+          "kind": "repeat_exit",
+          "target": 4,
+          "predicted_interval": 0,
+          "repeat_probability": 0.32143843173980713
+        },
+        {
+          "line": 29,
+          "index": 6,
+          "kind": "repeat_exit",
+          "target": -1,
+          "predicted_interval": 0,
+          "repeat_probability": 0.6091544032096863
+        },
+        {
+          "line": 30,
+          "index": 4,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.6059993505477905
+        },
+        {
+          "line": 30,
+          "index": 5,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.7216112017631531
+        },
+        {
+          "line": 30,
+          "index": 6,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.6555171608924866
+        },
+        {
+          "line": 30,
+          "index": 7,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.7364316582679749
+        },
+        {
+          "line": 30,
+          "index": 8,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.6579007506370544
+        },
+        {
+          "line": 30,
+          "index": 9,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.7359879612922668
+        },
+        {
+          "line": 30,
+          "index": 10,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.65730881690979
+        },
+        {
+          "line": 30,
+          "index": 11,
+          "kind": "repeat_continue",
+          "target": 0,
+          "predicted_interval": 0,
+          "repeat_probability": 0.7350479960441589
+        },
+        {
+          "line": 30,
+          "index": 12,
+          "kind": "repeat_exit",
+          "target": -1,
+          "predicted_interval": 0,
+          "repeat_probability": 0.6559433341026306
+        }
+      ]
+    }
+  ],
+  "optimizer_updates": 0,
+  "scope": "Post-trial TRAINsource diagnostic, not independent generalization/music-quality validation. Fixed four endpoints, no model or acceptance changes."
+}

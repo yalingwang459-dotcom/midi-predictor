@@ -1,0 +1,106 @@
+{
+  "complete": true,
+  "new_updates_verified": 1024,
+  "reused_control_updates_verified": 512,
+  "all6endpoints_and2parents_recoverable": true,
+  "uniform_controls_byte_identical": true,
+  "initial_models_match_controls": true,
+  "source_exposure": [
+    {
+      "seed": 17,
+      "arm": "scheduled_positions",
+      "visible_draws": {
+        "repeat_exit": 162,
+        "repeat_continue": 155
+      },
+      "distinct_visible": {
+        "repeat_exit": 16,
+        "repeat_continue": 13
+      }
+    },
+    {
+      "seed": 17,
+      "arm": "covered_context",
+      "visible_draws": {
+        "repeat_continue": 255,
+        "repeat_exit": 294
+      },
+      "distinct_visible": {
+        "repeat_exit": 16,
+        "repeat_continue": 13
+      }
+    },
+    {
+      "seed": 29,
+      "arm": "scheduled_positions",
+      "visible_draws": {
+        "repeat_continue": 174,
+        "repeat_exit": 178
+      },
+      "distinct_visible": {
+        "repeat_exit": 16,
+        "repeat_continue": 13
+      }
+    },
+    {
+      "seed": 29,
+      "arm": "covered_context",
+      "visible_draws": {
+        "repeat_continue": 262,
+        "repeat_exit": 295
+      },
+      "distinct_visible": {
+        "repeat_exit": 16,
+        "repeat_continue": 13
+      }
+    }
+  ],
+  "source_audit_order": [
+    "uniform",
+    "scheduled_positions",
+    "covered_context"
+  ],
+  "source_audit": [
+    {
+      "seed": 17,
+      "exit_wrongly_same": [
+        13,
+        8,
+        6
+      ],
+      "exit_exact": [
+        1,
+        2,
+        3
+      ],
+      "continued_exact": [
+        13,
+        13,
+        11
+      ],
+      "additional_source_gate": false
+    },
+    {
+      "seed": 29,
+      "exit_wrongly_same": [
+        14,
+        13,
+        11
+      ],
+      "exit_exact": [
+        1,
+        1,
+        2
+      ],
+      "continued_exact": [
+        11,
+        11,
+        11
+      ],
+      "additional_source_gate": true
+    }
+  ],
+  "pilot_screen_passed": false,
+  "music_quality_verified": false,
+  "installed": false
+}

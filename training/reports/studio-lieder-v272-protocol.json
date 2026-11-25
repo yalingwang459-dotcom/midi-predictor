@@ -1,0 +1,244 @@
+{
+  "date": "2026-11-25",
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": [
+    "scheduled_positions",
+    "covered_context"
+  ],
+  "updates_per_run": 256,
+  "batch_size": 60,
+  "learning_rate": 0.001,
+  "parents": {
+    "17": "1a4ed63a9cdb2a15f099ebd68bdc9ab70fcf5760985546d2ac8b02b6ed3bbe35",
+    "29": "b75cbd17a77b10a0775579c290fbd7ca824c440029f41a37df09fcadea42c329"
+  },
+  "vocab": {
+    "durations": [
+      "1/16",
+      "1/8",
+      "1/6",
+      "1/4",
+      "3/8",
+      "1/2",
+      "3/4",
+      "7/8",
+      "1",
+      "9/8",
+      "5/4",
+      "3/2",
+      "2",
+      "9/4",
+      "3",
+      "43/384",
+      "37/96",
+      "1/3",
+      "4"
+    ],
+    "waits": [
+      "0",
+      "1/4",
+      "1/2",
+      "1",
+      "3/2",
+      "3",
+      "7/2",
+      "45/4",
+      "31/2",
+      "83/2",
+      "91/2",
+      "1/384",
+      "1/8",
+      "1/6",
+      "2/3",
+      "2",
+      "4"
+    ],
+    "deltas": [
+      "1/16",
+      "1/8",
+      "1/6",
+      "1/4",
+      "3/8",
+      "1/2",
+      "3/4",
+      "7/8",
+      "1",
+      "9/8",
+      "5/4",
+      "3/2",
+      "2",
+      "9/4",
+      "4",
+      "9/2",
+      "49/4",
+      "16",
+      "42",
+      "46",
+      "3",
+      "11/96",
+      "37/96",
+      "1/3",
+      "5/6",
+      "7/4",
+      "7/2",
+      "17/4"
+    ]
+  },
+  "gates": {
+    "required_each_seed": true,
+    "all_12_sketches_complete24": true,
+    "zero_same8_and_alternating8": true,
+    "no_new_same4_or_constant_interval8_or_same_direction12_vs_control": true,
+    "dev_lengths": [
+      3,
+      4
+    ],
+    "dev_pitch_CE_not_worse_than_control": true,
+    "dev_pitch_accuracy_max_drop": 0.02,
+    "dev_duration_and_onset_accuracy_max_drop": 0.02,
+    "source_pitch_repeat_and_change_accuracy_max_drop": 0.02,
+    "interpretation": "Pilot screens only; even pass is not broad style/listening certification. Failure is not effective training and never promoted. Comparators share MIDI observation/timing vocab,not identical to installed score-interface parents.",
+    "strict_technical_benefit": "Resolve at least one failed control sketch OR improve short-dev pitch CE by>=0.02; identical results not effective."
+  },
+  "candidate_sha256": "3f4d380f89e3a775bef99ddd339ad2bc1a5fd010ea630a1b9717131ac824ecd8",
+  "source_audit_sha256": "7c7105a1bd915fbe72d60f2b30f8650424ae47bcffecd982f43dcda1262d7f61",
+  "control_report_sha256": "18fea3fde23125ea402e7ac68f862ef4a3958005c5b95f3b23c0e7b2ddf4096b",
+  "controls": [
+    {
+      "seed": 17,
+      "checkpoint_sha256": "56fbffc496ba164689143ec9642b98d921f9ac12dd6d7328568f14de942916d1"
+    },
+    {
+      "seed": 29,
+      "checkpoint_sha256": "84dac242b1b824b7c167f997ecbaa04ae23249fd09563bba64609a7486b70649"
+    }
+  ],
+  "coverage_positions": [
+    [
+      11,
+      35
+    ],
+    [
+      20,
+      35
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      28,
+      19
+    ],
+    [
+      20,
+      52
+    ],
+    [
+      11,
+      43
+    ],
+    [
+      13,
+      6
+    ],
+    [
+      30,
+      6
+    ],
+    [
+      11,
+      49
+    ],
+    [
+      10,
+      7
+    ],
+    [
+      30,
+      11
+    ],
+    [
+      30,
+      9
+    ],
+    [
+      30,
+      10
+    ],
+    [
+      30,
+      5
+    ],
+    [
+      30,
+      7
+    ],
+    [
+      10,
+      15
+    ],
+    [
+      17,
+      6
+    ],
+    [
+      9,
+      14
+    ],
+    [
+      10,
+      16
+    ],
+    [
+      9,
+      7
+    ],
+    [
+      30,
+      4
+    ],
+    [
+      29,
+      6
+    ],
+    [
+      30,
+      8
+    ],
+    [
+      11,
+      41
+    ],
+    [
+      11,
+      42
+    ],
+    [
+      11,
+      36
+    ],
+    [
+      30,
+      12
+    ],
+    [
+      13,
+      5
+    ],
+    [
+      10,
+      3
+    ]
+  ],
+  "design": "Same v240 parents/shared v261vocab/AdamW0.001/clip1/source5headCE/raw argmax and RNG draws as v269 expanded. Reuse its two exact 256update uniform controls, do not retrain for luck. Two new arms each256updates. Both keep48legacy+first10new uniform queries, replace final2new slots by fixed hash-ordered cycle of all29 real four-samepitch contexts. scheduled_positions retains overwritten slot requestedLENGTHS; covered_context uses16 for those SAMEsource targets, preserving first10andold histories. This pair isolates scheduled-context intervention given identical position exposure. Versus uniform, schedule changes target distribution as well as coverage. No note/target modification, inferred END, output rule or ranking loss.",
+  "admission": "Same finite personal-research41vocalspan1066target pilot as v269. Source/license/canonical-alias/dedup limitations retained; not instrumental gold or commercial weight clearance. Real repeats13 and exits16 all preserved.",
+  "acceptance": "Both covered seeds pass unchanged generic gates against uniform control and scheduled_positions final and own parent, no direction12/constant8 cases, >=.02new-source pitch gain vsuniform. Additional source29context16history audit: fewer wrongly_same exits than both controls, no loss of correct continuations vsuniform, no loss of exact exit accuracy vsuniform. Fixedfinal256, no seed/checkpoint choice or gate relaxation. Reused12sketches/Grieg dev not blind; no automatic installer or musicality claim.",
+  "limits": "Previous replay/count/contrast/PCGrad trials failed. This is a bounded exposure/context hypothesis test, not a promised cure or architectural cause proof. Uniform control has512previous updates; new arms1024newupdates. Old/new query budget60unchanged.",
+  "training_admitted": "research_trial_only",
+  "installed": false,
+  "promoted": false
+}
