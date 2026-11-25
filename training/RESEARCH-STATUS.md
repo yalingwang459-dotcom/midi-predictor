@@ -1,5 +1,8 @@
 # Current one-note MIDI research status
 
+Latest engineering verification (2026-11-25): **v284 native preview transactions**, see [NOTOCHORD-V284.md](NOTOCHORD-V284.md). Full model runtime + CPU RNG rollback, 96 exact accepted pairs against replay, 12 undo/redo rebuild stale checks, injected partial-preview failure. Research primitive only, not Studio integration. Zero training or musicality improvement; v282 repetition failures remain.
+
+
 Latest engineering diagnostic (2026-11-25): **v283 accepted-state caching**, see [NOTOCHORD-V283.md](NOTOCHORD-V283.md). 96 native pairs exactly match full replay under paired per-request RNG. Exploratory server incremental P95 16.44ms, not Mac/UI latency. Preview/cancel/edit transactions unverified. Zero training; v282 repetition failures unchanged.
 
 
