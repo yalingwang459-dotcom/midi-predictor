@@ -1,0 +1,41 @@
+{
+  "candidate_sha256": "3f4d380f89e3a775bef99ddd339ad2bc1a5fd010ea630a1b9717131ac824ecd8",
+  "parent_protocol_sha256": "e992fb70f311c98c91cd9ccf3194f5955a9d6e5bfb39e7acd67399ddd36d6275",
+  "models": [
+    {
+      "arm": "legacy_only",
+      "seed": 17,
+      "sha256": "0f183874a9fbfaf872548d90ed7045f952da62c338c7d32a413b320e3793297c"
+    },
+    {
+      "arm": "expanded",
+      "seed": 17,
+      "sha256": "56fbffc496ba164689143ec9642b98d921f9ac12dd6d7328568f14de942916d1"
+    },
+    {
+      "arm": "legacy_only",
+      "seed": 29,
+      "sha256": "6ed7302524277f3e090a14b5bfb6282068483e102d77ab4fb69e7dfc47683382"
+    },
+    {
+      "arm": "expanded",
+      "seed": 29,
+      "sha256": "84dac242b1b824b7c167f997ecbaa04ae23249fd09563bba64609a7486b70649"
+    }
+  ],
+  "history_length": 16,
+  "counts": {
+    "other": 1037,
+    "repeat_exit": 16,
+    "repeat_continue": 13
+  },
+  "new_source_sampling_mass": {
+    "other": 0.9657189769742681,
+    "repeat_exit": 0.01205627669830494,
+    "repeat_continue": 0.02222474632742693
+  },
+  "design": "All1066 real new-source targets. Partition by source four-same-pitch exit/continue or other, even for other repeated patterns. Collectionuniform/targetuniform weights as v269 new-source branch. Fixed16-history ONLY, not actual mixture of seven training lengths, not legacy80percent or AdamW update. Compute source group-conditional mean pitchCE and full five-headCE gradients, then sampling-mass-weighted new-source-only gradient. No fit, surgery, replay or decoding changes.",
+  "interpretation": "Negative cosine/directional dot is local gradient interference for this finite objective, not proof of architectural inability, causal explanation of the whole training trajectory, or warrant to repeat prior failed PCGrad. Taylor derivatives are not actual loss changes. Model weights remain unchanged.",
+  "optimizer_updates": 0,
+  "installed": false
+}

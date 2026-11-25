@@ -1,0 +1,335 @@
+{
+  "complete": true,
+  "protocol_sha256": "38319e4ec5e915aa34aa6a59a228522f9dd6c50cd63a11fe0e67dff29815b503",
+  "gradients_sha256": "7876efe56085198e962b0be79679fdf146de83d33a36f4962de8f47edbc5dd1d",
+  "runs": [
+    {
+      "arm": "legacy_only",
+      "seed": 17,
+      "checkpoint_sha256": "0f183874a9fbfaf872548d90ed7045f952da62c338c7d32a413b320e3793297c",
+      "losses": {
+        "pitch:other": 2.9340591840445995,
+        "pitch:repeat_exit": 3.2732770442962646,
+        "pitch:repeat_continue": 2.2690765857696533,
+        "full:other": 4.018321838229895,
+        "full:repeat_exit": 4.438906669616699,
+        "full:repeat_continue": 3.8838188648223877
+      },
+      "statistics": [
+        {
+          "objective": "pitch",
+          "section": "shared",
+          "exit_norm": 6.4740744055400326,
+          "continue_norm": 4.304312735578873,
+          "other_norm": 0.7521644196735177,
+          "exit_continue_cosine": -0.183815627884222,
+          "exit_vs_total_directional_dot": 0.31623798765370514,
+          "exit_vs_repeat_continue_weighted_dot": -0.11384153660682877,
+          "exit_vs_other_weighted_dot": -0.0752429098809395
+        },
+        {
+          "objective": "pitch",
+          "section": "pitch_head",
+          "exit_norm": 2.7668256069840638,
+          "continue_norm": 5.240210711257492,
+          "other_norm": 0.6775864110622208,
+          "exit_continue_cosine": -0.1142377769646603,
+          "exit_vs_total_directional_dot": 0.24743195381435126,
+          "exit_vs_repeat_continue_weighted_dot": -0.03681095569460913,
+          "exit_vs_other_weighted_dot": 0.19194820587963973
+        },
+        {
+          "objective": "pitch",
+          "section": "timing_role_heads",
+          "exit_norm": 0.0,
+          "continue_norm": 0.0,
+          "other_norm": 0.0,
+          "exit_continue_cosine": null,
+          "exit_vs_total_directional_dot": 0.0,
+          "exit_vs_repeat_continue_weighted_dot": 0.0,
+          "exit_vs_other_weighted_dot": 0.0
+        },
+        {
+          "objective": "full",
+          "section": "shared",
+          "exit_norm": 7.1793694717710155,
+          "continue_norm": 4.353695780534057,
+          "other_norm": 0.9392599759423497,
+          "exit_continue_cosine": -0.14887792713057235,
+          "exit_vs_total_directional_dot": -0.05324926628346872,
+          "exit_vs_repeat_continue_weighted_dot": -0.10342166111509844,
+          "exit_vs_other_weighted_dot": -0.571248446647897
+        },
+        {
+          "objective": "full",
+          "section": "pitch_head",
+          "exit_norm": 2.7668256069840638,
+          "continue_norm": 5.240210711257492,
+          "other_norm": 0.6775864110622208,
+          "exit_continue_cosine": -0.1142377769646603,
+          "exit_vs_total_directional_dot": 0.24743195381435126,
+          "exit_vs_repeat_continue_weighted_dot": -0.03681095569460913,
+          "exit_vs_other_weighted_dot": 0.19194820587963973
+        },
+        {
+          "objective": "full",
+          "section": "timing_role_heads",
+          "exit_norm": 1.1401938926776818,
+          "continue_norm": 1.3928299352437798,
+          "other_norm": 0.3903299332796477,
+          "exit_continue_cosine": 0.27683361866330497,
+          "exit_vs_total_directional_dot": 0.11647908086799419,
+          "exit_vs_repeat_continue_weighted_dot": 0.009770852224135804,
+          "exit_vs_other_weighted_dot": 0.09103456121129319
+        }
+      ]
+    },
+    {
+      "arm": "expanded",
+      "seed": 17,
+      "checkpoint_sha256": "56fbffc496ba164689143ec9642b98d921f9ac12dd6d7328568f14de942916d1",
+      "losses": {
+        "pitch:other": 2.497228417545557,
+        "pitch:repeat_exit": 3.0843334197998047,
+        "pitch:repeat_continue": 0.8947187662124634,
+        "full:other": 3.3945726938545704,
+        "full:repeat_exit": 4.030101776123047,
+        "full:repeat_continue": 1.9844789505004883
+      },
+      "statistics": [
+        {
+          "objective": "pitch",
+          "section": "shared",
+          "exit_norm": 6.07910964839671,
+          "continue_norm": 2.5546727967892866,
+          "other_norm": 0.4893094939221362,
+          "exit_continue_cosine": -0.3505515442676384,
+          "exit_vs_total_directional_dot": -0.2877580976297869,
+          "exit_vs_repeat_continue_weighted_dot": -0.12099403427268773,
+          "exit_vs_other_weighted_dot": -0.6123106904591404
+        },
+        {
+          "objective": "pitch",
+          "section": "pitch_head",
+          "exit_norm": 3.206441568670165,
+          "continue_norm": 3.450330071259839,
+          "other_norm": 0.4004686098813471,
+          "exit_continue_cosine": -0.5411743819585128,
+          "exit_vs_total_directional_dot": -0.1682367736792018,
+          "exit_vs_repeat_continue_weighted_dot": -0.13306321606046626,
+          "exit_vs_other_weighted_dot": -0.15912736380945108
+        },
+        {
+          "objective": "pitch",
+          "section": "timing_role_heads",
+          "exit_norm": 0.0,
+          "continue_norm": 0.0,
+          "other_norm": 0.0,
+          "exit_continue_cosine": null,
+          "exit_vs_total_directional_dot": 0.0,
+          "exit_vs_repeat_continue_weighted_dot": 0.0,
+          "exit_vs_other_weighted_dot": 0.0
+        },
+        {
+          "objective": "full",
+          "section": "shared",
+          "exit_norm": 6.936870448289696,
+          "continue_norm": 2.9088979775690036,
+          "other_norm": 0.7010395595582826,
+          "exit_continue_cosine": -0.25710778392574907,
+          "exit_vs_total_directional_dot": -0.9817814684360744,
+          "exit_vs_repeat_continue_weighted_dot": -0.11530393032971421,
+          "exit_vs_other_weighted_dot": -1.4466276418830548
+        },
+        {
+          "objective": "full",
+          "section": "pitch_head",
+          "exit_norm": 3.206441568670165,
+          "continue_norm": 3.450330071259839,
+          "other_norm": 0.4004686098813471,
+          "exit_continue_cosine": -0.5411743819585128,
+          "exit_vs_total_directional_dot": -0.1682367736792018,
+          "exit_vs_repeat_continue_weighted_dot": -0.13306321606046626,
+          "exit_vs_other_weighted_dot": -0.15912736380945108
+        },
+        {
+          "objective": "full",
+          "section": "timing_role_heads",
+          "exit_norm": 1.0381501495450136,
+          "continue_norm": 1.2706655344542663,
+          "other_norm": 0.26266581665129796,
+          "exit_continue_cosine": 0.19392537056280193,
+          "exit_vs_total_directional_dot": 0.032189899336967726,
+          "exit_vs_repeat_continue_weighted_dot": 0.005685424069353068,
+          "exit_vs_other_weighted_dot": 0.013510753937378153
+        }
+      ]
+    },
+    {
+      "arm": "legacy_only",
+      "seed": 29,
+      "checkpoint_sha256": "6ed7302524277f3e090a14b5bfb6282068483e102d77ab4fb69e7dfc47683382",
+      "losses": {
+        "pitch:other": 2.9615058563649654,
+        "pitch:repeat_exit": 3.8109312057495117,
+        "pitch:repeat_continue": 1.9271730184555054,
+        "full:other": 4.055197235196829,
+        "full:repeat_exit": 4.922783851623535,
+        "full:repeat_continue": 3.4757609367370605
+      },
+      "statistics": [
+        {
+          "objective": "pitch",
+          "section": "shared",
+          "exit_norm": 5.862432382686372,
+          "continue_norm": 7.082511209346716,
+          "other_norm": 0.7157239093724971,
+          "exit_continue_cosine": 0.4996851988621633,
+          "exit_vs_total_directional_dot": 1.5428484857912732,
+          "exit_vs_repeat_continue_weighted_dot": 0.46110349625973496,
+          "exit_vs_other_weighted_dot": 0.6673935042812407
+        },
+        {
+          "objective": "pitch",
+          "section": "pitch_head",
+          "exit_norm": 2.8013022779754277,
+          "continue_norm": 4.728007718713587,
+          "other_norm": 0.7314642343999372,
+          "exit_continue_cosine": -0.10398523308313275,
+          "exit_vs_total_directional_dot": 0.4779059618809108,
+          "exit_vs_repeat_continue_weighted_dot": -0.030608823252391802,
+          "exit_vs_other_weighted_dot": 0.4139056318798003
+        },
+        {
+          "objective": "pitch",
+          "section": "timing_role_heads",
+          "exit_norm": 0.0,
+          "continue_norm": 0.0,
+          "other_norm": 0.0,
+          "exit_continue_cosine": null,
+          "exit_vs_total_directional_dot": 0.0,
+          "exit_vs_repeat_continue_weighted_dot": 0.0,
+          "exit_vs_other_weighted_dot": 0.0
+        },
+        {
+          "objective": "full",
+          "section": "shared",
+          "exit_norm": 6.514390137874648,
+          "continue_norm": 7.904221999829038,
+          "other_norm": 1.229286312181649,
+          "exit_continue_cosine": 0.5220192554766504,
+          "exit_vs_total_directional_dot": 0.9434798847019956,
+          "exit_vs_repeat_continue_weighted_dot": 0.5973876352429529,
+          "exit_vs_other_weighted_dot": -0.16554332690197937
+        },
+        {
+          "objective": "full",
+          "section": "pitch_head",
+          "exit_norm": 2.8013022779754277,
+          "continue_norm": 4.728007718713587,
+          "other_norm": 0.7314642343999372,
+          "exit_continue_cosine": -0.10398523308313275,
+          "exit_vs_total_directional_dot": 0.4779059618809108,
+          "exit_vs_repeat_continue_weighted_dot": -0.030608823252391802,
+          "exit_vs_other_weighted_dot": 0.4139056318798003
+        },
+        {
+          "objective": "full",
+          "section": "timing_role_heads",
+          "exit_norm": 1.0744059589705004,
+          "continue_norm": 1.345284454808723,
+          "other_norm": 0.41817719436583567,
+          "exit_continue_cosine": 0.3117296192066635,
+          "exit_vs_total_directional_dot": 0.02385713846399834,
+          "exit_vs_repeat_continue_weighted_dot": 0.010013765428619379,
+          "exit_vs_other_weighted_dot": -7.376784407895761e-05
+        }
+      ]
+    },
+    {
+      "arm": "expanded",
+      "seed": 29,
+      "checkpoint_sha256": "84dac242b1b824b7c167f997ecbaa04ae23249fd09563bba64609a7486b70649",
+      "losses": {
+        "pitch:other": 2.536883817985654,
+        "pitch:repeat_exit": 3.048896312713623,
+        "pitch:repeat_continue": 0.6275523900985718,
+        "full:other": 3.4342273883521557,
+        "full:repeat_exit": 3.9216551780700684,
+        "full:repeat_continue": 1.5376429557800293
+      },
+      "statistics": [
+        {
+          "objective": "pitch",
+          "section": "shared",
+          "exit_norm": 5.213490280363132,
+          "continue_norm": 3.3129671105260146,
+          "other_norm": 0.5684024068025152,
+          "exit_continue_cosine": -0.20756700701597475,
+          "exit_vs_total_directional_dot": -0.5086106022202704,
+          "exit_vs_repeat_continue_weighted_dot": -0.0796784410721547,
+          "exit_vs_other_weighted_dot": -0.7566275597129919
+        },
+        {
+          "objective": "pitch",
+          "section": "pitch_head",
+          "exit_norm": 3.2400604353081732,
+          "continue_norm": 2.4719156931257418,
+          "other_norm": 0.4685334325836842,
+          "exit_continue_cosine": -0.660497008124193,
+          "exit_vs_total_directional_dot": -0.07215715573305526,
+          "exit_vs_repeat_continue_weighted_dot": -0.1175694355086322,
+          "exit_vs_other_weighted_dot": -0.08115441202527267
+        },
+        {
+          "objective": "pitch",
+          "section": "timing_role_heads",
+          "exit_norm": 0.0,
+          "continue_norm": 0.0,
+          "other_norm": 0.0,
+          "exit_continue_cosine": null,
+          "exit_vs_total_directional_dot": 0.0,
+          "exit_vs_repeat_continue_weighted_dot": 0.0,
+          "exit_vs_other_weighted_dot": 0.0
+        },
+        {
+          "objective": "full",
+          "section": "shared",
+          "exit_norm": 6.149230593640603,
+          "continue_norm": 3.982127521513195,
+          "other_norm": 0.7981982261244628,
+          "exit_continue_cosine": -0.20312271081401934,
+          "exit_vs_total_directional_dot": -1.0932668410338828,
+          "exit_vs_repeat_continue_weighted_dot": -0.11054299812587012,
+          "exit_vs_other_weighted_dot": -1.4386082785024636
+        },
+        {
+          "objective": "full",
+          "section": "pitch_head",
+          "exit_norm": 3.2400604353081732,
+          "continue_norm": 2.4719156931257418,
+          "other_norm": 0.4685334325836842,
+          "exit_continue_cosine": -0.660497008124193,
+          "exit_vs_total_directional_dot": -0.07215715573305526,
+          "exit_vs_repeat_continue_weighted_dot": -0.1175694355086322,
+          "exit_vs_other_weighted_dot": -0.08115441202527267
+        },
+        {
+          "objective": "full",
+          "section": "timing_role_heads",
+          "exit_norm": 0.8300115993543504,
+          "continue_norm": 1.0209301349689264,
+          "other_norm": 0.2628411463609651,
+          "exit_continue_cosine": -0.06056167556884188,
+          "exit_vs_total_directional_dot": 0.01645089132010159,
+          "exit_vs_repeat_continue_weighted_dot": -0.001140551446910617,
+          "exit_vs_other_weighted_dot": 0.009285641605185368
+        }
+      ]
+    }
+  ],
+  "all_parameters_unchanged": true,
+  "optimizer_updates": 0,
+  "installed": false,
+  "music_quality_verified": false
+}
