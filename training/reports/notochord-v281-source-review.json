@@ -1,0 +1,148 @@
+{
+  "date": "2026-11-25",
+  "repository": "https://github.com/Intelligent-Instruments-Lab/notochord",
+  "revision": "a17ddd350e7fe45271b21f0e16672e3abfadb5f0",
+  "source_manifest": [
+    {
+      "path": "README.md",
+      "sha256": "7e7886033c341cf99bc1d542aa847a486540204b7ccc4b5c20d50fa6dd4cdf8a",
+      "git_blob": "4d697655ea23a9d6d80de99df8e9d7db35f73187",
+      "bytes": 9193
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "3c1373d84a7a11611dec240150195f09258175015cb5e4436e9755d2849e174c",
+      "git_blob": "889f37ccbf4d3d3b0dfe5010511817972c62bfb3",
+      "bytes": 1084
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "3536ee33e29ea544dbbf7e56a7b00da05d3c8957fa7c6275e7d14b341a4b1a09",
+      "git_blob": "64c0a349c93df849ba3188d15a64729d9b9d0166",
+      "bytes": 1645
+    },
+    {
+      "path": "docs/index.md",
+      "sha256": "f43c3e6186e5acb50e6ab6aee65c822166e3631aa0f147ec8aecd0c8c9ff1f1a",
+      "git_blob": "5b0380d3ff6c5542e18a77ce475cc66544748226",
+      "bytes": 67
+    },
+    {
+      "path": "src/notochord/__init__.py",
+      "sha256": "f2e7945cdc275ae853925379bf67f12331d00a5797306e08c60df5faafb1e865",
+      "git_blob": "aa1b5c8a1a7332347874c3025f03bc6d85431df3",
+      "bytes": 87
+    },
+    {
+      "path": "src/notochord/model.py",
+      "sha256": "001605f2fd20e283c719522794c59719bf42cc116bd58eb80c59938d9916cc09",
+      "git_blob": "d2807a669de8a507acddd07a4b753a311aa2b1a0",
+      "bytes": 82935
+    },
+    {
+      "path": "src/notochord/event.py",
+      "sha256": "37632c25ef0ba714d175b6f4d9dba6a479e58baffea51d0f78568b812da1120e",
+      "git_blob": "1a88c4c72a20f7558acbcbd98646ecf58c6dccf5",
+      "bytes": 13927
+    },
+    {
+      "path": "src/notochord/util.py",
+      "sha256": "8a46c299eb1b2c3230a3281e73f9b730ea7a6e7632995bf1abe91d79e76e449e",
+      "git_blob": "0c511b86d2f184b19a67887e337772d893132f4a",
+      "bytes": 2663
+    },
+    {
+      "path": "src/notochord/data.py",
+      "sha256": "0a7c9cddf9fdc8c3bb3cf5d21f087c9b92ad1d96205c6ac140002ae585a2225d",
+      "git_blob": "465361bb6517196d6e97b3b1705f7336cdc3faf2",
+      "bytes": 10791
+    },
+    {
+      "path": "src/notochord/rnn.py",
+      "sha256": "c65fd930fa27ed4e809dcea6f90578f43389af00a86e3af06be168b4791f46c7",
+      "git_blob": "ce5addba86d9f8f7310e93dbd6e5b0ea377b6a4d",
+      "bytes": 2528
+    },
+    {
+      "path": "src/notochord/distributions.py",
+      "sha256": "12f7b3bfc61b2c4bd0ad593fb374857770f2517fdad8f80a9ad2dbf3246efdfa",
+      "git_blob": "5ebbffbd49e57d1a905de8a2b35272fa7bc02378",
+      "bytes": 14667
+    },
+    {
+      "path": "src/notochord/perform.py",
+      "sha256": "808084720b3c2900db3db6a9074da440c33995f894e0c74a06cd1d40bb87a763",
+      "git_blob": "61a2898e8087355bd8251f4d883f440f21d022fe",
+      "bytes": 13282
+    }
+  ],
+  "source_archive_sha256": "fff70e543cbcd17f76c1d8e9e68eb440a54379a78bf7ef9461fadc6f6c8d07da",
+  "source_code_license": "MIT per pinned LICENSE; not a separately verified checkpoint/data clearance",
+  "constructor_defaults": {
+    "emb_size": 512,
+    "rnn_hidden": 1024,
+    "rnn_layers": 2,
+    "kind": "gru",
+    "mlp_layers": 2,
+    "dropout": 0.1,
+    "norm": "layer",
+    "num_pitches": 128,
+    "num_instruments": 320,
+    "time_sines": 128,
+    "vel_sines": 128,
+    "time_bounds": [
+      0.0,
+      10.0
+    ],
+    "time_components": 32,
+    "time_res": 0.01,
+    "vel_components": 16
+  },
+  "actual_checkpoint_architecture_verified": false,
+  "feed_contract": {
+    "instrument": "GMprogram0..127 maps to inst1..128;0start token; other IDs include drums/anonymous",
+    "pitch": "0..127;128start token",
+    "time": "elapsed seconds since previous EVENT, not beat or note-on delta",
+    "velocity": "0NoteOff,positiveNoteOn",
+    "ignored_kwargs": true
+  },
+  "default_sample_method": "sample(cons=None,order=vtip,predict_end=True); native probabilistic event API, not existing five-head note argmax",
+  "default_checkpoint_alias": "notochord-latest.ckpt",
+  "public_checkpoint_url": "https://github.com/Intelligent-Instruments-Lab/iil-python-tools/releases/download/notochord-v0.4.0/notochord_lakh_50G_deep.pt",
+  "checkpoint_head_metadata": {
+    "status": 200,
+    "content_length": 213035415,
+    "content_type": "application/octet-stream",
+    "last_modified": "Wed, 14 Sep 2022 19:09:11 GMT",
+    "response_body_read": false
+  },
+  "release_metadata": {
+    "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>",
+    "license_metadata_verified": false
+  },
+  "weights_license_verified": false,
+  "publisher_digest_verified": false,
+  "corpus_manifest_verified": false,
+  "training_corpus_evidence": "Default artifact filename includes lakh; README says preprocessor assumes GM MIDI such as Lakh. No verified checkpoint-specific work list/rights or size claim.",
+  "loader_review": {
+    "upstream_uses_weights_only_false": true,
+    "upstream_load_state_dict_strict_false": true,
+    "required_before_execution": "Pinned checkpoint hash and compatible code/config; safe weights_only loader, no automatic unsafe fallback; audit all missing/unexpected learned state keys rather than silently initializing them."
+  },
+  "integration_gaps": [
+    "Single native event is not a complete Studio rectangle; need authentic matching NoteOff/duration without fabricated successors.",
+    "Full observed-rectangle encoding feeds through last note end; query clock differs from current onset-delta model, overlap/cursor semantics unresolved.",
+    "Current strict converter accepts only nonoverlapping monophonic inputs, exact stored decimals, not all current projects.",
+    "No direct meter/key argument assumed by feed; ignored kwargs must not be represented as learned conditioning.",
+    "Fresh benchmark must use pinned native method and disclosed sampling/constraints, not imply identical decoding to prior argmax models.",
+    "No weights loaded, no music/listening tests, no minimum-Mac complete-request latency or RAM measurements."
+  ],
+  "weights_downloaded": false,
+  "upstream_python_executed": false,
+  "packages_installed": false,
+  "model_predictions_tested": false,
+  "optimizer_updates": 0,
+  "installed": false,
+  "music_quality_verified": false,
+  "latency_certified": false
+}

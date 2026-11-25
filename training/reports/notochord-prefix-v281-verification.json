@@ -1,0 +1,24 @@
+{
+  "complete": true,
+  "contract_tests_passed": 12,
+  "checks": [
+    "beats_to_seconds_and_zero_based_GM",
+    "same_pitch_touching_NoteOff_before_NoteOn",
+    "initial_silence_and_internal_rest_preserved",
+    "future_mutation_does_not_enter_prefix",
+    "roundtrip_three_tempos",
+    "overlap_rejected_without_highest_note_selection",
+    "simultaneous_chord_rejected",
+    "invalid_tempos_rejected",
+    "invalid_programs_rejected",
+    "invalid_written_notes_rejected",
+    "missing_noteoff_never_fabricates_duration",
+    "unmatched_noteoff_rejected"
+  ],
+  "upstream_model_executed": false,
+  "weights_downloaded": false,
+  "model_predictions_tested": false,
+  "latency_certified": false,
+  "music_quality_verified": false,
+  "installed": false
+}
