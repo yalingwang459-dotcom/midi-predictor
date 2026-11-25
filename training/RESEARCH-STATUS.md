@@ -1,5 +1,8 @@
 # Current one-note MIDI research status
 
+Latest actual training (2026-11-25): **v288 pitch-head adaptation — rejected**, baseline v287; see [NOTOCHORD-V287-V288.md](NOTOCHORD-V287-V288.md).2seeds×64=128actual updates, frozen conditional features/only pitch projection. Validation exact exits8/62→7/62both; legitimate repeats46/63→43/44. Four raw native fixtures perhead still loop. No Studio promotion. Small reused vocal subset and gold-time/velocity conditional metrics do not certify musicality. External head/optimizer caches are not Git-backed.
+
+
 Latest adaptation data stage (2026-11-25): **v286**, see [NOTOCHORD-V286.md](NOTOCHORD-V286.md).6,014 native-compatible rows;50train/10validation whole groups. Train113repeat continuations/173exits, validation63/62;200contract rejections recorded. Allsource labels/boundaries and16-note cross-split window checks pass. Reused vocal sources and unknown pretrained overlap: prospective adaptation validation only, not independent instrumental/music-quality test. Zero optimizer updates or Studio changes.
 
 
