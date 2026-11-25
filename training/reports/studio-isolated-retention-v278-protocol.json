@@ -1,0 +1,120 @@
+{
+  "date": "2026-11-25",
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": [
+    "source_replay",
+    "anchored_replay"
+  ],
+  "updates_per_run": 256,
+  "focus_batch": 181,
+  "background_batch": 32,
+  "learning_rate": 0.001,
+  "parents": {
+    "17": "b7c9ec9f45387a670928d2c0a97742fbb84eb610631d1176d9f6429e001560d9",
+    "29": "afe77c59416aec55903d622b65e8c37fed8bab461369ec94a199389d81a2a3b6"
+  },
+  "vocab": {
+    "durations": [
+      "1/16",
+      "1/8",
+      "1/6",
+      "1/4",
+      "3/8",
+      "1/2",
+      "3/4",
+      "7/8",
+      "1",
+      "9/8",
+      "5/4",
+      "3/2",
+      "2",
+      "9/4",
+      "3",
+      "43/384",
+      "37/96",
+      "1/3",
+      "4"
+    ],
+    "waits": [
+      "0",
+      "1/4",
+      "1/2",
+      "1",
+      "3/2",
+      "3",
+      "7/2",
+      "45/4",
+      "31/2",
+      "83/2",
+      "91/2",
+      "1/384",
+      "1/8",
+      "1/6",
+      "2/3",
+      "2",
+      "4"
+    ],
+    "deltas": [
+      "1/16",
+      "1/8",
+      "1/6",
+      "1/4",
+      "3/8",
+      "1/2",
+      "3/4",
+      "7/8",
+      "1",
+      "9/8",
+      "5/4",
+      "3/2",
+      "2",
+      "9/4",
+      "4",
+      "9/2",
+      "49/4",
+      "16",
+      "42",
+      "46",
+      "3",
+      "11/96",
+      "37/96",
+      "1/3",
+      "5/6",
+      "7/4",
+      "7/2",
+      "17/4"
+    ]
+  },
+  "gates": {
+    "required_each_seed": true,
+    "all_12_sketches_complete24": true,
+    "zero_same8_and_alternating8": true,
+    "no_new_same4_or_constant_interval8_or_same_direction12_vs_control": true,
+    "dev_lengths": [
+      3,
+      4
+    ],
+    "dev_pitch_CE_not_worse_than_control": true,
+    "dev_pitch_accuracy_max_drop": 0.02,
+    "dev_duration_and_onset_accuracy_max_drop": 0.02,
+    "source_pitch_repeat_and_change_accuracy_max_drop": 0.02,
+    "interpretation": "Pilot screens only; even pass is not broad style/listening certification. Failure is not effective training and never promoted. Comparators share MIDI observation/timing vocab,not identical to installed score-interface parents.",
+    "strict_technical_benefit": "Resolve at least one failed control sketch OR improve short-dev pitch CE by>=0.02; identical results not effective."
+  },
+  "focus_protocol_sha256": "27e578335309b94cc5889a7ef98674f36c1e84757b37ae4942f365bd52534b82",
+  "background_positions": 24751,
+  "source_counts": {
+    "old_task": 19332,
+    "added": 5662
+  },
+  "preflight_sha256": "df8912fcce79b04a1bfda6708ea293640a4dbab875661aceb4b899a258449f0b",
+  "design": "Both clone full frozen parent rhythm branch including embeddings, plus independent trainable embeddings/GRU/pitchhead. All5initial outputs match parent. Same181real focus16prefixes everyupdate plus32identical randomly sampled real source-background positions with16/32histories, excluding observed four-equal-pitch suffixes independent of target outcome. Pitch-only loss meanCE(focus)+meanCE(background). anchored adds1.0KL(frozen parent pitch distribution||student) on background ONLY,T1.0. source_replay computes same teacher queries butKLweight0. Same actual notes,labels,draws,parameter count,256updates,AdamW0.001clip1. No repeat cap, label change, teacher targets on divergent generated histories, fallback or alternate decoding.",
+  "hypothesis": "Bounded source-fit/retention test. Strict isolated timing differs fromv261 shared-embedding/two-GRU models, but independent branches/replay/distillation are not novel universal cures; earlier failures retained. Structural rhythm function preservation is only for IDENTICALactual history, not guarantee of good rhythm after new generated pitches. Main comparison isolates backgroundKL given common isolation/replay; no new matched shared-encoder control, so cannot attribute all changes to isolation.",
+  "acceptance": "Both anchored seeds pass existing generic gates vs source_replay and parent, zero direction12/constant8, source181exitexact>=95/101 and wrongly_same<=4/101, continued>=78/80, botholdpitch/source and dev retention. Source overfit/frozen rhythm alone never musicality approval. Fixedfinal256, no seed/checkpoint choice, KLdose fixed1,no tuning. Reused119dev and12prefixes notblind. No installer or production promotion.",
+  "rights_scope": "Same personal-research admitted TRAINsources asv276, all license/group/dedup limitations retained. No new heldout model/source or commercial clearance.",
+  "installed": false,
+  "promoted": false
+}

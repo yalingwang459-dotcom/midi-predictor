@@ -1,0 +1,79 @@
+{
+  "complete": true,
+  "actual_optimizer_updates_verified": 1024,
+  "all4finals_and2parents_recoverable": true,
+  "replay_source_ids_and_lengths_identical_by_seed": true,
+  "replay_draws_verified_per_run": 8192,
+  "frozen_rhythm_weights_and_identical_input_logits_bit_exact": true,
+  "native_queries_verified": 724,
+  "maximum_native_probability_error": 8.344650268554688e-07,
+  "summaries": [
+    {
+      "seed": 17,
+      "arm": "source_replay",
+      "focus": {
+        "ce": 0.8465546369552612,
+        "accuracy": 0.7624309659004211,
+        "exit_exact": 63,
+        "exit_wrongly_same": 29,
+        "continued_exact": 75
+      },
+      "old_source_pitch_accuracy": 0.3231429753776123,
+      "complete24": 12,
+      "same8": 0,
+      "alternating8": 0,
+      "direction12": 12
+    },
+    {
+      "seed": 17,
+      "arm": "anchored_replay",
+      "focus": {
+        "ce": 0.8743289709091187,
+        "accuracy": 0.7458563446998596,
+        "exit_exact": 59,
+        "exit_wrongly_same": 34,
+        "continued_exact": 76
+      },
+      "old_source_pitch_accuracy": 0.3165735567970205,
+      "complete24": 12,
+      "same8": 0,
+      "alternating8": 0,
+      "direction12": 4
+    },
+    {
+      "seed": 29,
+      "arm": "source_replay",
+      "focus": {
+        "ce": 0.9921038746833801,
+        "accuracy": 0.6850828528404236,
+        "exit_exact": 48,
+        "exit_wrongly_same": 42,
+        "continued_exact": 76
+      },
+      "old_source_pitch_accuracy": 0.3203496792882268,
+      "complete24": 12,
+      "same8": 0,
+      "alternating8": 0,
+      "direction12": 9
+    },
+    {
+      "seed": 29,
+      "arm": "anchored_replay",
+      "focus": {
+        "ce": 1.0522865056991577,
+        "accuracy": 0.6795580387115479,
+        "exit_exact": 46,
+        "exit_wrongly_same": 44,
+        "continued_exact": 77
+      },
+      "old_source_pitch_accuracy": 0.3223670597972274,
+      "complete24": 12,
+      "same8": 0,
+      "alternating8": 0,
+      "direction12": 10
+    }
+  ],
+  "pilot_screen_passed": false,
+  "music_quality_verified": false,
+  "installed": false
+}
