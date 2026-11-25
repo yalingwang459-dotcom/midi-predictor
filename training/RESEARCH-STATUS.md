@@ -1,5 +1,8 @@
 # Current one-note MIDI research status
 
+Latest actual training (2026-11-25): **v289 expanded background — rejected**, see [NOTOCHORD-V289.md](NOTOCHORD-V289.md). Pool64→4488, same repeat draws/head/64updates×2seeds=128newupdates, all128bitexact replay. Common validation exits8/62parent→5/6; wrongsame41→48both, genuine repeat46/63→55/57. Background344/1115→357/345. Four native fixtures/head retainSame8with shifted failing stream, not cure. No Studio update. Allsource is reused vocal, development-only; external checkpoints not Git-backed.
+
+
 Latest actual training (2026-11-25): **v288 pitch-head adaptation — rejected**, baseline v287; see [NOTOCHORD-V287-V288.md](NOTOCHORD-V287-V288.md).2seeds×64=128actual updates, frozen conditional features/only pitch projection. Validation exact exits8/62→7/62both; legitimate repeats46/63→43/44. Four raw native fixtures perhead still loop. No Studio promotion. Small reused vocal subset and gold-time/velocity conditional metrics do not certify musicality. External head/optimizer caches are not Git-backed.
 
 
