@@ -1,0 +1,144 @@
+{
+  "complete": true,
+  "protocol_sha256": "d3cb85a3df04b293987d9120f4fed00060387eeaeb458362cde089774f8f9640",
+  "trace_sha256": "703e986c5b028c830d41a89277b1d52e6b5d62941e148becb3527233cd3b6183",
+  "cases": 26,
+  "reference_flag_counts": {
+    "same8": 1,
+    "alternating8": 0,
+    "same_direction12": 0,
+    "constant_interval8": 0
+  },
+  "runs": [
+    {
+      "seed": 17,
+      "arm": "parent",
+      "cases": 26,
+      "complete24": 26,
+      "source_pitch_correct": 226,
+      "source_pitch_total": 624,
+      "stops": {},
+      "flag_counts": {
+        "same8": 2,
+        "alternating8": 0,
+        "same_direction12": 14,
+        "constant_interval8": 0
+      },
+      "new_vs_reference_counts": {
+        "same8": 2,
+        "alternating8": 0,
+        "same_direction12": 14,
+        "constant_interval8": 0
+      }
+    },
+    {
+      "seed": 17,
+      "arm": "source_replay",
+      "cases": 26,
+      "complete24": 26,
+      "source_pitch_correct": 214,
+      "source_pitch_total": 624,
+      "stops": {},
+      "flag_counts": {
+        "same8": 2,
+        "alternating8": 0,
+        "same_direction12": 19,
+        "constant_interval8": 0
+      },
+      "new_vs_reference_counts": {
+        "same8": 2,
+        "alternating8": 0,
+        "same_direction12": 19,
+        "constant_interval8": 0
+      }
+    },
+    {
+      "seed": 17,
+      "arm": "anchored_replay",
+      "cases": 26,
+      "complete24": 26,
+      "source_pitch_correct": 214,
+      "source_pitch_total": 624,
+      "stops": {},
+      "flag_counts": {
+        "same8": 2,
+        "alternating8": 0,
+        "same_direction12": 11,
+        "constant_interval8": 0
+      },
+      "new_vs_reference_counts": {
+        "same8": 2,
+        "alternating8": 0,
+        "same_direction12": 11,
+        "constant_interval8": 0
+      }
+    },
+    {
+      "seed": 29,
+      "arm": "parent",
+      "cases": 26,
+      "complete24": 26,
+      "source_pitch_correct": 215,
+      "source_pitch_total": 624,
+      "stops": {},
+      "flag_counts": {
+        "same8": 4,
+        "alternating8": 0,
+        "same_direction12": 12,
+        "constant_interval8": 0
+      },
+      "new_vs_reference_counts": {
+        "same8": 4,
+        "alternating8": 0,
+        "same_direction12": 12,
+        "constant_interval8": 0
+      }
+    },
+    {
+      "seed": 29,
+      "arm": "source_replay",
+      "cases": 26,
+      "complete24": 26,
+      "source_pitch_correct": 210,
+      "source_pitch_total": 624,
+      "stops": {},
+      "flag_counts": {
+        "same8": 3,
+        "alternating8": 2,
+        "same_direction12": 18,
+        "constant_interval8": 0
+      },
+      "new_vs_reference_counts": {
+        "same8": 3,
+        "alternating8": 2,
+        "same_direction12": 18,
+        "constant_interval8": 0
+      }
+    },
+    {
+      "seed": 29,
+      "arm": "anchored_replay",
+      "cases": 26,
+      "complete24": 26,
+      "source_pitch_correct": 217,
+      "source_pitch_total": 624,
+      "stops": {},
+      "flag_counts": {
+        "same8": 2,
+        "alternating8": 1,
+        "same_direction12": 20,
+        "constant_interval8": 0
+      },
+      "new_vs_reference_counts": {
+        "same8": 2,
+        "alternating8": 1,
+        "same_direction12": 20,
+        "constant_interval8": 0
+      }
+    }
+  ],
+  "maximum_native_probability_error": 5.960464477539062e-07,
+  "optimizer_updates": 0,
+  "music_quality_verified": false,
+  "installed": false
+}

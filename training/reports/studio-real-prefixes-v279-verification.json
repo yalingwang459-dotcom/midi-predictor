@@ -1,0 +1,49 @@
+{
+  "complete": true,
+  "frozen_train_groups_verified": 26,
+  "all_roster_source_ids_prefixes_and_references_verified": true,
+  "raw_generated_events_independently_reproduced": 3744,
+  "source_decision_targets_verified": 3744,
+  "all_flag_counts_recomputed": true,
+  "overlap_diagnostics": [
+    {
+      "seed": 17,
+      "arm": "parent",
+      "overlapping_generated_attacks": 17,
+      "generated_attacks": 624
+    },
+    {
+      "seed": 17,
+      "arm": "source_replay",
+      "overlapping_generated_attacks": 13,
+      "generated_attacks": 624
+    },
+    {
+      "seed": 17,
+      "arm": "anchored_replay",
+      "overlapping_generated_attacks": 12,
+      "generated_attacks": 624
+    },
+    {
+      "seed": 29,
+      "arm": "parent",
+      "overlapping_generated_attacks": 4,
+      "generated_attacks": 624
+    },
+    {
+      "seed": 29,
+      "arm": "source_replay",
+      "overlapping_generated_attacks": 5,
+      "generated_attacks": 624
+    },
+    {
+      "seed": 29,
+      "arm": "anchored_replay",
+      "overlapping_generated_attacks": 4,
+      "generated_attacks": 624
+    }
+  ],
+  "optimizer_updates": 0,
+  "music_quality_verified": false,
+  "installed": false
+}
