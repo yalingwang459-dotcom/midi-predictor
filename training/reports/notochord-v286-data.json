@@ -1,0 +1,1098 @@
+{
+  "complete": true,
+  "source_files": [
+    {
+      "path": "training/research-archives/studio-expanded-v268/candidate-segments.json.gz",
+      "sha256": "3f4d380f89e3a775bef99ddd339ad2bc1a5fd010ea630a1b9717131ac824ecd8"
+    },
+    {
+      "path": "training/research-archives/studio-corpus-v276/admitted-new-segments.json.gz",
+      "sha256": "caff4b51ba65d2cd43775e3f22c06cd1f352158106629f0e1b1181393cab3b75"
+    }
+  ],
+  "group_split": {
+    "Abrams,_Harriett/_/Crazy_Jane": "train",
+    "Abrams,_Harriett/_/The_Orphan\u2019s_Prayer": "train",
+    "Barnard,_Charlotte_Alington/_/Milly\u2019s_Faith": "train",
+    "Barnard,_Charlotte_Alington/_/Strangers_Yet": "train",
+    "Beethoven,_Ludwig_van/6_Lieder,_Op.48": "train",
+    "Bishop,_Henry/_/Sappho_at_her_Loom": "train",
+    "Bizet,_Georges/20_M\u00e9lodies,_Op.21": "train",
+    "Bizet,_Georges/Feuilles_d\u2019album": "train",
+    "Boulanger,_Lili/_/Dans_l\u2019immense_tristesse": "validation",
+    "Bridge,_Frank/_/So_Early_in_the_Morning,_O": "train",
+    "Browne,_Augusta/_/The_Reply_of_the_Messenger_Bird": "train",
+    "Chabrier,_Emmanuel/_/Ballade_des_gros_dindons": "train",
+    "Cowen,_Frederic_Hymen/_/The_Better_Land": "train",
+    "Delius,_Frederick/2_Songs,_RT_V16": "train",
+    "Delius,_Frederick/4_Old_English_Lyrics": "train",
+    "Dickson,_Ellen/_/Drifting": "train",
+    "Dickson,_Ellen/_/The_Brook": "validation",
+    "Faisst,_Clara_Mathilda/2_Lieder,_Op.19": "train",
+    "Faisst,_Clara_Mathilda/4_Lieder,_Op.11": "validation",
+    "Faisst,_Clara_Mathilda/4_Lieder,_Op.18": "train",
+    "Faisst,_Clara_Mathilda/5_Lieder,_Op.3": "train",
+    "Faisst,_Clara_Mathilda/5_Lieder,_Op.4": "train",
+    "Faisst,_Clara_Mathilda/5_Lieder,_Op.6": "train",
+    "Gabriel,_Virginia/_/Alone": "train",
+    "Gabriel,_Virginia/_/The_Skipper_and_his_Boy": "train",
+    "German,_Edward/3_Spring_Songs": "train",
+    "Gounod,_Charles/6_M\u00e9lodies": "train",
+    "Gounod,_Charles/_/Le_soir,_CG_441": "validation",
+    "Grandval,_Cl\u00e9mence_de/_/Les_lucioles": "train",
+    "Grandval,_Cl\u00e9mence_de/_/Sacrifice": "train",
+    "Grandval,_Cl\u00e9mence_de/_/Villanelle": "train",
+    "Gray,_Louisa/_/Then_and_now": "train",
+    "Gray,_Louisa/_/Unforgotten": "train",
+    "Gurney,_Ivor/5_Elizabethan_Songs": "train",
+    "Hodges,_Faustina_Hasse/_/Dreams": "train",
+    "Hopekirk,_Helen/_/My_Lady_of_Sleep": "validation",
+    "Lehmann,_Amelia/_/How_Delicious_is_the_Winning": "train",
+    "Lehmann,_Amelia/_/The_Highland_Plaid": "validation",
+    "Lehmann,_Amelia/_/When_Love_is_Kind": "train",
+    "Lehmann,_Liza/Songs_of_Love_and_Spring": "train",
+    "Lehmann,_Liza/Songs_of_a_\u201cFlapper\u201d": "train",
+    "Mackenzie,_Alexander/Spring_Songs,_Op.44": "train",
+    "Marshall,_Florence_Ashton/_/Ask_Me_No_More": "train",
+    "Massenet,_Jules/_/\u00c9l\u00e9gie": "train",
+    "Netzel,_Laura/4_Songs,_Op.46": "train",
+    "Paladilhe,_\u00c9mile/_/Les_roses_d\u2019Ispahan": "train",
+    "Parry,_Hubert/3_Songs,_Op.12": "validation",
+    "Parry,_Hubert/English_Lyrics_(1st_Set)": "train",
+    "Parry,_Hubert/_/A_Hymn_for_Aviators": "train",
+    "Phillips,_Elizabeth/_/Cushla_Machree": "validation",
+    "Schr\u00f6ter,_Corona/25_Lieder": "validation",
+    "Somervell,_Arthur/A_Shropshire_Lad": "train",
+    "Sullivan,_Arthur/_/The_Lost_Chord": "train",
+    "Tosti,_Francesco_Paolo/_/Ideale": "train",
+    "Verdi,_Giuseppe/6_Romanze": "train",
+    "Warlock,_Peter/Peterisms,_Set_1": "validation",
+    "Warlock,_Peter/Peterisms,_Set_2": "train",
+    "Warlock,_Peter/Songs": "train",
+    "Wood,_Charles/_/Ethiopia_Saluting_the_Colours": "train",
+    "Zemlinsky,_Alexander_von/Walzer-Ges\u00e4nge,_Op.6": "train"
+  },
+  "quarantined_train_groups": [],
+  "rows": 6014,
+  "counts": {
+    "train": {
+      "background": 4488,
+      "repeat_continue": 113,
+      "repeat_exit": 173
+    },
+    "validation": {
+      "background": 1115,
+      "repeat_exit": 62,
+      "repeat_continue": 63
+    },
+    "quarantine": {}
+  },
+  "rejected_native_contract": [
+    {
+      "line": 4,
+      "target": 2,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 4,
+      "target": 3,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 4,
+      "target": 4,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 4,
+      "target": 5,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 4,
+      "target": 6,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 4,
+      "target": 7,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 4,
+      "target": 8,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 4,
+      "target": 9,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 4,
+      "target": 10,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 4,
+      "target": 11,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 4,
+      "target": 12,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 4,
+      "target": 13,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 4,
+      "target": 14,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 4,
+      "target": 15,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 5,
+      "target": 15,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 42,
+      "target": 18,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 43,
+      "target": 5,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 43,
+      "target": 6,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 43,
+      "target": 7,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 43,
+      "target": 8,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 43,
+      "target": 9,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 43,
+      "target": 10,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 43,
+      "target": 11,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 43,
+      "target": 12,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 43,
+      "target": 13,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 43,
+      "target": 14,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 43,
+      "target": 15,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 43,
+      "target": 16,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 43,
+      "target": 17,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 43,
+      "target": 18,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 43,
+      "target": 19,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 44,
+      "target": 5,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 44,
+      "target": 6,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 44,
+      "target": 7,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 44,
+      "target": 8,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 44,
+      "target": 9,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 44,
+      "target": 10,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 44,
+      "target": 11,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 44,
+      "target": 12,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 44,
+      "target": 13,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 44,
+      "target": 14,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 44,
+      "target": 15,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 44,
+      "target": 16,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 44,
+      "target": 17,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 44,
+      "target": 18,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 72,
+      "target": 5,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 72,
+      "target": 6,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 72,
+      "target": 7,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 72,
+      "target": 8,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 72,
+      "target": 9,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 72,
+      "target": 10,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 72,
+      "target": 11,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 72,
+      "target": 12,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 72,
+      "target": 13,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 72,
+      "target": 14,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 72,
+      "target": 15,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 72,
+      "target": 16,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 72,
+      "target": 17,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 88,
+      "target": 2,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 88,
+      "target": 3,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 88,
+      "target": 4,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 88,
+      "target": 5,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 88,
+      "target": 6,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 88,
+      "target": 7,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 88,
+      "target": 8,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 88,
+      "target": 9,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 88,
+      "target": 10,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 88,
+      "target": 11,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 88,
+      "target": 12,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 88,
+      "target": 13,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 88,
+      "target": 14,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 88,
+      "target": 15,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 88,
+      "target": 16,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 88,
+      "target": 17,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 88,
+      "target": 18,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 88,
+      "target": 19,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 88,
+      "target": 20,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 88,
+      "target": 21,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 88,
+      "target": 22,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 88,
+      "target": 23,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 88,
+      "target": 24,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 88,
+      "target": 25,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 89,
+      "target": 7,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 89,
+      "target": 8,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 89,
+      "target": 9,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 89,
+      "target": 10,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 89,
+      "target": 11,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 89,
+      "target": 12,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 89,
+      "target": 13,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 89,
+      "target": 14,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 89,
+      "target": 15,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 90,
+      "target": 2,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 90,
+      "target": 3,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 90,
+      "target": 4,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 90,
+      "target": 5,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 90,
+      "target": 6,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 90,
+      "target": 7,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 90,
+      "target": 8,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 90,
+      "target": 9,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 90,
+      "target": 10,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 90,
+      "target": 11,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 90,
+      "target": 12,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 90,
+      "target": 13,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 90,
+      "target": 14,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 90,
+      "target": 15,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 90,
+      "target": 16,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 90,
+      "target": 17,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 90,
+      "target": 18,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 90,
+      "target": 19,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 90,
+      "target": 20,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 90,
+      "target": 21,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 90,
+      "target": 22,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 90,
+      "target": 23,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 90,
+      "target": 24,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 90,
+      "target": 25,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 91,
+      "target": 7,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 91,
+      "target": 8,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 91,
+      "target": 9,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 91,
+      "target": 10,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 91,
+      "target": 11,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 91,
+      "target": 12,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 91,
+      "target": 13,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 91,
+      "target": 14,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 91,
+      "target": 15,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 92,
+      "target": 2,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 92,
+      "target": 3,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 92,
+      "target": 4,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 92,
+      "target": 5,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 92,
+      "target": 6,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 92,
+      "target": 7,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 92,
+      "target": 8,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 92,
+      "target": 9,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 92,
+      "target": 10,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 92,
+      "target": 11,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 92,
+      "target": 12,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 92,
+      "target": 13,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 92,
+      "target": 14,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 92,
+      "target": 15,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 92,
+      "target": 16,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 92,
+      "target": 17,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 92,
+      "target": 18,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 92,
+      "target": 19,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 92,
+      "target": 20,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 92,
+      "target": 21,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 92,
+      "target": 22,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 92,
+      "target": 23,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 92,
+      "target": 24,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 92,
+      "target": 25,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 93,
+      "target": 7,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 93,
+      "target": 8,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 93,
+      "target": 9,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 93,
+      "target": 10,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 93,
+      "target": 11,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 93,
+      "target": 12,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 93,
+      "target": 13,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 93,
+      "target": 14,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 93,
+      "target": 15,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 94,
+      "target": 2,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 94,
+      "target": 3,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 94,
+      "target": 4,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 94,
+      "target": 5,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 94,
+      "target": 6,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 94,
+      "target": 7,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 94,
+      "target": 8,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 94,
+      "target": 9,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 94,
+      "target": 10,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 94,
+      "target": 11,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 94,
+      "target": 12,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 94,
+      "target": 13,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 94,
+      "target": 14,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 94,
+      "target": 15,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 94,
+      "target": 16,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 94,
+      "target": 17,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 94,
+      "target": 18,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 94,
+      "target": 19,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 94,
+      "target": 20,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 94,
+      "target": 21,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 94,
+      "target": 22,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 94,
+      "target": 23,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 94,
+      "target": 24,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 94,
+      "target": 25,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 207,
+      "target": 9,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 207,
+      "target": 10,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 207,
+      "target": 11,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 207,
+      "target": 12,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 207,
+      "target": 13,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 207,
+      "target": 14,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 207,
+      "target": 15,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 207,
+      "target": 16,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 233,
+      "target": 13,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 233,
+      "target": 14,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 233,
+      "target": 15,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 233,
+      "target": 16,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 233,
+      "target": 17,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 233,
+      "target": 18,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 233,
+      "target": 19,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 233,
+      "target": 20,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 233,
+      "target": 21,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 233,
+      "target": 22,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    },
+    {
+      "line": 233,
+      "target": 23,
+      "reason": "Strict mono prefix excludes chords and overlaps; notes are not flattened or retimed"
+    }
+  ],
+  "rows_sha256": "86811680c202b7f6f0a95b59601e794c7791efdac59df3cd20d50572502456e1",
+  "split_scope": "Prospective adaptation-only split; all source historically used in older model training. Notochord pretraining overlap unknown. Not independent final holdout, not newly collected instrumental melodies.",
+  "dedup_scope": "Whole group hash split, then whole train-group quarantine for exact transposition-normalized 16-note pitch/rhythm windows shared with validation. Short/near duplicates and undocumented aliases unresolved.",
+  "rights": "Existing finite OpenScore personal-research admission only, not checkpoint/corpus commercial clearance.",
+  "optimizer_updates": 0,
+  "installed": false
+}

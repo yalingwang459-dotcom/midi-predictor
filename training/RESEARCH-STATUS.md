@@ -1,5 +1,8 @@
 # Current one-note MIDI research status
 
+Latest adaptation data stage (2026-11-25): **v286**, see [NOTOCHORD-V286.md](NOTOCHORD-V286.md).6,014 native-compatible rows;50train/10validation whole groups. Train113repeat continuations/173exits, validation63/62;200contract rejections recorded. Allsource labels/boundaries and16-note cross-split window checks pass. Reused vocal sources and unknown pretrained overlap: prospective adaptation validation only, not independent instrumental/music-quality test. Zero optimizer updates or Studio changes.
+
+
 Latest musical-failure diagnostic (2026-11-25): **v285 native pitch probabilities**, see [NOTOCHORD-V285.md](NOTOCHORD-V285.md). All1,824 native pairs reproduced exactly. After3same notes:74decisions, previous pitch top1on54, selected28times. Nine-F4 failure repeatedly favors F4 (~43–85% while repeating). This is learned conditional preference evidence, not a causal data diagnosis or cure. Zero training/Studio changes; failure remains.
 
 
