@@ -1,0 +1,97 @@
+{
+  "complete": true,
+  "actual_new_optimizer_updates_verified": 4096,
+  "all4finals_and2parents_recoverable": true,
+  "actual_full_source_exposure_reconstructed": [
+    {
+      "arm": "old_vocal",
+      "seed": 17,
+      "optimizer_steps": 1024,
+      "source_draws": 12288,
+      "all_source_targets_seen": 1066,
+      "minimum_exposures": 11,
+      "maximum_exposures": 12,
+      "visible_repeat_draws": 334,
+      "distinct_visible_repeat_contexts": 29,
+      "first_complete_source_epoch_by_update": 89
+    },
+    {
+      "arm": "expanded",
+      "seed": 17,
+      "optimizer_steps": 1024,
+      "source_draws": 12288,
+      "all_source_targets_seen": 6728,
+      "minimum_exposures": 1,
+      "maximum_exposures": 2,
+      "visible_repeat_draws": 321,
+      "distinct_visible_repeat_contexts": 181,
+      "first_complete_source_epoch_by_update": 561
+    },
+    {
+      "arm": "old_vocal",
+      "seed": 29,
+      "optimizer_steps": 1024,
+      "source_draws": 12288,
+      "all_source_targets_seen": 1066,
+      "minimum_exposures": 11,
+      "maximum_exposures": 12,
+      "visible_repeat_draws": 336,
+      "distinct_visible_repeat_contexts": 29,
+      "first_complete_source_epoch_by_update": 89
+    },
+    {
+      "arm": "expanded",
+      "seed": 29,
+      "optimizer_steps": 1024,
+      "source_draws": 12288,
+      "all_source_targets_seen": 6728,
+      "minimum_exposures": 1,
+      "maximum_exposures": 2,
+      "visible_repeat_draws": 326,
+      "distinct_visible_repeat_contexts": 181,
+      "first_complete_source_epoch_by_update": 561
+    }
+  ],
+  "additional_source_gates": [
+    {
+      "seed": 17,
+      "control": {
+        "exits": 85,
+        "continues": 67,
+        "exit_exact": 5,
+        "exit_wrongly_same": 60,
+        "continue_exact": 43
+      },
+      "expanded": {
+        "exits": 85,
+        "continues": 67,
+        "exit_exact": 0,
+        "exit_wrongly_same": 85,
+        "continue_exact": 66
+      },
+      "passed": false
+    },
+    {
+      "seed": 29,
+      "control": {
+        "exits": 85,
+        "continues": 67,
+        "exit_exact": 5,
+        "exit_wrongly_same": 74,
+        "continue_exact": 60
+      },
+      "expanded": {
+        "exits": 85,
+        "continues": 67,
+        "exit_exact": 2,
+        "exit_wrongly_same": 82,
+        "continue_exact": 63
+      },
+      "passed": false
+    }
+  ],
+  "generic_screen_passed": false,
+  "pilot_screen_passed": false,
+  "music_quality_verified": false,
+  "installed": false
+}

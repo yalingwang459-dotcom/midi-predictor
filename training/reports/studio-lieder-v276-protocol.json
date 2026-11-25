@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-25",
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": [
+    "old_vocal",
+    "expanded"
+  ],
+  "updates_per_run": 1024,
+  "batch_size": 60,
+  "learning_rate": 0.001,
+  "parents": {
+    "17": "1a4ed63a9cdb2a15f099ebd68bdc9ab70fcf5760985546d2ac8b02b6ed3bbe35",
+    "29": "b75cbd17a77b10a0775579c290fbd7ca824c440029f41a37df09fcadea42c329"
+  },
+  "vocab": {
+    "durations": [
+      "1/16",
+      "1/8",
+      "1/6",
+      "1/4",
+      "3/8",
+      "1/2",
+      "3/4",
+      "7/8",
+      "1",
+      "9/8",
+      "5/4",
+      "3/2",
+      "2",
+      "9/4",
+      "3",
+      "43/384",
+      "37/96",
+      "1/3",
+      "4"
+    ],
+    "waits": [
+      "0",
+      "1/4",
+      "1/2",
+      "1",
+      "3/2",
+      "3",
+      "7/2",
+      "45/4",
+      "31/2",
+      "83/2",
+      "91/2",
+      "1/384",
+      "1/8",
+      "1/6",
+      "2/3",
+      "2",
+      "4"
+    ],
+    "deltas": [
+      "1/16",
+      "1/8",
+      "1/6",
+      "1/4",
+      "3/8",
+      "1/2",
+      "3/4",
+      "7/8",
+      "1",
+      "9/8",
+      "5/4",
+      "3/2",
+      "2",
+      "9/4",
+      "4",
+      "9/2",
+      "49/4",
+      "16",
+      "42",
+      "46",
+      "3",
+      "11/96",
+      "37/96",
+      "1/3",
+      "5/6",
+      "7/4",
+      "7/2",
+      "17/4"
+    ]
+  },
+  "gates": {
+    "required_each_seed": true,
+    "all_12_sketches_complete24": true,
+    "zero_same8_and_alternating8": true,
+    "no_new_same4_or_constant_interval8_or_same_direction12_vs_control": true,
+    "dev_lengths": [
+      3,
+      4
+    ],
+    "dev_pitch_CE_not_worse_than_control": true,
+    "dev_pitch_accuracy_max_drop": 0.02,
+    "dev_duration_and_onset_accuracy_max_drop": 0.02,
+    "source_pitch_repeat_and_change_accuracy_max_drop": 0.02,
+    "interpretation": "Pilot screens only; even pass is not broad style/listening certification. Failure is not effective training and never promoted. Comparators share MIDI observation/timing vocab,not identical to installed score-interface parents.",
+    "strict_technical_benefit": "Resolve at least one failed control sketch OR improve short-dev pitch CE by>=0.02; identical results not effective."
+  },
+  "candidate_sha256": "3f4d380f89e3a775bef99ddd339ad2bc1a5fd010ea630a1b9717131ac824ecd8",
+  "admitted_new_sha256": "caff4b51ba65d2cd43775e3f22c06cd1f352158106629f0e1b1181393cab3b75",
+  "admission_sha256": "7fd469cc2850b31f196dc3750bbf18111cd5436c72b26f9b0d3a9431537858f8",
+  "source_verification_sha256": "fa06f665bc42a4dc10edf8c85986404f54af41252b2bfc78e710a87b7a2cb48a",
+  "source_counts": {
+    "legacy_targets": 18266,
+    "old_vocal_targets": 1066,
+    "new_vocal_targets": 5662,
+    "expanded_vocal_targets": 6728
+  },
+  "design": "Samev240GRU48parents, existingv261vocab, freshAdamW0.001clip1, source5headCE/rawargmax, 1024updates each. Both48identicallegacy workuniform queries from same60draws asv269. Last12queries complete shuffled source-position epochs, control1066oldvocal vs expanded6728(old1066+new5662). Each arm gets12288vocal draws; expanded full firstepoch byupdate561. Vocal histories use16or32 from independent shared lengthRNG, chosen for ALLnew-slot samples without target-class filtering, so every four-repeat source history is visible. Botharms same history policy and compute, different source data/epoch lengths/target exposure; not equal epochs or equal workweight. No extra repeat replay/loss/model feature/decoding change. Fixedfinal1024, no checkpoint/seed selection.",
+  "admission": "Same finite personal-research accompanied-vocal source rights/group/dedup limitations asv276admission andv275verification; no heldout-derived labels/vocab, no instrumental gold or commercial-weight clearance.",
+  "acceptance": "BOTHexpanded seeds pass unchanged generic gates vs matched old_vocal final and initial parent, zero direction12/constant8 sketch cases, >=.02added-source pitch gain. Generic source retention uses legacy+oldvocal19332positions. Additional fixed152new-source repeat-context16audit: fewer wrong same exits and no continued-repeat accuracy drop>2percentagepoints versuscontrol, no exact exit accuracy drop. Reused dev119and12sketches not blind. Sourcegain/coverage not music quality. No installer or auto promotion.",
+  "limits": "More diverse source trial, not proof that corpus size alone causes changes; per-target permutation changes work weights for botharms relative tov269. Oldvocal exposure drops as dataset grows. Fullcoverage does not ensure learning. Genuine repeats preserved, no outputcaps, random sampling or fallback.",
+  "training_admitted": "research_trial_only",
+  "installed": false,
+  "promoted": false
+}
