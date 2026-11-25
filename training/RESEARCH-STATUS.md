@@ -1,5 +1,8 @@
 # Current one-note MIDI research status
 
+Latest musical-failure diagnostic (2026-11-25): **v285 native pitch probabilities**, see [NOTOCHORD-V285.md](NOTOCHORD-V285.md). All1,824 native pairs reproduced exactly. After3same notes:74decisions, previous pitch top1on54, selected28times. Nine-F4 failure repeatedly favors F4 (~43–85% while repeating). This is learned conditional preference evidence, not a causal data diagnosis or cure. Zero training/Studio changes; failure remains.
+
+
 Latest engineering verification (2026-11-25): **v284 native preview transactions**, see [NOTOCHORD-V284.md](NOTOCHORD-V284.md). Full model runtime + CPU RNG rollback, 96 exact accepted pairs against replay, 12 undo/redo rebuild stale checks, injected partial-preview failure. Research primitive only, not Studio integration. Zero training or musicality improvement; v282 repetition failures remain.
 
 
