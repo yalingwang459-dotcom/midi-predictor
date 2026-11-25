@@ -1,0 +1,179 @@
+{
+  "complete": true,
+  "protocol_sha256": "9556fb44acac80b5c55eced7b91eeef84d181ed6e8fe301c1f6b1808c4549b41",
+  "trace_sha256": "2c740689b0188cf475fd90d41a689b2bec5e66ab81a2f05be759057f9d079b75",
+  "contexts": 29,
+  "source_kinds": {
+    "repeat_exit": 16,
+    "repeat_continue": 13
+  },
+  "natural_matched_pairs": 0,
+  "aliases": 0,
+  "runs": [
+    {
+      "seed": 17,
+      "arm": "legacy_only",
+      "checkpoint_sha256": "0f183874a9fbfaf872548d90ed7045f952da62c338c7d32a413b320e3793297c",
+      "by_history_length": [
+        {
+          "length": 1,
+          "exit_exact": 2,
+          "exit_wrongly_same": 1,
+          "continue_exact": 0
+        },
+        {
+          "length": 4,
+          "exit_exact": 3,
+          "exit_wrongly_same": 1,
+          "continue_exact": 0
+        },
+        {
+          "length": 8,
+          "exit_exact": 2,
+          "exit_wrongly_same": 1,
+          "continue_exact": 4
+        },
+        {
+          "length": 16,
+          "exit_exact": 1,
+          "exit_wrongly_same": 1,
+          "continue_exact": 4
+        },
+        {
+          "length": 32,
+          "exit_exact": 1,
+          "exit_wrongly_same": 1,
+          "continue_exact": 4
+        }
+      ],
+      "pairs": 0,
+      "positive_pair_repeat_contrasts": 0,
+      "both_binary_modes_correct": 0
+    },
+    {
+      "seed": 17,
+      "arm": "expanded",
+      "checkpoint_sha256": "56fbffc496ba164689143ec9642b98d921f9ac12dd6d7328568f14de942916d1",
+      "by_history_length": [
+        {
+          "length": 1,
+          "exit_exact": 1,
+          "exit_wrongly_same": 5,
+          "continue_exact": 10
+        },
+        {
+          "length": 4,
+          "exit_exact": 0,
+          "exit_wrongly_same": 15,
+          "continue_exact": 13
+        },
+        {
+          "length": 8,
+          "exit_exact": 1,
+          "exit_wrongly_same": 14,
+          "continue_exact": 13
+        },
+        {
+          "length": 16,
+          "exit_exact": 1,
+          "exit_wrongly_same": 13,
+          "continue_exact": 13
+        },
+        {
+          "length": 32,
+          "exit_exact": 1,
+          "exit_wrongly_same": 13,
+          "continue_exact": 13
+        }
+      ],
+      "pairs": 0,
+      "positive_pair_repeat_contrasts": 0,
+      "both_binary_modes_correct": 0
+    },
+    {
+      "seed": 29,
+      "arm": "legacy_only",
+      "checkpoint_sha256": "6ed7302524277f3e090a14b5bfb6282068483e102d77ab4fb69e7dfc47683382",
+      "by_history_length": [
+        {
+          "length": 1,
+          "exit_exact": 2,
+          "exit_wrongly_same": 0,
+          "continue_exact": 0
+        },
+        {
+          "length": 4,
+          "exit_exact": 1,
+          "exit_wrongly_same": 0,
+          "continue_exact": 4
+        },
+        {
+          "length": 8,
+          "exit_exact": 2,
+          "exit_wrongly_same": 0,
+          "continue_exact": 4
+        },
+        {
+          "length": 16,
+          "exit_exact": 2,
+          "exit_wrongly_same": 0,
+          "continue_exact": 4
+        },
+        {
+          "length": 32,
+          "exit_exact": 2,
+          "exit_wrongly_same": 0,
+          "continue_exact": 4
+        }
+      ],
+      "pairs": 0,
+      "positive_pair_repeat_contrasts": 0,
+      "both_binary_modes_correct": 0
+    },
+    {
+      "seed": 29,
+      "arm": "expanded",
+      "checkpoint_sha256": "84dac242b1b824b7c167f997ecbaa04ae23249fd09563bba64609a7486b70649",
+      "by_history_length": [
+        {
+          "length": 1,
+          "exit_exact": 1,
+          "exit_wrongly_same": 5,
+          "continue_exact": 10
+        },
+        {
+          "length": 4,
+          "exit_exact": 0,
+          "exit_wrongly_same": 16,
+          "continue_exact": 13
+        },
+        {
+          "length": 8,
+          "exit_exact": 1,
+          "exit_wrongly_same": 14,
+          "continue_exact": 12
+        },
+        {
+          "length": 16,
+          "exit_exact": 1,
+          "exit_wrongly_same": 14,
+          "continue_exact": 11
+        },
+        {
+          "length": 32,
+          "exit_exact": 1,
+          "exit_wrongly_same": 14,
+          "continue_exact": 11
+        }
+      ],
+      "pairs": 0,
+      "positive_pair_repeat_contrasts": 0,
+      "both_binary_modes_correct": 0
+    }
+  ],
+  "queries": 580,
+  "maximum_native_probability_error": 3.5762786865234375e-07,
+  "optimizer_updates": 0,
+  "music_quality_verified": false,
+  "installed": false
+}
