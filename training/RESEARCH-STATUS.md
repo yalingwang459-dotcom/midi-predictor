@@ -1,5 +1,8 @@
 # Current one-note MIDI research status
 
+Latest context training (2026-11-25): **v292 recurrent+head versus head-only — rejected**, see [NOTOCHORD-V292.md](NOTOCHORD-V292.md).2arms×2seeds×32updates=128newupdates,batch8,lr1e-5,exactmatchedsource draws. Treatment updates12.14Mparameters including GRU. Validation exits6/6of62vsparent8;wrongsame51/49vs41;legitimate repeats60/56of63vs46. Both treatment headsSame8on2/4smallnativefixtures. Fixed budget not convergence; sourcevocal/developmentreuse/conditionalgold timing limitations remain. No Studio update; large checkpoints external only.
+
+
 Latest training (2026-11-25): **v291 matched repeat/exit objective — rejected**, see [NOTOCHORD-V291.md](NOTOCHORD-V291.md).256optimizer operations =128CE-control replication +128new-objective updates, all256verified replay. Exact matched source draws; controls hash-identical v289. Validation exits5/6→5/4 of62, wrongsame48/48→48/50, legitimate repeats55/57→55/56 of63. Four native fixtures/head stillSame8. Training-only aggregate binary loss, no inference gate; no Studio change. Fixed conditional features/head-only route remains unqualified.
 
 
