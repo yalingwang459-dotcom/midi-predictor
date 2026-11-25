@@ -1,0 +1,121 @@
+{
+  "complete": true,
+  "scope": "Posthoc task-fixture illustration: same3 andstep4, BOTHsamplingstreams. Not blind listener evaluation or musicality acceptance; no reroll/model selection.",
+  "soundfont_sha256": "9575028c7a1f589f5770fccc8cff2734566af40cd26ed836944e9a5152688cfe",
+  "sample_rate": 22050,
+  "one_global_gain": 12.81818267413297,
+  "reverb": false,
+  "chorus": false,
+  "audio_schedule": "Native absolute seconds rounded only to audio frames; no24tick rhythmic quantization.",
+  "midi_resolution": 9600,
+  "midi_event_order_preserved": true,
+  "model_events_modified": false,
+  "results": [
+    {
+      "name": "step4",
+      "base_sampling_seed": 17,
+      "actual_sampling_seed": 1017,
+      "prefix_pitches": [
+        60,
+        62,
+        64,
+        65
+      ],
+      "generated_notes": 24,
+      "generation_starts_seconds": 1.5016311598010361,
+      "seconds": 12.092154195011338,
+      "mp3_path": "training/research-archives/notochord-v282/listening/step4-sample17.mp3",
+      "mp3_sha256": "e710d75fc41f4da677c934143f23389aae870e07f96a373af2f5a478657d2c48",
+      "midi_path": "training/research-archives/notochord-v282/listening/step4-sample17.mid",
+      "midi_sha256": "ce1e17b9e92c1ba7e2025097da4c13cbc3ef775711a59a72bd32bea236598417",
+      "peak": 0.7539060711860657,
+      "flags": {
+        "same4": false,
+        "same8": false,
+        "alternating8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "name": "same3",
+      "base_sampling_seed": 17,
+      "actual_sampling_seed": 10017,
+      "prefix_pitches": [
+        65,
+        65,
+        65
+      ],
+      "generated_notes": 24,
+      "generation_starts_seconds": 1.1256233752937987,
+      "seconds": 10.579818594104308,
+      "mp3_path": "training/research-archives/notochord-v282/listening/same3-sample17.mp3",
+      "mp3_sha256": "9264847c388934c0e5a1ee61bffac20d10e80106291718646c5c33abb25d21f9",
+      "midi_path": "training/research-archives/notochord-v282/listening/same3-sample17.mid",
+      "midi_sha256": "2da93783b79b340756ac8563092316b94b57358a324a92cbdf7028bf2a10b083",
+      "peak": 0.8500000238418579,
+      "flags": {
+        "same4": true,
+        "same8": false,
+        "alternating8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "name": "step4",
+      "base_sampling_seed": 29,
+      "actual_sampling_seed": 1029,
+      "prefix_pitches": [
+        60,
+        62,
+        64,
+        65
+      ],
+      "generated_notes": 24,
+      "generation_starts_seconds": 1.5011434276821092,
+      "seconds": 14.40267573696145,
+      "mp3_path": "training/research-archives/notochord-v282/listening/step4-sample29.mp3",
+      "mp3_sha256": "e58243e0f954a235de232a012df5f599dbd0bb4c0a079dc5cb8d64bf446cb5ab",
+      "midi_path": "training/research-archives/notochord-v282/listening/step4-sample29.mid",
+      "midi_sha256": "31ffcfbcd8f6815cc4610f748632d14dcf69fb5d7af5618695fee9a5e3c4a9fd",
+      "peak": 0.7414759397506714,
+      "flags": {
+        "same4": false,
+        "same8": false,
+        "alternating8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    },
+    {
+      "name": "same3",
+      "base_sampling_seed": 29,
+      "actual_sampling_seed": 10029,
+      "prefix_pitches": [
+        65,
+        65,
+        65
+      ],
+      "generated_notes": 24,
+      "generation_starts_seconds": 1.1266194432973862,
+      "seconds": 10.976643990929706,
+      "mp3_path": "training/research-archives/notochord-v282/listening/same3-sample29.mp3",
+      "mp3_sha256": "1a053e100dfb86e9e271e4d3894c1acc18855c51f605a3cfdad9a4592e751b07",
+      "midi_path": "training/research-archives/notochord-v282/listening/same3-sample29.mid",
+      "midi_sha256": "d9d6ed6003108e23d4925b86eefbda621f1488820a3ba009ae2252e342cb3db0",
+      "peak": 0.7252076268196106,
+      "flags": {
+        "same4": true,
+        "same8": true,
+        "alternating8": false,
+        "constant_interval8": false,
+        "same_direction12": false
+      }
+    }
+  ],
+  "page": "training/research-archives/notochord-v282/listening/listen.html",
+  "optimizer_updates": 0,
+  "installed": false,
+  "music_quality_verified": false
+}

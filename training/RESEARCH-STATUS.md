@@ -1,5 +1,11 @@
 # Current one-note MIDI research status
 
+Latest engineering diagnostic (2026-11-25): **v283 accepted-state caching**, see [NOTOCHORD-V283.md](NOTOCHORD-V283.md). 96 native pairs exactly match full replay under paired per-request RNG. Exploratory server incremental P95 16.44ms, not Mac/UI latency. Preview/cancel/edit transactions unverified. Zero training; v282 repetition failures unchanged.
+
+
+Latest executed inference baseline (2026-11-25): **v282 pretrained Notochord, unqualified**, see [NOTOCHORD-V282.md](NOTOCHORD-V282.md). Strict safe load and 1,824 native pairs verified; 96 pairs exactly reexecuted. Synthetic maximum same-pitch run NINE; alternating loops remain. Server CPU warm P95 273ms is not Mac certification. Zero training updates, no Studio changes. Code/traces/auditions preserved; large weights external to Git, not backed up here. Licensing and musicality unresolved.
+
+
 Latest feasibility stage (2026-11-25): **v281 Notochord pretrained baseline review**, see [NOTOCHORD-V281.md](NOTOCHORD-V281.md). Pinned code/API and12input contract tests verified; release checkpoint HEAD reports~203MiB. No weights downloaded or executed; checkpoint/corpus licensing, exact native-note adapter, music quality and minimum-Mac<500ms performance remain unverified. This is an unqualified research candidate, not a new model or Studio improvement.
 
 Latest completed training stage (2026-11-25, Asia/Shanghai): **v280 exact training continuation — rejected**, see [STUDIO-BUDGET-V280.md](STUDIO-BUDGET-V280.md). Four v276parents each continue2,048updates with actual optimizer/sampling state (8,192new updates); expanded vocal corpus6,728targets now has5.48epochs. Source pitch improves to34.48/34.71%, but extra Same8on frozen26real TRAINprefixes worsens2→4and4→8. Bothseeds fail unchanged source/continuation gates. No Studio/backend/installer update or music-quality promotion. All4parents,16continued checkpoints and RNG/optimizer states recoverable;1,024verification replay steps are not new experimental candidates.

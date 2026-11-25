@@ -1,0 +1,43 @@
+{
+  "checkpoint_sha256": "3959a4ce6a7f47038e98f1d2a6653a4c23b817f69cec407cb78c1f9ccde16c85",
+  "weights_only": true,
+  "numpy_data_allowlist": [
+    "numpy.ndarray",
+    "numpy.dtype",
+    "numpy.core.multiarray._reconstruct"
+  ],
+  "actual_model_config": {
+    "emb_size": 512,
+    "rnn_hidden": 1024,
+    "rnn_layers": 2,
+    "kind": "gru",
+    "mlp_layers": 2,
+    "dropout": 0.1,
+    "norm": "layer",
+    "num_pitches": 128,
+    "num_instruments": 320,
+    "time_sines": 128,
+    "vel_sines": 128,
+    "time_bounds": [
+      0,
+      10
+    ],
+    "time_components": 32,
+    "time_res": 0.01,
+    "vel_components": 16
+  },
+  "checkpoint_tensor_values": 17746408,
+  "missing_keys": [],
+  "unexpected_keys": [],
+  "shape_mismatches": [],
+  "strict_load_passed": true,
+  "source_revision": "a17ddd350e7fe45271b21f0e16672e3abfadb5f0",
+  "upstream_from_checkpoint_called": false,
+  "optimizer_updates": 0,
+  "installed": false,
+  "music_quality_verified": false,
+  "latency_certified": false,
+  "trainable_parameter_count": 17744100,
+  "parameter_bytes": 70976400,
+  "reset_executed": true
+}

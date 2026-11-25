@@ -1,0 +1,94 @@
+{
+  "complete": true,
+  "protocol_sha256": "8b8d4a265d72b1fd0755619a99a61ccf1242a776d0aa2bc64ddd10432f2cfe96",
+  "trace_sha256": "30a2677a672686abce973b1b0c7b35bb5d56c692532bf9360de16bd8aeb9e599",
+  "checkpoint_load_and_core_import_seconds": 1.0181894039997132,
+  "resident_bytes_after_load": 313597952,
+  "peak_process_rss_bytes": 518123520,
+  "cloud_cpu": "x86_64",
+  "torch_version": "2.9.1+cpu",
+  "threads": 1,
+  "warmups": [
+    {
+      "milliseconds": 22.840263998659793,
+      "valid": true
+    },
+    {
+      "milliseconds": 27.077055998233845,
+      "valid": true
+    },
+    {
+      "milliseconds": 24.094019001495326,
+      "valid": true
+    }
+  ],
+  "latency_ms": {
+    "requests": 1824,
+    "p50": 174.43138399903546,
+    "p95": 273.02791415040696,
+    "p99": 304.0614822016505,
+    "max": 477.65076900032
+  },
+  "input_candidates": 38,
+  "input_eligible": 38,
+  "input_rejections": [],
+  "runs": [
+    {
+      "base_sampling_seed": 17,
+      "domain": "synthetic",
+      "cases": 12,
+      "complete24": 12,
+      "flag_counts": {
+        "same8": 0,
+        "alternating8": 0,
+        "same_direction12": 0,
+        "constant_interval8": 0
+      },
+      "stops": {}
+    },
+    {
+      "base_sampling_seed": 17,
+      "domain": "TRAIN_real",
+      "cases": 26,
+      "complete24": 26,
+      "flag_counts": {
+        "same8": 0,
+        "alternating8": 0,
+        "same_direction12": 0,
+        "constant_interval8": 0
+      },
+      "stops": {}
+    },
+    {
+      "base_sampling_seed": 29,
+      "domain": "synthetic",
+      "cases": 12,
+      "complete24": 12,
+      "flag_counts": {
+        "same8": 1,
+        "alternating8": 1,
+        "same_direction12": 0,
+        "constant_interval8": 0
+      },
+      "stops": {}
+    },
+    {
+      "base_sampling_seed": 29,
+      "domain": "TRAIN_real",
+      "cases": 26,
+      "complete24": 26,
+      "flag_counts": {
+        "same8": 0,
+        "alternating8": 1,
+        "same_direction12": 0,
+        "constant_interval8": 0
+      },
+      "stops": {}
+    }
+  ],
+  "optimizer_updates": 0,
+  "music_quality_verified": false,
+  "minimum_mac_latency_certified": false,
+  "full_Studio_request_certified": false,
+  "installed": false
+}
