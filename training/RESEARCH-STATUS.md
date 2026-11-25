@@ -1,5 +1,8 @@
 # Current one-note MIDI research status
 
+Latest diagnosis (2026-11-25): **v290 frozen-context exit probes**, see [NOTOCHORD-V290.md](NOTOCHORD-V290.md). Past-only linear probe validation balanced accuracy60.16/64.14%, training98.55%; exit recall80.65/82.26%but legitimate repeat recall39.68/46.03%. Run-length/shuffled-label controls≈50%. Suggestive limited discrimination, not reliable exit gating or music-quality improvement.2,048diagnostic classifier updates +2,048verification replay, ZERO Notochord updates, no Studio/routing changes. Reused vocal development data, not independent holdout.
+
+
 Latest actual training (2026-11-25): **v289 expanded background — rejected**, see [NOTOCHORD-V289.md](NOTOCHORD-V289.md). Pool64→4488, same repeat draws/head/64updates×2seeds=128newupdates, all128bitexact replay. Common validation exits8/62parent→5/6; wrongsame41→48both, genuine repeat46/63→55/57. Background344/1115→357/345. Four native fixtures/head retainSame8with shifted failing stream, not cure. No Studio update. Allsource is reused vocal, development-only; external checkpoints not Git-backed.
 
 
