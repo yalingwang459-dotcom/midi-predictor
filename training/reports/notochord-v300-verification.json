@@ -1,0 +1,44 @@
+{
+  "complete": true,
+  "native_pairs_structurally_verified": 3648,
+  "original_v282_trajectories_exact": 76,
+  "pitch_first_pairs_exactly_regenerated": 96,
+  "all_flags_recomputed": true,
+  "paired_complete_comparison": [
+    {
+      "flag": "same8",
+      "paired_complete": 76,
+      "old_failed": 1,
+      "pitch_first_failed": 2,
+      "removed": 1,
+      "introduced": 2
+    },
+    {
+      "flag": "alternating8",
+      "paired_complete": 76,
+      "old_failed": 2,
+      "pitch_first_failed": 3,
+      "removed": 2,
+      "introduced": 3
+    },
+    {
+      "flag": "same_direction12",
+      "paired_complete": 76,
+      "old_failed": 0,
+      "pitch_first_failed": 0,
+      "removed": 0,
+      "introduced": 0
+    },
+    {
+      "flag": "constant_interval8",
+      "paired_complete": 76,
+      "old_failed": 0,
+      "pitch_first_failed": 0,
+      "removed": 0,
+      "introduced": 0
+    }
+  ],
+  "scope": "Sampling order changes stochastic factorization/RNG assignment. Not a pure weight effect or musicality acceptance. Observer context assertions executed in primary run, not independently reexecuted on every query here.",
+  "optimizer_updates": 0,
+  "installed": false
+}

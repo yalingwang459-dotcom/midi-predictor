@@ -1,5 +1,8 @@
 # Current one-note MIDI research status
 
+Latest alignment study (2026-11-26): **v300/v301/v302 — rejected**, see [CAUSAL-PITCH-V300-V302.md](CAUSAL-PITCH-V300-V302.md). Parentnativevtipvsipvt76trajectories/order:Same8=1→2,AB8=2→3;all1824IPVTpitchcontextsverifyobservedhistory+fixedinstrumentonly. Newcausalfeatureheadtraining400updates+400exactgoldcontrolreplication;all800verified. Causalexit6/4of62vsparent8;raw8caseIPVTstillSame8=1both. NoStudiochange. CurrentTRAINcontexts3–16notesleave1/2noteinitialinputcoverageuntested;hypothesisonly,notprovenloopcause.
+
+
 Latest complete-coverage training (2026-11-26): **v299 — rejected**, see [COMPLETE-CORPUS-V299.md](COMPLETE-CORPUS-V299.md).2samplers×2corpora×2seeds×200=1600optimizeroperations(256knownv298prefix+1344additional),matched9600queries/run. Permutationall4774vocal/4541instrumentaltargetsseen2–3times. Instrumentalexits6/4of62vsparent8,genuinerepeats40/45of63vs46,Same8on8fixtures2bothvsparent1. Vocalzero-loopseedhasretentionregressions;no cherry-pick/promotion. NoStudiochange;largecheckpoints externalonly.
 
 

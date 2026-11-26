@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-26",
+  "parent_source_protocol_sha256": "8b8d4a265d72b1fd0755619a99a61ccf1242a776d0aa2bc64ddd10432f2cfe96",
+  "parent_trace_sha256": "30a2677a672686abce973b1b0c7b35bb5d56c692532bf9360de16bd8aeb9e599",
+  "orders": [
+    "vtip",
+    "ipvt"
+  ],
+  "cases": 38,
+  "sampling_streams": [
+    17,
+    29
+  ],
+  "actual_seed_rule": "base_seed+1000*caseindex, same as v282",
+  "notes_per_trajectory": 24,
+  "design": "Same fixed original checkpoint/native single piano maxpoly1, all128pitches. Continuous exact-event replay/accept, no caps/rerolls/penalties/range narrowing or weight changes. vtip reconstructs full frozen v282 outcomes; ipvt chooses fixed instrument then pitch, velocity, time. Sampling order changes distribution and RNG assignment, not a weights-only causal comparison or matched musical note draws.",
+  "pitch_context_check": "For every ipvt onset pitch query assert ctx=h_proj(observed h)+fixed instrument embedding, before any next time/velocity embedding. No gold future values. This is instrument-conditioned observed context, not h alone.",
+  "limits": "Reused12synthetic/26realTRAINprefixes, not blind independent musicality/style certification. No Studio/installer or latency guarantee.",
+  "optimizer_updates": 0,
+  "installed": false
+}
