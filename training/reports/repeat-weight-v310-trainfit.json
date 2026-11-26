@@ -1,0 +1,178 @@
+{
+  "complete": true,
+  "optimizer_updates": 0,
+  "protocol_sha256": "eefc380682ae7ba4844ae0db710b88f936037be662baf9ee26ebc3a2c68e7e04",
+  "results": [
+    {
+      "model": "parent",
+      "delta_sha256": null,
+      "metrics": {
+        "old/repeat_continue": {
+          "n": 113,
+          "correct": 84,
+          "mean_nll": 1.2456908226013184,
+          "mean_repeat_probability": 0.31975218653678894,
+          "wrong_same_exit": null
+        },
+        "old/repeat_exit": {
+          "n": 173,
+          "correct": 16,
+          "mean_nll": 2.922102451324463,
+          "mean_repeat_probability": 0.28909915685653687,
+          "wrong_same_exit": 109
+        },
+        "new/repeat_continue": {
+          "n": 95,
+          "correct": 78,
+          "mean_nll": 0.9738361835479736,
+          "mean_repeat_probability": 0.42768386006355286,
+          "wrong_same_exit": null
+        },
+        "new/repeat_exit": {
+          "n": 55,
+          "correct": 4,
+          "mean_nll": 3.3190369606018066,
+          "mean_repeat_probability": 0.38222289085388184,
+          "wrong_same_exit": 42
+        }
+      }
+    },
+    {
+      "model": "retention17",
+      "delta_sha256": "4790562e8dc88fc0f96978add4ea9437ee0f2fb53f6f6f1ce181ad7b09b48cde",
+      "metrics": {
+        "old/repeat_continue": {
+          "n": 113,
+          "correct": 86,
+          "mean_nll": 1.1128958463668823,
+          "mean_repeat_probability": 0.35073769092559814,
+          "wrong_same_exit": null
+        },
+        "old/repeat_exit": {
+          "n": 173,
+          "correct": 17,
+          "mean_nll": 2.7765450477600098,
+          "mean_repeat_probability": 0.3385924994945526,
+          "wrong_same_exit": 132
+        },
+        "new/repeat_continue": {
+          "n": 95,
+          "correct": 79,
+          "mean_nll": 0.6996604800224304,
+          "mean_repeat_probability": 0.5534093976020813,
+          "wrong_same_exit": null
+        },
+        "new/repeat_exit": {
+          "n": 55,
+          "correct": 3,
+          "mean_nll": 3.340564250946045,
+          "mean_repeat_probability": 0.49131113290786743,
+          "wrong_same_exit": 43
+        }
+      }
+    },
+    {
+      "model": "retention29",
+      "delta_sha256": "970437850324f1f5343074e1467091624e0c140ecfced65b7b3aa249a335c6f2",
+      "metrics": {
+        "old/repeat_continue": {
+          "n": 113,
+          "correct": 98,
+          "mean_nll": 0.9907218217849731,
+          "mean_repeat_probability": 0.39298227429389954,
+          "wrong_same_exit": null
+        },
+        "old/repeat_exit": {
+          "n": 173,
+          "correct": 13,
+          "mean_nll": 2.802432060241699,
+          "mean_repeat_probability": 0.3760968744754791,
+          "wrong_same_exit": 144
+        },
+        "new/repeat_continue": {
+          "n": 95,
+          "correct": 83,
+          "mean_nll": 0.679105281829834,
+          "mean_repeat_probability": 0.5585495233535767,
+          "wrong_same_exit": null
+        },
+        "new/repeat_exit": {
+          "n": 55,
+          "correct": 4,
+          "mean_nll": 3.3277063369750977,
+          "mean_repeat_probability": 0.5094442367553711,
+          "wrong_same_exit": 46
+        }
+      }
+    },
+    {
+      "model": "weighted17",
+      "delta_sha256": "4fb9f52e116a373eaf3a4163efd3941d4de6ab9435727a68e3ee9adf8c7f8cd6",
+      "metrics": {
+        "old/repeat_continue": {
+          "n": 113,
+          "correct": 99,
+          "mean_nll": 0.9130551218986511,
+          "mean_repeat_probability": 0.4284674823284149,
+          "wrong_same_exit": null
+        },
+        "old/repeat_exit": {
+          "n": 173,
+          "correct": 19,
+          "mean_nll": 2.6392765045166016,
+          "mean_repeat_probability": 0.3572479784488678,
+          "wrong_same_exit": 142
+        },
+        "new/repeat_continue": {
+          "n": 95,
+          "correct": 86,
+          "mean_nll": 0.6035807728767395,
+          "mean_repeat_probability": 0.6003062129020691,
+          "wrong_same_exit": null
+        },
+        "new/repeat_exit": {
+          "n": 55,
+          "correct": 3,
+          "mean_nll": 3.1433112621307373,
+          "mean_repeat_probability": 0.4829581081867218,
+          "wrong_same_exit": 47
+        }
+      }
+    },
+    {
+      "model": "weighted29",
+      "delta_sha256": "663ca7a3307030111a9f2aaffb3bd834ae5302a06074899ebf59b69bf44e5a6d",
+      "metrics": {
+        "old/repeat_continue": {
+          "n": 113,
+          "correct": 104,
+          "mean_nll": 0.8088590502738953,
+          "mean_repeat_probability": 0.46786701679229736,
+          "wrong_same_exit": null
+        },
+        "old/repeat_exit": {
+          "n": 173,
+          "correct": 12,
+          "mean_nll": 2.688416004180908,
+          "mean_repeat_probability": 0.4024384915828705,
+          "wrong_same_exit": 154
+        },
+        "new/repeat_continue": {
+          "n": 95,
+          "correct": 90,
+          "mean_nll": 0.5584172010421753,
+          "mean_repeat_probability": 0.6138330698013306,
+          "wrong_same_exit": null
+        },
+        "new/repeat_exit": {
+          "n": 55,
+          "correct": 1,
+          "mean_nll": 3.2041966915130615,
+          "mean_repeat_probability": 0.5261617302894592,
+          "wrong_same_exit": 51
+        }
+      }
+    }
+  ],
+  "installed": false
+}

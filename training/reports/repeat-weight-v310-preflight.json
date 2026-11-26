@@ -1,0 +1,39 @@
+{
+  "complete": true,
+  "optimizer_updates": 0,
+  "teacher_train_only": true,
+  "parent_one_note_rows": 4774,
+  "checked_live_views": 24,
+  "max_log_probability_error": 5.7220458984375e-06,
+  "parent_self_kl": -7.996340478655384e-09,
+  "kl_formula_error": 1.214306433183765e-17,
+  "future_labels_not_in_teacher": true,
+  "weight_preflight": {
+    "complete": true,
+    "optimizer_updates": 0,
+    "full_train_draw_weights_independently_checked": [
+      {
+        "seed": 17,
+        "queries": 9600,
+        "weighted_examples": 308,
+        "weighted_source_kinds": {
+          "repeat_exit": 162,
+          "repeat_continue": 146
+        }
+      },
+      {
+        "seed": 29,
+        "queries": 9600,
+        "weighted_examples": 288,
+        "weighted_source_kinds": {
+          "repeat_exit": 151,
+          "repeat_continue": 137
+        }
+      }
+    ],
+    "weighted_ce_equals_explicit_replication": true,
+    "loss_error": 8.881784197001252e-16,
+    "gradient_error": 5.551115123125783e-17,
+    "target_independent_weight_function": "Only completed observed onset pitches are passed; next-note labels/timing and development predictions do not enter weights."
+  }
+}
