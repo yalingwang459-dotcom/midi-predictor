@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-26",
+  "seeds": [
+    17,
+    29
+  ],
+  "widths": [
+    128,
+    256
+  ],
+  "updates_each": 600,
+  "lr": 0.0003,
+  "parents": {
+    "17": "11327f00ea0706acd0ff41b650558d0894895b3f2a4df00b551de2636c30883f",
+    "29": "55440b818cec52a7f3a9177a2dfc50db056915f293827a15ca5d9514e183b585"
+  },
+  "draws_sha256": "a9475fa9fe92430bdf4c854093c536a522fa286ed5730e7d3ef4d6427e0a9304",
+  "model_sha256": "054deb9ac9611b327b9379b66d6ac025719365202d4a8c520ce0761d0ec2b252",
+  "implementation_sha256": "81c59f3992703c5fc8cc914dd309823d6d5735c9ab278ca8116208e26a3fd656",
+  "dataset_sha256": "fba9034c251041526a442a1c109e2a50c56c5cab3393ef4f63c1547e31bad976",
+  "vocabulary_sha256": "ac08cf3bdb3402ef53797cc28a6b33acbba4365c2674f95b0903e54b2a76d50e",
+  "input_audit_sha256": "ebd2e7b38e13877780085c256c18c34b0a2edc05db4b0b234683949dec73bf4a",
+  "intervention": "Width128control loads v333balanced final. Width256duplicates units, splits outgoing weights with fixed zero-sum .001 noise. Initial eval equivalence checked all66492pastviews/allheads within3e-5; complete initial native outputs must match parent. Not exact float equality or pure capacity isolation: parameterization, symmetry breaking and training dropout draws differ.",
+  "training": "Both fresh AdamW3e-4, same first600v333balancedTRAIN-only72batches, same full pitch/rhythm/interval objective. Same seed reset; dropout shapes differ. No action head/hierarchical decoding. All128nextpitches including same retained, no output correction.",
+  "gates": "Same TRAINfit threshold70%exit/90%genuine, background no worse than v333parent; DEVcorrect/NLL/cohorts and per-suite sampled/greedySame8/AB8 no worse than same-seed v333parent. Width256vs128matched comparison too. Gates are local diagnostic retention, not overall readiness: v333parents already rejected. Compare earlier v329reference separately; no automatic promotion.",
+  "evaluation": "AllTRAINL16strata, allDEVlengths/cohorts,110sample+55uniquegreedycases x24notes after training. Parent output archive reused for initial-equivalence check. No DEVcheckpoint selection; wider patterns and human quality still required.",
+  "frozen_before_training": true,
+  "installed": false
+}

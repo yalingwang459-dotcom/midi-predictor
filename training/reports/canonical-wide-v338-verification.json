@@ -1,0 +1,63 @@
+{
+  "complete": true,
+  "new_candidate_updates": 1200,
+  "independent_cross_process_replay_updates": 1200,
+  "full_initial_final_optimizer_archives_verified": 2,
+  "initialization_order_independent_and_cross_process_equal": true,
+  "new_final_native_pairs_structurally_checked": 7920,
+  "selected_final_pairs_regenerated_exact": 288,
+  "other_final_pairs_not_independently_regenerated": true,
+  "results": [
+    {
+      "seed": 17,
+      "initial_state_exact_and_order_independent": true,
+      "full_training_replayed_in_separate_process_exact": true,
+      "all_source_and_gates_recomputed": true,
+      "patterns": {
+        "sample": {
+          "n": 110,
+          "max_same_pitch_notes": 10,
+          "same24": 0,
+          "direction_8plus": 2,
+          "equal_interval_7plus": 0,
+          "primitive_period4": 0
+        },
+        "greedy": {
+          "n": 55,
+          "max_same_pitch_notes": 12,
+          "same24": 0,
+          "direction_8plus": 47,
+          "equal_interval_7plus": 0,
+          "primitive_period4": 1
+        }
+      }
+    },
+    {
+      "seed": 29,
+      "initial_state_exact_and_order_independent": true,
+      "full_training_replayed_in_separate_process_exact": true,
+      "all_source_and_gates_recomputed": true,
+      "patterns": {
+        "sample": {
+          "n": 110,
+          "max_same_pitch_notes": 12,
+          "same24": 0,
+          "direction_8plus": 6,
+          "equal_interval_7plus": 0,
+          "primitive_period4": 0
+        },
+        "greedy": {
+          "n": 55,
+          "max_same_pitch_notes": 8,
+          "same24": 0,
+          "direction_8plus": 23,
+          "equal_interval_7plus": 0,
+          "primitive_period4": 6
+        }
+      }
+    }
+  ],
+  "pattern_scope": "Post-trial descriptive audit, not musicality acceptance.",
+  "installed": false,
+  "musicality_verified": false
+}

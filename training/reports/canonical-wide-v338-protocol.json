@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-26",
+  "seeds": [
+    17,
+    29
+  ],
+  "width": 256,
+  "updates_each": 600,
+  "lr": 0.0003,
+  "correction": "v336 used sequential noise over unordered safetensors load items. v338 sorts names, stores full initial weights, checks reversed dict order and exact file hash in a fresh Python process. Legacy wide trials retained/rejected; no training results overwritten.",
+  "intervention": "Same width976156parameter architecture, parent v333balanced, first600v333balanced72batches, objective/optimizer/dropout as v336. New canonical noise realization. Width128v336 controls reused (1200controlupdates are not new). No output caps, hierarchical action head or repair.",
+  "gates": "Same fixed v336 TRAINfit70%exit/90%genuine/background and DEV/native retention gates. Compare to v333parent and matched v336narrow; rejected parent retention is not overall musicality. No automatic promotion.",
+  "model_sha256": "7c8fda447a839b35f3216c88be7c00f8e6b58b082e4ad0516a9f3b1668becac6",
+  "architecture_sha256": "054deb9ac9611b327b9379b66d6ac025719365202d4a8c520ce0761d0ec2b252",
+  "implementation_sha256": "2bd0818a36d3e69ffd01a79dd506cb45f11f76c00fb5b27454a504b284062521",
+  "draws_sha256": "a9475fa9fe92430bdf4c854093c536a522fa286ed5730e7d3ef4d6427e0a9304",
+  "parents": {
+    "17": "11327f00ea0706acd0ff41b650558d0894895b3f2a4df00b551de2636c30883f",
+    "29": "55440b818cec52a7f3a9177a2dfc50db056915f293827a15ca5d9514e183b585"
+  },
+  "frozen_before_training": true,
+  "independent_replay": "Verifier restores archived initial state in a separate process, reexecutes all1200updates, checks finalweights/optimizer/RNG/losses. Replay pending in producer report until separate verification.",
+  "installed": false
+}

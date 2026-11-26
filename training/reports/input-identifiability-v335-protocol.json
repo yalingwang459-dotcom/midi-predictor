@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-26",
+  "purpose": "Exact L16 input identifiability on TRAIN only. Actual float32 past tensors and lengths, including first-wait normalization. Labels/cohorts used only in this diagnostic, never predictor inputs or a deployable lookup.",
+  "dataset_sha256": "fba9034c251041526a442a1c109e2a50c56c5cab3393ef4f63c1547e31bad976",
+  "implementation_sha256": "a9a370411b9528954ca9c8974fd77a1c64fa73cdad003dc710fb3bc4f9cee63a",
+  "calculations": "Top1 memorization ceiling is sum of largest target multiplicity per exact-input group. Also construct a diagnostic choice: preserve all observed same-pitch TRAIN targets if present in a group; otherwise choose most frequent repeat-exit target, falling back to most frequent target. This tests label compatibility, NOT learned capacity/generalization or an inference method.",
+  "optimizer_updates": 0,
+  "installed": false
+}

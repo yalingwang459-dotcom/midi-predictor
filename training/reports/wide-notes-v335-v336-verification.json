@@ -1,0 +1,171 @@
+{
+  "complete": true,
+  "input_compatibility_independently_reconstructed": {
+    "exact_input_groups": 7386,
+    "conflicts": 41,
+    "ceiling": 9271,
+    "all_same_pitch_targets_preserved": 1161,
+    "compatibility_choice_scores": {
+      "old": {
+        "background": {
+          "n": 4488,
+          "correct": 4473
+        },
+        "repeat_continue": {
+          "n": 113,
+          "correct": 113
+        },
+        "repeat_exit": {
+          "n": 173,
+          "correct": 168
+        }
+      },
+      "new": {
+        "background": {
+          "n": 4391,
+          "correct": 4364
+        },
+        "repeat_continue": {
+          "n": 95,
+          "correct": 95
+        },
+        "repeat_exit": {
+          "n": 55,
+          "correct": 55
+        }
+      }
+    }
+  },
+  "all_TRAIN_draws_checked": true,
+  "initialization_reproducible": false,
+  "legacy_widening_issue": "Unordered parameter iteration changes assignment of sequential random noise; original full wide initial state was not stored. Never promote these legacy wide trials. Corrected v338 stores and cross-process verifies initialization.",
+  "reconstructed_widening_function_bounds": {
+    "17": {
+      "source_views": 66492,
+      "max_hidden_absolute_error": 3.2335519790649414e-06,
+      "max_all_head_logit_absolute_error": 1.430511474609375e-05,
+      "tolerance": 3e-05,
+      "scope": "Float32 eval only; training dropout masks and wider parameterization differ."
+    },
+    "29": {
+      "source_views": 66492,
+      "max_hidden_absolute_error": 3.7401914596557617e-06,
+      "max_all_head_logit_absolute_error": 1.33514404296875e-05,
+      "tolerance": 3e-05,
+      "scope": "Float32 eval only; training dropout masks and wider parameterization differ."
+    }
+  },
+  "initial_native_pairs_reexecuted_by_trainer": 15840,
+  "initial_native_not_all_reexecuted_by_verifier": true,
+  "candidate_updates": 2400,
+  "training_program_exact_replay_updates": 2400,
+  "full_archives_verified": 4,
+  "new_final_native_pairs_structurally_checked": 15840,
+  "selected_final_pairs_regenerated_exact": 576,
+  "other_final_pairs_not_independently_regenerated": true,
+  "checks": [
+    {
+      "label": "width128-seed17",
+      "parameters": 297884,
+      "archive_and_metrics_verified": true,
+      "reconstructed_initial_unused_head_matches": true,
+      "initial_noise_reproducibility_certified": true,
+      "patterns": {
+        "sample": {
+          "n": 110,
+          "max_same_pitch_notes": 14,
+          "same24": 0,
+          "direction_8plus": 1,
+          "equal_interval_7plus": 0,
+          "primitive_period4": 0
+        },
+        "greedy": {
+          "n": 55,
+          "max_same_pitch_notes": 4,
+          "same24": 0,
+          "direction_8plus": 40,
+          "equal_interval_7plus": 0,
+          "primitive_period4": 0
+        }
+      }
+    },
+    {
+      "label": "width256-seed17",
+      "parameters": 976156,
+      "archive_and_metrics_verified": true,
+      "reconstructed_initial_unused_head_matches": false,
+      "initial_noise_reproducibility_certified": false,
+      "patterns": {
+        "sample": {
+          "n": 110,
+          "max_same_pitch_notes": 10,
+          "same24": 0,
+          "direction_8plus": 2,
+          "equal_interval_7plus": 0,
+          "primitive_period4": 0
+        },
+        "greedy": {
+          "n": 55,
+          "max_same_pitch_notes": 12,
+          "same24": 0,
+          "direction_8plus": 47,
+          "equal_interval_7plus": 0,
+          "primitive_period4": 1
+        }
+      }
+    },
+    {
+      "label": "width128-seed29",
+      "parameters": 297884,
+      "archive_and_metrics_verified": true,
+      "reconstructed_initial_unused_head_matches": true,
+      "initial_noise_reproducibility_certified": true,
+      "patterns": {
+        "sample": {
+          "n": 110,
+          "max_same_pitch_notes": 22,
+          "same24": 0,
+          "direction_8plus": 6,
+          "equal_interval_7plus": 0,
+          "primitive_period4": 0
+        },
+        "greedy": {
+          "n": 55,
+          "max_same_pitch_notes": 6,
+          "same24": 0,
+          "direction_8plus": 32,
+          "equal_interval_7plus": 0,
+          "primitive_period4": 0
+        }
+      }
+    },
+    {
+      "label": "width256-seed29",
+      "parameters": 976156,
+      "archive_and_metrics_verified": true,
+      "reconstructed_initial_unused_head_matches": false,
+      "initial_noise_reproducibility_certified": false,
+      "patterns": {
+        "sample": {
+          "n": 110,
+          "max_same_pitch_notes": 12,
+          "same24": 0,
+          "direction_8plus": 6,
+          "equal_interval_7plus": 0,
+          "primitive_period4": 0
+        },
+        "greedy": {
+          "n": 55,
+          "max_same_pitch_notes": 8,
+          "same24": 0,
+          "direction_8plus": 23,
+          "equal_interval_7plus": 0,
+          "primitive_period4": 6
+        }
+      }
+    }
+  ],
+  "pattern_scope": "Exploratory after evaluation; not preregistered aesthetic gate.",
+  "installed": false,
+  "musicality_verified": false
+}

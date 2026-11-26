@@ -1,0 +1,10 @@
+INITIAL_BOUND_VERIFIED width128-seed17 {'source_views': 66492, 'max_hidden_absolute_error': 3.3080577850341797e-06, 'max_all_head_logit_absolute_error': 1.33514404296875e-05, 'tolerance': 3e-05, 'scope': 'Float32 eval only; training dropout masks and wider parameterization differ.'} {'source_views': 66492, 'max_hidden_absolute_error': 2.7418136596679688e-06, 'max_all_head_logit_absolute_error': 1.33514404296875e-05, 'tolerance': 3e-05, 'scope': 'Float32 eval only; training dropout masks and wider parameterization differ.'}
+INITIAL_BOUND_VERIFIED width256-seed17 {'source_views': 66492, 'max_hidden_absolute_error': 3.3080577850341797e-06, 'max_all_head_logit_absolute_error': 1.33514404296875e-05, 'tolerance': 3e-05, 'scope': 'Float32 eval only; training dropout masks and wider parameterization differ.'} {'source_views': 66492, 'max_hidden_absolute_error': 2.7418136596679688e-06, 'max_all_head_logit_absolute_error': 1.33514404296875e-05, 'tolerance': 3e-05, 'scope': 'Float32 eval only; training dropout masks and wider parameterization differ.'}
+Traceback (most recent call last):
+  File "/workspace/midi-predictor/scripts/verify-wide-notes-v335-v336.py", line 122, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/midi-predictor/scripts/verify-wide-notes-v335-v336.py", line 90, in main
+    assert torch.equal(model.pitch.weight,initial_model['pitch.weight']) and torch.equal(model.pitch.bias,initial_model['pitch.bias'])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

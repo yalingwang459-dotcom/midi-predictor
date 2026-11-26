@@ -1,0 +1,21 @@
+{
+  "complete": true,
+  "seed": 17,
+  "optimizer_updates": 0,
+  "parent_archive_sha256": "4b6990a64a5e3b770b10e82f9d2b48cbf73e431847ac9d516e0b84c5e5edcc82",
+  "legacy_implementation_sha256": "054deb9ac9611b327b9379b66d6ac025719365202d4a8c520ce0761d0ec2b252",
+  "corrected_implementation_sha256": "7c8fda447a839b35f3216c88be7c00f8e6b58b082e4ad0516a9f3b1668becac6",
+  "legacy_changes_when_only_map_order_changes": {
+    "duration.weight": 0.005167246796190739,
+    "interval.weight": 0.005842767655849457,
+    "pitch.weight": 0.006640098989009857,
+    "rnn.weight_hh_l0": 0.0055501461029052734,
+    "rnn.weight_hh_l1": 0.006184421479701996,
+    "rnn.weight_ih_l0": 0.00677848607301712,
+    "rnn.weight_ih_l1": 0.006154253147542477,
+    "wait.weight": 0.005122896283864975
+  },
+  "corrected_initial_state_bit_equal_under_reversed_map_order": true,
+  "scope": "Same parameter names/values and RNG seed; only dict insertion order differs. No claim original unrecorded legacy initialization can be recovered. Original final artifacts are preserved.",
+  "installed": false
+}

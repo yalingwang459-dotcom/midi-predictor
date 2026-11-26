@@ -1,0 +1,68 @@
+{
+  "complete": true,
+  "candidate_updates": 2400,
+  "verification_replay_updates": 2400,
+  "initial_native_pairs_regenerated": 15840,
+  "new_final_native_pairs": 15840,
+  "results": [
+    {
+      "label": "width128-seed17",
+      "report": "wide-notes-v336-width128-seed17.json"
+    },
+    {
+      "label": "width256-seed17",
+      "report": "wide-notes-v336-width256-seed17.json"
+    },
+    {
+      "label": "width128-seed29",
+      "report": "wide-notes-v336-width128-seed29.json"
+    },
+    {
+      "label": "width256-seed29",
+      "report": "wide-notes-v336-width256-seed29.json"
+    }
+  ],
+  "comparisons": [
+    {
+      "seed": 17,
+      "wide_vs_narrow": {
+        "passes_no_regression": false,
+        "failures": [
+          "old/L1/NLL",
+          "old/L2/correct",
+          "old/L2/NLL",
+          "old/L16/correct",
+          "old/L16/NLL",
+          "new/L1/NLL",
+          "new/L16/NLL",
+          "old/L16/background",
+          "old/L16/repeat_continue",
+          "greedy/primary80/same8",
+          "greedy/primary80/alternating8",
+          "greedy/short30/same8",
+          "greedy/short30/alternating8"
+        ]
+      }
+    },
+    {
+      "seed": 29,
+      "wide_vs_narrow": {
+        "passes_no_regression": false,
+        "failures": [
+          "old/L1/NLL",
+          "old/L2/NLL",
+          "old/L16/NLL",
+          "new/L1/correct",
+          "new/L1/NLL",
+          "new/L2/NLL",
+          "new/L16/NLL",
+          "old/L16/repeat_continue",
+          "sample/primary80/alternating8",
+          "greedy/primary80/same8"
+        ]
+      }
+    }
+  ],
+  "installed": false,
+  "musicality_verified": false
+}
