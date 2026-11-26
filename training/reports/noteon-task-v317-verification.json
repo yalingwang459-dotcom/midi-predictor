@@ -1,0 +1,95 @@
+{
+  "complete": true,
+  "main_optimizer_updates": 400,
+  "all400_updates_replayed_exactly": true,
+  "parent_and_candidate_source_scores_recomputed": true,
+  "candidate_pairs_structurally_checked": 5232,
+  "selected_parent_and_candidate_pairs_regenerated": 288,
+  "acceptance": [
+    {
+      "seed": 17,
+      "passes_all": false,
+      "failures": [
+        "vocal/L1/correct",
+        "instrumental/L2/NLL",
+        "instrumental/L16/correct",
+        "instrumental/L16/NLL",
+        "vocal/L16/repeat_continue",
+        "vocal/L16/repeat_exit",
+        "primary80/same8",
+        "incomplete_native_trajectories"
+      ],
+      "native": {
+        "primary80": {
+          "candidate": {
+            "same4": 12,
+            "same8": 4,
+            "alternating8": 0
+          },
+          "parent": {
+            "same4": 8,
+            "same8": 3,
+            "alternating8": 2
+          }
+        },
+        "short30": {
+          "candidate": {
+            "same4": 3,
+            "same8": 0,
+            "alternating8": 0
+          },
+          "parent": {
+            "same4": 3,
+            "same8": 0,
+            "alternating8": 0
+          }
+        }
+      },
+      "incomplete_trajectories": 1
+    },
+    {
+      "seed": 29,
+      "passes_all": false,
+      "failures": [
+        "vocal/L1/correct",
+        "vocal/L16/correct",
+        "instrumental/L2/NLL",
+        "instrumental/L16/correct",
+        "instrumental/L16/NLL",
+        "vocal/L16/background",
+        "vocal/L16/repeat_exit",
+        "incomplete_native_trajectories"
+      ],
+      "native": {
+        "primary80": {
+          "candidate": {
+            "same4": 14,
+            "same8": 3,
+            "alternating8": 1
+          },
+          "parent": {
+            "same4": 8,
+            "same8": 3,
+            "alternating8": 2
+          }
+        },
+        "short30": {
+          "candidate": {
+            "same4": 6,
+            "same8": 0,
+            "alternating8": 0
+          },
+          "parent": {
+            "same4": 3,
+            "same8": 0,
+            "alternating8": 0
+          }
+        }
+      },
+      "incomplete_trajectories": 1
+    }
+  ],
+  "passes_all": false,
+  "installed": false,
+  "musicality_verified": false
+}

@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-26",
+  "task": "NextNoteOn,velocitycopiedlastobservedattack,pitchpredicted,fullnativeOnOfftimingfromparent. Firstinputonset0,bothparent/candidates. Continuoushistoryfeedback,no16reset.",
+  "seeds": [
+    17,
+    29
+  ],
+  "updates_per_seed": 200,
+  "batch_size": 48,
+  "head_lr": 0.0001,
+  "old1_kl_weight": 1.0,
+  "training_threads": 4,
+  "native_threads": 1,
+  "architecture": "Sameoriginalparent;onlypitchprojectiontrained,reader/embeddings/h_proj/timingheadsremainfixed.No added parameters or inferencepitchcaps/rerolls.",
+  "data": "Exactv309TRAINrow/lengthdraws24new24old,sourcepastvelocityonly. Olddevelopment/Riedingexcludedfromtraining.",
+  "preflight_sha256": "6be8e9e1748e72f35165540cf578a12db6a91e7af6b54bc4b514a310cf166c7a",
+  "feature_report_sha256": "2034b09f060bdc92cf2c641a92464b84fda1cab99be85899b4691b064b4e09de",
+  "helper_sha256": "10aea757bed38cfcbe1a65ef6f01bbcbdc8cde04553b6681981e72b2590cf1f8",
+  "feature_helper_sha256": "cec7f7a5b72652bae3af6fcd3e061824c7684855bb1ae26095f6574a7fa88172",
+  "unsupported_timing": "Recordrawrejectedpairandterminatecase,neverclip/reroll. Incompletenativecasesfailqualification. v316abortedbeforeoptimizationonzeroduration;v317sameinputs/objectiveandgracefulauditrecording.",
+  "implementation_sha256": "a50cc0ff03217e383206be86aea9a04a0ea4064b340491a86bff561e59db2293",
+  "source_trace_sha256": "e99ccde234419d698a4820068dcf0915d5cb0327c2181aae3d34cffafbbabace",
+  "acceptance": "Bothseeds retain/improve matchedknownNoteOnparent source1/2/16correct/NLL/L16cohorts and primary80/short30 Same8/alternating8. Same4descriptive. KnownvelocitycopycontractdiffersfromearlierfreevelocityIPVT/IVPT;historicalnumbersnotweights-onlycontrols. Fixedfinal200,noselection.Nomusicality/latency/commercialacceptance.",
+  "optimizer_updates": 400,
+  "checkpoints": "Every50,independentlyreplayall400headupdates. Archivehead+optimizerfinalstates;parent/featuresoutsidearchive.",
+  "installed": false
+}

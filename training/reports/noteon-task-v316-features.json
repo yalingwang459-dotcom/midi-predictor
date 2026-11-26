@@ -1,0 +1,72 @@
+{
+  "complete": true,
+  "optimizer_updates": 0,
+  "datasets": {
+    "instrumental": {
+      "n": 30408,
+      "file": "/workspace/pretrained-model-cache/notochord-v282/v316/instrumental-features.safetensors",
+      "feature_sha256": "d51b77f778ec8797dc444baffe9d319e79b33ba5df0676eef929bcdbc8b97bec",
+      "protocol_sha256": "fc442e11eb02f95f3ee35ba13ada90d857c82b732c81ccdbd7e8e16bbe280ee3",
+      "raw_feature_parity_max": 3.069639205932617e-06,
+      "native_views_checked": 16,
+      "velocity_values": [
+        58.0,
+        66.0,
+        70.0,
+        71.0,
+        72.0,
+        73.0,
+        81.0,
+        83.0,
+        84.0,
+        85.0,
+        86.0,
+        88.0,
+        89.0,
+        90.0,
+        91.0,
+        92.0,
+        93.0,
+        94.0,
+        95.0,
+        96.0,
+        97.0,
+        98.0,
+        99.0,
+        100.0,
+        101.0,
+        104.0,
+        112.0,
+        121.0
+      ],
+      "records_unchanged": true
+    },
+    "vocal": {
+      "n": 7440,
+      "file": "/workspace/pretrained-model-cache/notochord-v282/v316/vocal-features.safetensors",
+      "feature_sha256": "9aaa15d84638ef773ef97922d5f5103cf89afd221033154481d80bdc2bc26bb5",
+      "protocol_sha256": "fc442e11eb02f95f3ee35ba13ada90d857c82b732c81ccdbd7e8e16bbe280ee3",
+      "raw_feature_parity_max": 3.3080577850341797e-06,
+      "native_views_checked": 16,
+      "velocity_values": [
+        80.0
+      ],
+      "records_unchanged": true
+    },
+    "old_train": {
+      "n": 28644,
+      "file": "/workspace/pretrained-model-cache/notochord-v282/v316/old_train-features.safetensors",
+      "feature_sha256": "1535f8ba04b290547c6b07ed3df4dc5d6211f17b7588f3cc4cc29cf2097b614d",
+      "protocol_sha256": "fc442e11eb02f95f3ee35ba13ada90d857c82b732c81ccdbd7e8e16bbe280ee3",
+      "raw_feature_parity_max": 2.6226043701171875e-06,
+      "native_views_checked": 16,
+      "velocity_values": [
+        80.0
+      ],
+      "records_unchanged": true
+    }
+  },
+  "task_helper_sha256": "cec7f7a5b72652bae3af6fcd3e061824c7684855bb1ae26095f6574a7fa88172",
+  "input_protocol_sha256": "fc442e11eb02f95f3ee35ba13ada90d857c82b732c81ccdbd7e8e16bbe280ee3",
+  "scope": "Cueusesknownpastvelocity,nofuturelabel.No deployment or commercial/musicality clearance."
+}

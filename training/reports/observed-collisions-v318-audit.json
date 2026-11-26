@@ -1,0 +1,149 @@
+{
+  "complete": true,
+  "optimizer_updates": 0,
+  "new_sampled_notes": 0,
+  "TRAIN_positions": 9315,
+  "development_positions_used": 0,
+  "independent_tuple_vs_byte_grouping_all_lengths_agree": true,
+  "summaries": [
+    {
+      "length": 1,
+      "queries": 9315,
+      "unique_inputs": 411,
+      "ambiguous_input_groups": 285,
+      "queries_in_ambiguous_groups": 9036,
+      "deterministic_exact_label_ceiling_correct": 3496,
+      "deterministic_exact_label_ceiling_fraction": 0.37530864197530867,
+      "cohorts": {
+        "background": {
+          "n": 8879,
+          "queries_with_multiple_gold_labels_for_identical_input": 8609
+        },
+        "repeat_continue": {
+          "n": 208,
+          "queries_with_multiple_gold_labels_for_identical_input": 201
+        },
+        "repeat_exit": {
+          "n": 228,
+          "queries_with_multiple_gold_labels_for_identical_input": 226
+        }
+      }
+    },
+    {
+      "length": 2,
+      "queries": 9315,
+      "unique_inputs": 2410,
+      "ambiguous_input_groups": 732,
+      "queries_in_ambiguous_groups": 6335,
+      "deterministic_exact_label_ceiling_correct": 6474,
+      "deterministic_exact_label_ceiling_fraction": 0.6950080515297906,
+      "cohorts": {
+        "background": {
+          "n": 8879,
+          "queries_with_multiple_gold_labels_for_identical_input": 5963
+        },
+        "repeat_continue": {
+          "n": 208,
+          "queries_with_multiple_gold_labels_for_identical_input": 174
+        },
+        "repeat_exit": {
+          "n": 228,
+          "queries_with_multiple_gold_labels_for_identical_input": 198
+        }
+      }
+    },
+    {
+      "length": 3,
+      "queries": 9315,
+      "unique_inputs": 4230,
+      "ambiguous_input_groups": 489,
+      "queries_in_ambiguous_groups": 2961,
+      "deterministic_exact_label_ceiling_correct": 8167,
+      "deterministic_exact_label_ceiling_fraction": 0.8767579173376275,
+      "cohorts": {
+        "background": {
+          "n": 8879,
+          "queries_with_multiple_gold_labels_for_identical_input": 2677
+        },
+        "repeat_continue": {
+          "n": 208,
+          "queries_with_multiple_gold_labels_for_identical_input": 146
+        },
+        "repeat_exit": {
+          "n": 228,
+          "queries_with_multiple_gold_labels_for_identical_input": 138
+        }
+      }
+    },
+    {
+      "length": 4,
+      "queries": 9315,
+      "unique_inputs": 5096,
+      "ambiguous_input_groups": 293,
+      "queries_in_ambiguous_groups": 1530,
+      "deterministic_exact_label_ceiling_correct": 8757,
+      "deterministic_exact_label_ceiling_fraction": 0.9400966183574879,
+      "cohorts": {
+        "background": {
+          "n": 8879,
+          "queries_with_multiple_gold_labels_for_identical_input": 1399
+        },
+        "repeat_continue": {
+          "n": 208,
+          "queries_with_multiple_gold_labels_for_identical_input": 68
+        },
+        "repeat_exit": {
+          "n": 228,
+          "queries_with_multiple_gold_labels_for_identical_input": 63
+        }
+      }
+    },
+    {
+      "length": 8,
+      "queries": 9315,
+      "unique_inputs": 6465,
+      "ambiguous_input_groups": 99,
+      "queries_in_ambiguous_groups": 329,
+      "deterministic_exact_label_ceiling_correct": 9181,
+      "deterministic_exact_label_ceiling_fraction": 0.9856146001073537,
+      "cohorts": {
+        "background": {
+          "n": 8879,
+          "queries_with_multiple_gold_labels_for_identical_input": 302
+        },
+        "repeat_continue": {
+          "n": 208,
+          "queries_with_multiple_gold_labels_for_identical_input": 13
+        },
+        "repeat_exit": {
+          "n": 228,
+          "queries_with_multiple_gold_labels_for_identical_input": 14
+        }
+      }
+    },
+    {
+      "length": 16,
+      "queries": 9315,
+      "unique_inputs": 7386,
+      "ambiguous_input_groups": 41,
+      "queries_in_ambiguous_groups": 102,
+      "deterministic_exact_label_ceiling_correct": 9271,
+      "deterministic_exact_label_ceiling_fraction": 0.995276435856146,
+      "cohorts": {
+        "background": {
+          "n": 8879,
+          "queries_with_multiple_gold_labels_for_identical_input": 86
+        },
+        "repeat_continue": {
+          "n": 208,
+          "queries_with_multiple_gold_labels_for_identical_input": 8
+        },
+        "repeat_exit": {
+          "n": 228,
+          "queries_with_multiple_gold_labels_for_identical_input": 8
+        }
+      }
+    }
+  ],
+  "interpretation": "Ambiguousprefixesmaylegitimatelyhavedifferentmusicalcontinuations. Uniquenessdoesnotguaranteereadoutcapacity/optimizationorunseenquality. Thisdoesnotexplainallloopsorjustifyhardrepeatcaps. No lookup predictor or source phrase copying."
+}
