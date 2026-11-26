@@ -1,0 +1,803 @@
+{
+  "complete": true,
+  "optimizer_updates": 0,
+  "development_positions_used": 0,
+  "results": [
+    {
+      "model": "parent",
+      "metrics": {
+        "old": {
+          "1": {
+            "n": 4774,
+            "correct": 793,
+            "mean_nll": 2.738320827484131,
+            "source_fullhistory_cohorts": [
+              {
+                "kind": "background",
+                "n": 4488,
+                "correct": 680,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_continue",
+                "n": 113,
+                "correct": 113,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_exit",
+                "n": 173,
+                "correct": 0,
+                "wrong_same": 173
+              }
+            ]
+          },
+          "2": {
+            "n": 4774,
+            "correct": 988,
+            "mean_nll": 2.38606333732605,
+            "source_fullhistory_cohorts": [
+              {
+                "kind": "background",
+                "n": 4488,
+                "correct": 875,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_continue",
+                "n": 113,
+                "correct": 113,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_exit",
+                "n": 173,
+                "correct": 0,
+                "wrong_same": 170
+              }
+            ]
+          },
+          "16": {
+            "n": 4774,
+            "correct": 1567,
+            "mean_nll": 2.0576136112213135,
+            "source_fullhistory_cohorts": [
+              {
+                "kind": "background",
+                "n": 4488,
+                "correct": 1466,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_continue",
+                "n": 113,
+                "correct": 85,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_exit",
+                "n": 173,
+                "correct": 16,
+                "wrong_same": 110
+              }
+            ]
+          }
+        },
+        "new": {
+          "1": {
+            "n": 4541,
+            "correct": 380,
+            "mean_nll": 2.9323220252990723,
+            "source_fullhistory_cohorts": [
+              {
+                "kind": "background",
+                "n": 4391,
+                "correct": 291,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_continue",
+                "n": 95,
+                "correct": 89,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_exit",
+                "n": 55,
+                "correct": 0,
+                "wrong_same": 53
+              }
+            ]
+          },
+          "2": {
+            "n": 4541,
+            "correct": 1192,
+            "mean_nll": 2.302654266357422,
+            "source_fullhistory_cohorts": [
+              {
+                "kind": "background",
+                "n": 4391,
+                "correct": 1097,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_continue",
+                "n": 95,
+                "correct": 95,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_exit",
+                "n": 55,
+                "correct": 0,
+                "wrong_same": 55
+              }
+            ]
+          },
+          "16": {
+            "n": 4541,
+            "correct": 2011,
+            "mean_nll": 1.7991721630096436,
+            "source_fullhistory_cohorts": [
+              {
+                "kind": "background",
+                "n": 4391,
+                "correct": 1930,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_continue",
+                "n": 95,
+                "correct": 77,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_exit",
+                "n": 55,
+                "correct": 4,
+                "wrong_same": 42
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "model": "uniform17",
+      "metrics": {
+        "old": {
+          "1": {
+            "n": 4774,
+            "correct": 871,
+            "mean_nll": 2.68959641456604,
+            "source_fullhistory_cohorts": [
+              {
+                "kind": "background",
+                "n": 4488,
+                "correct": 752,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_continue",
+                "n": 113,
+                "correct": 112,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_exit",
+                "n": 173,
+                "correct": 7,
+                "wrong_same": 164
+              }
+            ]
+          },
+          "2": {
+            "n": 4774,
+            "correct": 1548,
+            "mean_nll": 2.0654125213623047,
+            "source_fullhistory_cohorts": [
+              {
+                "kind": "background",
+                "n": 4488,
+                "correct": 1432,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_continue",
+                "n": 113,
+                "correct": 112,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_exit",
+                "n": 173,
+                "correct": 4,
+                "wrong_same": 162
+              }
+            ]
+          },
+          "16": {
+            "n": 4774,
+            "correct": 2018,
+            "mean_nll": 1.7351633310317993,
+            "source_fullhistory_cohorts": [
+              {
+                "kind": "background",
+                "n": 4488,
+                "correct": 1900,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_continue",
+                "n": 113,
+                "correct": 92,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_exit",
+                "n": 173,
+                "correct": 26,
+                "wrong_same": 127
+              }
+            ]
+          }
+        },
+        "new": {
+          "1": {
+            "n": 4541,
+            "correct": 1413,
+            "mean_nll": 2.126108169555664,
+            "source_fullhistory_cohorts": [
+              {
+                "kind": "background",
+                "n": 4391,
+                "correct": 1364,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_continue",
+                "n": 95,
+                "correct": 42,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_exit",
+                "n": 55,
+                "correct": 7,
+                "wrong_same": 28
+              }
+            ]
+          },
+          "2": {
+            "n": 4541,
+            "correct": 2089,
+            "mean_nll": 1.7169339656829834,
+            "source_fullhistory_cohorts": [
+              {
+                "kind": "background",
+                "n": 4391,
+                "correct": 2011,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_continue",
+                "n": 95,
+                "correct": 73,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_exit",
+                "n": 55,
+                "correct": 5,
+                "wrong_same": 40
+              }
+            ]
+          },
+          "16": {
+            "n": 4541,
+            "correct": 2534,
+            "mean_nll": 1.3253772258758545,
+            "source_fullhistory_cohorts": [
+              {
+                "kind": "background",
+                "n": 4391,
+                "correct": 2443,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_continue",
+                "n": 95,
+                "correct": 85,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_exit",
+                "n": 55,
+                "correct": 6,
+                "wrong_same": 45
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "model": "uniform29",
+      "metrics": {
+        "old": {
+          "1": {
+            "n": 4774,
+            "correct": 863,
+            "mean_nll": 2.651186227798462,
+            "source_fullhistory_cohorts": [
+              {
+                "kind": "background",
+                "n": 4488,
+                "correct": 744,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_continue",
+                "n": 113,
+                "correct": 112,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_exit",
+                "n": 173,
+                "correct": 7,
+                "wrong_same": 164
+              }
+            ]
+          },
+          "2": {
+            "n": 4774,
+            "correct": 1526,
+            "mean_nll": 2.0661938190460205,
+            "source_fullhistory_cohorts": [
+              {
+                "kind": "background",
+                "n": 4488,
+                "correct": 1409,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_continue",
+                "n": 113,
+                "correct": 113,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_exit",
+                "n": 173,
+                "correct": 4,
+                "wrong_same": 169
+              }
+            ]
+          },
+          "16": {
+            "n": 4774,
+            "correct": 2060,
+            "mean_nll": 1.7411898374557495,
+            "source_fullhistory_cohorts": [
+              {
+                "kind": "background",
+                "n": 4488,
+                "correct": 1949,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_continue",
+                "n": 113,
+                "correct": 90,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_exit",
+                "n": 173,
+                "correct": 21,
+                "wrong_same": 132
+              }
+            ]
+          }
+        },
+        "new": {
+          "1": {
+            "n": 4541,
+            "correct": 1510,
+            "mean_nll": 2.1167125701904297,
+            "source_fullhistory_cohorts": [
+              {
+                "kind": "background",
+                "n": 4391,
+                "correct": 1465,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_continue",
+                "n": 95,
+                "correct": 32,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_exit",
+                "n": 55,
+                "correct": 13,
+                "wrong_same": 18
+              }
+            ]
+          },
+          "2": {
+            "n": 4541,
+            "correct": 2171,
+            "mean_nll": 1.664833664894104,
+            "source_fullhistory_cohorts": [
+              {
+                "kind": "background",
+                "n": 4391,
+                "correct": 2090,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_continue",
+                "n": 95,
+                "correct": 77,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_exit",
+                "n": 55,
+                "correct": 4,
+                "wrong_same": 43
+              }
+            ]
+          },
+          "16": {
+            "n": 4541,
+            "correct": 2555,
+            "mean_nll": 1.3225959539413452,
+            "source_fullhistory_cohorts": [
+              {
+                "kind": "background",
+                "n": 4391,
+                "correct": 2462,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_continue",
+                "n": 95,
+                "correct": 85,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_exit",
+                "n": 55,
+                "correct": 8,
+                "wrong_same": 43
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "model": "repeat_rehearsal17",
+      "metrics": {
+        "old": {
+          "1": {
+            "n": 4774,
+            "correct": 863,
+            "mean_nll": 2.683321714401245,
+            "source_fullhistory_cohorts": [
+              {
+                "kind": "background",
+                "n": 4488,
+                "correct": 744,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_continue",
+                "n": 113,
+                "correct": 112,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_exit",
+                "n": 173,
+                "correct": 7,
+                "wrong_same": 164
+              }
+            ]
+          },
+          "2": {
+            "n": 4774,
+            "correct": 1472,
+            "mean_nll": 2.1195762157440186,
+            "source_fullhistory_cohorts": [
+              {
+                "kind": "background",
+                "n": 4488,
+                "correct": 1346,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_continue",
+                "n": 113,
+                "correct": 110,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_exit",
+                "n": 173,
+                "correct": 16,
+                "wrong_same": 140
+              }
+            ]
+          },
+          "16": {
+            "n": 4774,
+            "correct": 1746,
+            "mean_nll": 2.0781567096710205,
+            "source_fullhistory_cohorts": [
+              {
+                "kind": "background",
+                "n": 4488,
+                "correct": 1507,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_continue",
+                "n": 113,
+                "correct": 112,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_exit",
+                "n": 173,
+                "correct": 127,
+                "wrong_same": 39
+              }
+            ]
+          }
+        },
+        "new": {
+          "1": {
+            "n": 4541,
+            "correct": 1382,
+            "mean_nll": 2.214029550552368,
+            "source_fullhistory_cohorts": [
+              {
+                "kind": "background",
+                "n": 4391,
+                "correct": 1320,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_continue",
+                "n": 95,
+                "correct": 56,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_exit",
+                "n": 55,
+                "correct": 6,
+                "wrong_same": 32
+              }
+            ]
+          },
+          "2": {
+            "n": 4541,
+            "correct": 2046,
+            "mean_nll": 1.7481988668441772,
+            "source_fullhistory_cohorts": [
+              {
+                "kind": "background",
+                "n": 4391,
+                "correct": 1969,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_continue",
+                "n": 95,
+                "correct": 63,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_exit",
+                "n": 55,
+                "correct": 14,
+                "wrong_same": 39
+              }
+            ]
+          },
+          "16": {
+            "n": 4541,
+            "correct": 2314,
+            "mean_nll": 1.5870693922042847,
+            "source_fullhistory_cohorts": [
+              {
+                "kind": "background",
+                "n": 4391,
+                "correct": 2166,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_continue",
+                "n": 95,
+                "correct": 93,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_exit",
+                "n": 55,
+                "correct": 55,
+                "wrong_same": 0
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "model": "repeat_rehearsal29",
+      "metrics": {
+        "old": {
+          "1": {
+            "n": 4774,
+            "correct": 871,
+            "mean_nll": 2.672459125518799,
+            "source_fullhistory_cohorts": [
+              {
+                "kind": "background",
+                "n": 4488,
+                "correct": 751,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_continue",
+                "n": 113,
+                "correct": 111,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_exit",
+                "n": 173,
+                "correct": 9,
+                "wrong_same": 160
+              }
+            ]
+          },
+          "2": {
+            "n": 4774,
+            "correct": 1494,
+            "mean_nll": 2.1130177974700928,
+            "source_fullhistory_cohorts": [
+              {
+                "kind": "background",
+                "n": 4488,
+                "correct": 1371,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_continue",
+                "n": 113,
+                "correct": 111,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_exit",
+                "n": 173,
+                "correct": 12,
+                "wrong_same": 147
+              }
+            ]
+          },
+          "16": {
+            "n": 4774,
+            "correct": 1797,
+            "mean_nll": 2.0251283645629883,
+            "source_fullhistory_cohorts": [
+              {
+                "kind": "background",
+                "n": 4488,
+                "correct": 1550,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_continue",
+                "n": 113,
+                "correct": 109,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_exit",
+                "n": 173,
+                "correct": 138,
+                "wrong_same": 30
+              }
+            ]
+          }
+        },
+        "new": {
+          "1": {
+            "n": 4541,
+            "correct": 1376,
+            "mean_nll": 2.240551710128784,
+            "source_fullhistory_cohorts": [
+              {
+                "kind": "background",
+                "n": 4391,
+                "correct": 1320,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_continue",
+                "n": 95,
+                "correct": 45,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_exit",
+                "n": 55,
+                "correct": 11,
+                "wrong_same": 26
+              }
+            ]
+          },
+          "2": {
+            "n": 4541,
+            "correct": 2077,
+            "mean_nll": 1.7351562976837158,
+            "source_fullhistory_cohorts": [
+              {
+                "kind": "background",
+                "n": 4391,
+                "correct": 1983,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_continue",
+                "n": 95,
+                "correct": 86,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_exit",
+                "n": 55,
+                "correct": 8,
+                "wrong_same": 47
+              }
+            ]
+          },
+          "16": {
+            "n": 4541,
+            "correct": 2301,
+            "mean_nll": 1.5744976997375488,
+            "source_fullhistory_cohorts": [
+              {
+                "kind": "background",
+                "n": 4391,
+                "correct": 2151,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_continue",
+                "n": 95,
+                "correct": 95,
+                "wrong_same": null
+              },
+              {
+                "kind": "repeat_exit",
+                "n": 55,
+                "correct": 55,
+                "wrong_same": 0
+              }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "scope": "TRAINfitdiagnostic,notmusicalityorheldoutacceptance."
+}

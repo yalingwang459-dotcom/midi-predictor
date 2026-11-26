@@ -1,0 +1,15 @@
+{
+  "arm": "uniform",
+  "seed": 17,
+  "archive": "uniform-17-head-and-optimizer.tar.gz",
+  "archive_sha256": "ee547154bd65179a0ea246c77f82f3b50c0ef8e7cc993c63ece7ec734926b8f1",
+  "checkpoint": {
+    "step": 1000,
+    "delta": "/workspace/pretrained-model-cache/notochord-v282/v320/uniform-17-step1000-delta.safetensors",
+    "delta_sha256": "0e23b459e3e24c984584438b8ee8204877d31b632cefe2c1c4c7cbc6ce164fc7",
+    "optimizer": "/workspace/pretrained-model-cache/notochord-v282/v320/uniform-17-step1000-optimizer.pt",
+    "optimizer_sha256": "fc82293292aa1cc262e90c86a40e214a2c3417897a3299b82ced89c8abc8232f",
+    "protocol_sha256": "43baf2d43e7bed976be352a98ac583f58275a538d3ae3b8fdf7ece88e44b722c"
+  },
+  "scope": "Finalhead+optimizer/resumestate;parent/featuresexternal.Notfullworkspacebackup."
+}

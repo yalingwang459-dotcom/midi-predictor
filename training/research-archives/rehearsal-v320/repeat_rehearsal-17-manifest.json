@@ -1,0 +1,15 @@
+{
+  "arm": "repeat_rehearsal",
+  "seed": 17,
+  "archive": "repeat_rehearsal-17-head-and-optimizer.tar.gz",
+  "archive_sha256": "fa287cb122129d238abfaa5c142571e0eee45e721e0552769a6c9245d600d46e",
+  "checkpoint": {
+    "step": 1000,
+    "delta": "/workspace/pretrained-model-cache/notochord-v282/v320/repeat_rehearsal-17-step1000-delta.safetensors",
+    "delta_sha256": "a10a4daae6b0fe4b98cfbc2caf6ec91e92b5bdd3c637a29c33ecd0540c376b4a",
+    "optimizer": "/workspace/pretrained-model-cache/notochord-v282/v320/repeat_rehearsal-17-step1000-optimizer.pt",
+    "optimizer_sha256": "45eef478df607d9ba3a9269fc7be1ab28e6036f730012608e2c21098586eed97",
+    "protocol_sha256": "43baf2d43e7bed976be352a98ac583f58275a538d3ae3b8fdf7ece88e44b722c"
+  },
+  "scope": "Finalhead+optimizer/resumestate;parent/featuresexternal.Notfullworkspacebackup."
+}

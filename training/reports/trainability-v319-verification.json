@@ -1,0 +1,33 @@
+{
+  "complete": true,
+  "main_candidate_updates": 0,
+  "diagnostic_updates": 3000,
+  "verification_updates_reexecuted": 3000,
+  "development_queries": 0,
+  "native_sampled_notes": 0,
+  "results": [
+    {
+      "arm": "ce_lr1e4",
+      "all1000_updates_exact": true,
+      "final_weights_and_optimizer_exact": true,
+      "old1_anchor_top1_agreement": 8,
+      "anchor_n": 48
+    },
+    {
+      "arm": "ce_lr1e3",
+      "all1000_updates_exact": true,
+      "final_weights_and_optimizer_exact": true,
+      "old1_anchor_top1_agreement": 26,
+      "anchor_n": 48
+    },
+    {
+      "arm": "ce_kl_lr1e3",
+      "all1000_updates_exact": true,
+      "final_weights_and_optimizer_exact": true,
+      "old1_anchor_top1_agreement": 48,
+      "anchor_n": 48
+    }
+  ],
+  "installed": false,
+  "musicality_verified": false
+}

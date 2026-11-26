@@ -1,0 +1,15 @@
+{
+  "diagnostic_only": true,
+  "deploy": false,
+  "archive": "ce_lr1e4-diagnostic-only.tar.gz",
+  "archive_sha256": "ed2f564060b75c862b666426012ee99f360cc7ca6717c0c59c6091f8a7c49ba3",
+  "checkpoint": {
+    "step": 1000,
+    "delta": "/workspace/pretrained-model-cache/notochord-v282/v319/ce_lr1e4-0-step1000-delta.safetensors",
+    "delta_sha256": "4d47a1ac88c0536af6a09297b22c0b5171bc7cfa943a6e91911b36a3eb5f5d0b",
+    "optimizer": "/workspace/pretrained-model-cache/notochord-v282/v319/ce_lr1e4-0-step1000-optimizer.pt",
+    "optimizer_sha256": "4057e35f6922832a532643681ec89129aea8589a8ceff459626b08bfae68a3be",
+    "protocol_sha256": "c49a41900385be430791128e0049b3a6ae2d4bb05d0e290696b3b0d2fca3250a"
+  },
+  "scope": "Memorizationprobehead+optimizeronly;parent/featuresexternal.NotaStudio/candidateweight."
+}

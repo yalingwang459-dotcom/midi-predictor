@@ -1,0 +1,273 @@
+{
+  "complete": true,
+  "actual_main_candidate_updates": 4000,
+  "verification_optimizer_updates_replayed": 4000,
+  "diagnostic_v319_updates_not_included": 3000,
+  "accepted_native_pairs_checked": 10464,
+  "raw_rejected_pairs_preserved": 4,
+  "selected_native_pairs_regenerated": 384,
+  "other_native_pairs_not_independently_regenerated": true,
+  "exposure": [
+    {
+      "seed": 17,
+      "arm": "uniform",
+      "supervised_queries": 48000,
+      "full_source_class_counts": {
+        "background": 45750,
+        "repeat_exit": 1174,
+        "repeat_continue": 1076
+      },
+      "anchor_queries": 48000
+    },
+    {
+      "seed": 17,
+      "arm": "repeat_rehearsal",
+      "supervised_queries": 48000,
+      "full_source_class_counts": {
+        "background": 22882,
+        "repeat_exit": 12580,
+        "repeat_continue": 12538
+      },
+      "anchor_queries": 48000
+    },
+    {
+      "seed": 29,
+      "arm": "uniform",
+      "supervised_queries": 48000,
+      "full_source_class_counts": {
+        "background": 45779,
+        "repeat_exit": 1161,
+        "repeat_continue": 1060
+      },
+      "anchor_queries": 48000
+    },
+    {
+      "seed": 29,
+      "arm": "repeat_rehearsal",
+      "supervised_queries": 48000,
+      "full_source_class_counts": {
+        "background": 22901,
+        "repeat_exit": 12574,
+        "repeat_continue": 12525
+      },
+      "anchor_queries": 48000
+    }
+  ],
+  "results": [
+    {
+      "arm": "uniform",
+      "seed": 17,
+      "all1000_updates_exact": true,
+      "final_weights_and_optimizer_exact": true
+    },
+    {
+      "arm": "uniform",
+      "seed": 29,
+      "all1000_updates_exact": true,
+      "final_weights_and_optimizer_exact": true
+    },
+    {
+      "arm": "repeat_rehearsal",
+      "seed": 17,
+      "all1000_updates_exact": true,
+      "final_weights_and_optimizer_exact": true
+    },
+    {
+      "arm": "repeat_rehearsal",
+      "seed": 29,
+      "all1000_updates_exact": true,
+      "final_weights_and_optimizer_exact": true
+    }
+  ],
+  "acceptance": [
+    {
+      "arm": "uniform",
+      "seed": 17,
+      "passes_all": false,
+      "failures": [
+        "vocal/L1/correct",
+        "vocal/L16/correct",
+        "instrumental/L2/NLL",
+        "instrumental/L16/correct",
+        "instrumental/L16/NLL",
+        "vocal/L16/background",
+        "vocal/L16/repeat_continue",
+        "primary80/same8",
+        "short30/same8",
+        "incomplete_native_trajectories"
+      ],
+      "native": {
+        "primary80": {
+          "candidate": {
+            "same4": 16,
+            "same8": 4,
+            "alternating8": 0
+          },
+          "parent": {
+            "same4": 8,
+            "same8": 3,
+            "alternating8": 2
+          }
+        },
+        "short30": {
+          "candidate": {
+            "same4": 7,
+            "same8": 1,
+            "alternating8": 0
+          },
+          "parent": {
+            "same4": 3,
+            "same8": 0,
+            "alternating8": 0
+          }
+        }
+      },
+      "incomplete_trajectories": 1
+    },
+    {
+      "arm": "uniform",
+      "seed": 29,
+      "passes_all": false,
+      "failures": [
+        "vocal/L1/correct",
+        "vocal/L16/correct",
+        "vocal/L16/NLL",
+        "instrumental/L2/NLL",
+        "instrumental/L16/correct",
+        "instrumental/L16/NLL",
+        "vocal/L16/background",
+        "vocal/L16/repeat_continue",
+        "vocal/L16/repeat_exit",
+        "incomplete_native_trajectories"
+      ],
+      "native": {
+        "primary80": {
+          "candidate": {
+            "same4": 11,
+            "same8": 3,
+            "alternating8": 0
+          },
+          "parent": {
+            "same4": 8,
+            "same8": 3,
+            "alternating8": 2
+          }
+        },
+        "short30": {
+          "candidate": {
+            "same4": 7,
+            "same8": 0,
+            "alternating8": 0
+          },
+          "parent": {
+            "same4": 3,
+            "same8": 0,
+            "alternating8": 0
+          }
+        }
+      },
+      "incomplete_trajectories": 1
+    },
+    {
+      "arm": "repeat_rehearsal",
+      "seed": 17,
+      "passes_all": false,
+      "failures": [
+        "vocal/L1/correct",
+        "vocal/L16/correct",
+        "vocal/L16/NLL",
+        "instrumental/L2/NLL",
+        "instrumental/L16/correct",
+        "instrumental/L16/NLL",
+        "vocal/L16/background",
+        "vocal/L16/repeat_continue",
+        "primary80/same8",
+        "short30/same8",
+        "short30/alternating8",
+        "incomplete_native_trajectories",
+        "primary80/same8/vs_uniform",
+        "primary80/alternating8/vs_uniform",
+        "short30/same8/vs_uniform",
+        "short30/alternating8/vs_uniform"
+      ],
+      "native": {
+        "primary80": {
+          "candidate": {
+            "same4": 40,
+            "same8": 15,
+            "alternating8": 1
+          },
+          "parent": {
+            "same4": 8,
+            "same8": 3,
+            "alternating8": 2
+          }
+        },
+        "short30": {
+          "candidate": {
+            "same4": 9,
+            "same8": 3,
+            "alternating8": 1
+          },
+          "parent": {
+            "same4": 3,
+            "same8": 0,
+            "alternating8": 0
+          }
+        }
+      },
+      "incomplete_trajectories": 1
+    },
+    {
+      "arm": "repeat_rehearsal",
+      "seed": 29,
+      "passes_all": false,
+      "failures": [
+        "vocal/L1/correct",
+        "vocal/L16/correct",
+        "vocal/L16/NLL",
+        "instrumental/L2/NLL",
+        "instrumental/L16/correct",
+        "instrumental/L16/NLL",
+        "vocal/L16/background",
+        "vocal/L16/repeat_continue",
+        "primary80/same8",
+        "short30/same8",
+        "incomplete_native_trajectories",
+        "primary80/same8/vs_uniform",
+        "primary80/alternating8/vs_uniform",
+        "short30/same8/vs_uniform"
+      ],
+      "native": {
+        "primary80": {
+          "candidate": {
+            "same4": 34,
+            "same8": 9,
+            "alternating8": 1
+          },
+          "parent": {
+            "same4": 8,
+            "same8": 3,
+            "alternating8": 2
+          }
+        },
+        "short30": {
+          "candidate": {
+            "same4": 7,
+            "same8": 2,
+            "alternating8": 0
+          },
+          "parent": {
+            "same4": 3,
+            "same8": 0,
+            "alternating8": 0
+          }
+        }
+      },
+      "incomplete_trajectories": 1
+    }
+  ],
+  "rehearsal_both_seeds_pass": false,
+  "installed": false,
+  "musicality_verified": false
+}
