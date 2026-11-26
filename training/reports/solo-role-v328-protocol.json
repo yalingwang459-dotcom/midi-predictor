@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-26",
+  "parents": {
+    "17": {
+      "step": 2000,
+      "weights": "/workspace/pretrained-model-cache/macro-note-v324/candidate17-step2000.safetensors",
+      "weight_sha256": "321019c4d87e5a7c96f1e74767bed580c609f5c5c7963f7ecc31575381b3e874",
+      "optimizer": "/workspace/pretrained-model-cache/macro-note-v324/candidate17-step2000-optimizer.pt",
+      "optimizer_sha256": "10b551cc7b833a19e431a89faeac4687baac60cf4a832893b6ab68fcbdafc974",
+      "protocol_sha256": "e45997969789b70037ad4bcfe460d19ff9a472e7bf9dafbccb6e8c9c39e4a871"
+    },
+    "29": {
+      "step": 2000,
+      "weights": "/workspace/pretrained-model-cache/macro-note-v324/candidate29-step2000.safetensors",
+      "weight_sha256": "9afdd8800a216450780e83aabd7648ca2de0a26c9e6238e7dcdceba0ae07af11",
+      "optimizer": "/workspace/pretrained-model-cache/macro-note-v324/candidate29-step2000-optimizer.pt",
+      "optimizer_sha256": "5126c44f52f8acd6bcaa55606bae89c3ca57221f5578997abf1f27c467c4ab60",
+      "protocol_sha256": "e45997969789b70037ad4bcfe460d19ff9a472e7bf9dafbccb6e8c9c39e4a871"
+    }
+  },
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": [
+    "control",
+    "solo"
+  ],
+  "updates_each": 200,
+  "objective": "PitchCE + .25 intervalAuxCE in BOTH arms; lr1e-4 AdamW fresh optimizers. Encoder/pitch/interval trainable. Temporal heads/embeddings frozen. Their outputs can still change through encoder updates; not a rhythm-training trial. Solo rhythm values remain exact observed continuous inputs; no rounding or vocabulary admission.",
+  "batches": "72 each: common48 mixed(24/domain,4/contextlength). Control extra24 mixed(12/domain,2/contextlength); solo extra24 TRAIN-only solo(4/contextlength). Only extra source role changes. Same parent/dropout stream/step budget within seed.",
+  "source_admission_sha256": "3a29e8288c9912a8eaa37ff64da68e66e59da6b3054744ca63e99832f4ba8627",
+  "draws_sha256": "d77564dd3d38e9845431379e9d364d4e7ad0025cd2e7942cc788e9cdbd2b64d4",
+  "implementation_sha256": "0a6f520d11927659eff9b7ae5a12121e61f93aef02d374583818928362391c58",
+  "model_sha256": "0a1c6039101e0b993654dc0695c90e2d16b24bba3b463bea971d6ab559c09380",
+  "native_implementation_sha256": "21c04a218e3ff699a0d91c5db089eb6fc1b3df5a0338d8ceb4773bdc2b6c725f",
+  "frozen_before_training": true,
+  "evaluation": "All existing DEV lengths/cohorts plus fixed110 sampled and55 unique greedy cases,24 raw notes each. Compare each arm to same-seed frozen v324 parent; parent native reused, not new generation. No source DEV selection. TRAIN solo fit only, no new solo heldout quality claim.",
+  "acceptance": "For both seeds: no regression in any DEV domain L1/L2/L16 pitch correct or NLL, or oldL16 cohort pitch correct, vs same-seed parent; sampled primary/short Same8/AB8 no worse than parent; greedy total Same8 strictly less than parent and AB8 no worse. Diagnostic thresholds, not listener/Mac/commercial acceptance. No automatic promotion even if passed.",
+  "installed": false
+}

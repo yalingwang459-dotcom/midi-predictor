@@ -1,0 +1,80 @@
+{
+  "complete": true,
+  "solo_TRAIN_fit": [
+    {
+      "label": "control-17",
+      "parent": {
+        "n": 3568,
+        "correct": 518,
+        "pitch_nll": 3.373131003615033,
+        "scope": "TRAIN fit only; not held-out solo quality"
+      },
+      "after": {
+        "n": 3568,
+        "correct": 483,
+        "pitch_nll": 3.4087347193149173,
+        "scope": "TRAIN fit only; not held-out solo quality"
+      }
+    },
+    {
+      "label": "solo-17",
+      "parent": {
+        "n": 3568,
+        "correct": 518,
+        "pitch_nll": 3.373131003615033,
+        "scope": "TRAIN fit only; not held-out solo quality"
+      },
+      "after": {
+        "n": 3568,
+        "correct": 571,
+        "pitch_nll": 3.011058499460263,
+        "scope": "TRAIN fit only; not held-out solo quality"
+      }
+    },
+    {
+      "label": "control-29",
+      "parent": {
+        "n": 3568,
+        "correct": 499,
+        "pitch_nll": 3.4445425127653797,
+        "scope": "TRAIN fit only; not held-out solo quality"
+      },
+      "after": {
+        "n": 3568,
+        "correct": 503,
+        "pitch_nll": 3.438164595531241,
+        "scope": "TRAIN fit only; not held-out solo quality"
+      }
+    },
+    {
+      "label": "solo-29",
+      "parent": {
+        "n": 3568,
+        "correct": 499,
+        "pitch_nll": 3.4445425127653797,
+        "scope": "TRAIN fit only; not held-out solo quality"
+      },
+      "after": {
+        "n": 3568,
+        "correct": 676,
+        "pitch_nll": 3.035549540156206,
+        "scope": "TRAIN fit only; not held-out solo quality"
+      }
+    }
+  ],
+  "source_views_verified": 21408,
+  "observed_note_features_verified": 120522,
+  "exact_source_target_checks": 21408,
+  "all_train_only_draws_checked": true,
+  "collection_disjoint_from_previous_groups": true,
+  "actual_candidate_updates": 800,
+  "training_program_exact_replay_updates": 800,
+  "archived_full_states_verified": 4,
+  "frozen_temporal_parameters_verified": true,
+  "native_pairs_structurally_checked": 15840,
+  "selected_native_pairs_regenerated_exact": 576,
+  "other_native_pairs_not_independently_regenerated": true,
+  "development_metrics_recomputed": true,
+  "installed": false,
+  "musicality_verified": false
+}

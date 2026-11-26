@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/midi-predictor/scripts/verify-solo-role-v327-v328.py", line 134, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/midi-predictor/scripts/verify-solo-role-v327-v328.py", line 125, in main
+    assert t.train.evaluate(model,records,tensors)==run['development']
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
