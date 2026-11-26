@@ -1,5 +1,8 @@
 # Current one-note MIDI research status
 
+Latest broad lineage screen (2026-11-26): **v296**, see [INSTRUMENT-LINEAGE-V296.md](INSTRUMENT-LINEAGE-V296.md).404files manifest,25withindexablecontainers,2120containers/104324windows.16positive records/14patterns;Torinesi nowmatchesoldHaydnpatterns, earlier narrowno-hit is NOTbroaderclearance. BothRolla collectionsblockedfromindependenttestclaims;commonmotifs do notprove copying or automatic training prohibition.3protected exactgroupnames absentfromrecognizedindex.404hashes/allpositives independentlyverified;notallnegativewindows reexecuted. Zero model queries/optimizer/Studio changes, no training admission.
+
+
 Latest source work (2026-11-26): **v294/v295 Rolla**, see [ROLLA-V294-V295.md](ROLLA-V294-V295.md).16whole part outputs allpolyphonic, remain rejected. Separate predeclared segmentation contract yields99maximal mono runs/9752unchangednotes;1465overlap notes/350short-run notes inventoried, no gluing/flattening/retiming. Independent verification passes.186repeat continuations/128exits. Finite16window audit finds8hits/onepattern vsSitt in6Duetti, wholecollection quarantined;Torinesi nofinitehits, not exhaustive/independent clearance. Allgroups NOTtrainingadmitted; zero model loads/updates/Studio changes.
 
 
