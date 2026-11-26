@@ -1,0 +1,53 @@
+{
+  "complete": true,
+  "optimizer_updates": 0,
+  "scope": "Descriptive actual fixed TRAIN draws. Full-history classes need not be observable at lengths1/2; no reweighting or new training performed.",
+  "train_source_positions": {
+    "old": {
+      "background": 4488,
+      "repeat_continue": 113,
+      "repeat_exit": 173
+    },
+    "new": {
+      "background": 4391,
+      "repeat_continue": 95,
+      "repeat_exit": 55
+    }
+  },
+  "results": [
+    {
+      "seed": 17,
+      "source_fullhistory_classes": {
+        "background": 9150,
+        "repeat_exit": 237,
+        "repeat_continue": 213
+      },
+      "repeat_exit_by_requested_observed_length": {
+        "4": 46,
+        "8": 31,
+        "16": 43,
+        "3": 42,
+        "1": 43,
+        "2": 32
+      },
+      "queries": 9600
+    },
+    {
+      "seed": 29,
+      "source_fullhistory_classes": {
+        "background": 9158,
+        "repeat_exit": 231,
+        "repeat_continue": 211
+      },
+      "repeat_exit_by_requested_observed_length": {
+        "3": 35,
+        "2": 43,
+        "8": 40,
+        "16": 32,
+        "4": 44,
+        "1": 37
+      },
+      "queries": 9600
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "complete": true,
+  "main_updates": 400,
+  "independent_replay_updates": 100,
+  "first_300_main_updates_not_independently_reexecuted": true,
+  "structurally_verified_pairs": 5280,
+  "native_pairs_independently_regenerated": 192,
+  "results": [
+    {
+      "seed": 17,
+      "optimizer_updates_replayed": 50,
+      "final_weights_and_optimizer_exact": true,
+      "source_metrics_recomputed": true,
+      "native_trajectories_regenerated": [
+        "legacy-case10-stream17",
+        "short1-input0-stream17",
+        "short2-input9-stream17",
+        "Rieding-movement1-stream17"
+      ]
+    },
+    {
+      "seed": 29,
+      "optimizer_updates_replayed": 50,
+      "final_weights_and_optimizer_exact": true,
+      "source_metrics_recomputed": true,
+      "native_trajectories_regenerated": [
+        "legacy-case10-stream17",
+        "short1-input0-stream17",
+        "short2-input9-stream17",
+        "Rieding-movement1-stream17"
+      ]
+    }
+  ],
+  "acceptance": [
+    {
+      "seed": 17,
+      "passes_all_predeclared_checks": false,
+      "failures": [
+        "vocal/L1/correct",
+        "instrumental/L1/velocity_nll",
+        "instrumental/L2/NLL",
+        "instrumental/L2/velocity_nll",
+        "vocal/L16/cohort/repeat_exit"
+      ],
+      "source_comparison": {
+        "vocal": {
+          "1": {
+            "correct": 265,
+            "parent_correct": 287,
+            "control_correct": 207,
+            "mean_nll": 2.6065261363983154,
+            "parent_mean_nll": 2.6638505458831787
+          },
+          "2": {
+            "correct": 318,
+            "parent_correct": 270,
+            "control_correct": 319,
+            "mean_nll": 2.2154722213745117,
+            "parent_mean_nll": 2.369584560394287
+          },
+          "16": {
+            "correct": 421,
+            "parent_correct": 409,
+            "control_correct": 416,
+            "mean_nll": 1.938127875328064,
+            "parent_mean_nll": 1.994665503501892
+          }
+        },
+        "instrumental": {
+          "1": {
+            "correct": 35,
+            "parent_correct": 28,
+            "control_correct": 72,
+            "mean_nll": 2.9201223850250244,
+            "parent_mean_nll": 2.9993550777435303
+          },
+          "2": {
+            "correct": 93,
+            "parent_correct": 70,
+            "control_correct": 93,
+            "mean_nll": 2.547306537628174,
+            "parent_mean_nll": 2.4899327754974365
+          },
+          "16": {
+            "correct": 186,
+            "parent_correct": 182,
+            "control_correct": 175,
+            "mean_nll": 2.0886852741241455,
+            "parent_mean_nll": 2.1001992225646973
+          }
+        }
+      },
+      "native_comparison": {
+        "primary80": {
+          "candidate": {
+            "same8": 0,
+            "alternating8": 0
+          },
+          "parent": {
+            "same8": 2,
+            "alternating8": 3
+          },
+          "control": {
+            "same8": 0,
+            "alternating8": 1
+          }
+        },
+        "short30": {
+          "candidate": {
+            "same8": 0,
+            "alternating8": 0
+          },
+          "parent": {
+            "same8": 0,
+            "alternating8": 1
+          },
+          "control": {
+            "same8": 0,
+            "alternating8": 0
+          }
+        }
+      },
+      "descriptive_same4": {
+        "primary80": {
+          "candidate": 5,
+          "parent": 11,
+          "control": 6
+        },
+        "short30": {
+          "candidate": 3,
+          "parent": 5,
+          "control": 4
+        }
+      }
+    },
+    {
+      "seed": 29,
+      "passes_all_predeclared_checks": false,
+      "failures": [
+        "vocal/L1/correct",
+        "instrumental/L1/velocity_nll",
+        "instrumental/L2/NLL",
+        "instrumental/L2/velocity_nll",
+        "vocal/L16/cohort/repeat_exit"
+      ],
+      "source_comparison": {
+        "vocal": {
+          "1": {
+            "correct": 272,
+            "parent_correct": 287,
+            "control_correct": 198,
+            "mean_nll": 2.645392417907715,
+            "parent_mean_nll": 2.6638505458831787
+          },
+          "2": {
+            "correct": 329,
+            "parent_correct": 270,
+            "control_correct": 325,
+            "mean_nll": 2.228492498397827,
+            "parent_mean_nll": 2.369584560394287
+          },
+          "16": {
+            "correct": 415,
+            "parent_correct": 409,
+            "control_correct": 416,
+            "mean_nll": 1.9519826173782349,
+            "parent_mean_nll": 1.994665503501892
+          }
+        },
+        "instrumental": {
+          "1": {
+            "correct": 34,
+            "parent_correct": 28,
+            "control_correct": 65,
+            "mean_nll": 2.9726293087005615,
+            "parent_mean_nll": 2.9993550777435303
+          },
+          "2": {
+            "correct": 86,
+            "parent_correct": 70,
+            "control_correct": 80,
+            "mean_nll": 2.5600149631500244,
+            "parent_mean_nll": 2.4899327754974365
+          },
+          "16": {
+            "correct": 190,
+            "parent_correct": 182,
+            "control_correct": 183,
+            "mean_nll": 2.066044569015503,
+            "parent_mean_nll": 2.1001992225646973
+          }
+        }
+      },
+      "native_comparison": {
+        "primary80": {
+          "candidate": {
+            "same8": 0,
+            "alternating8": 2
+          },
+          "parent": {
+            "same8": 2,
+            "alternating8": 3
+          },
+          "control": {
+            "same8": 1,
+            "alternating8": 0
+          }
+        },
+        "short30": {
+          "candidate": {
+            "same8": 0,
+            "alternating8": 0
+          },
+          "parent": {
+            "same8": 0,
+            "alternating8": 1
+          },
+          "control": {
+            "same8": 0,
+            "alternating8": 0
+          }
+        }
+      },
+      "descriptive_same4": {
+        "primary80": {
+          "candidate": 15,
+          "parent": 11,
+          "control": 17
+        },
+        "short30": {
+          "candidate": 4,
+          "parent": 5,
+          "control": 9
+        }
+      }
+    }
+  ],
+  "all_predeclared_checks_pass": false,
+  "installed": false,
+  "musicality_verified": false
+}

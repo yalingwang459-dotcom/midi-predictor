@@ -1,0 +1,260 @@
+{
+  "complete": true,
+  "optimizer_updates": 0,
+  "protocol_sha256": "63009393b1a4b4704639c1a02ef5d3fe6bfcd173a347f75b90bfdc47206a8e82",
+  "results": [
+    {
+      "model": "control",
+      "seed": 17,
+      "delta_sha256": "1a2bac36bd3dfafe705b0e15e2f789885f3adc8d9ab372c1e4fcf6d4788bddf7",
+      "anchor_kl": 0.9097136855125427,
+      "exits": {
+        "old": {
+          "n": 173,
+          "mean_exit_pitch_ce": 2.777596652507782,
+          "gradient_groups": {
+            "rnn": {
+              "retention_gradient_norm": 8.140565521970595,
+              "exit_gradient_norm": 7.202191106818404,
+              "dot": -1.9448233659336276,
+              "cosine": -0.03317118194702013,
+              "exit_loss_first_order_change_per_unit_retention_descent": 1.9448233659336276
+            },
+            "pitch_head": {
+              "retention_gradient_norm": 4.056940047639893,
+              "exit_gradient_norm": 3.435097286363148,
+              "dot": -0.7526818387952618,
+              "cosine": -0.05400995382702308,
+              "exit_loss_first_order_change_per_unit_retention_descent": 0.7526818387952618
+            },
+            "all": {
+              "retention_gradient_norm": 9.095469727707348,
+              "exit_gradient_norm": 7.9794392099892315,
+              "dot": -2.697505204728889,
+              "cosine": -0.037167623065173745,
+              "exit_loss_first_order_change_per_unit_retention_descent": 2.697505204728889
+            }
+          }
+        },
+        "new": {
+          "n": 55,
+          "mean_exit_pitch_ce": 3.3380512297153473,
+          "gradient_groups": {
+            "rnn": {
+              "retention_gradient_norm": 8.140565521970595,
+              "exit_gradient_norm": 14.24795391021954,
+              "dot": 4.390367648963302,
+              "cosine": 0.03785243407524957,
+              "exit_loss_first_order_change_per_unit_retention_descent": -4.390367648963302
+            },
+            "pitch_head": {
+              "retention_gradient_norm": 4.056940047639893,
+              "exit_gradient_norm": 4.536635606550866,
+              "dot": 1.4520760760143476,
+              "cosine": 0.07889634480509047,
+              "exit_loss_first_order_change_per_unit_retention_descent": -1.4520760760143476
+            },
+            "all": {
+              "retention_gradient_norm": 9.095469727707348,
+              "exit_gradient_norm": 14.952767411230786,
+              "dot": 5.84244372497765,
+              "cosine": 0.04295837325963863,
+              "exit_loss_first_order_change_per_unit_retention_descent": -5.84244372497765
+            }
+          }
+        }
+      },
+      "parameters_unchanged": true
+    },
+    {
+      "model": "control",
+      "seed": 29,
+      "delta_sha256": "7e4104748960918e060c5893e83c481e5c58b38bd5fec82137729757e9d57aa3",
+      "anchor_kl": 0.907555878162384,
+      "exits": {
+        "old": {
+          "n": 173,
+          "mean_exit_pitch_ce": 2.8107886910438538,
+          "gradient_groups": {
+            "rnn": {
+              "retention_gradient_norm": 7.837129923406342,
+              "exit_gradient_norm": 7.193090572133385,
+              "dot": -0.9527831004086162,
+              "cosine": -0.01690135290822633,
+              "exit_loss_first_order_change_per_unit_retention_descent": 0.9527831004086162
+            },
+            "pitch_head": {
+              "retention_gradient_norm": 4.006347664617832,
+              "exit_gradient_norm": 3.242999393658577,
+              "dot": 0.7378556383010116,
+              "cosine": 0.05679052699712171,
+              "exit_loss_first_order_change_per_unit_retention_descent": -0.7378556383010116
+            },
+            "all": {
+              "retention_gradient_norm": 8.801785446495492,
+              "exit_gradient_norm": 7.890348347581625,
+              "dot": -0.21492746210760474,
+              "cosine": -0.0030947456093958895,
+              "exit_loss_first_order_change_per_unit_retention_descent": 0.21492746210760474
+            }
+          }
+        },
+        "new": {
+          "n": 55,
+          "mean_exit_pitch_ce": 3.350098967552185,
+          "gradient_groups": {
+            "rnn": {
+              "retention_gradient_norm": 7.837129923406342,
+              "exit_gradient_norm": 13.675415296583878,
+              "dot": 4.209344398273592,
+              "cosine": 0.039275062938573344,
+              "exit_loss_first_order_change_per_unit_retention_descent": -4.209344398273592
+            },
+            "pitch_head": {
+              "retention_gradient_norm": 4.006347664617832,
+              "exit_gradient_norm": 4.524209000449541,
+              "dot": 2.6749290411546043,
+              "cosine": 0.1475777798058364,
+              "exit_loss_first_order_change_per_unit_retention_descent": -2.6749290411546043
+            },
+            "all": {
+              "retention_gradient_norm": 8.801785446495492,
+              "exit_gradient_norm": 14.404355265467071,
+              "dot": 6.884273439428196,
+              "cosine": 0.054299209843883894,
+              "exit_loss_first_order_change_per_unit_retention_descent": -6.884273439428196
+            }
+          }
+        }
+      },
+      "parameters_unchanged": true
+    },
+    {
+      "model": "retention",
+      "seed": 17,
+      "delta_sha256": "4790562e8dc88fc0f96978add4ea9437ee0f2fb53f6f6f1ce181ad7b09b48cde",
+      "anchor_kl": 0.018153468146920204,
+      "exits": {
+        "old": {
+          "n": 173,
+          "mean_exit_pitch_ce": 2.776545077562332,
+          "gradient_groups": {
+            "rnn": {
+              "retention_gradient_norm": 0.8770345732670948,
+              "exit_gradient_norm": 7.078026931304921,
+              "dot": -0.428846639411306,
+              "cosine": -0.0690833018396659,
+              "exit_loss_first_order_change_per_unit_retention_descent": 0.428846639411306
+            },
+            "pitch_head": {
+              "retention_gradient_norm": 0.41706168937139454,
+              "exit_gradient_norm": 3.438243120061956,
+              "dot": -0.19245605583470113,
+              "cosine": -0.13421303597880788,
+              "exit_loss_first_order_change_per_unit_retention_descent": 0.19245605583470113
+            },
+            "all": {
+              "retention_gradient_norm": 0.9711488533932976,
+              "exit_gradient_norm": 7.868925021432796,
+              "dot": -0.6213026952460071,
+              "cosine": -0.08130214966507929,
+              "exit_loss_first_order_change_per_unit_retention_descent": 0.6213026952460071
+            }
+          }
+        },
+        "new": {
+          "n": 55,
+          "mean_exit_pitch_ce": 3.340564399957657,
+          "gradient_groups": {
+            "rnn": {
+              "retention_gradient_norm": 0.8770345732670948,
+              "exit_gradient_norm": 13.812162924164575,
+              "dot": 0.1856415174739438,
+              "cosine": 0.015324866622360187,
+              "exit_loss_first_order_change_per_unit_retention_descent": -0.1856415174739438
+            },
+            "pitch_head": {
+              "retention_gradient_norm": 0.41706168937139454,
+              "exit_gradient_norm": 4.6393029526733605,
+              "dot": -0.09400966635742397,
+              "cosine": -0.04858693236237696,
+              "exit_loss_first_order_change_per_unit_retention_descent": 0.09400966635742397
+            },
+            "all": {
+              "retention_gradient_norm": 0.9711488533932976,
+              "exit_gradient_norm": 14.570483057549954,
+              "dot": 0.09163185111651982,
+              "cosine": 0.0064756998087030825,
+              "exit_loss_first_order_change_per_unit_retention_descent": -0.09163185111651982
+            }
+          }
+        }
+      },
+      "parameters_unchanged": true
+    },
+    {
+      "model": "retention",
+      "seed": 29,
+      "delta_sha256": "970437850324f1f5343074e1467091624e0c140ecfced65b7b3aa249a335c6f2",
+      "anchor_kl": 0.014380411244928837,
+      "exits": {
+        "old": {
+          "n": 173,
+          "mean_exit_pitch_ce": 2.802432209253311,
+          "gradient_groups": {
+            "rnn": {
+              "retention_gradient_norm": 0.554912075207306,
+              "exit_gradient_norm": 6.985727496115594,
+              "dot": 0.17373303380934463,
+              "cosine": 0.04481739274030727,
+              "exit_loss_first_order_change_per_unit_retention_descent": -0.17373303380934463
+            },
+            "pitch_head": {
+              "retention_gradient_norm": 0.35646877187168824,
+              "exit_gradient_norm": 3.166210698966691,
+              "dot": 0.0649977497663131,
+              "cosine": 0.057588666140318205,
+              "exit_loss_first_order_change_per_unit_retention_descent": -0.0649977497663131
+            },
+            "all": {
+              "retention_gradient_norm": 0.6595433242256254,
+              "exit_gradient_norm": 7.669763936408772,
+              "dot": 0.23873078357565772,
+              "cosine": 0.04719359893192086,
+              "exit_loss_first_order_change_per_unit_retention_descent": -0.23873078357565772
+            }
+          }
+        },
+        "new": {
+          "n": 55,
+          "mean_exit_pitch_ce": 3.3277063071727753,
+          "gradient_groups": {
+            "rnn": {
+              "retention_gradient_norm": 0.554912075207306,
+              "exit_gradient_norm": 13.393494173585042,
+              "dot": 0.4449541160855168,
+              "cosine": 0.059868332236817624,
+              "exit_loss_first_order_change_per_unit_retention_descent": -0.4449541160855168
+            },
+            "pitch_head": {
+              "retention_gradient_norm": 0.35646877187168824,
+              "exit_gradient_norm": 4.562198129525557,
+              "dot": 0.21228745599292564,
+              "cosine": 0.13053551910783553,
+              "exit_loss_first_order_change_per_unit_retention_descent": -0.21228745599292564
+            },
+            "all": {
+              "retention_gradient_norm": 0.6595433242256254,
+              "exit_gradient_norm": 14.149181529364267,
+              "dot": 0.6572415720784427,
+              "cosine": 0.07042881454939079,
+              "exit_loss_first_order_change_per_unit_retention_descent": -0.6572415720784427
+            }
+          }
+        }
+      },
+      "parameters_unchanged": true
+    }
+  ],
+  "installed": false
+}

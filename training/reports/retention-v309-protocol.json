@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-26",
+  "arm": "one_note_retention",
+  "seeds": [
+    17,
+    29
+  ],
+  "updates_per_seed": 200,
+  "batch_size": 48,
+  "head_lr": 0.0001,
+  "recurrent_lr": 1e-05,
+  "training_threads": 4,
+  "native_threads": 1,
+  "old_one_note_kl_weight": 1.0,
+  "teacher_temperature": 1.0,
+  "teacher": "Original parent native128 distribution, cached observed-only oldTRAIN length1. Four oldTRAIN length1 slots per matched48 batch. No development teacher or target lookahead.",
+  "design": "Original parent fresh initialization, same source rows/lengths/CE129/0.1aux/AdamW/clipping as v308 context_replay, plus KL(parent||student) on four old1 slots. Frozen v308 context seeds are matched controls, not newly retrained. No inference change, no new corpus.",
+  "source_trace_sha256": "e99ccde234419d698a4820068dcf0915d5cb0327c2181aae3d34cffafbbabace",
+  "control_sha256": "1ab22089784fcfed7509fb0cca3897e08c63d04c2a2ce93e135dfbb39b4f1fdb",
+  "helper_sha256": "dd6da2f6414ebed97ce1715d36d6dffb379f1b8c102386d4435af48612be5a52",
+  "implementation_sha256": "181b436340301c352d0e5b96cda8965fd14e84b7c81f65b51ada55f0124c2e21",
+  "sources_sha256": {
+    "new": "782c24b03476da88e69c084a54ba53a9844b0265f89f6c2237821302b746d1e6",
+    "old": "86811680c202b7f6f0a95b59601e794c7791efdac59df3cd20d50572502456e1"
+  },
+  "old_feature_sha256": "c79ef2eb7d851257f13e2aa80459dc7302c952a68cdd2554e28d6a226897e1b6",
+  "acceptance": "Both seeds preserve old1/2/16 pitch counts, NLL and length16 repeat cohorts vs original parent; Rieding general prediction/teacher auxiliary NLL and primary80/short30 Same8/alternating8 do not regress. Compare v308 matched controls; fixed final200, no intermediate selection or coefficient search. No musicity/Mac/commercial acceptance.",
+  "recovery": "Atomic50step parameter delta+optimizer snapshots. Independently replay final50steps per seed. Final weight deltas separately archived after verification.",
+  "installed": false
+}
