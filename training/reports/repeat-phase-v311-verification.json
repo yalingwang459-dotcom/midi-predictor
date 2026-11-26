@@ -1,0 +1,256 @@
+{
+  "complete": true,
+  "main_updates": 400,
+  "independent_replay_updates": 100,
+  "first_300_main_updates_not_independently_reexecuted": true,
+  "structurally_verified_pairs": 5280,
+  "native_pairs_independently_regenerated": 192,
+  "results": [
+    {
+      "seed": 17,
+      "optimizer_updates_replayed": 50,
+      "final_weights_and_optimizer_exact": true,
+      "source_metrics_recomputed": true,
+      "native_trajectories_regenerated": [
+        "legacy-case10-stream17",
+        "short1-input0-stream17",
+        "short2-input9-stream17",
+        "Rieding-movement1-stream17"
+      ]
+    },
+    {
+      "seed": 29,
+      "optimizer_updates_replayed": 50,
+      "final_weights_and_optimizer_exact": true,
+      "source_metrics_recomputed": true,
+      "native_trajectories_regenerated": [
+        "legacy-case10-stream17",
+        "short1-input0-stream17",
+        "short2-input9-stream17",
+        "Rieding-movement1-stream17"
+      ]
+    }
+  ],
+  "acceptance": [
+    {
+      "seed": 17,
+      "passes_all_predeclared_checks": false,
+      "failures": [
+        "vocal/L1/correct",
+        "vocal/L16/correct",
+        "instrumental/L1/correct",
+        "instrumental/L1/velocity_nll",
+        "instrumental/L2/NLL",
+        "instrumental/L2/velocity_nll",
+        "instrumental/L16/correct",
+        "instrumental/L16/NLL",
+        "instrumental/L16/velocity_nll",
+        "vocal/L16/cohort/background",
+        "vocal/L16/cohort/repeat_continue",
+        "vocal/L16/cohort/repeat_exit",
+        "primary80/alternating8/vs_control"
+      ],
+      "source_comparison": {
+        "vocal": {
+          "1": {
+            "correct": 273,
+            "parent_correct": 287,
+            "control_correct": 265,
+            "mean_nll": 2.631560802459717,
+            "parent_mean_nll": 2.6638505458831787
+          },
+          "2": {
+            "correct": 314,
+            "parent_correct": 270,
+            "control_correct": 318,
+            "mean_nll": 2.2388691902160645,
+            "parent_mean_nll": 2.369584560394287
+          },
+          "16": {
+            "correct": 392,
+            "parent_correct": 409,
+            "control_correct": 421,
+            "mean_nll": 1.9527757167816162,
+            "parent_mean_nll": 1.994665503501892
+          }
+        },
+        "instrumental": {
+          "1": {
+            "correct": 25,
+            "parent_correct": 28,
+            "control_correct": 35,
+            "mean_nll": 2.9381988048553467,
+            "parent_mean_nll": 2.9993550777435303
+          },
+          "2": {
+            "correct": 87,
+            "parent_correct": 70,
+            "control_correct": 93,
+            "mean_nll": 2.4968597888946533,
+            "parent_mean_nll": 2.4899327754974365
+          },
+          "16": {
+            "correct": 174,
+            "parent_correct": 182,
+            "control_correct": 186,
+            "mean_nll": 2.126436710357666,
+            "parent_mean_nll": 2.1001992225646973
+          }
+        }
+      },
+      "native_comparison": {
+        "primary80": {
+          "candidate": {
+            "same8": 0,
+            "alternating8": 1
+          },
+          "parent": {
+            "same8": 2,
+            "alternating8": 3
+          },
+          "control": {
+            "same8": 0,
+            "alternating8": 0
+          }
+        },
+        "short30": {
+          "candidate": {
+            "same8": 0,
+            "alternating8": 0
+          },
+          "parent": {
+            "same8": 0,
+            "alternating8": 1
+          },
+          "control": {
+            "same8": 0,
+            "alternating8": 0
+          }
+        }
+      },
+      "descriptive_same4": {
+        "primary80": {
+          "candidate": 5,
+          "parent": 11,
+          "control": 5
+        },
+        "short30": {
+          "candidate": 3,
+          "parent": 5,
+          "control": 3
+        }
+      }
+    },
+    {
+      "seed": 29,
+      "passes_all_predeclared_checks": false,
+      "failures": [
+        "vocal/L1/correct",
+        "vocal/L16/correct",
+        "instrumental/L1/velocity_nll",
+        "instrumental/L2/NLL",
+        "instrumental/L2/velocity_nll",
+        "instrumental/L16/correct",
+        "instrumental/L16/velocity_nll",
+        "vocal/L16/cohort/background",
+        "vocal/L16/cohort/repeat_exit",
+        "primary80/same8/vs_control",
+        "short30/same8/vs_parent",
+        "short30/same8/vs_control"
+      ],
+      "source_comparison": {
+        "vocal": {
+          "1": {
+            "correct": 271,
+            "parent_correct": 287,
+            "control_correct": 272,
+            "mean_nll": 2.638908624649048,
+            "parent_mean_nll": 2.6638505458831787
+          },
+          "2": {
+            "correct": 306,
+            "parent_correct": 270,
+            "control_correct": 329,
+            "mean_nll": 2.240450859069824,
+            "parent_mean_nll": 2.369584560394287
+          },
+          "16": {
+            "correct": 390,
+            "parent_correct": 409,
+            "control_correct": 415,
+            "mean_nll": 1.9518232345581055,
+            "parent_mean_nll": 1.994665503501892
+          }
+        },
+        "instrumental": {
+          "1": {
+            "correct": 28,
+            "parent_correct": 28,
+            "control_correct": 34,
+            "mean_nll": 2.972524404525757,
+            "parent_mean_nll": 2.9993550777435303
+          },
+          "2": {
+            "correct": 91,
+            "parent_correct": 70,
+            "control_correct": 86,
+            "mean_nll": 2.504460573196411,
+            "parent_mean_nll": 2.4899327754974365
+          },
+          "16": {
+            "correct": 176,
+            "parent_correct": 182,
+            "control_correct": 190,
+            "mean_nll": 2.095127820968628,
+            "parent_mean_nll": 2.1001992225646973
+          }
+        }
+      },
+      "native_comparison": {
+        "primary80": {
+          "candidate": {
+            "same8": 1,
+            "alternating8": 0
+          },
+          "parent": {
+            "same8": 2,
+            "alternating8": 3
+          },
+          "control": {
+            "same8": 0,
+            "alternating8": 2
+          }
+        },
+        "short30": {
+          "candidate": {
+            "same8": 1,
+            "alternating8": 0
+          },
+          "parent": {
+            "same8": 0,
+            "alternating8": 1
+          },
+          "control": {
+            "same8": 0,
+            "alternating8": 0
+          }
+        }
+      },
+      "descriptive_same4": {
+        "primary80": {
+          "candidate": 13,
+          "parent": 11,
+          "control": 15
+        },
+        "short30": {
+          "candidate": 4,
+          "parent": 5,
+          "control": 4
+        }
+      }
+    }
+  ],
+  "all_predeclared_checks_pass": false,
+  "installed": false,
+  "musicality_verified": false
+}

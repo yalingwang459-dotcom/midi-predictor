@@ -1,0 +1,33 @@
+{
+  "complete": true,
+  "optimizer_updates": 0,
+  "teacher_train_only": true,
+  "parent_one_note_rows": 4774,
+  "checked_live_views": 24,
+  "max_log_probability_error": 5.7220458984375e-06,
+  "parent_self_kl": -7.996340478655384e-09,
+  "kl_formula_error": 1.214306433183765e-17,
+  "future_labels_not_in_teacher": true,
+  "phase_preflight": {
+    "complete": true,
+    "optimizer_updates": 0,
+    "full_train_membership_checks": [
+      {
+        "seed": 17,
+        "queries": 9600,
+        "continues": 146,
+        "exits": 162
+      },
+      {
+        "seed": 29,
+        "queries": 9600,
+        "continues": 137,
+        "exits": 151
+      }
+    ],
+    "aggregate_binary_ce_matches_probability_bce": true,
+    "loss_error": 4.440892098500626e-16,
+    "gradient_error": 2.7755575615628914e-17,
+    "short_history_phase_loss_and_gradient_zero": true
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-26",
+  "arm": "repeat_phase_auxiliary",
+  "phase_weight": 1.0,
+  "phase_definition": "Onlyobservedlast3identical:binaryCE of existingnative128 probabilitymass samepitch vsallotherpitches. 0.5meancontinue+0.5meanexit;absentclasscontributeszero. Noaddedparameters, masksorrewritesatgeneration.",
+  "seeds": [
+    17,
+    29
+  ],
+  "updates_per_seed": 200,
+  "batch_size": 48,
+  "head_lr": 0.0001,
+  "recurrent_lr": 1e-05,
+  "training_threads": 4,
+  "native_threads": 1,
+  "old_one_note_kl_weight": 1.0,
+  "teacher_temperature": 1.0,
+  "teacher": "Original parent native128 distribution, cached observed-only oldTRAIN length1. Four oldTRAIN length1 slots per matched48 batch. No development teacher or target lookahead.",
+  "design": "Freshoriginalparent,exactv309TRAINdraws/CE129/KLold1/aux/optimizer/200updates. Onlyaddbalancedbinaryphaseauxiliary. No8xweightingfromv310. Frozenv309matchedcontrols400updatesreused,notnew. Twoadditional200stepruns,notv310resume. Noaugmenteddata/inferencechanges.",
+  "source_trace_sha256": "e99ccde234419d698a4820068dcf0915d5cb0327c2181aae3d34cffafbbabace",
+  "control_sha256": "bc20e7ba6b7ef13ee6a719018cfac5ae251dcdaf71caa8528298892b8c298e3a",
+  "helper_sha256": "dd6da2f6414ebed97ce1715d36d6dffb379f1b8c102386d4435af48612be5a52",
+  "implementation_sha256": "f1f904b6d0a55b5221e1ba4ef64eae21a5c8fc8336202ddd9b56099ee6ef1a58",
+  "sources_sha256": {
+    "new": "782c24b03476da88e69c084a54ba53a9844b0265f89f6c2237821302b746d1e6",
+    "old": "86811680c202b7f6f0a95b59601e794c7791efdac59df3cd20d50572502456e1"
+  },
+  "old_feature_sha256": "c79ef2eb7d851257f13e2aa80459dc7302c952a68cdd2554e28d6a226897e1b6",
+  "acceptance": "Bothseeds preserve old1/2/16correct/NLL andL16repeat/backgroundcohorts vsparent;Riedingcorrect/NLL/teacherauxNLL notregress. Nativeprimary80/short30 Same8/alternating8 notregress vsparent AND matchedv309control. ReportSame4descriptively. Fixedfinal200,noselection/coefficientsearch. Notmusicality/Mac/commercialacceptance.",
+  "recovery": "Atomic50step parameter delta+optimizer snapshots. Independently replay final50steps per seed. Final weight deltas separately archived after verification.",
+  "installed": false
+}
