@@ -1,0 +1,16 @@
+{
+  "label": "candidate17",
+  "diagnostic_only": false,
+  "archive": "candidate17-model-and-optimizer.tar.gz",
+  "archive_sha256": "f89cd1c29ded825c629983777c3cd6302b70fdec8607b185e65e685d68b2cc30",
+  "checkpoint": {
+    "step": 2000,
+    "weights": "/workspace/pretrained-model-cache/macro-note-v324/candidate17-step2000.safetensors",
+    "weight_sha256": "321019c4d87e5a7c96f1e74767bed580c609f5c5c7963f7ecc31575381b3e874",
+    "optimizer": "/workspace/pretrained-model-cache/macro-note-v324/candidate17-step2000-optimizer.pt",
+    "optimizer_sha256": "10b551cc7b833a19e431a89faeac4687baac60cf4a832893b6ab68fcbdafc974",
+    "protocol_sha256": "e45997969789b70037ad4bcfe460d19ff9a472e7bf9dafbccb6e8c9c39e4a871"
+  },
+  "vocabulary_sha256": "ac08cf3bdb3402ef53797cc28a6b33acbba4365c2674f95b0903e54b2a76d50e",
+  "scope": "Fullsmallmodel+optimizer/RNG. Dataset/vocabinGit;intermediatesexternal.NoNotochordweightsrequired.NotStudioinstaller."
+}

@@ -1,0 +1,35 @@
+{
+  "complete": true,
+  "actual_candidate_updates": 4000,
+  "actual_diagnostic_updates": 1000,
+  "all_training_updates_independently_reexecuted": 5000,
+  "TRAIN_only_draws_verified": true,
+  "results": [
+    {
+      "label": "diagnostic",
+      "all_updates_replayed_exactly": true,
+      "final_weights_optimizer_rng_exact": true,
+      "source_metrics_recomputed": true,
+      "pitch_future_label_invariance": true,
+      "temporal_teacher_loss_no_direct_pitch_readout_gradient": true
+    },
+    {
+      "label": "candidate17",
+      "all_updates_replayed_exactly": true,
+      "final_weights_optimizer_rng_exact": true,
+      "source_metrics_recomputed": true,
+      "pitch_future_label_invariance": true,
+      "temporal_teacher_loss_no_direct_pitch_readout_gradient": true
+    },
+    {
+      "label": "candidate29",
+      "all_updates_replayed_exactly": true,
+      "final_weights_optimizer_rng_exact": true,
+      "source_metrics_recomputed": true,
+      "pitch_future_label_invariance": true,
+      "temporal_teacher_loss_no_direct_pitch_readout_gradient": true
+    }
+  ],
+  "installed": false,
+  "musicality_verified": false
+}

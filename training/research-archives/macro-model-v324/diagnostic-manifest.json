@@ -1,0 +1,16 @@
+{
+  "label": "diagnostic",
+  "diagnostic_only": true,
+  "archive": "diagnostic-model-and-optimizer.tar.gz",
+  "archive_sha256": "8fe4fb0d45ddcb226751882427c5a1d0e7c9cbe6c88f5751ae4309ad7731b4a1",
+  "checkpoint": {
+    "step": 1000,
+    "weights": "/workspace/pretrained-model-cache/macro-note-v324/diagnostic-step1000.safetensors",
+    "weight_sha256": "d8b39d9d3cad410857b2b39e5cbda39c3fdab8ef54852eed54df195fa5add955",
+    "optimizer": "/workspace/pretrained-model-cache/macro-note-v324/diagnostic-step1000-optimizer.pt",
+    "optimizer_sha256": "70d5c7f8950b3f5f19b837b0d33a8ab0e87241285ea1d51cf40af551d6f8f3f2",
+    "protocol_sha256": "e45997969789b70037ad4bcfe460d19ff9a472e7bf9dafbccb6e8c9c39e4a871"
+  },
+  "vocabulary_sha256": "ac08cf3bdb3402ef53797cc28a6b33acbba4365c2674f95b0903e54b2a76d50e",
+  "scope": "Fullsmallmodel+optimizer/RNG. Dataset/vocabinGit;intermediatesexternal.NoNotochordweightsrequired.NotStudioinstaller."
+}
