@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-26",
+  "seeds": [
+    17,
+    29
+  ],
+  "updates_per_seed": 1000,
+  "actual_planned_new_candidate_updates": 2000,
+  "reused_control_updates_not_new": 2000,
+  "design": "Samefreshparent/v320rehearsalrows,lengths,common24,old1anchors48,CE/KL,lr1e-4,AdamW/clip1. Onlyextra24TRAINrepeatedprefix/targetpitchestransposeasawhole. Nochangeinference, timing, velocity, dataworksplit, orcorpuspiececount.",
+  "shifts_sha256": "65c4d257c40ff82af2ed199584e9e01756291e91b1d0a8c0b000e016827f8168",
+  "draws_sha256": "ea7b3cb7580367f242f77b5028cd56832e3328055fdb03c170f3112b5da6c3a9",
+  "control_sha256": "1db95b5a1256da6b97ffce5eb8203b00359535c728cb2a1115cfec26c0c0cb0c",
+  "feature_report_sha256": "83ffd59a7be8dab7c656e648ac655ecd503ef54eea744516cb57d20a98589584",
+  "implementation_sha256": "ec376977871400d506d23ebd93bf58b062140b98c90d1aecdb0a3be0e6bbad54",
+  "helper_sha256": "10aea757bed38cfcbe1a65ef6f01bbcbdc8cde04553b6681981e72b2590cf1f8",
+  "acceptance": "Bothseedsretainmatchedparent1/2/16sourcecorrect/NLLandL16cohorts;Same8/alternating8notregressvsparentANDsame-seedv320rehearsalcontrolinseparate80/30suites;all110completevalidly. OriginalkeysDEVonly,fixedfinal1000,noselection/coefficientsearch. Same4descriptive,nopromotionfromnumericresultsonly.",
+  "checkpoints": "Atomic200stephead+optimizer/RNG/traceindex. Reexecuteall2000updates andsource/nativechecks,archivefinalhead+optimizer.",
+  "installed": false
+}

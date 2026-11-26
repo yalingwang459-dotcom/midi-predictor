@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-26",
+  "schema": "macro_note_v1",
+  "optimizer_updates": 0,
+  "new_model_weights": 0,
+  "units": "Originalsecondsretainedexactly;quarterbeatrationalatfixed80BPMnormalization,maxden15360,tolerance1e-8quarter. No retiming.",
+  "features": "Onlycompletedpastnote pitch/velocity/wait/duration/observedinterval. Firstwait0,firstintervalNone. Target/class/work/splitmetadataNEVERinputfeatures.",
+  "targets": "NextcompleteNoteOn/Offexpressedasonepitch+positive_duration+nonnegative_wait+interval. Originaltargetvelocitystored,notclaimedlearned. PositiveTRAINdurationvocab,nozeroOffclass.",
+  "sources": {
+    "old": "86811680c202b7f6f0a95b59601e794c7791efdac59df3cd20d50572502456e1",
+    "new": "782c24b03476da88e69c084a54ba53a9844b0265f89f6c2237821302b746d1e6"
+  },
+  "lengths": [
+    1,
+    2,
+    3,
+    4,
+    8,
+    16
+  ],
+  "limits": "Sameadmittedworks/splits,notnewcorpusorfreshholdout. Sourcefirsttwotargetpositionsnotadded. No globalkey/barphaseinvented. No model/inferencechange.",
+  "implementation_sha256": "1433c856c0be6e016337440bed6e1f0f7b386958ca70eb72655d64831d277ea9"
+}

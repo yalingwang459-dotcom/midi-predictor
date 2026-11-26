@@ -1,0 +1,14 @@
+{
+  "seed": 17,
+  "archive": "seed-17-head-and-optimizer.tar.gz",
+  "archive_sha256": "331089fff9c5590a7403485ff273db38f6e85a10fe9d200438b4b75718b9155d",
+  "checkpoint": {
+    "step": 1000,
+    "delta": "/workspace/pretrained-model-cache/notochord-v282/v322/transposed_rehearsal-17-step1000-delta.safetensors",
+    "delta_sha256": "2ca43b85cf4ced1d5bcdc7dd999ae4d2d22973e3bcfac1a092fe33bba6ab15d4",
+    "optimizer": "/workspace/pretrained-model-cache/notochord-v282/v322/transposed_rehearsal-17-step1000-optimizer.pt",
+    "optimizer_sha256": "f2dfe531093c2310ddf8cfc1d28e67498ed886fabe773f85faaf5d4b56033b67",
+    "protocol_sha256": "a1973159ce4c41cadb979df666a204b5bb3c3e9c801a740808830332972eab2b"
+  },
+  "scope": "Finalhead+optimizer/resumestateonly;parent/featuresexternal.Notcompleteworkspacebackup."
+}

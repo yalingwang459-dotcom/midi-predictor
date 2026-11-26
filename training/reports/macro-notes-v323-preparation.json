@@ -1,0 +1,30 @@
+{
+  "complete": true,
+  "optimizer_updates": 0,
+  "new_models": 0,
+  "source_positions": {
+    "train": 9315,
+    "development": 1767
+  },
+  "views": 66492,
+  "all66492_context_and_target_roundtrips_exact": true,
+  "future_perturbation_checks": 67,
+  "source_group_identifiers_disjoint": true,
+  "max_quarter_normalization_error": 6.999999999999999e-16,
+  "train_duration_classes": 18,
+  "train_wait_classes": 11,
+  "oov_view_counts": {
+    "train": {
+      "duration": 0,
+      "wait": 0
+    },
+    "development": {
+      "duration": 0,
+      "wait": 6
+    }
+  },
+  "dataset_sha256": "fba9034c251041526a442a1c109e2a50c56c5cab3393ef4f63c1547e31bad976",
+  "vocabulary_sha256": "ac08cf3bdb3402ef53797cc28a6b33acbba4365c2674f95b0903e54b2a76d50e",
+  "protocol_sha256": "f07e0bc60b9367868500e175c4b1f8f21a9386915d5e7e2ffa22db834a64a122",
+  "scope": "Preparationonly.Nomusicality/latency/validgenerated-noteclaim;noStudiochange."
+}
