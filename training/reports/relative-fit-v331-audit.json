@@ -1,0 +1,1240 @@
+{
+  "complete": true,
+  "optimizer_updates": 0,
+  "results": [
+    {
+      "label": "absolute-17",
+      "phase": "before",
+      "split": "train",
+      "domain": "old",
+      "kind": "background",
+      "score": {
+        "n": 4488,
+        "correct": 1542,
+        "predicted_same_as_last": 803,
+        "target_same_as_last": 673,
+        "mean_repeat_probability": 0.13929527626105595
+      }
+    },
+    {
+      "label": "absolute-17",
+      "phase": "before",
+      "split": "train",
+      "domain": "old",
+      "kind": "repeat_continue",
+      "score": {
+        "n": 113,
+        "correct": 74,
+        "predicted_same_as_last": 74,
+        "target_same_as_last": 113,
+        "mean_repeat_probability": 0.2696089111598192
+      }
+    },
+    {
+      "label": "absolute-17",
+      "phase": "before",
+      "split": "train",
+      "domain": "old",
+      "kind": "repeat_exit",
+      "score": {
+        "n": 173,
+        "correct": 21,
+        "predicted_same_as_last": 110,
+        "target_same_as_last": 0,
+        "mean_repeat_probability": 0.2581728896653721
+      }
+    },
+    {
+      "label": "absolute-17",
+      "phase": "before",
+      "split": "train",
+      "domain": "new",
+      "kind": "background",
+      "score": {
+        "n": 4391,
+        "correct": 1796,
+        "predicted_same_as_last": 396,
+        "target_same_as_last": 280,
+        "mean_repeat_probability": 0.11687522161471167
+      }
+    },
+    {
+      "label": "absolute-17",
+      "phase": "before",
+      "split": "train",
+      "domain": "new",
+      "kind": "repeat_continue",
+      "score": {
+        "n": 95,
+        "correct": 51,
+        "predicted_same_as_last": 51,
+        "target_same_as_last": 95,
+        "mean_repeat_probability": 0.25266715601870887
+      }
+    },
+    {
+      "label": "absolute-17",
+      "phase": "before",
+      "split": "train",
+      "domain": "new",
+      "kind": "repeat_exit",
+      "score": {
+        "n": 55,
+        "correct": 9,
+        "predicted_same_as_last": 26,
+        "target_same_as_last": 0,
+        "mean_repeat_probability": 0.23512840270996094
+      }
+    },
+    {
+      "label": "absolute-17",
+      "phase": "before",
+      "split": "development",
+      "domain": "old",
+      "kind": "background",
+      "score": {
+        "n": 1115,
+        "correct": 261,
+        "predicted_same_as_last": 293,
+        "target_same_as_last": 224,
+        "mean_repeat_probability": 0.15066349474303925
+      }
+    },
+    {
+      "label": "absolute-17",
+      "phase": "before",
+      "split": "development",
+      "domain": "old",
+      "kind": "repeat_continue",
+      "score": {
+        "n": 63,
+        "correct": 42,
+        "predicted_same_as_last": 42,
+        "target_same_as_last": 63,
+        "mean_repeat_probability": 0.20131790827191065
+      }
+    },
+    {
+      "label": "absolute-17",
+      "phase": "before",
+      "split": "development",
+      "domain": "old",
+      "kind": "repeat_exit",
+      "score": {
+        "n": 62,
+        "correct": 4,
+        "predicted_same_as_last": 36,
+        "target_same_as_last": 0,
+        "mean_repeat_probability": 0.20839162026682206
+      }
+    },
+    {
+      "label": "absolute-17",
+      "phase": "before",
+      "split": "development",
+      "domain": "new",
+      "kind": "background",
+      "score": {
+        "n": 526,
+        "correct": 76,
+        "predicted_same_as_last": 120,
+        "target_same_as_last": 28,
+        "mean_repeat_probability": 0.12665962946278966
+      }
+    },
+    {
+      "label": "absolute-17",
+      "phase": "before",
+      "split": "development",
+      "domain": "new",
+      "kind": "repeat_exit",
+      "score": {
+        "n": 1,
+        "correct": 0,
+        "predicted_same_as_last": 0,
+        "target_same_as_last": 0,
+        "mean_repeat_probability": 0.07937228679656982
+      }
+    },
+    {
+      "label": "absolute-17",
+      "phase": "after",
+      "split": "train",
+      "domain": "old",
+      "kind": "background",
+      "score": {
+        "n": 4488,
+        "correct": 1625,
+        "predicted_same_as_last": 783,
+        "target_same_as_last": 673,
+        "mean_repeat_probability": 0.14237115642391213
+      }
+    },
+    {
+      "label": "absolute-17",
+      "phase": "after",
+      "split": "train",
+      "domain": "old",
+      "kind": "repeat_continue",
+      "score": {
+        "n": 113,
+        "correct": 100,
+        "predicted_same_as_last": 100,
+        "target_same_as_last": 113,
+        "mean_repeat_probability": 0.30285580390322525
+      }
+    },
+    {
+      "label": "absolute-17",
+      "phase": "after",
+      "split": "train",
+      "domain": "old",
+      "kind": "repeat_exit",
+      "score": {
+        "n": 173,
+        "correct": 14,
+        "predicted_same_as_last": 130,
+        "target_same_as_last": 0,
+        "mean_repeat_probability": 0.2794165197824467
+      }
+    },
+    {
+      "label": "absolute-17",
+      "phase": "after",
+      "split": "train",
+      "domain": "new",
+      "kind": "background",
+      "score": {
+        "n": 4391,
+        "correct": 1813,
+        "predicted_same_as_last": 337,
+        "target_same_as_last": 280,
+        "mean_repeat_probability": 0.11505815733594901
+      }
+    },
+    {
+      "label": "absolute-17",
+      "phase": "after",
+      "split": "train",
+      "domain": "new",
+      "kind": "repeat_continue",
+      "score": {
+        "n": 95,
+        "correct": 56,
+        "predicted_same_as_last": 56,
+        "target_same_as_last": 95,
+        "mean_repeat_probability": 0.2691490173339844
+      }
+    },
+    {
+      "label": "absolute-17",
+      "phase": "after",
+      "split": "train",
+      "domain": "new",
+      "kind": "repeat_exit",
+      "score": {
+        "n": 55,
+        "correct": 6,
+        "predicted_same_as_last": 29,
+        "target_same_as_last": 0,
+        "mean_repeat_probability": 0.2498004739934748
+      }
+    },
+    {
+      "label": "absolute-17",
+      "phase": "after",
+      "split": "development",
+      "domain": "old",
+      "kind": "background",
+      "score": {
+        "n": 1115,
+        "correct": 269,
+        "predicted_same_as_last": 300,
+        "target_same_as_last": 224,
+        "mean_repeat_probability": 0.15603892578672401
+      }
+    },
+    {
+      "label": "absolute-17",
+      "phase": "after",
+      "split": "development",
+      "domain": "old",
+      "kind": "repeat_continue",
+      "score": {
+        "n": 63,
+        "correct": 46,
+        "predicted_same_as_last": 46,
+        "target_same_as_last": 63,
+        "mean_repeat_probability": 0.22060108184814453
+      }
+    },
+    {
+      "label": "absolute-17",
+      "phase": "after",
+      "split": "development",
+      "domain": "old",
+      "kind": "repeat_exit",
+      "score": {
+        "n": 62,
+        "correct": 4,
+        "predicted_same_as_last": 40,
+        "target_same_as_last": 0,
+        "mean_repeat_probability": 0.22207915398382372
+      }
+    },
+    {
+      "label": "absolute-17",
+      "phase": "after",
+      "split": "development",
+      "domain": "new",
+      "kind": "background",
+      "score": {
+        "n": 526,
+        "correct": 77,
+        "predicted_same_as_last": 127,
+        "target_same_as_last": 28,
+        "mean_repeat_probability": 0.12901761164683354
+      }
+    },
+    {
+      "label": "absolute-17",
+      "phase": "after",
+      "split": "development",
+      "domain": "new",
+      "kind": "repeat_exit",
+      "score": {
+        "n": 1,
+        "correct": 0,
+        "predicted_same_as_last": 0,
+        "target_same_as_last": 0,
+        "mean_repeat_probability": 0.060673244297504425
+      }
+    },
+    {
+      "label": "relative-17",
+      "phase": "before",
+      "split": "train",
+      "domain": "old",
+      "kind": "background",
+      "score": {
+        "n": 4488,
+        "correct": 1194,
+        "predicted_same_as_last": 1214,
+        "target_same_as_last": 673,
+        "mean_repeat_probability": 0.15328402272732713
+      }
+    },
+    {
+      "label": "relative-17",
+      "phase": "before",
+      "split": "train",
+      "domain": "old",
+      "kind": "repeat_continue",
+      "score": {
+        "n": 113,
+        "correct": 92,
+        "predicted_same_as_last": 92,
+        "target_same_as_last": 113,
+        "mean_repeat_probability": 0.22794092228982302
+      }
+    },
+    {
+      "label": "relative-17",
+      "phase": "before",
+      "split": "train",
+      "domain": "old",
+      "kind": "repeat_exit",
+      "score": {
+        "n": 173,
+        "correct": 10,
+        "predicted_same_as_last": 136,
+        "target_same_as_last": 0,
+        "mean_repeat_probability": 0.21055578772043218
+      }
+    },
+    {
+      "label": "relative-17",
+      "phase": "before",
+      "split": "train",
+      "domain": "new",
+      "kind": "background",
+      "score": {
+        "n": 4391,
+        "correct": 1363,
+        "predicted_same_as_last": 83,
+        "target_same_as_last": 280,
+        "mean_repeat_probability": 0.09175438089268649
+      }
+    },
+    {
+      "label": "relative-17",
+      "phase": "before",
+      "split": "train",
+      "domain": "new",
+      "kind": "repeat_continue",
+      "score": {
+        "n": 95,
+        "correct": 37,
+        "predicted_same_as_last": 37,
+        "target_same_as_last": 95,
+        "mean_repeat_probability": 0.17016748127184417
+      }
+    },
+    {
+      "label": "relative-17",
+      "phase": "before",
+      "split": "train",
+      "domain": "new",
+      "kind": "repeat_exit",
+      "score": {
+        "n": 55,
+        "correct": 9,
+        "predicted_same_as_last": 18,
+        "target_same_as_last": 0,
+        "mean_repeat_probability": 0.17040615081787108
+      }
+    },
+    {
+      "label": "relative-17",
+      "phase": "before",
+      "split": "development",
+      "domain": "old",
+      "kind": "background",
+      "score": {
+        "n": 1115,
+        "correct": 292,
+        "predicted_same_as_last": 555,
+        "target_same_as_last": 224,
+        "mean_repeat_probability": 0.16899331439236354
+      }
+    },
+    {
+      "label": "relative-17",
+      "phase": "before",
+      "split": "development",
+      "domain": "old",
+      "kind": "repeat_continue",
+      "score": {
+        "n": 63,
+        "correct": 62,
+        "predicted_same_as_last": 62,
+        "target_same_as_last": 63,
+        "mean_repeat_probability": 0.22023046584356398
+      }
+    },
+    {
+      "label": "relative-17",
+      "phase": "before",
+      "split": "development",
+      "domain": "old",
+      "kind": "repeat_exit",
+      "score": {
+        "n": 62,
+        "correct": 1,
+        "predicted_same_as_last": 58,
+        "target_same_as_last": 0,
+        "mean_repeat_probability": 0.22089118342245778
+      }
+    },
+    {
+      "label": "relative-17",
+      "phase": "before",
+      "split": "development",
+      "domain": "new",
+      "kind": "background",
+      "score": {
+        "n": 526,
+        "correct": 42,
+        "predicted_same_as_last": 281,
+        "target_same_as_last": 28,
+        "mean_repeat_probability": 0.17120816136494335
+      }
+    },
+    {
+      "label": "relative-17",
+      "phase": "before",
+      "split": "development",
+      "domain": "new",
+      "kind": "repeat_exit",
+      "score": {
+        "n": 1,
+        "correct": 0,
+        "predicted_same_as_last": 1,
+        "target_same_as_last": 0,
+        "mean_repeat_probability": 0.131684809923172
+      }
+    },
+    {
+      "label": "relative-17",
+      "phase": "after",
+      "split": "train",
+      "domain": "old",
+      "kind": "background",
+      "score": {
+        "n": 4488,
+        "correct": 1342,
+        "predicted_same_as_last": 1719,
+        "target_same_as_last": 673,
+        "mean_repeat_probability": 0.17101868758652086
+      }
+    },
+    {
+      "label": "relative-17",
+      "phase": "after",
+      "split": "train",
+      "domain": "old",
+      "kind": "repeat_continue",
+      "score": {
+        "n": 113,
+        "correct": 113,
+        "predicted_same_as_last": 113,
+        "target_same_as_last": 113,
+        "mean_repeat_probability": 0.3381408758923016
+      }
+    },
+    {
+      "label": "relative-17",
+      "phase": "after",
+      "split": "train",
+      "domain": "old",
+      "kind": "repeat_exit",
+      "score": {
+        "n": 173,
+        "correct": 0,
+        "predicted_same_as_last": 173,
+        "target_same_as_last": 0,
+        "mean_repeat_probability": 0.3131537244499074
+      }
+    },
+    {
+      "label": "relative-17",
+      "phase": "after",
+      "split": "train",
+      "domain": "new",
+      "kind": "background",
+      "score": {
+        "n": 4391,
+        "correct": 1601,
+        "predicted_same_as_last": 263,
+        "target_same_as_last": 280,
+        "mean_repeat_probability": 0.07947846187651497
+      }
+    },
+    {
+      "label": "relative-17",
+      "phase": "after",
+      "split": "train",
+      "domain": "new",
+      "kind": "repeat_continue",
+      "score": {
+        "n": 95,
+        "correct": 82,
+        "predicted_same_as_last": 82,
+        "target_same_as_last": 95,
+        "mean_repeat_probability": 0.2550809157522101
+      }
+    },
+    {
+      "label": "relative-17",
+      "phase": "after",
+      "split": "train",
+      "domain": "new",
+      "kind": "repeat_exit",
+      "score": {
+        "n": 55,
+        "correct": 1,
+        "predicted_same_as_last": 50,
+        "target_same_as_last": 0,
+        "mean_repeat_probability": 0.2564198233864524
+      }
+    },
+    {
+      "label": "relative-17",
+      "phase": "after",
+      "split": "development",
+      "domain": "old",
+      "kind": "background",
+      "score": {
+        "n": 1115,
+        "correct": 309,
+        "predicted_same_as_last": 619,
+        "target_same_as_last": 224,
+        "mean_repeat_probability": 0.19391817169873704
+      }
+    },
+    {
+      "label": "relative-17",
+      "phase": "after",
+      "split": "development",
+      "domain": "old",
+      "kind": "repeat_continue",
+      "score": {
+        "n": 63,
+        "correct": 63,
+        "predicted_same_as_last": 63,
+        "target_same_as_last": 63,
+        "mean_repeat_probability": 0.2916264306931269
+      }
+    },
+    {
+      "label": "relative-17",
+      "phase": "after",
+      "split": "development",
+      "domain": "old",
+      "kind": "repeat_exit",
+      "score": {
+        "n": 62,
+        "correct": 0,
+        "predicted_same_as_last": 62,
+        "target_same_as_last": 0,
+        "mean_repeat_probability": 0.3077875568020728
+      }
+    },
+    {
+      "label": "relative-17",
+      "phase": "after",
+      "split": "development",
+      "domain": "new",
+      "kind": "background",
+      "score": {
+        "n": 526,
+        "correct": 50,
+        "predicted_same_as_last": 314,
+        "target_same_as_last": 28,
+        "mean_repeat_probability": 0.1973985619418068
+      }
+    },
+    {
+      "label": "relative-17",
+      "phase": "after",
+      "split": "development",
+      "domain": "new",
+      "kind": "repeat_exit",
+      "score": {
+        "n": 1,
+        "correct": 0,
+        "predicted_same_as_last": 1,
+        "target_same_as_last": 0,
+        "mean_repeat_probability": 0.17216713726520538
+      }
+    },
+    {
+      "label": "absolute-29",
+      "phase": "before",
+      "split": "train",
+      "domain": "old",
+      "kind": "background",
+      "score": {
+        "n": 4488,
+        "correct": 1615,
+        "predicted_same_as_last": 808,
+        "target_same_as_last": 673,
+        "mean_repeat_probability": 0.15005248158160803
+      }
+    },
+    {
+      "label": "absolute-29",
+      "phase": "before",
+      "split": "train",
+      "domain": "old",
+      "kind": "repeat_continue",
+      "score": {
+        "n": 113,
+        "correct": 94,
+        "predicted_same_as_last": 94,
+        "target_same_as_last": 113,
+        "mean_repeat_probability": 0.3446104336628872
+      }
+    },
+    {
+      "label": "absolute-29",
+      "phase": "before",
+      "split": "train",
+      "domain": "old",
+      "kind": "repeat_exit",
+      "score": {
+        "n": 173,
+        "correct": 18,
+        "predicted_same_as_last": 119,
+        "target_same_as_last": 0,
+        "mean_repeat_probability": 0.29832981087568866
+      }
+    },
+    {
+      "label": "absolute-29",
+      "phase": "before",
+      "split": "train",
+      "domain": "new",
+      "kind": "background",
+      "score": {
+        "n": 4391,
+        "correct": 1915,
+        "predicted_same_as_last": 335,
+        "target_same_as_last": 280,
+        "mean_repeat_probability": 0.11180562273675775
+      }
+    },
+    {
+      "label": "absolute-29",
+      "phase": "before",
+      "split": "train",
+      "domain": "new",
+      "kind": "repeat_continue",
+      "score": {
+        "n": 95,
+        "correct": 59,
+        "predicted_same_as_last": 59,
+        "target_same_as_last": 95,
+        "mean_repeat_probability": 0.26436825802451686
+      }
+    },
+    {
+      "label": "absolute-29",
+      "phase": "before",
+      "split": "train",
+      "domain": "new",
+      "kind": "repeat_exit",
+      "score": {
+        "n": 55,
+        "correct": 9,
+        "predicted_same_as_last": 28,
+        "target_same_as_last": 0,
+        "mean_repeat_probability": 0.24758358001708985
+      }
+    },
+    {
+      "label": "absolute-29",
+      "phase": "before",
+      "split": "development",
+      "domain": "old",
+      "kind": "background",
+      "score": {
+        "n": 1115,
+        "correct": 261,
+        "predicted_same_as_last": 263,
+        "target_same_as_last": 224,
+        "mean_repeat_probability": 0.16524531958883654
+      }
+    },
+    {
+      "label": "absolute-29",
+      "phase": "before",
+      "split": "development",
+      "domain": "old",
+      "kind": "repeat_continue",
+      "score": {
+        "n": 63,
+        "correct": 44,
+        "predicted_same_as_last": 44,
+        "target_same_as_last": 63,
+        "mean_repeat_probability": 0.2249063007415287
+      }
+    },
+    {
+      "label": "absolute-29",
+      "phase": "before",
+      "split": "development",
+      "domain": "old",
+      "kind": "repeat_exit",
+      "score": {
+        "n": 62,
+        "correct": 4,
+        "predicted_same_as_last": 37,
+        "target_same_as_last": 0,
+        "mean_repeat_probability": 0.22862262110556325
+      }
+    },
+    {
+      "label": "absolute-29",
+      "phase": "before",
+      "split": "development",
+      "domain": "new",
+      "kind": "background",
+      "score": {
+        "n": 526,
+        "correct": 68,
+        "predicted_same_as_last": 88,
+        "target_same_as_last": 28,
+        "mean_repeat_probability": 0.1328831364899987
+      }
+    },
+    {
+      "label": "absolute-29",
+      "phase": "before",
+      "split": "development",
+      "domain": "new",
+      "kind": "repeat_exit",
+      "score": {
+        "n": 1,
+        "correct": 0,
+        "predicted_same_as_last": 0,
+        "target_same_as_last": 0,
+        "mean_repeat_probability": 0.09955775737762451
+      }
+    },
+    {
+      "label": "absolute-29",
+      "phase": "after",
+      "split": "train",
+      "domain": "old",
+      "kind": "background",
+      "score": {
+        "n": 4488,
+        "correct": 1674,
+        "predicted_same_as_last": 843,
+        "target_same_as_last": 673,
+        "mean_repeat_probability": 0.15131476346184225
+      }
+    },
+    {
+      "label": "absolute-29",
+      "phase": "after",
+      "split": "train",
+      "domain": "old",
+      "kind": "repeat_continue",
+      "score": {
+        "n": 113,
+        "correct": 103,
+        "predicted_same_as_last": 103,
+        "target_same_as_last": 113,
+        "mean_repeat_probability": 0.3642238515668211
+      }
+    },
+    {
+      "label": "absolute-29",
+      "phase": "after",
+      "split": "train",
+      "domain": "old",
+      "kind": "repeat_exit",
+      "score": {
+        "n": 173,
+        "correct": 12,
+        "predicted_same_as_last": 134,
+        "target_same_as_last": 0,
+        "mean_repeat_probability": 0.31556670789773755
+      }
+    },
+    {
+      "label": "absolute-29",
+      "phase": "after",
+      "split": "train",
+      "domain": "new",
+      "kind": "background",
+      "score": {
+        "n": 4391,
+        "correct": 1999,
+        "predicted_same_as_last": 307,
+        "target_same_as_last": 280,
+        "mean_repeat_probability": 0.10803886025675716
+      }
+    },
+    {
+      "label": "absolute-29",
+      "phase": "after",
+      "split": "train",
+      "domain": "new",
+      "kind": "repeat_continue",
+      "score": {
+        "n": 95,
+        "correct": 64,
+        "predicted_same_as_last": 64,
+        "target_same_as_last": 95,
+        "mean_repeat_probability": 0.2807951073897512
+      }
+    },
+    {
+      "label": "absolute-29",
+      "phase": "after",
+      "split": "train",
+      "domain": "new",
+      "kind": "repeat_exit",
+      "score": {
+        "n": 55,
+        "correct": 3,
+        "predicted_same_as_last": 35,
+        "target_same_as_last": 0,
+        "mean_repeat_probability": 0.2666826768354936
+      }
+    },
+    {
+      "label": "absolute-29",
+      "phase": "after",
+      "split": "development",
+      "domain": "old",
+      "kind": "background",
+      "score": {
+        "n": 1115,
+        "correct": 257,
+        "predicted_same_as_last": 299,
+        "target_same_as_last": 224,
+        "mean_repeat_probability": 0.167599224723508
+      }
+    },
+    {
+      "label": "absolute-29",
+      "phase": "after",
+      "split": "development",
+      "domain": "old",
+      "kind": "repeat_continue",
+      "score": {
+        "n": 63,
+        "correct": 49,
+        "predicted_same_as_last": 49,
+        "target_same_as_last": 63,
+        "mean_repeat_probability": 0.2437658915444026
+      }
+    },
+    {
+      "label": "absolute-29",
+      "phase": "after",
+      "split": "development",
+      "domain": "old",
+      "kind": "repeat_exit",
+      "score": {
+        "n": 62,
+        "correct": 4,
+        "predicted_same_as_last": 41,
+        "target_same_as_last": 0,
+        "mean_repeat_probability": 0.24498453447895666
+      }
+    },
+    {
+      "label": "absolute-29",
+      "phase": "after",
+      "split": "development",
+      "domain": "new",
+      "kind": "background",
+      "score": {
+        "n": 526,
+        "correct": 75,
+        "predicted_same_as_last": 101,
+        "target_same_as_last": 28,
+        "mean_repeat_probability": 0.13536728244317348
+      }
+    },
+    {
+      "label": "absolute-29",
+      "phase": "after",
+      "split": "development",
+      "domain": "new",
+      "kind": "repeat_exit",
+      "score": {
+        "n": 1,
+        "correct": 0,
+        "predicted_same_as_last": 0,
+        "target_same_as_last": 0,
+        "mean_repeat_probability": 0.09486565738916397
+      }
+    },
+    {
+      "label": "relative-29",
+      "phase": "before",
+      "split": "train",
+      "domain": "old",
+      "kind": "background",
+      "score": {
+        "n": 4488,
+        "correct": 1257,
+        "predicted_same_as_last": 1441,
+        "target_same_as_last": 673,
+        "mean_repeat_probability": 0.16798979033335856
+      }
+    },
+    {
+      "label": "relative-29",
+      "phase": "before",
+      "split": "train",
+      "domain": "old",
+      "kind": "repeat_continue",
+      "score": {
+        "n": 113,
+        "correct": 95,
+        "predicted_same_as_last": 95,
+        "target_same_as_last": 113,
+        "mean_repeat_probability": 0.24893046691354398
+      }
+    },
+    {
+      "label": "relative-29",
+      "phase": "before",
+      "split": "train",
+      "domain": "old",
+      "kind": "repeat_exit",
+      "score": {
+        "n": 173,
+        "correct": 4,
+        "predicted_same_as_last": 133,
+        "target_same_as_last": 0,
+        "mean_repeat_probability": 0.22983665686811325
+      }
+    },
+    {
+      "label": "relative-29",
+      "phase": "before",
+      "split": "train",
+      "domain": "new",
+      "kind": "background",
+      "score": {
+        "n": 4391,
+        "correct": 1507,
+        "predicted_same_as_last": 182,
+        "target_same_as_last": 280,
+        "mean_repeat_probability": 0.09681149762682914
+      }
+    },
+    {
+      "label": "relative-29",
+      "phase": "before",
+      "split": "train",
+      "domain": "new",
+      "kind": "repeat_continue",
+      "score": {
+        "n": 95,
+        "correct": 56,
+        "predicted_same_as_last": 56,
+        "target_same_as_last": 95,
+        "mean_repeat_probability": 0.18147091112638775
+      }
+    },
+    {
+      "label": "relative-29",
+      "phase": "before",
+      "split": "train",
+      "domain": "new",
+      "kind": "repeat_exit",
+      "score": {
+        "n": 55,
+        "correct": 3,
+        "predicted_same_as_last": 37,
+        "target_same_as_last": 0,
+        "mean_repeat_probability": 0.19528420188210227
+      }
+    },
+    {
+      "label": "relative-29",
+      "phase": "before",
+      "split": "development",
+      "domain": "old",
+      "kind": "background",
+      "score": {
+        "n": 1115,
+        "correct": 274,
+        "predicted_same_as_last": 518,
+        "target_same_as_last": 224,
+        "mean_repeat_probability": 0.18573654072167092
+      }
+    },
+    {
+      "label": "relative-29",
+      "phase": "before",
+      "split": "development",
+      "domain": "old",
+      "kind": "repeat_continue",
+      "score": {
+        "n": 63,
+        "correct": 57,
+        "predicted_same_as_last": 57,
+        "target_same_as_last": 63,
+        "mean_repeat_probability": 0.2542347983708457
+      }
+    },
+    {
+      "label": "relative-29",
+      "phase": "before",
+      "split": "development",
+      "domain": "old",
+      "kind": "repeat_exit",
+      "score": {
+        "n": 62,
+        "correct": 0,
+        "predicted_same_as_last": 54,
+        "target_same_as_last": 0,
+        "mean_repeat_probability": 0.2566823959350586
+      }
+    },
+    {
+      "label": "relative-29",
+      "phase": "before",
+      "split": "development",
+      "domain": "new",
+      "kind": "background",
+      "score": {
+        "n": 526,
+        "correct": 56,
+        "predicted_same_as_last": 209,
+        "target_same_as_last": 28,
+        "mean_repeat_probability": 0.1722500417169056
+      }
+    },
+    {
+      "label": "relative-29",
+      "phase": "before",
+      "split": "development",
+      "domain": "new",
+      "kind": "repeat_exit",
+      "score": {
+        "n": 1,
+        "correct": 0,
+        "predicted_same_as_last": 0,
+        "target_same_as_last": 0,
+        "mean_repeat_probability": 0.10867735743522644
+      }
+    },
+    {
+      "label": "relative-29",
+      "phase": "after",
+      "split": "train",
+      "domain": "old",
+      "kind": "background",
+      "score": {
+        "n": 4488,
+        "correct": 1390,
+        "predicted_same_as_last": 1340,
+        "target_same_as_last": 673,
+        "mean_repeat_probability": 0.16285521503863276
+      }
+    },
+    {
+      "label": "relative-29",
+      "phase": "after",
+      "split": "train",
+      "domain": "old",
+      "kind": "repeat_continue",
+      "score": {
+        "n": 113,
+        "correct": 113,
+        "predicted_same_as_last": 113,
+        "target_same_as_last": 113,
+        "mean_repeat_probability": 0.34337926543919384
+      }
+    },
+    {
+      "label": "relative-29",
+      "phase": "after",
+      "split": "train",
+      "domain": "old",
+      "kind": "repeat_exit",
+      "score": {
+        "n": 173,
+        "correct": 0,
+        "predicted_same_as_last": 170,
+        "target_same_as_last": 0,
+        "mean_repeat_probability": 0.3153697548574106
+      }
+    },
+    {
+      "label": "relative-29",
+      "phase": "after",
+      "split": "train",
+      "domain": "new",
+      "kind": "background",
+      "score": {
+        "n": 4391,
+        "correct": 1756,
+        "predicted_same_as_last": 218,
+        "target_same_as_last": 280,
+        "mean_repeat_probability": 0.08359394663152867
+      }
+    },
+    {
+      "label": "relative-29",
+      "phase": "after",
+      "split": "train",
+      "domain": "new",
+      "kind": "repeat_continue",
+      "score": {
+        "n": 95,
+        "correct": 74,
+        "predicted_same_as_last": 74,
+        "target_same_as_last": 95,
+        "mean_repeat_probability": 0.31207733154296874
+      }
+    },
+    {
+      "label": "relative-29",
+      "phase": "after",
+      "split": "train",
+      "domain": "new",
+      "kind": "repeat_exit",
+      "score": {
+        "n": 55,
+        "correct": 3,
+        "predicted_same_as_last": 45,
+        "target_same_as_last": 0,
+        "mean_repeat_probability": 0.31729746731844816
+      }
+    },
+    {
+      "label": "relative-29",
+      "phase": "after",
+      "split": "development",
+      "domain": "old",
+      "kind": "background",
+      "score": {
+        "n": 1115,
+        "correct": 291,
+        "predicted_same_as_last": 488,
+        "target_same_as_last": 224,
+        "mean_repeat_probability": 0.18138130940663974
+      }
+    },
+    {
+      "label": "relative-29",
+      "phase": "after",
+      "split": "development",
+      "domain": "old",
+      "kind": "repeat_continue",
+      "score": {
+        "n": 63,
+        "correct": 62,
+        "predicted_same_as_last": 62,
+        "target_same_as_last": 63,
+        "mean_repeat_probability": 0.2920146821037171
+      }
+    },
+    {
+      "label": "relative-29",
+      "phase": "after",
+      "split": "development",
+      "domain": "old",
+      "kind": "repeat_exit",
+      "score": {
+        "n": 62,
+        "correct": 0,
+        "predicted_same_as_last": 59,
+        "target_same_as_last": 0,
+        "mean_repeat_probability": 0.2996797561645508
+      }
+    },
+    {
+      "label": "relative-29",
+      "phase": "after",
+      "split": "development",
+      "domain": "new",
+      "kind": "background",
+      "score": {
+        "n": 526,
+        "correct": 65,
+        "predicted_same_as_last": 186,
+        "target_same_as_last": 28,
+        "mean_repeat_probability": 0.16993643598411473
+      }
+    },
+    {
+      "label": "relative-29",
+      "phase": "after",
+      "split": "development",
+      "domain": "new",
+      "kind": "repeat_exit",
+      "score": {
+        "n": 1,
+        "correct": 0,
+        "predicted_same_as_last": 0,
+        "target_same_as_last": 0,
+        "mean_repeat_probability": 0.11348637193441391
+      }
+    }
+  ],
+  "installed": false,
+  "musicality_verified": false
+}

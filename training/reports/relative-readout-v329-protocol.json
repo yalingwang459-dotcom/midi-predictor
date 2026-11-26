@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-26",
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": [
+    "absolute",
+    "relative"
+  ],
+  "updates_each": 500,
+  "parents": {
+    "17": {
+      "step": 2000,
+      "weights": "/workspace/pretrained-model-cache/macro-note-v324/candidate17-step2000.safetensors",
+      "weight_sha256": "321019c4d87e5a7c96f1e74767bed580c609f5c5c7963f7ecc31575381b3e874",
+      "optimizer": "/workspace/pretrained-model-cache/macro-note-v324/candidate17-step2000-optimizer.pt",
+      "optimizer_sha256": "10b551cc7b833a19e431a89faeac4687baac60cf4a832893b6ab68fcbdafc974",
+      "protocol_sha256": "e45997969789b70037ad4bcfe460d19ff9a472e7bf9dafbccb6e8c9c39e4a871"
+    },
+    "29": {
+      "step": 2000,
+      "weights": "/workspace/pretrained-model-cache/macro-note-v324/candidate29-step2000.safetensors",
+      "weight_sha256": "9afdd8800a216450780e83aabd7648ca2de0a26c9e6238e7dcdceba0ae07af11",
+      "optimizer": "/workspace/pretrained-model-cache/macro-note-v324/candidate29-step2000-optimizer.pt",
+      "optimizer_sha256": "5126c44f52f8acd6bcaa55606bae89c3ca57221f5578997abf1f27c467c4ab60",
+      "protocol_sha256": "e45997969789b70037ad4bcfe460d19ff9a472e7bf9dafbccb6e8c9c39e4a871"
+    }
+  },
+  "frozen_before_candidate_metrics_and_training": true,
+  "lr": 0.0001,
+  "batch": 72,
+  "objective": "Both arms: pitchCE+.25(durationCE+waitCE+intervalAuxCE), all originally trainable parameters. Relative interval head receives main pitch loss as well as auxiliary loss; absolute pitch head is unused in relative mode. No model-capacity/information-invariance claim.",
+  "readout": "Absolute arm uses128pitchhead; relative arm gathers128 valid interval bins from255intervalhead based only on last observed pitch, renormalized over all MIDI0..127. Same-note interval0 always available, no interval caps, repeat bans, rerolls, pitch replacement or rhythm repair. Past absolute pitch embeddings remain, so not transposition invariant.",
+  "data": "Same first500 v324 TRAIN-only balanced72 batches per seed. Existing mixed-role corpus only, no Cavallini in this head-isolation trial. No new corpus or fresh final holdout.",
+  "initialization": "Both start same-seed v324 weights including pretrained auxiliary interval head, fresh optimizer/dropout RNG same. Initial untuned source/native metrics measured for both arms before their updates, to separate decoder change from training.",
+  "evaluation": "Same110sample/55uniquegreedy cases x24notes, P then D then G; all DEV lengths/cohorts. No DEV-based checkpoint selection. Both seeds need source correctness/NLL/cohort and sampled/greedy Same8/AB8 no regression vs absolute parent, plus relative vs matched absolute control reported. Gates are diagnostics only; never automatic Studio promotion.",
+  "model_sha256": "0ab14afdb70483330a4a3e35b709128d1e7246da391c278262bfc2d4617947b3",
+  "base_model_sha256": "0a1c6039101e0b993654dc0695c90e2d16b24bba3b463bea971d6ab559c09380",
+  "implementation_sha256": "37bacae2c103c04618f676b1f723ede3c02d1365f0f3109972b112ca1229e07d",
+  "draws_sha256": "d15b00d18192a5f03f663a23798031aa434cf0aa7aac7dccaf6552f1bcaf0a7d",
+  "dataset_sha256": "fba9034c251041526a442a1c109e2a50c56c5cab3393ef4f63c1547e31bad976",
+  "vocabulary_sha256": "ac08cf3bdb3402ef53797cc28a6b33acbba4365c2674f95b0903e54b2a76d50e",
+  "native_protocol_sha256": "d7d2e83ecde2f0d8688730eaaad9a96fa7b81307e81ddf700d5a1907ea4eeefb",
+  "installed": false
+}
