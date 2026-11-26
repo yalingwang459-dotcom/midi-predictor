@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-26",
+  "seeds": [
+    17,
+    29
+  ],
+  "updates_each": 1000,
+  "lr": 0.0003,
+  "initial_reports": {
+    "17": "babd796b005f6ed76c14d92b6fd2fce596e532a8b8d2192ebdd51ad0ca11c9ca",
+    "29": "004df32e8f1256e094f6936386a423e8ef5ae09deab796dc6b6f71f064f538e6"
+  },
+  "draws_sha256": "c4fdbcfc32b28276dede59a15a0758170b46d5d5ab2673bff9a2741b028004c4",
+  "model_sha256": "39db170adb2889a824df480b7e9927c2d810fea5e81c3b44f6bb327141b13c5f",
+  "implementation_sha256": "af9aaaa5ec6f6fa0d1cd00d3f8e2890361abc34748f498f9c289504b14010f23",
+  "design": "Adds learned129parameter repeat-vs-change linear head. p(last)=sigmoid(action); p(other)=(1-sigmoid(action))*conditional127pitchsoftmax. All128pitches remain in full marginal. Initial actionweights/bias0; encoder/interval/rhythm initialweights byte-identical to v333controls. No output cap, reroll or pitch repair.",
+  "objective": "Same full normalized pitchNLL+.25(durationCE+waitCE+intervalAuxCE), same1000balanced v333batches, AdamW/dropout stream matched. Repeat target derives only from actual next pitch equality, not cohort metadata. Equivalent to BCE(action)+conditionalCEonchanges; no added repetition penalty.",
+  "controls": "Reuse v333balanced flat models and v329relative parents; not new control updates. Source/native policies jointargmax and hierarchicalargmax separately: latter chooses highest probability repeat/change action then highest conditional pitch, NOT jointMAP. Sampling uses normalized128marginal. Timing remains greedy for both greedy policies.",
+  "acceptance": "Preserve v333 TRAINfit thresholds(exit>=70%,genuine>=90%,backgroundnotworsevs v329parent),DEV correctness/NLL/cohorts and per-suite sample/greedySame8/AB8 vs v329parent. Joint and hierarchical policy reported separately; both-seed reliability required. Wider patterns and listener acceptance needed even on diagnostic pass. No automatic promotion.",
+  "frozen_before_training": true,
+  "installed": false
+}

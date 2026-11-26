@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-26",
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": [
+    "uniform",
+    "balanced"
+  ],
+  "updates_each": 1000,
+  "lr": 0.0003,
+  "initial_reports": {
+    "17": "babd796b005f6ed76c14d92b6fd2fce596e532a8b8d2192ebdd51ad0ca11c9ca",
+    "29": "004df32e8f1256e094f6936386a423e8ef5ae09deab796dc6b6f71f064f538e6"
+  },
+  "initial_archives": {
+    "17": "a6059654a805b535e7f79dc763bd296b07983d55c069fc1b6f739f98957cce81",
+    "29": "7c2a8775a11dbc16af5ae91ce0fe316a83bfadcdca422f147ddf979566c8955e"
+  },
+  "model_sha256": "0ab14afdb70483330a4a3e35b709128d1e7246da391c278262bfc2d4617947b3",
+  "base_model_sha256": "0a1c6039101e0b993654dc0695c90e2d16b24bba3b463bea971d6ab559c09380",
+  "implementation_sha256": "3129e05c8efb05840ff5e9da1ab48c3133b36f56b5e4073ecb76455fde7908b3",
+  "dataset_sha256": "fba9034c251041526a442a1c109e2a50c56c5cab3393ef4f63c1547e31bad976",
+  "vocabulary_sha256": "ac08cf3bdb3402ef53797cc28a6b33acbba4365c2674f95b0903e54b2a76d50e",
+  "draws_sha256": "c4fdbcfc32b28276dede59a15a0758170b46d5d5ab2673bff9a2741b028004c4",
+  "objective": "Same v329 full pitch/rhythm/interval objective in both arms. Both start same-seed v329 relative final model with new AdamW/dropout stream. Same-note/all128pitches available, no runtime bans/repairs.",
+  "draws": "Common48 TRAINmixed:24/domain,4/contextlength. Uniform extra24 L16:12/domain. Balanced extra24 L16:6natural repeat exits and6legitimate repeat continuations per domain. No invented/relabelled target, no DEV sampling, no new repertoire.",
+  "acceptance": "Both seeds must fit >=70% TRAIN exits in both domains, retain >=90% TRAIN genuine continuation accuracy, and not reduce TRAIN background correct vs parent. Also retain DEV pitch correct/NLL/cohorts atL1/2/16 and per-suite sampled/greedy Same8/AB8 vs same-seed v329 parent. Compare balanced vs matched uniform too. Diagnostic gates, never automatic promotion; wider patterns still need review.",
+  "evaluation": "Parent native results reused, not counted as new notes. All DEV lengths/cohorts, TRAIN L16 strata, 110sample+55uniquegreedy trajectories x24notes per candidate, no checkpoint selection by DEV.",
+  "frozen_before_training": true,
+  "installed": false
+}

@@ -1,0 +1,175 @@
+{
+  "complete": true,
+  "all_TRAIN_draws_and_balances_checked": true,
+  "all_source_and_fit_gates_recomputed": true,
+  "candidate_updates": 4000,
+  "training_program_exact_replay_updates": 4000,
+  "full_state_archives_verified": 4,
+  "exploratory_pattern_comparisons": [
+    {
+      "label": "uniform-17",
+      "parent": {
+        "sample": {
+          "n": 110,
+          "equal_interval_7plus": 1,
+          "direction_8plus": 4,
+          "primitive_period3": 0,
+          "primitive_period4": 0
+        },
+        "greedy": {
+          "n": 55,
+          "equal_interval_7plus": 0,
+          "direction_8plus": 31,
+          "primitive_period3": 0,
+          "primitive_period4": 20
+        }
+      },
+      "after": {
+        "sample": {
+          "n": 110,
+          "equal_interval_7plus": 0,
+          "direction_8plus": 6,
+          "primitive_period3": 0,
+          "primitive_period4": 0
+        },
+        "greedy": {
+          "n": 55,
+          "equal_interval_7plus": 2,
+          "direction_8plus": 6,
+          "primitive_period3": 0,
+          "primitive_period4": 0
+        }
+      }
+    },
+    {
+      "label": "balanced-17",
+      "parent": {
+        "sample": {
+          "n": 110,
+          "equal_interval_7plus": 1,
+          "direction_8plus": 4,
+          "primitive_period3": 0,
+          "primitive_period4": 0
+        },
+        "greedy": {
+          "n": 55,
+          "equal_interval_7plus": 0,
+          "direction_8plus": 31,
+          "primitive_period3": 0,
+          "primitive_period4": 20
+        }
+      },
+      "after": {
+        "sample": {
+          "n": 110,
+          "equal_interval_7plus": 0,
+          "direction_8plus": 6,
+          "primitive_period3": 0,
+          "primitive_period4": 0
+        },
+        "greedy": {
+          "n": 55,
+          "equal_interval_7plus": 1,
+          "direction_8plus": 30,
+          "primitive_period3": 0,
+          "primitive_period4": 16
+        }
+      }
+    },
+    {
+      "label": "uniform-29",
+      "parent": {
+        "sample": {
+          "n": 110,
+          "equal_interval_7plus": 0,
+          "direction_8plus": 5,
+          "primitive_period3": 0,
+          "primitive_period4": 0
+        },
+        "greedy": {
+          "n": 55,
+          "equal_interval_7plus": 0,
+          "direction_8plus": 11,
+          "primitive_period3": 0,
+          "primitive_period4": 33
+        }
+      },
+      "after": {
+        "sample": {
+          "n": 110,
+          "equal_interval_7plus": 0,
+          "direction_8plus": 8,
+          "primitive_period3": 0,
+          "primitive_period4": 0
+        },
+        "greedy": {
+          "n": 55,
+          "equal_interval_7plus": 0,
+          "direction_8plus": 34,
+          "primitive_period3": 0,
+          "primitive_period4": 13
+        }
+      }
+    },
+    {
+      "label": "balanced-29",
+      "parent": {
+        "sample": {
+          "n": 110,
+          "equal_interval_7plus": 0,
+          "direction_8plus": 5,
+          "primitive_period3": 0,
+          "primitive_period4": 0
+        },
+        "greedy": {
+          "n": 55,
+          "equal_interval_7plus": 0,
+          "direction_8plus": 11,
+          "primitive_period3": 0,
+          "primitive_period4": 33
+        }
+      },
+      "after": {
+        "sample": {
+          "n": 110,
+          "equal_interval_7plus": 0,
+          "direction_8plus": 8,
+          "primitive_period3": 0,
+          "primitive_period4": 0
+        },
+        "greedy": {
+          "n": 55,
+          "equal_interval_7plus": 0,
+          "direction_8plus": 48,
+          "primitive_period3": 0,
+          "primitive_period4": 4
+        }
+      }
+    }
+  ],
+  "pattern_implementation_sha256": "acee4cfc06ed8b2ebd32875feffb74403dc7430ab5978f0335802702afb6cc29",
+  "pattern_scope": "Post-trial descriptive diagnostics, not preregistered aesthetic gates.",
+  "native_pairs_structurally_checked": 15840,
+  "selected_native_pairs_regenerated_exact": 576,
+  "other_pairs_not_independently_regenerated": true,
+  "results": [
+    {
+      "label": "uniform-17",
+      "archive_and_metrics_verified": true
+    },
+    {
+      "label": "balanced-17",
+      "archive_and_metrics_verified": true
+    },
+    {
+      "label": "uniform-29",
+      "archive_and_metrics_verified": true
+    },
+    {
+      "label": "balanced-29",
+      "archive_and_metrics_verified": true
+    }
+  ],
+  "installed": false,
+  "musicality_verified": false
+}

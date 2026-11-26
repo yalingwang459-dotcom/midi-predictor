@@ -1,0 +1,114 @@
+{
+  "complete": true,
+  "candidate_updates": 2000,
+  "training_program_exact_replay_updates": 2000,
+  "full_archives_verified": 2,
+  "all128_by128_marginal_support_and_normalization_verified": true,
+  "same_pitch_in_marginal_always_available": true,
+  "proper_likelihood_BCE_plus_conditional_equivalence": true,
+  "native_pairs_structurally_checked": 10560,
+  "selected_native_pairs_regenerated_exact": 432,
+  "other_pairs_not_independently_regenerated": true,
+  "pattern_scope": "Exploratory after evaluation, not preregistered aesthetic gate.",
+  "pattern_implementation_sha256": "acee4cfc06ed8b2ebd32875feffb74403dc7430ab5978f0335802702afb6cc29",
+  "results": [
+    {
+      "seed": 17,
+      "source_fit_and_gates_verified": true,
+      "exploratory_patterns": {
+        "sample": {
+          "n": 110,
+          "max_same_pitch_notes": 12,
+          "same24": 0,
+          "direction_8plus": 8,
+          "equal_interval_7plus": 0,
+          "primitive_period4": 0
+        },
+        "joint": {
+          "n": 55,
+          "max_same_pitch_notes": 24,
+          "same24": 5,
+          "direction_8plus": 30,
+          "equal_interval_7plus": 2,
+          "primitive_period4": 14
+        },
+        "hierarchical": {
+          "n": 55,
+          "max_same_pitch_notes": 1,
+          "same24": 0,
+          "direction_8plus": 35,
+          "equal_interval_7plus": 2,
+          "primitive_period4": 14
+        }
+      },
+      "control_patterns": {
+        "sample": {
+          "n": 110,
+          "max_same_pitch_notes": 14,
+          "same24": 0,
+          "direction_8plus": 6,
+          "equal_interval_7plus": 0,
+          "primitive_period4": 0
+        },
+        "greedy": {
+          "n": 55,
+          "max_same_pitch_notes": 24,
+          "same24": 1,
+          "direction_8plus": 30,
+          "equal_interval_7plus": 1,
+          "primitive_period4": 16
+        }
+      }
+    },
+    {
+      "seed": 29,
+      "source_fit_and_gates_verified": true,
+      "exploratory_patterns": {
+        "sample": {
+          "n": 110,
+          "max_same_pitch_notes": 12,
+          "same24": 0,
+          "direction_8plus": 12,
+          "equal_interval_7plus": 0,
+          "primitive_period4": 0
+        },
+        "joint": {
+          "n": 55,
+          "max_same_pitch_notes": 24,
+          "same24": 1,
+          "direction_8plus": 38,
+          "equal_interval_7plus": 0,
+          "primitive_period4": 20
+        },
+        "hierarchical": {
+          "n": 55,
+          "max_same_pitch_notes": 1,
+          "same24": 0,
+          "direction_8plus": 39,
+          "equal_interval_7plus": 0,
+          "primitive_period4": 20
+        }
+      },
+      "control_patterns": {
+        "sample": {
+          "n": 110,
+          "max_same_pitch_notes": 10,
+          "same24": 0,
+          "direction_8plus": 8,
+          "equal_interval_7plus": 0,
+          "primitive_period4": 0
+        },
+        "greedy": {
+          "n": 55,
+          "max_same_pitch_notes": 22,
+          "same24": 0,
+          "direction_8plus": 48,
+          "equal_interval_7plus": 0,
+          "primitive_period4": 4
+        }
+      }
+    }
+  ],
+  "installed": false,
+  "musicality_verified": false
+}
