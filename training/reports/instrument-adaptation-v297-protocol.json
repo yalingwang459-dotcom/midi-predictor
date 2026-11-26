@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-26",
+  "train_group": "RollaA:Torinesi:complete-all-editions",
+  "development_group": "RiedingO:Op35:all-movements-editions",
+  "admission": "Personal-research TRAIN only for original PD-declared Torinesi source sequences; no independent-test claim. Common16note overlap with old TRAIN Haydn patterns recorded, not proof of work identity. Complete6Duetticollection remains outside this experiment. Rieding remains wholly excluded from training.",
+  "historical_scope": "v296partial known-container audit only; protected missing-schema/alias and Lakh exposure unresolved. No broad rights or final-holdout clearance. Named admitted group differs from protected groups.",
+  "instrument": "Normalize BOTH new TRAIN and development source events to GMpiano1 at80BPM to match oldvocal features. Original viola/violin pitches,ticks,velocities/attribution preserved in source archives; no pitch/rhythm correction or transposition.",
+  "context": "At least3observed source notes, up to16context notes plus onegold target. Histories stop at source segment boundary; no concatenation across chords/exclusions. Exact source tick deltas converted to seconds; event target boundary explicit.",
+  "sources": [
+    {
+      "path": "training/research-archives/rolla-v295/segmented-candidates.json.gz",
+      "sha256": "f389a4ca150693acab2c4141c150da24ca5098f038be74e76ca599cb74a354e0"
+    },
+    {
+      "path": "training/research-archives/rieding-v293/candidate-events.json.gz",
+      "sha256": "b425fa82db043d53a3c83412431f5d47a9eacc292004a74f4d890e7d1210a6e4"
+    },
+    {
+      "path": "training/reports/rolla-v295-verification.json",
+      "sha256": "d39fcd99577bc745e2644b3d7fc84490fdbf16246dd118c5a460ddfaf7846ad5"
+    },
+    {
+      "path": "training/reports/rieding-v293-verification.json",
+      "sha256": "5b46c92ac41740dab7a5400e953a0bcefecf6dfcde294d834fd94950d93eb209"
+    },
+    {
+      "path": "training/reports/instrument-lineage-v296-verification.json",
+      "sha256": "a7f5ab24efd3cea71ce44dfa511eadaa21ba6b307c961b6d09e5d9d5b405a0d7"
+    }
+  ],
+  "protected_groups": [
+    "BoismortierJBd:Op40:complete-collection",
+    "GriegE:Op5:collection",
+    "MozartWA:Lieder:TomasiEdition",
+    "SchubertF:ReservedLieder",
+    "TelemannGP:CanonicSonatas:collection"
+  ],
+  "training_admitted_personal_only": true,
+  "production_admitted": false,
+  "models_loaded": false,
+  "optimizer_updates": 0
+}

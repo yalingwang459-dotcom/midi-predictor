@@ -1,5 +1,8 @@
 # Current one-note MIDI research status
 
+Latest actual training (2026-11-26): **v297/v298 uniform instrumental corpus — rejected**, see [INSTRUMENT-CORPUS-V297-V298.md](INSTRUMENT-CORPUS-V297-V298.md). PersonalresearchTRAINTorinesi4541targets vsoldvocal4774,wholeRiedingexcluded.2arms×2seeds×64=256updates,no repeatoversampling. Rieding general pitch192/526parent→199/185instrumental;oldexit8/62→8/4,legitimaterepeat46/63→43/46. RawSame8on8fixtures1parent→2bothinstrumental. Allwork identities/Goldtiming conditional metric/developmentreuse/Lakh limits explicit. No promotion or Studio update; external weightcaches notGitbacked.
+
+
 Latest broad lineage screen (2026-11-26): **v296**, see [INSTRUMENT-LINEAGE-V296.md](INSTRUMENT-LINEAGE-V296.md).404files manifest,25withindexablecontainers,2120containers/104324windows.16positive records/14patterns;Torinesi nowmatchesoldHaydnpatterns, earlier narrowno-hit is NOTbroaderclearance. BothRolla collectionsblockedfromindependenttestclaims;commonmotifs do notprove copying or automatic training prohibition.3protected exactgroupnames absentfromrecognizedindex.404hashes/allpositives independentlyverified;notallnegativewindows reexecuted. Zero model queries/optimizer/Studio changes, no training admission.
 
 
