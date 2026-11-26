@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-26",
+  "optimizer_updates": 0,
+  "new_sampled_notes": 0,
+  "models": [
+    {
+      "label": "parent",
+      "delta_sha256": null
+    },
+    {
+      "label": "retention17",
+      "delta_sha256": "4790562e8dc88fc0f96978add4ea9437ee0f2fb53f6f6f1ce181ad7b09b48cde"
+    },
+    {
+      "label": "retention29",
+      "delta_sha256": "970437850324f1f5343074e1467091624e0c140ecfced65b7b3aa249a335c6f2"
+    },
+    {
+      "label": "phase17",
+      "delta_sha256": "2f9f1660193bfd3a84cbb1a0ea7fa394fc43671a28a5ff3d13b59842ebcef52d"
+    },
+    {
+      "label": "phase29",
+      "delta_sha256": "733a4cafe92334b2ca4e8568f46871b95f5090372a1d310647642f1af542c0e8"
+    }
+  ],
+  "selected_case_names": [
+    "legacy-case10-stream17",
+    "legacy-case10-stream29",
+    "short1-input0-stream17",
+    "short1-input0-stream29",
+    "short2-input9-stream17",
+    "short2-input9-stream29",
+    "Rieding-movement1-stream17",
+    "Rieding-movement1-stream29"
+  ],
+  "selected_history_pairs": 960,
+  "chronology_all_cases_per_model": 110,
+  "design": "Use each models own frozen accepted histories, compare native continuous cache, reset+full-event replay at steps0/16/23, batched full-history logits, and training-style last16complete-note window with first retained onset time rebased0. No alternative sampling or output modification.",
+  "tolerance_max_absolute_logits": 2e-05,
+  "scope": "Selected8previouslyinspected streams include failures andRieding. No independent musicality/generalization result. Context difference past16 is a hypothesis, not automatically a bug/cause. Studio runs a different unreleased-to-Notochord research backend.",
+  "implementation_sha256": "5953559703553f0354637267e615095fb5df35d59716b03428e9134cd1e94ab8",
+  "helper_sha256": "dd6da2f6414ebed97ce1715d36d6dffb379f1b8c102386d4435af48612be5a52",
+  "input_report_sha256": {
+    "retention-v309": "bc20e7ba6b7ef13ee6a719018cfac5ae251dcdaf71caa8528298892b8c298e3a",
+    "repeat-phase-v311": "a9909abcd7e504a58fda374b821d483b3d8da6b269373b79ebd0a77f9a6e4549"
+  }
+}

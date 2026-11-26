@@ -1,0 +1,30 @@
+{
+  "complete": false,
+  "optimizer_updates": 0,
+  "new_sampled_notes": 0,
+  "failed_precondition": "Expected training-style window and native cache equivalence within16notes",
+  "case": "Rieding-movement1-stream17",
+  "model": "parent",
+  "step": 0,
+  "history_notes": 16,
+  "max_logit_difference": 0.2070155143737793,
+  "first_observed_event": {
+    "inst": 1,
+    "pitch": 78,
+    "vel": 94,
+    "time": 12.0
+  },
+  "full_packed_vs_cached_max": 1.52587890625e-05,
+  "native_logits_head": [
+    -8.360712051391602,
+    -9.548239707946777,
+    -9.808816909790039,
+    -9.742530822753906
+  ],
+  "window_logits_head": [
+    -8.462250709533691,
+    -9.578508377075195,
+    -9.86398696899414,
+    -9.73104190826416
+  ]
+}
