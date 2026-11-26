@@ -1,5 +1,8 @@
 # Current one-note MIDI research status
 
+Latest recovered and verified trial (2026-11-26): **v305/v306 old-TRAIN replay — rejected**, see [REPLAY-MIXTURE-V305-V306.md](REPLAY-MIXTURE-V305-V306.md).800newupdates, exact replay after environment recovery;4774oldTRAINpositions exclude olddevelopment/Rieding. Common24newslots matched; other24extra-newcontrol vsoldTRAINreplay. Old2note improves270→305/309, but1note287→224/208, genuine46/63→38/43, exits8/62→6/5. F4andnewC4-C4Same8remain; AB8unstable. Fourheads+optimizer/samplerstates now archived inGit(research-checkpoints.tar.gz+manifest); originalparent/features still external. NoStudiochange/promotion.
+
+
 Latest short-context training (2026-11-26): **v303/v304 — rejected**, see [CONTEXT-LENGTH-V303-V304.md](CONTEXT-LENGTH-V303-V304.md). Requested1/2/3/4/8/16views,96nativefeaturechecks.400newmixedhistoryupdates+400exactcontrolreplication,all800replayed. Primary80nativecasesmin3notes;verificationcoveragegapfixedwithseparatepredeclared30shortstreamsafterprimaryoutcomes. BothmixedheadsintroduceC4-C4shortSame8(parent0),retainF4oldloop;longsourceexit8/62→3/5,genuinerepeat46/63→42both. ShortRiedingtop1gainsbutoldvocal/regressionandNLLfail;no cherry-pick/Studiochange. ExternalbinarycachesnotGitbacked.
 
 

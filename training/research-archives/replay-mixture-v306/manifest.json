@@ -1,0 +1,48 @@
+{
+  "complete": true,
+  "archive_bytes": 50751672,
+  "archive_sha256": "a9fee6a0dd6cb6d0cb9a3b72beb3f5e3cf6aaf048224bac3579d3abd99dcd643",
+  "files": [
+    {
+      "name": "v306-new_only-17-head.safetensors",
+      "bytes": 4476196,
+      "sha256": "e8e961e592370aad0557b49a2adffc27e64f927a6c2ca77b0d8ac91eb92c1b9b"
+    },
+    {
+      "name": "v306-new_only-17-optimizer.pt",
+      "bytes": 9047349,
+      "sha256": "0ea73dd289d1bd31e30bb392a3121cafad50843259f636880698364693cd7625"
+    },
+    {
+      "name": "v306-new_only-29-head.safetensors",
+      "bytes": 4476196,
+      "sha256": "a05bba9dbabbab313c3245a2381e3ffb689d392df8b051439f364992f85f88c5"
+    },
+    {
+      "name": "v306-new_only-29-optimizer.pt",
+      "bytes": 9047477,
+      "sha256": "acd7d140989fb7c16e62af9d2856a7d610afc754240c7b6325705746556f07ce"
+    },
+    {
+      "name": "v306-old_replay-17-head.safetensors",
+      "bytes": 4476196,
+      "sha256": "5af71af6a7dcfc2b027c9e83d9668ce9695783ac917f7574715e186d15b2b4c4"
+    },
+    {
+      "name": "v306-old_replay-17-optimizer.pt",
+      "bytes": 9048317,
+      "sha256": "280214cef764e0fa3f6ed1c5a0c7a3056fc928345e05711a9ea674231f53f0ad"
+    },
+    {
+      "name": "v306-old_replay-29-head.safetensors",
+      "bytes": 4476196,
+      "sha256": "68083230f2f49d2297cc15f23454933fba9082c8b195495611e4b0738925f9ae"
+    },
+    {
+      "name": "v306-old_replay-29-optimizer.pt",
+      "bytes": 9048317,
+      "sha256": "4a767fbe06092a4d537a982e296c49c68b119a64e7cca2a7c142b1f8be8e2a90"
+    }
+  ],
+  "scope": "Private research checkpoint backup, NO model quality acceptance or Studio promotion. Four updated pitch heads plus optimizer/sampler states. Original pretrained parent and feature caches remain external; parent URL/hash/config recorded in v282 evidence. Requires exact parent for inference reconstruction and exact feature caches for bit-exact training replay. No commercial licensing claim."
+}

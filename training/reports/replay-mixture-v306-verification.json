@@ -1,0 +1,46 @@
+{
+  "complete": true,
+  "optimizer_updates_exact_replayed": 800,
+  "TRAIN_replay_excludes_development": true,
+  "common_new_rows_and_length_schedules_matched": true,
+  "optimizer_and_all_stream_resume_states_verified": true,
+  "source_metrics_recomputed": true,
+  "native_pairs_structurally_verified": 10560,
+  "selected_replay_native_pairs_exactly_regenerated": 192,
+  "coverage": [
+    {
+      "arm": "new_only",
+      "seed": 17,
+      "common_new_unique": 4541,
+      "other_unique": 4541,
+      "common_new_complete_epochs": 1,
+      "other_complete_epochs": 1
+    },
+    {
+      "arm": "new_only",
+      "seed": 29,
+      "common_new_unique": 4541,
+      "other_unique": 4541,
+      "common_new_complete_epochs": 1,
+      "other_complete_epochs": 1
+    },
+    {
+      "arm": "old_replay",
+      "seed": 17,
+      "common_new_unique": 4541,
+      "other_unique": 4774,
+      "common_new_complete_epochs": 1,
+      "other_complete_epochs": 1
+    },
+    {
+      "arm": "old_replay",
+      "seed": 29,
+      "common_new_unique": 4541,
+      "other_unique": 4774,
+      "common_new_complete_epochs": 1,
+      "other_complete_epochs": 1
+    }
+  ],
+  "promotion": false,
+  "scope": "Equal totalquerybudget, replayhas halfnewexposure;not isolatedsame-new-exposuregain. CachesexternalnotGit-backed, no musicality/final/rights clearance."
+}
