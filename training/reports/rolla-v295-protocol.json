@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-26",
+  "parent_report_sha256": "b2dec43c20a46c5ee6827ac9f4661039b4f549e42e3f005eed8c2a8dac87a7a8",
+  "parent_archive_sha256": "e42be98ace4439c9a790513349b0cd5ff919e67767b94c134bd4d3982247fb34",
+  "minimum_segment_notes": 17,
+  "policy": "New segmentation-only contract, NOT v294 whole-output acceptance. Mark BOTH entire notes unsafe for every positive-duration overlap, including any member of a simultaneous chord. Split source sequence at every unsafe note; no clipping, highest-note choice, gluing across removed notes or duration/timing repair. Keep every maximal safe run with at least17notes; short runs and unsafe notes inventoried. Natural source rests remain within a run. Segment target histories stop at boundaries; do not connect successive segments.",
+  "group_policy": "Same whole-collection reserved groups asv294; no train/validation split by segment/part/movement. Duet single-note fragments, not complete unaccompanied solo gold.",
+  "selection": "All16original part outputs, no model scoring or repeat-class selection.",
+  "training_admitted": false,
+  "optimizer_updates": 0,
+  "models_loaded": false
+}

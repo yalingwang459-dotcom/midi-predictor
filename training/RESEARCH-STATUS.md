@@ -1,5 +1,8 @@
 # Current one-note MIDI research status
 
+Latest source work (2026-11-26): **v294/v295 Rolla**, see [ROLLA-V294-V295.md](ROLLA-V294-V295.md).16whole part outputs allpolyphonic, remain rejected. Separate predeclared segmentation contract yields99maximal mono runs/9752unchangednotes;1465overlap notes/350short-run notes inventoried, no gluing/flattening/retiming. Independent verification passes.186repeat continuations/128exits. Finite16window audit finds8hits/onepattern vsSitt in6Duetti, wholecollection quarantined;Torinesi nofinitehits, not exhaustive/independent clearance. Allgroups NOTtrainingadmitted; zero model loads/updates/Studio changes.
+
+
 Latest instrumental source audit (2026-11-26): **v293 RiedingOp35**, see [RIEDING-V293.md](RIEDING-V293.md). ViolinMAINpart of accompanied concerto, not unaccompanied-solo gold. Wholework reserved, no training admission. Movements1/2retain355+178=533mono compiler notes;movement3polyphonic excludedwhole. CC BY3.0source attribution/Gitblob and allMIDI archived; independent533native-clock checks pass. Finite identity search only, no exhaustive/Lakh overlap clearance. No model loads/training/Studio changes; single repeat-exit and no continuation examples insufficient alone for repetition training.
 
 
