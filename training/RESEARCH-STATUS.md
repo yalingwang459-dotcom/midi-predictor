@@ -1,5 +1,8 @@
 # Current one-note MIDI research status
 
+Latest complete-coverage training (2026-11-26): **v299 — rejected**, see [COMPLETE-CORPUS-V299.md](COMPLETE-CORPUS-V299.md).2samplers×2corpora×2seeds×200=1600optimizeroperations(256knownv298prefix+1344additional),matched9600queries/run. Permutationall4774vocal/4541instrumentaltargetsseen2–3times. Instrumentalexits6/4of62vsparent8,genuinerepeats40/45of63vs46,Same8on8fixtures2bothvsparent1. Vocalzero-loopseedhasretentionregressions;no cherry-pick/promotion. NoStudiochange;largecheckpoints externalonly.
+
+
 Latest actual training (2026-11-26): **v297/v298 uniform instrumental corpus — rejected**, see [INSTRUMENT-CORPUS-V297-V298.md](INSTRUMENT-CORPUS-V297-V298.md). PersonalresearchTRAINTorinesi4541targets vsoldvocal4774,wholeRiedingexcluded.2arms×2seeds×64=256updates,no repeatoversampling. Rieding general pitch192/526parent→199/185instrumental;oldexit8/62→8/4,legitimaterepeat46/63→43/46. RawSame8on8fixtures1parent→2bothinstrumental. Allwork identities/Goldtiming conditional metric/developmentreuse/Lakh limits explicit. No promotion or Studio update; external weightcaches notGitbacked.
 
 
