@@ -1,5 +1,8 @@
 # Current one-note MIDI research status
 
+Latest instrumental source audit (2026-11-26): **v293 RiedingOp35**, see [RIEDING-V293.md](RIEDING-V293.md). ViolinMAINpart of accompanied concerto, not unaccompanied-solo gold. Wholework reserved, no training admission. Movements1/2retain355+178=533mono compiler notes;movement3polyphonic excludedwhole. CC BY3.0source attribution/Gitblob and allMIDI archived; independent533native-clock checks pass. Finite identity search only, no exhaustive/Lakh overlap clearance. No model loads/training/Studio changes; single repeat-exit and no continuation examples insufficient alone for repetition training.
+
+
 Latest context training (2026-11-25): **v292 recurrent+head versus head-only — rejected**, see [NOTOCHORD-V292.md](NOTOCHORD-V292.md).2arms×2seeds×32updates=128newupdates,batch8,lr1e-5,exactmatchedsource draws. Treatment updates12.14Mparameters including GRU. Validation exits6/6of62vsparent8;wrongsame51/49vs41;legitimate repeats60/56of63vs46. Both treatment headsSame8on2/4smallnativefixtures. Fixed budget not convergence; sourcevocal/developmentreuse/conditionalgold timing limitations remain. No Studio update; large checkpoints external only.
 
 

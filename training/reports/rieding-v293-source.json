@@ -1,0 +1,69 @@
+{
+  "complete": true,
+  "manifest": [
+    {
+      "path": "ftp/RiedingO/O35/rieding_opus_35/rieding_opus_35-lys/header.ly",
+      "sha256": "90db1ac526c7644ed7628b3401d0f15800c5844f4bc43169c1fad0c2ee0c9951",
+      "git_blob": "7f5cd2b4acf94a54b57733df6e1d80a321df0d1e"
+    },
+    {
+      "path": "ftp/RiedingO/O35/rieding_opus_35/rieding_opus_35-lys/rieding_opus_35_violin.ly",
+      "sha256": "50fb481c244e78a57f6e3e3af4f5c0821bc50aa31a73a725daf46fd47678aec2",
+      "git_blob": "db6c626a908fcd94d7646a77de430ac7d74d6ead"
+    },
+    {
+      "path": "ftp/RiedingO/O35/rieding_opus_35/rieding_opus_35-lys/rieding_opus_35_violin_score.ly",
+      "sha256": "ce840ecc585b52c230fd298c63f8a2fb73bb842f68ce4b19d0f8c5da937d08dc",
+      "git_blob": "dc83345b9fc0681d75f3a3145777a4bcd57644a0"
+    }
+  ],
+  "source_archive_sha256": "9f37cc70954ab0c630daf51f18132331d9d84b268a04b6ff84d8d057ae9a892c",
+  "candidate_events_sha256": "b425fa82db043d53a3c83412431f5d47a9eacc292004a74f4d890e7d1210a6e4",
+  "movements": [
+    {
+      "movement": 1,
+      "midi_sha256": "1d2f2580ebb1c98d664c093822e158da63c3b152e0006145c02819b0f296fa79",
+      "eligible": true,
+      "notes": 355,
+      "repeat3_exit": 0,
+      "repeat3_continue": 0,
+      "meters": [
+        {
+          "tick": 0,
+          "numerator": 4,
+          "denominator": 4
+        }
+      ],
+      "program": 40
+    },
+    {
+      "movement": 2,
+      "midi_sha256": "6a9325f8d7d325c1ca55667bd72c84f055889ec1d77197d8c10ab64c80b34327",
+      "eligible": true,
+      "notes": 178,
+      "repeat3_exit": 1,
+      "repeat3_continue": 0,
+      "meters": [
+        {
+          "tick": 0,
+          "numerator": 6,
+          "denominator": 8
+        }
+      ],
+      "program": 40
+    },
+    {
+      "movement": 3,
+      "midi_sha256": "1211b3e507a91a615687a158fa8316fc63231e7669f720ec9c4f4631574d0e06",
+      "eligible": false,
+      "rejection": "ValueError: Polyphonic reference; refusing voice extraction"
+    }
+  ],
+  "total_eligible_notes": 533,
+  "scope": "Compiler performance attacks/durations at source pitch, not symbol-level gold. Native timing reference80BPM, not authentic source tempo; rests and repeats retained. No flattening/polyphonic voice extraction or pitch correction. No native model invoked.",
+  "training_admitted": false,
+  "independent_final_holdout": false,
+  "models_loaded": false,
+  "optimizer_updates": 0,
+  "installed": false
+}
