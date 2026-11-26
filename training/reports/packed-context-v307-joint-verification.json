@@ -1,0 +1,18 @@
+{
+  "complete": true,
+  "batch48_native_causal_pitch_equivalence": true,
+  "future_pitch_time_velocity_perturbation_leaves_primary_logits_bitexact": true,
+  "auxiliary_loss_head_gradient_zero": true,
+  "recurrent_gradient_nonzero": true,
+  "all_likelihoods_finite": true,
+  "pitch_output_classes": 129,
+  "native_pitch_support": "MIDI0..127;extra start class excluded by native support. Training retains original unmaskedCE for matched controls.",
+  "auxiliary_components": {
+    "velocity_nll": 0.40802299976348877,
+    "onset_nll": 0.3128470480442047,
+    "duration_nll": 1.3937263488769531
+  },
+  "scope": "Teacher-conditioned earlier fields for auxiliary note likelihoods; no future fields in primary pitch. Base head likelihoods, not renormalized for native support truncation.0optimizersteps.",
+  "optimizer_updates": 0,
+  "installed": false
+}

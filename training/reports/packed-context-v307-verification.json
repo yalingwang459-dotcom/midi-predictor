@@ -1,0 +1,31 @@
+{
+  "complete": true,
+  "results": [
+    {
+      "threads": 1,
+      "initial_feature_max_difference": 1.341104507446289e-06,
+      "native_feed_cases": 12,
+      "two_updates_seconds": 2.0865750339999067,
+      "losses": [
+        2.4321868419647217,
+        2.0796871185302734
+      ],
+      "rnn_gradient_nonzero": true
+    },
+    {
+      "threads": 4,
+      "initial_feature_max_difference": 1.341104507446289e-06,
+      "native_feed_cases": 12,
+      "two_updates_seconds": 0.9585333940000282,
+      "losses": [
+        2.4321868419647217,
+        2.0796871185302734
+      ],
+      "rnn_gradient_nonzero": true
+    }
+  ],
+  "selected_training_threads": 4,
+  "selection": "Timing-only choice before main study; not musical/validation selection.4smokeupdates discarded, not production candidates or main training budget.",
+  "source_and_target_boundary": "Only complete observed prefix events; no future time/velocity/pitch in features.",
+  "installed": false
+}

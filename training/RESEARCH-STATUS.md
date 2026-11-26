@@ -1,5 +1,7 @@
 # Current one-note MIDI research status
 
+Latest completed trial (2026-11-26): **v307/v308 context-reader replay — rejected for promotion**, see [CONTEXT-REPLAY-V307-V308.md](CONTEXT-REPLAY-V307-V308.md). 400 new GRU+head updates and 400 matched head-control updates; 600 independent optimizer replays pass. Context seeds have short30 Same8/alternating8=0/0, but primary80 retains alternating8=1 or Same8=1. Vocal one-note correct drops 287→207/198; two-note 270→319/325. No musicality or Mac latency acceptance. Final weight deltas archived separately; optimizers/intermediate snapshots/parent/features remain external. Historical source output-domain wording corrected (129 including start; new native128 scores also reported). Studio unchanged.
+
 Latest recovered and verified trial (2026-11-26): **v305/v306 old-TRAIN replay — rejected**, see [REPLAY-MIXTURE-V305-V306.md](REPLAY-MIXTURE-V305-V306.md).800newupdates, exact replay after environment recovery;4774oldTRAINpositions exclude olddevelopment/Rieding. Common24newslots matched; other24extra-newcontrol vsoldTRAINreplay. Old2note improves270→305/309, but1note287→224/208, genuine46/63→38/43, exits8/62→6/5. F4andnewC4-C4Same8remain; AB8unstable. Fourheads+optimizer/samplerstates now archived inGit(research-checkpoints.tar.gz+manifest); originalparent/features still external. NoStudiochange/promotion.
 
 

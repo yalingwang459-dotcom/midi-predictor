@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-26",
+  "arms": [
+    "head_control",
+    "context_replay"
+  ],
+  "seeds": [
+    17,
+    29
+  ],
+  "updates_per_run": 200,
+  "batch_size": 48,
+  "head_lr": 0.0001,
+  "recurrent_lr": 1e-05,
+  "auxiliary_weight_per_component": 0.1,
+  "training_threads": 4,
+  "native_threads": 1,
+  "trace_sha256": "e99ccde234419d698a4820068dcf0915d5cb0327c2181aae3d34cffafbbabace",
+  "helper_sha256": "dd6da2f6414ebed97ce1715d36d6dffb379f1b8c102386d4435af48612be5a52",
+  "raw_sources": {
+    "new": "782c24b03476da88e69c084a54ba53a9844b0265f89f6c2237821302b746d1e6",
+    "old": "86811680c202b7f6f0a95b59601e794c7791efdac59df3cd20d50572502456e1"
+  },
+  "source_features": {
+    "instrumental": "1ded4f7911ab1c70df32c361a9fb936a1f118957e21a6c889042b8d0e325dbb1",
+    "vocal": "28a1946c890a4b50fafda1f1b748836b35f6502398561f1b86a16bcdb74becb5"
+  },
+  "old_train_features": "c79ef2eb7d851257f13e2aa80459dc7302c952a68cdd2554e28d6a226897e1b6",
+  "design": "Same originalparent/exactv306old-replayrowandlengthdraws:24new+24oldTRAIN. OnlytreatmentunfreezesGRUinadditiontopitchprojection. Embeddings,initialstates,h_projandotheroutputheadsremainfixed. Jointobjective pitchCE129+0.1eachvelocity/onset/durationteacherNLL; frozencontrolauxtermsconstantw.r.t.pitchheadomittedforcompute, mathematicallysameheadgradient. Noinferencegate/cap/reroll or newdata.",
+  "causality": "PitchreadsstatebeforegoldOn. Velocity/onsetauxusethegoldpitch/velocityasearlierARfields;durationusesstateaftergoldOn. Primarypitchfuture-perturbationverified. Baseheadlikelihoodsnotnative-support-renormalized;sourceprimaryscoresmaskstartclass128,legacy129scoresalsoreportedforcomparability.",
+  "checkpoints": "Atomicmodeldelta+optimizerandnexttraceindexevery50updates;resumeonlywithmatchingprotocol/hash. Fixedfinal200,nointermediateselection. Verifyall400controlupdatesandlast100eachcontextseedfromstep100snapshot.",
+  "acceptance": "Bothcontextseedspreserve/improveold1/2/16sourcepitchandlongexit/genuinecontinue/backgroundvsparent/control;RiedinggeneralpredictionandteacherauxNLLnotregress;nativeSame8/AB8notregressonseparate80/30suites. Noautomaticmusicity/Studio/final/Lakh/commercialclearance.",
+  "installed": false
+}

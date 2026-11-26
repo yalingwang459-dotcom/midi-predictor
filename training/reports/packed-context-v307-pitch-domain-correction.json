@@ -1,0 +1,29 @@
+{
+  "correction": "Pinned model pitch_domain=129:128MIDIclassesplusstart128. Earlier source-score wording saying128classsoftmax was inaccurate; historical code used unmasked129CE/softmax. Native support always excludedstart and allowedMIDI0..127. Preservehistoricalreports/hashes;newv308reportsbothnative128normalizedandlegacy129source scores. No modelweights or oldnativeoutputs changed.",
+  "checks": [
+    {
+      "path": "notochord-v287-source-baseline.json",
+      "sha256": "c48f7ea6ef5ab4707071aede2db42efeb92b2d2642135b6a7a412c28b40504d5",
+      "rows": 539,
+      "start_class_argmax_count": 0
+    },
+    {
+      "path": "notochord-v289-source-baseline.json",
+      "sha256": "0fd18f68a28f07b0f5aa87f6f2e6f071165c2810d563af76fae6342e68c73867",
+      "rows": 6014,
+      "start_class_argmax_count": 0
+    },
+    {
+      "path": "notochord-v298-source-baseline.json",
+      "sha256": "e98c825de363d3f58fe4509d00edb615f8ac96b74125c468b25962f50af71354",
+      "rows": 5068,
+      "start_class_argmax_count": 0
+    }
+  ],
+  "pretraining_verification_fixes": [
+    "Initialjointcheckasserted128outputs;correctedtoactualpitch_domain129.",
+    "Interimcheckreferencednonexistentnum_pitchesattribute;useexistingpitch_domain."
+  ],
+  "failed_joint_check_optimizer_updates": 0,
+  "main_model_training_not_started_during_fixes": true
+}

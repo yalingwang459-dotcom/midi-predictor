@@ -1,0 +1,48 @@
+{
+  "complete": true,
+  "total_actual_main_updates": 800,
+  "independent_optimizer_updates_replayed": 600,
+  "head_control_updates_replayed": 400,
+  "context_final_half_updates_replayed": 200,
+  "context_first_half_updates_not_independently_reexecuted": 200,
+  "model_deltas_and_optimizer_resume_exact": true,
+  "source_pitch_and_teacher_aux_metrics_recomputed": true,
+  "trained_native_pairs_structurally_verified": 10560,
+  "native_generation_independently_reexecuted": false,
+  "results": [
+    {
+      "arm": "head_control",
+      "seed": 17,
+      "replayed_updates": 200,
+      "verified_final_weights": true,
+      "verified_optimizer_buffers": true,
+      "source_metrics_recomputed": true
+    },
+    {
+      "arm": "head_control",
+      "seed": 29,
+      "replayed_updates": 200,
+      "verified_final_weights": true,
+      "verified_optimizer_buffers": true,
+      "source_metrics_recomputed": true
+    },
+    {
+      "arm": "context_replay",
+      "seed": 17,
+      "replayed_updates": 100,
+      "verified_final_weights": true,
+      "verified_optimizer_buffers": true,
+      "source_metrics_recomputed": true
+    },
+    {
+      "arm": "context_replay",
+      "seed": 29,
+      "replayed_updates": 100,
+      "verified_final_weights": true,
+      "verified_optimizer_buffers": true,
+      "source_metrics_recomputed": true
+    }
+  ],
+  "promotion": false,
+  "scope": "Fixedfinal200; context verification resumesstep100. No duplicatedtrainingcount, finalmusicity/latency/rights guarantee."
+}
