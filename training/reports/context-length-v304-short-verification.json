@@ -1,0 +1,136 @@
+{
+  "complete": true,
+  "unique_short_inputs": 15,
+  "native_pairs_structurally_verified": 3600,
+  "selected_native_pairs_exact_regenerated": 360,
+  "case_names_exact_regenerated": [
+    "short1-input0-stream17",
+    "short2-input13-stream17",
+    "short2-input6-stream17"
+  ],
+  "summaries": [
+    {
+      "arm": "parent",
+      "seed": null,
+      "lengths": [
+        {
+          "length": 1,
+          "cases": 12,
+          "complete": 12,
+          "same8": 0,
+          "alternating8": 0,
+          "removed_same8": 0,
+          "introduced_same8": 0
+        },
+        {
+          "length": 2,
+          "cases": 18,
+          "complete": 18,
+          "same8": 0,
+          "alternating8": 1,
+          "removed_same8": 0,
+          "introduced_same8": 0
+        }
+      ]
+    },
+    {
+      "arm": "long_control",
+      "seed": 17,
+      "lengths": [
+        {
+          "length": 1,
+          "cases": 12,
+          "complete": 12,
+          "same8": 0,
+          "alternating8": 0,
+          "removed_same8": 0,
+          "introduced_same8": 0
+        },
+        {
+          "length": 2,
+          "cases": 18,
+          "complete": 18,
+          "same8": 1,
+          "alternating8": 1,
+          "removed_same8": 0,
+          "introduced_same8": 1
+        }
+      ]
+    },
+    {
+      "arm": "long_control",
+      "seed": 29,
+      "lengths": [
+        {
+          "length": 1,
+          "cases": 12,
+          "complete": 12,
+          "same8": 0,
+          "alternating8": 0,
+          "removed_same8": 0,
+          "introduced_same8": 0
+        },
+        {
+          "length": 2,
+          "cases": 18,
+          "complete": 18,
+          "same8": 1,
+          "alternating8": 1,
+          "removed_same8": 0,
+          "introduced_same8": 1
+        }
+      ]
+    },
+    {
+      "arm": "mixed_history",
+      "seed": 17,
+      "lengths": [
+        {
+          "length": 1,
+          "cases": 12,
+          "complete": 12,
+          "same8": 0,
+          "alternating8": 1,
+          "removed_same8": 0,
+          "introduced_same8": 0
+        },
+        {
+          "length": 2,
+          "cases": 18,
+          "complete": 18,
+          "same8": 1,
+          "alternating8": 0,
+          "removed_same8": 0,
+          "introduced_same8": 1
+        }
+      ]
+    },
+    {
+      "arm": "mixed_history",
+      "seed": 29,
+      "lengths": [
+        {
+          "length": 1,
+          "cases": 12,
+          "complete": 12,
+          "same8": 0,
+          "alternating8": 2,
+          "removed_same8": 0,
+          "introduced_same8": 0
+        },
+        {
+          "length": 2,
+          "cases": 18,
+          "complete": 18,
+          "same8": 1,
+          "alternating8": 1,
+          "removed_same8": 0,
+          "introduced_same8": 1
+        }
+      ]
+    }
+  ],
+  "scope": "Supplement fixed AFTER primary80outputs, BEFORE supplementary outputs; training/primaryresults unchanged.30streams from15unique1/2noteinputs, not independentworks/musicity.",
+  "optimizer_updates": 0,
+  "installed": false
+}

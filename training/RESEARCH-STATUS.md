@@ -1,5 +1,8 @@
 # Current one-note MIDI research status
 
+Latest short-context training (2026-11-26): **v303/v304 — rejected**, see [CONTEXT-LENGTH-V303-V304.md](CONTEXT-LENGTH-V303-V304.md). Requested1/2/3/4/8/16views,96nativefeaturechecks.400newmixedhistoryupdates+400exactcontrolreplication,all800replayed. Primary80nativecasesmin3notes;verificationcoveragegapfixedwithseparatepredeclared30shortstreamsafterprimaryoutcomes. BothmixedheadsintroduceC4-C4shortSame8(parent0),retainF4oldloop;longsourceexit8/62→3/5,genuinerepeat46/63→42both. ShortRiedingtop1gainsbutoldvocal/regressionandNLLfail;no cherry-pick/Studiochange. ExternalbinarycachesnotGitbacked.
+
+
 Latest alignment study (2026-11-26): **v300/v301/v302 — rejected**, see [CAUSAL-PITCH-V300-V302.md](CAUSAL-PITCH-V300-V302.md). Parentnativevtipvsipvt76trajectories/order:Same8=1→2,AB8=2→3;all1824IPVTpitchcontextsverifyobservedhistory+fixedinstrumentonly. Newcausalfeatureheadtraining400updates+400exactgoldcontrolreplication;all800verified. Causalexit6/4of62vsparent8;raw8caseIPVTstillSame8=1both. NoStudiochange. CurrentTRAINcontexts3–16notesleave1/2noteinitialinputcoverageuntested;hypothesisonly,notprovenloopcause.
 
 

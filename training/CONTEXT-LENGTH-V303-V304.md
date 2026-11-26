@@ -1,0 +1,45 @@
+# v303 source context views and v304 matched length adaptation
+
+2026-11-26 Asia/Shanghai. Research-only, no Studio/backend/installer changes or automatic musicality promotion.
+
+## Pretraining task definition
+
+Current source targets are retained exactly:4,541TorinesiTRAINpositions;Rieding527andoldvocal1,240developmentpositionsremainexcludedfromTRAIN. No source target positions/labels are added, removed, ranked by outputs or joined across segment boundaries. For each existingtarget, expose the last min(requestedlength,availablepast) completed source notes, rebase the first retained onset to0, retain ALLsubsequent original delta times, and exclude futuretargetevents/time/velocity from features. This is a crop/translation of true source history, not pitch/rhythm repair or inventedmusic. Original source metadata and boundaries remain pinned.
+
+Initial requestedlength roster1/2/4/8/16 was expanded BEFORE optimizer training to1/2/3/4/8/16 to include the known three-note failure entry explicitly. No trained-model outcomes were viewed to choose this amendment. Initialfive-lengthprotocols/reports/verification archived under `research-archives/context-length-v303/pretraining-five-length-*`;their featurevalues are reused unchanged in final six-lengthcache. Requested16usesexactv301causalfeatures for control parity. Actualobservedlength caps by existingpast. Source earlypositions omitted in prior data are not newly added; this tests short-input history, not originalpiece-initialattack coverage.
+
+37,848finalviews:instrumental30,408(5,068positions×6),oldvocal7,440(1,240×6). Features tanh(h_proj(observedstate)+fixedpianoembedding1),nativeIPVT. Allviewlabels/metadata/sourceboundarieschecked;96distributednative-prefix featurecheckscover all6requestedlengthsacrossbothdomains. Requested16featuresbit-identicalv301. AllcachebinariesexternalNOTGit-backed;hashes/protocols/sourceviewmetadataarchived. Fullsource repeat-cohort labels may reference history hidden from1/2noteviews;they are descriptive subgroups,notobservableinputlabels andnotlossweights.
+
+## Matched training
+
+Longcontrol versusmixedhistory, seeds17/29,200AdamWupdates×48queries/run,lr1e-4/defaultweightdecay,clip1,evalmode,originalparent,pitchprojectiononly. Source target permutations identical acrossarmsand eachtargetvisited2or3times. Controlrequested16(previous3–16availablehistory);mixedusesindependentshuffledsix-lengthblocks, exactly1,600queries/requestedlength(total9,600). RowRNGPythonRandom(seed),lengthRNGPythonRandom(seed+304000);noquerylengthselectionbytargetclassorvalidation. Not everytarget is seen at all6lengths;coverage is balanced at querylevel. Noauxiliarygate,pitchforcing,repetitioncap,reroll or nativeorderchange.
+
+800actualoptimizeroperations:400knownlongcontrolreplicationv302causal +400newmixedhistoryupdates. Separateverification replaysoperations butdoesnotcountasnewcandidates. Completecoverageandfullsampler/lengthsampler/optimizerstate archivedexternallywithchecksums. Causal source scores atall6lengthsforbothdevelopmentdomains;primaryshort1/2metricsandlong16retentionfixedbeforetraining. Reuseddevelopment,duetfragmentrole,unknownLakh/alias/rightsandpersonalresearchscopefromv297persist. Nevercallthisindependentfinalorcommercialclearance.
+
+## Fixed raw native suite
+
+NativeIPVTonly, originalsinglepianomaxpoly1support/all128pitches, nofutureconditioning orinferencecorrection. Allv30038inputs×2streams(76trajectories) plus4Riedingfirst16prefixstreams =80cases/checkpoint.24acceptedcompletepairs/case. Parentreferencecopiedfrompinnedv300/v302rawtraces;weightsunchanged. All80casesfrozenbeforetraining,notselectedfromnewoutputs. This expands beyondrecent8casechecks;do not compare80casefailurecounts directly against8casestudies.
+
+Sourceexactnextpitchunder1/2notescanbeambiguous;top1orNLLimprovementisnotmusicalityproof. A lackofrepeatcohortvisibilityatlength1/2doesnotjustifyforcingexits. NoMaclatency,styleorlisteningacceptanceclaimed.
+
+## Verified outcome: reject mixed-history heads
+
+Primary80caseparentSame8=2/AB8=3. Longcontrols(seed17/29)Same8=4/1,AB8=2/3. MixedhistorySame8=1/2,AB8=2/3. Theseaggregatecountsarenotastablegeneralwin:bothmixedheadsretainF4/same3stream17failure;seed29alsointroducesF4stream29failure. Do notchooseonlyseed17asproofthatrepetitionissolved.
+
+Sourceshort-viewRiedingtop1doesincrease(parentlength1=28/527,length2=70/527; mixed47/41and92/92),butNLLworsensandoldvocalshortpredictionregressesseverely:parentlength1=287/1240,length2=270/1240; mixed140/149and217/221. Long16oldvocalexactexits8/62parent→3/5mixed;genuinerepeats46/63→42/42;background355/1115→327/333. Riedinglong16correct182/527parent→174/178mixed. Thisfailsretentionandexitgates;mixedtrainingdoesnotestablishmusicalityorcross-styleimprovement.
+
+## Native short-input verification gap and supplementary correction
+
+Primary80nativeprefixeswerefoundtohaveMINIMUM3notes;theylack1/2noteinputsdespite1/2source-viewmetrics. TheinitialverificationselectorassumedthoseinputsandfailedwithStopIterationBEFOREanyoptimizerreplay. Thiswasatestcoverageerror,notmodeltrainingfailureorresultrepair. Correcttheprimaryselectorandkeepits80resultsunchanged.
+
+BeforeviewingANYsupplementaryoutputs,freezeallunique1/2noteprefixesoftheoriginal12syntheticfixtures,withdeduplication:6single-noteinputs+9two-noteinputs,2declaredsamplingstreams=30trajectories/checkpoint. Not15independentworks. Nochangetotrainedweights,trainingbudget,thresholds,primarysuiteorseedselection. SupplementaryprotocolexplicitlywrittenAFTERprimaryoutputsbutBEFOREsupplementaryoutputs;itmustnotbecalledfullypretraining-blind.
+
+Supplementresultsall30complete24notes:parentSame8=0/AB8=1;longcontrolsSame8=1/1,AB8=1/1;mixedSame8=1/1,AB8=1/3. BothmixedheadsintroduceC4-C4/stream17Same8,alsopresentinlongcontrolsbutNOTparent. Mixedseed17removesoneoldAB8butintroducesadifferentone;seed29introducesadditionalAB8. Thusnative1/2inputsdonotsupportpromotion. F5andotherprefixesareincludedbyfixedinputdedup,notoutcomeranking;noindividualpassingpitchiscertified.
+
+## Completed verification and evidence
+
+All37,848sourceviewlabels/metadataand96distributedactualnativefeatureschecked;allrequested16featuresexactv301. All800optimizeroperationsreplayedbitexact,400knowncontrolupdatesexactv302,400newmixedhistoryupdates;source/lengthdraws,coverageandbothRNG/permutation/optimizerresumestatesverified. Eachsourceposition2or3visits,eachrequestedlength1,600queriesinmixedruns. Notall6viewsvisitedforeveryposition.
+
+Primary7,680trainednativepairsstructurally/flagverified;144selectedmixedpairsindependentlyregeneratedwithoriginalnativeAPI. Supplement3,600pairs(including720parent+2,880trained)verified;360selectedpairsregeneratedacrossparent/allheads. Theseareverificationreplays,notadditionaltrainingorindependentcandidates. Checkpoint/optimizer/featurebinariesremainexternalcache,NOTGit-backed;reports/source/nativeeventsandpretrainingfive-lengthledgerarchived. Noinstaller,nativeStudiointegration,minimumMaclatencyormusicqualityacceptance.
+
+Decision:rejectbothmixedheads. Inputlengthcoveragegapaddressedintheseadaptationviewsbutnotprovenasthecauseorsoleexplanationofpriorloops. Shortviewsfromsourceinteriorsarenotnewwhole-piece-initialtargetexamples. Currentonecollectionadaptationhascross-sourcedevelopmentregressions;nextresearchshouldpreservebroaderrepertoirebehaviorratherthanblindlyextendingthissameobjectiveorforcingexits. Do notclaimallcontext-lengthlearningfailsorcommonmusicalmotifsareinvalid.

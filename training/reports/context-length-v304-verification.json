@@ -1,0 +1,67 @@
+{
+  "complete": true,
+  "optimizer_operations_exact_replayed": 800,
+  "known_control_updates": 400,
+  "new_mixed_history_updates": 400,
+  "old_v302_controls_exact": true,
+  "all_targets_twice_matched": true,
+  "optimizer_and_two_sampler_resume_states_verified": true,
+  "all_view_source_metrics_recomputed": true,
+  "trained_native_pairs_structurally_verified": 7680,
+  "selected_mixed_native_pairs_exactly_regenerated": 144,
+  "verification_case_names": [
+    "Rieding-movement1-stream17",
+    "legacy-case0-stream17",
+    "legacy-case10-stream17"
+  ],
+  "coverage": [
+    {
+      "arm": "long_control",
+      "seed": 17,
+      "unique_targets": 4541,
+      "minimum_exposures": 2,
+      "requested_lengths": {
+        "16": 9600
+      }
+    },
+    {
+      "arm": "long_control",
+      "seed": 29,
+      "unique_targets": 4541,
+      "minimum_exposures": 2,
+      "requested_lengths": {
+        "16": 9600
+      }
+    },
+    {
+      "arm": "mixed_history",
+      "seed": 17,
+      "unique_targets": 4541,
+      "minimum_exposures": 2,
+      "requested_lengths": {
+        "4": 1600,
+        "2": 1600,
+        "8": 1600,
+        "1": 1600,
+        "16": 1600,
+        "3": 1600
+      }
+    },
+    {
+      "arm": "mixed_history",
+      "seed": 29,
+      "unique_targets": 4541,
+      "minimum_exposures": 2,
+      "requested_lengths": {
+        "1": 1600,
+        "2": 1600,
+        "8": 1600,
+        "3": 1600,
+        "4": 1600,
+        "16": 1600
+      }
+    }
+  ],
+  "promotion": false,
+  "scope": "Fullsource repeatcohorts are descriptive when observedlength<3; no short-input musicality or final-holdout certification."
+}
