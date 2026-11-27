@@ -1,0 +1,65 @@
+{
+  "complete": true,
+  "optimizer_updates": 0,
+  "masks_frozen_before_candidate_training": true,
+  "implementation_sha256": "0d94c314ab30282b375e921f8b30c072d3835484e583e79189ac04fa61208969",
+  "draws_sha256": "d2425cdf243643cbd1292fbe56b546b159e7cc61fc477b0c0daf45d140524225",
+  "teacher_cache_sha256": {
+    "17": "41a21003dc03df5d789c3b7bed5341ff32a0a4f8268b66b16e90ea3680358351",
+    "29": "0dbeb1123d3f27799ad0651740e6cd75d3473e18385a926f6080e058efa7167e"
+  },
+  "seeds": {
+    "17": {
+      "archive": "masks-17.json.gz",
+      "sha256": "5f1a5a385c003c944b9d675b87198f8005cb047c8361d9f14c92d53bbe440a7f",
+      "eligible_rows": 13803,
+      "correct_rows": 4370,
+      "profiles": {
+        "background": {
+          "n": 13464,
+          "teacher_correct": 4031,
+          "teacher_wrongly_repeats": 3754
+        },
+        "repeat_continue": {
+          "n": 339,
+          "teacher_correct": 339,
+          "teacher_wrongly_repeats": 0
+        }
+      },
+      "exposure": {
+        "original_eligible_instances": 20252,
+        "selected_instances_each_arm": 11049,
+        "zero_selected_batches": 0,
+        "correct_teacher_correct_selected": 11049,
+        "matched_teacher_correct_selected": 9041
+      }
+    },
+    "29": {
+      "archive": "masks-29.json.gz",
+      "sha256": "65db75bf2a78d00684d84f68fbab7e57984684b788570605ede04ce39464cd18",
+      "eligible_rows": 13803,
+      "correct_rows": 4504,
+      "profiles": {
+        "background": {
+          "n": 13464,
+          "teacher_correct": 4166,
+          "teacher_wrongly_repeats": 2868
+        },
+        "repeat_continue": {
+          "n": 339,
+          "teacher_correct": 338,
+          "teacher_wrongly_repeats": 0
+        }
+      },
+      "exposure": {
+        "original_eligible_instances": 20269,
+        "selected_instances_each_arm": 11292,
+        "zero_selected_batches": 0,
+        "correct_teacher_correct_selected": 11292,
+        "matched_teacher_correct_selected": 9310
+      }
+    }
+  },
+  "scope": "TRAIN label-aware loss masks only; exact next-pitch correctness does not certify teacher soft probabilities or musicality. Matched random mask preserves eligible selected occurrence counts separately by source cohort and requested length per batch, including duplicates. Same denominator is original eligible count, no surviving-anchor upweighting. No input/inference modification.",
+  "installed": false
+}

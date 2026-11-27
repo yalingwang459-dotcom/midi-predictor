@@ -1,0 +1,55 @@
+{
+  "complete": true,
+  "actual_candidate_updates": 4608,
+  "previous_training_references_reused_not_new_updates": true,
+  "independent_replay_pending": true,
+  "results": [
+    {
+      "label": "matched-17",
+      "report": "correct-teacher-v346-matched-17.json"
+    },
+    {
+      "label": "correct-17",
+      "report": "correct-teacher-v346-correct-17.json"
+    },
+    {
+      "label": "matched-29",
+      "report": "correct-teacher-v346-matched-29.json"
+    },
+    {
+      "label": "correct-29",
+      "report": "correct-teacher-v346-correct-29.json"
+    }
+  ],
+  "comparisons": [
+    {
+      "seed": 17,
+      "correct_vs_matched": {
+        "passes_no_regression": false,
+        "failures": [
+          "old/L16/correct",
+          "old/L16/NLL",
+          "new/L1/NLL",
+          "new/L2/NLL",
+          "old/L16/background",
+          "old/L16/repeat_continue"
+        ]
+      }
+    },
+    {
+      "seed": 29,
+      "correct_vs_matched": {
+        "passes_no_regression": false,
+        "failures": [
+          "old/L2/correct",
+          "old/L16/correct",
+          "new/L2/correct",
+          "new/L16/correct",
+          "old/L16/background"
+        ]
+      }
+    }
+  ],
+  "installed": false,
+  "musicality_verified": false
+}

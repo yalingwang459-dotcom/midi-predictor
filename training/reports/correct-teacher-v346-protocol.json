@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-27",
+  "updates_each": 1152,
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": [
+    "matched",
+    "correct"
+  ],
+  "lr": 0.0001,
+  "KL_coefficient": 1.0,
+  "preparation_sha256": "d9bdda565b939a9f1601c2ff219071ffa759cb142555383950dd8497b682212d",
+  "implementation_sha256": "8df57ec3b6101d1b84ceec155149fea91b4677bb24899c767f7f8de7bb29897a",
+  "previous_training_sha256": "ea24a1028edea4acc28b72e5c8961dc3b8b1699f23f63fc92374f285926f11e5",
+  "confusion_sha256": "7e705798d6df08eaae5d3dd6417cd54d46ce84499727417ef161f33901945c9c",
+  "frozen_before_candidate_training": true,
+  "design": "Same v343 full initial states, same1152expandedbatches and freshoptimizer/dropoutseed342000. Correct mask selects oldTRAINnonexitlength4/8/16 anchors whose cached teacher top1 equals true nextpitch. Matched mask selects equal occurrence counts per cohort/length per batch using separate Pythonrng345000. KL sums selected queries divided by ALLoriginaleligiblequeries, not numberselected. Different masks have equal coefficient/count exposure, not identical gradients. No inference changes.",
+  "references": "v343 control/noKL and fullpreserve are already trained, not counted again. Same initial bytes and source/native baselines, referenced via reportSHA. Fullpreserve uses original full-anchor batchmean; this is a historical reference, matched mask is the direct same-formula control.",
+  "limits": "Training-only label-aware selection, not leaked future at inference. Teacher correct top1 does not certify its soft distribution, rhythm, style or musicality. No new corpus. DEV/F5 repeatedly inspected, not blind. No automatic promotion.",
+  "gates": "Keep all v343 local source/native/F5 gates; additionally oldDEV repeat recall>=90% AND binary change recall>=70%. Changed wrongpitch is not music success; exactnextpitch reported separately.",
+  "previous_reports": {
+    "17": {
+      "control": "3884b5f91ff4a3eb31db10116510b5c00381a9d6806026ccecd1d6bfd64fc0ec",
+      "preserve": "0798ff775365b3e36b94dbf3d300f58def61a108d7ffe89a0dbaf29823766f44"
+    },
+    "29": {
+      "control": "3415ac51c610a10a2350bfa7b7b1e93987f51160aa0e1f1f0dddabfbf634a296",
+      "preserve": "45aeebdcec08d63d46e3f28763e50b1198a041aa328132f77a87b8df51a161c3"
+    }
+  },
+  "installed": false
+}
