@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-27",
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": [
+    "six",
+    "broad"
+  ],
+  "updates_each": 600,
+  "lr": 0.0001,
+  "preparation_sha256": "8a527859e0248fac1708b21e84dfe53b0c77f9617352c7bf7e76b476118855b6",
+  "implementation_sha256": "68cd2c8b3e909fec9900ead1896a940c2ebb36dcbcc84a8ff3eccecf7408f5c6",
+  "helper_sha256": "82cd9c5692648497d5ef814f7d39a3026533d069dca2cf3e1de40e4b2de08d83",
+  "legacy_gate_sha256": "08dcc4441ebfe0ac40404705d184a546090f2e14cc5d9974ef89ef07ea9a38ec",
+  "baseline_report_sha256": "34840291a9561a1ae099605f96f1cb18eb96a6a853d8078596e80a5aaafbaa24",
+  "frozen_before_candidate_training": true,
+  "design": "Same v338initials, same first600expandedv340sourcepositions/true targets72each, no extra loss/teacher/self-feedback. Only first48 authentic context lengths change; final24rehearsal untouched. Every batch has exactly equal actual note-token total across arms. New length policy covers1..16 after clipping/budgetadjustment, not uniform. Fresh AdamW1e-4; seed+351000+step resets per-step RNG, RNGhashes reported. Equal tokens/updates/targets, not identical ordered dropout masks or kernel-time guarantee.",
+  "gates": "Retain v348 baseline source/native gates, TRAIN exits>=70%/continues>=90%, F5generatedSame8=0bothpolicies/notworsevisible. Also aggregate old/new DEV requested5,6,7,9..15 correctgain>=2pp andNLLnotworse versus initial AND matchedcontrol, both seeds. Curves use authentic views of reusedDEVpositions, not freshworks. No automatic promotion/Mac/listening/commercialclaim.",
+  "installed": false
+}

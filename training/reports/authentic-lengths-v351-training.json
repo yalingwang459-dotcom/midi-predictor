@@ -1,0 +1,116 @@
+{
+  "complete": true,
+  "actual_candidate_updates": 2400,
+  "independent_replay_pending": true,
+  "results": [
+    {
+      "label": "six-17",
+      "report": "authentic-lengths-v351-six-17.json"
+    },
+    {
+      "label": "broad-17",
+      "report": "authentic-lengths-v351-broad-17.json"
+    },
+    {
+      "label": "six-29",
+      "report": "authentic-lengths-v351-six-29.json"
+    },
+    {
+      "label": "broad-29",
+      "report": "authentic-lengths-v351-broad-29.json"
+    }
+  ],
+  "comparisons": [
+    {
+      "seed": 17,
+      "broad_vs_six": {
+        "passes_no_regression": false,
+        "failures": [
+          "old/L1/correct",
+          "old/L1/NLL",
+          "old/L2/NLL",
+          "old/L16/correct",
+          "new/L2/correct",
+          "new/L2/NLL",
+          "new/L16/correct",
+          "new/L16/NLL",
+          "old/L16/repeat_continue",
+          "old/L16/repeat_exit",
+          "greedy/primary80/same8",
+          "greedy/primary80/same8_touching_generated",
+          "greedy/short30/same24_touching_generated"
+        ]
+      },
+      "sparse_curve_broad_vs_six": {
+        "old": {
+          "n": 12400,
+          "after_correct": 3092,
+          "before_correct": 3100,
+          "accuracy_gain": -0.0006451612903225806,
+          "after_nll": 2.34987432418331,
+          "before_nll": 2.3911842198525703,
+          "gain_at_least2pp": false,
+          "nll_not_worse": true
+        },
+        "new": {
+          "n": 5270,
+          "after_correct": 1220,
+          "before_correct": 1068,
+          "accuracy_gain": 0.028842504743833017,
+          "after_nll": 2.522138958230643,
+          "before_nll": 2.575168126086356,
+          "gain_at_least2pp": true,
+          "nll_not_worse": true
+        }
+      },
+      "all_per_step_rng_end_states_equal": true
+    },
+    {
+      "seed": 29,
+      "broad_vs_six": {
+        "passes_no_regression": false,
+        "failures": [
+          "old/L1/correct",
+          "old/L1/NLL",
+          "old/L2/correct",
+          "old/L2/NLL",
+          "old/L16/correct",
+          "new/L1/NLL",
+          "new/L2/NLL",
+          "old/L16/background",
+          "old/L16/repeat_continue",
+          "greedy/primary80/alternating8",
+          "greedy/short30/alternating8",
+          "greedy/primary80/alternating8_touching_generated",
+          "greedy/short30/same24_touching_generated",
+          "greedy/short30/alternating8_touching_generated"
+        ]
+      },
+      "sparse_curve_broad_vs_six": {
+        "old": {
+          "n": 12400,
+          "after_correct": 3002,
+          "before_correct": 3086,
+          "accuracy_gain": -0.0067741935483870966,
+          "after_nll": 2.335529519357989,
+          "before_nll": 2.371882095336914,
+          "gain_at_least2pp": false,
+          "nll_not_worse": true
+        },
+        "new": {
+          "n": 5270,
+          "after_correct": 1168,
+          "before_correct": 1131,
+          "accuracy_gain": 0.007020872865275142,
+          "after_nll": 2.5199493987284303,
+          "before_nll": 2.5841780501479668,
+          "gain_at_least2pp": false,
+          "nll_not_worse": true
+        }
+      },
+      "all_per_step_rng_end_states_equal": true
+    }
+  ],
+  "installed": false,
+  "musicality_verified": false
+}

@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-27",
+  "steps": 600,
+  "implementation_sha256": "9001ddf07ad6ba5fc3a7331b057546e17d6c949191ae0d1e101b3b0a1078c578",
+  "helper_sha256": "82cd9c5692648497d5ef814f7d39a3026533d069dca2cf3e1de40e4b2de08d83",
+  "draws_sha256": "d2425cdf243643cbd1292fbe56b546b159e7cc61fc477b0c0daf45d140524225",
+  "vocabulary_sha256": "ee0ce54fe5cc42fd5a35e68fd6148f4692b3d0e7ef85ec7724dbf548678cd316",
+  "parents": {
+    "17": "b97123ac0e4f6fe7ee68bb7976a855740de317e8626bc534ceec50b93aa5fd95",
+    "29": "e55113b53e86c91efbe67324a6c0edd030720369ed083b16783c0e7526c533ea"
+  },
+  "design": "Same first600v340expanded72sourcepositions/targets. First48 queries change context-length policy; final24repeatrehearsal unchanged. Control retains nominal1,2,3,4,8,16. Broad starts48-length template covering1..16 (5,5,6,6,5,5,4,4 counts1..8;1each9..16), sum272 equal nominalcontrol, shuffles and clips to availablehistory, then unitadjusts only first48lengths until actual inputtoken count exactly equals control perbatch. Adjust uses availablelengths, never target pitch/cohort labels. Not uniform1..16; aggregate measured. Authentic past suffixes only, all future labels remain original.",
+  "frozen_before_candidate_training": true,
+  "installed": false
+}
