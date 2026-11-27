@@ -1,0 +1,117 @@
+{
+  "complete": true,
+  "actual_candidate_updates": 2400,
+  "results": [
+    {
+      "label": "zero-17",
+      "report": "forecast-fusion-v363-zero-17.json"
+    },
+    {
+      "label": "generic-17",
+      "report": "forecast-fusion-v363-generic-17.json"
+    },
+    {
+      "label": "forecast-17",
+      "report": "forecast-fusion-v363-forecast-17.json"
+    },
+    {
+      "label": "zero-29",
+      "report": "forecast-fusion-v363-zero-29.json"
+    },
+    {
+      "label": "generic-29",
+      "report": "forecast-fusion-v363-generic-29.json"
+    },
+    {
+      "label": "forecast-29",
+      "report": "forecast-fusion-v363-forecast-29.json"
+    }
+  ],
+  "comparisons": [
+    {
+      "seed": 17,
+      "forecast_vs_controls": {
+        "zero": {
+          "passes_no_regression": false,
+          "failures": [
+            "old/L1/NLL",
+            "old/L2/correct",
+            "old/L2/NLL",
+            "old/L16/NLL",
+            "old/L16/repeat_exit",
+            "sample/short30/alternating8",
+            "greedy/primary80/same8",
+            "greedy/primary80/alternating8",
+            "greedy/short30/alternating8",
+            "sample/short30/alternating8_touching_generated",
+            "greedy/primary80/same8_touching_generated",
+            "greedy/primary80/alternating8_touching_generated",
+            "greedy/short30/alternating8_touching_generated"
+          ]
+        },
+        "generic": {
+          "passes_no_regression": false,
+          "failures": [
+            "old/L1/correct",
+            "old/L2/correct",
+            "old/L16/repeat_exit",
+            "sample/primary80/same8",
+            "greedy/primary80/same8",
+            "greedy/primary80/alternating8",
+            "greedy/short30/alternating8",
+            "sample/primary80/same8_touching_generated",
+            "greedy/primary80/same8_touching_generated",
+            "greedy/primary80/alternating8_touching_generated",
+            "greedy/short30/alternating8_touching_generated"
+          ]
+        }
+      },
+      "identical_token_traces": true,
+      "identical_rng_traces": true
+    },
+    {
+      "seed": 29,
+      "forecast_vs_controls": {
+        "zero": {
+          "passes_no_regression": false,
+          "failures": [
+            "old/L1/NLL",
+            "old/L2/NLL",
+            "old/L16/correct",
+            "old/L16/NLL",
+            "new/L2/correct",
+            "new/L2/NLL",
+            "new/L16/NLL",
+            "old/L16/background",
+            "old/L16/repeat_continue",
+            "sample/primary80/same8",
+            "greedy/short30/alternating8",
+            "sample/primary80/same8_touching_generated",
+            "greedy/short30/alternating8_touching_generated"
+          ]
+        },
+        "generic": {
+          "passes_no_regression": false,
+          "failures": [
+            "old/L1/correct",
+            "old/L1/NLL",
+            "old/L2/correct",
+            "new/L1/correct",
+            "new/L2/correct",
+            "old/L16/repeat_continue",
+            "old/L16/repeat_exit",
+            "sample/primary80/same8",
+            "greedy/short30/alternating8",
+            "sample/primary80/same8_touching_generated",
+            "greedy/short30/alternating8_touching_generated"
+          ]
+        }
+      },
+      "identical_token_traces": true,
+      "identical_rng_traces": true
+    }
+  ],
+  "independent_replay_pending": true,
+  "installed": false,
+  "musicality_verified": false
+}

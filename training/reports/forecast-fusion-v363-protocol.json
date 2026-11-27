@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-27",
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": [
+    "zero",
+    "generic",
+    "forecast"
+  ],
+  "updates_each": 400,
+  "total_new_candidate_updates": 2400,
+  "implementation_sha256": "6ae863f738359bcda35cf1639c552d14c6de5a6a1b7ea75afdbd24e7e4e6d998",
+  "model_sha256": "7ff2c2a8623f3b1d226814da5473b09a964f3de0a65d4a541b701a1058473b86",
+  "draws_sha256": "413b6f77bbb0ee0874d88525d329bbd216fe4ee23eb573fbf5d6c0c0b3f5ecca",
+  "future_data_sha256": "d8ad93d7576e0c8885db682c99f2aebbd1aec3e4a1882d2899fb9f8bac0a04cf",
+  "parents": {
+    "17": "f763c075019ee88b07fb21234e7cc997d647d7df78c86bf928105e094ae3fb11",
+    "29": "4bd65f9fb18ce5307f46fc87b4c2f9d8f5f1b196019833bf4dc622a2eb9392c5"
+  },
+  "frozen_before_training": true,
+  "design": "Same362futureparent, addzero512to256fusion andsamefrozenrandom4x255x256bufferinALLarms. Zero feeds0, generic fixedrandom-projection softmax features, forecast learnedreal-future2/4/8/16softmax features; bothfeaturefamilies computedandcenter/RMSnormalized before selection. FutureauxiliaryCE.25retained ALLarms and appliedtobasehidden, notfusedhidden, matching the actual forecast consumed by fusion. Main72+extra18+5currentqueries/weights retained. No gold future input, outputrepair/search/cap. Equaltrainableparametercount,sourcepositions/inputtokens/seeds; randomfeatures not perfect semantic/distribution isolate.",
+  "inference": "encode_base uses past including observedprogress; learnedfusion uses PREDICTED futureprobabilities fromthatbase, then normalcurrentpitch/duration/wait heads. Returns one next note. Generic/zero controls compute samefeaturefamilies. No claim algorithm is novel or futuresemantics alone causal without beating both controls.",
+  "gates": "Ownparentandmatchedcontrols source/NLL/cohorts/native retention,TRAINexit70%/continue90%,F5Same8zero,noordinary24,all55exactprefix64zero24andnoAB8regression. Localgatesnotlistening/blind/Mac/commercialapproval;noautomaticStudio.",
+  "installed": false
+}
