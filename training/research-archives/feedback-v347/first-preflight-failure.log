@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/workspace/midi-predictor/scripts/prepare-feedback-v347.py", line 55, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/midi-predictor/scripts/prepare-feedback-v347.py", line 51, in main
+    diag=audit(model,records,tensors,[i for row in extra[:12] for i in row]);native=e.native(model,vocab,cases,unique,A/f'seed{seed}-initial-native.json.gz');F5=t.f5_native(model,vocab,A/f'seed{seed}-initial-F5.json.gz')
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/midi-predictor/scripts/prepare-feedback-v347.py", line 23, in audit
+    model.eval();torch.set_num_threads(4);h,stats=generated_history(model,tensors,ids);original=source_features(tensors,ids);local=list(range(len(ids)))
+                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/midi-predictor/training/pitch_feedback_v347.py", line 13, in generated_history
+    source=source_features(tensors,ids);assert bool((source['lengths']>steps).all());p=source['pitch'].clone();rows=torch.arange(len(ids));was=model.training;model.eval()
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

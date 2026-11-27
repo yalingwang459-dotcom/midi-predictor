@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-27",
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": [
+    "source",
+    "feedback"
+  ],
+  "updates_each": 600,
+  "lr": 0.0001,
+  "extra_pitch_CE_weight": 0.5,
+  "preparation_sha256": "34840291a9561a1ae099605f96f1cb18eb96a6a853d8078596e80a5aaafbaa24",
+  "implementation_sha256": "08dcc4441ebfe0ac40404705d184a546090f2e14cc5d9974ef89ef07ea9a38ec",
+  "helper_sha256": "e11dcebd4784d57951ffc502621ed5314e2bdaa07e38240cf0591379ec21d227",
+  "confusion_sha256": "7e705798d6df08eaae5d3dd6417cd54d46ce84499727417ef161f33901945c9c",
+  "frozen_before_candidate_training": true,
+  "design": "Both start from v338 TRAIN-fit union-vocabulary initial states, no teacherKL. Same first600v340expanded main72 full-note CE batches plus extra18TRAINqueries/step. Source uses source history; feedback substitutes last3pastpitches generated sequentially in eval/no-grad, source timings/velocities retained. Both arms execute all feedback-generation forwards and same-shape dropout training forwards. Extra CE only next absolute pitch, no stale source interval targets. All128 pitches remain available.",
+  "labels": "Original source next pitch is an alignment/recovery weak label for edited histories, not an oracle for arbitrary altered melodies; no invented F5 successor. Pitch predictions may be detached argmax for scheduled feedback during TRAIN, raw inference unchanged. Source and feedback rhythm are teacher-forced in augmentation, so this does not address all native timing feedback.",
+  "gates": "Retain initial DEVcorrect/NLL/cohorts/generated+visibleloops, TRAIN exits>=70% and continues>=90% in old/new; no generatedSame8 in F5sample/greedy, visiblecountsnotworsebaseline. Compare feedback vs matchedsource. No local metric is listening/blind/Mac/commercial approval; no automatic installation.",
+  "installed": false
+}

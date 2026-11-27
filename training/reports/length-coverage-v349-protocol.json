@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-27",
+  "optimizer_updates": 0,
+  "implementation_sha256": "9468964bdb17a60f86faac53866ddcf338f3eb99e35be817a25a64ceb3549aee",
+  "input_preparation_sha256": "34840291a9561a1ae099605f96f1cb18eb96a6a853d8078596e80a5aaafbaa24",
+  "input_draws_sha256": "d2425cdf243643cbd1292fbe56b546b159e7cc61fc477b0c0daf45d140524225",
+  "scope": "Descriptive post-v348 training audit, not acceptance gate. Count actual lengths and unique source positions to distinguish truncation aliases from deliberate full-position supervision. Intermediate GRU states still get BPTT gradients; scarce final-readout targets do not mean untrained parameters or prove a loop cause.",
+  "installed": false
+}

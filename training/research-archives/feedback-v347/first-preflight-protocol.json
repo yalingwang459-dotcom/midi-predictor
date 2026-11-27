@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-27",
+  "steps": 600,
+  "feedback_steps": 3,
+  "implementation_sha256": "f2d0977fe1fd43465f95394d3dc23433bb5bf672d9f950cf757546a88e66dacb",
+  "helper_sha256": "e11dcebd4784d57951ffc502621ed5314e2bdaa07e38240cf0591379ec21d227",
+  "base_draws_sha256": "d2425cdf243643cbd1292fbe56b546b159e7cc61fc477b0c0daf45d140524225",
+  "vocabulary_sha256": "ee0ce54fe5cc42fd5a35e68fd6148f4692b3d0e7ef85ec7724dbf548678cd316",
+  "parents": {
+    "17": "b97123ac0e4f6fe7ee68bb7976a855740de317e8626bc534ceec50b93aa5fd95",
+    "29": "e55113b53e86c91efbe67324a6c0edd030720369ed083b16783c0e7526c533ea"
+  },
+  "design": "TRAIN-only extra18/step: 2perdomain old/new/solo times lengths4/8/16. Keep first600expandedv340mainbatches72, no teacherKL. Audit measured baseline and source-timed last3pitch self-feedback. Draws frozen before candidate training; no fabricated next pitches or F5 training. This revisits older multistep-exposure research in current complete-note lineage, not a novel universal cure.",
+  "installed": false
+}
