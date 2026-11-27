@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-27",
+  "implementation_sha256": "6e34964066328d412a476bcd991c1583d349517ae8f18b8c27e184be7803b757",
+  "prior_implementation_sha256": "b731be72d0276e0582ba913035b5deb226d80e1fc13bf3980cb8e29e07da719a",
+  "coverage_verification_sha256": "2ab7f7881f5caba686c9353c41cdacf32c947dcec65ebaa74aaea0eb2f0b045e",
+  "coverage_data_sha256": "4a38ae45c4dce6eae3ba52875f8f8b07b3d10bdade12ea31a0e2021eb28708ec",
+  "views_sha256": "a8ef58d8f1926c86a64469ca96748dbef8a07ef45516072c42baf21cd2f5c500",
+  "pair_sha256": "05e5229c0d8b605107bd3b42575de7193d82991e0105e0272554fbc9c9704115",
+  "draws_sha256": "d2b4fc5ec12c98cb3bdd9312e2b2332c5117b92ad0ee9d70b572f0c4b03facdc",
+  "parents": {
+    "17": "878972bdf6a4eda2bafaa4a4ff5e6f794b6760f1bfea150d16cb6d9df5a666da",
+    "29": "d5a1ee95681f069109037c9c373bf2be4cb453bcc36839198eebe82453ec6e6a"
+  },
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": [
+    "control",
+    "coverage"
+  ],
+  "updates_each": 400,
+  "total_candidate_budget": 1600,
+  "frozen_before_training": true,
+  "design": "Both same367preferenceparents, notselected369models. Bothretainoriginal72+18+5main/current/futurelosses andold77positiveCE.1/preference.5withownfixedparentreferences. Bothcompute24additionalcausalpitchqueriesfromverified377realrepeatprefixsourcepositions/1458authenticviews. ExtraCEcoefficient0controlvs.1coverageonlychange. Drawhalfactualcontinue/halfactualexit; exitgroupsroundrobinfive, continueonlyavailableKoppraschcollection; realpriorlength2/4/8/16viewsuniformshuffledwithinkind/group. No filteringpositivefuturesforrepetition, no negativelabel/newpitch, no testprimerinput. OnepersistentAdamW400steps, samedraws/dropoutRNG/tokens, sameextra24forwardbotharms. Sourcecoverageintervention,notsamequerybankrefresh. No inferencecap/repair/sourcecopying, noStudio.",
+  "gates": "PriorTRAIN70/90,source/NLL/genuinerepeatretention,F5same8zero,ordinarysame24zero,all55exact64same24zero,AB8nonregression; matchedcontrolandlistening/Mac/blindchecks stillneeded.",
+  "installed": false
+}

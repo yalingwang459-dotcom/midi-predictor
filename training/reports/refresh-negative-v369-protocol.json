@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-27",
+  "implementation_sha256": "6ef16aa267f37a2f158afc4cc7aaf1a1d8ce32dcf13c3cf7c83c1bbdc4e3dbec",
+  "prior_implementation_sha256": "b731be72d0276e0582ba913035b5deb226d80e1fc13bf3980cb8e29e07da719a",
+  "source_verification_sha256": "07d22172b2cb030d05d762b69a8755cbc7ac366797527c2d3a9f5f01ec5a436f",
+  "pair_sha256": "05e5229c0d8b605107bd3b42575de7193d82991e0105e0272554fbc9c9704115",
+  "draws_sha256": "4eeaa2cf866cf3c58fd64e5ae015f404ac841e173fd05625cef63b06ac98f509",
+  "parents": {
+    "17": "878972bdf6a4eda2bafaa4a4ff5e6f794b6760f1bfea150d16cb6d9df5a666da",
+    "29": "d5a1ee95681f069109037c9c373bf2be4cb453bcc36839198eebe82453ec6e6a"
+  },
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": [
+    "fixed",
+    "refresh"
+  ],
+  "updates_each": 400,
+  "actual_candidate_budget": 1600,
+  "refresh_steps": [
+    0,
+    200
+  ],
+  "frozen_before_training": true,
+  "design": "Same367preferenceparent, samearchitecture/objectivesbotharms: main1,extra/current/future.25,positive24pitchCE.1,reference-relative24pitchpreference.5. Same77genuinepositivepaths/sourcecontexts and draws. Both arms generateALL77rawgreedy24 at0and200; onlyrefresh adopts actualsame16/AB16 negatives, retaining previous bank otherwise. Fixed keeps originalv366negativebank. Ownfrozen367parent always computesreference under updatednegative. No optimizer restart at200. Both arms collectsamequerycount/computework; negatives and their timingcontexts differ intentionally. Repetition-positive labels unchanged. Paths preservefullobservedprogress, no futurelabels in input. All source gates and55exact64tests retained. No testprompt inTRAIN, inferencepatch/cap/retrieval. Atmosttwo collectionrounds inthisfixedtrial, notperpetualautotraining.",
+  "installed": false
+}

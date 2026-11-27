@@ -1,0 +1,82 @@
+{
+  "complete": true,
+  "actual_candidate_updates": 1600,
+  "independent_cross_process_replay_updates": 1600,
+  "all_losses_tokens_rng_final_weights_optimizer_exact": true,
+  "all_initial_final_optimizer_archives_verified": 4,
+  "all_refresh_rollout_pairs_regenerated_exact": 14784,
+  "adopted_path_causal_contexts_independently_checked": 864,
+  "bank_coverage_by_round": {
+    "fixed-17": [
+      {
+        "step": 0,
+        "adopted": 0,
+        "bank_same16": 9,
+        "bank_AB16": 68
+      },
+      {
+        "step": 200,
+        "adopted": 0,
+        "bank_same16": 9,
+        "bank_AB16": 68
+      }
+    ],
+    "refresh-17": [
+      {
+        "step": 0,
+        "adopted": 7,
+        "bank_same16": 8,
+        "bank_AB16": 69
+      },
+      {
+        "step": 200,
+        "adopted": 0,
+        "bank_same16": 8,
+        "bank_AB16": 69
+      }
+    ],
+    "fixed-29": [
+      {
+        "step": 0,
+        "adopted": 0,
+        "bank_same16": 9,
+        "bank_AB16": 68
+      },
+      {
+        "step": 200,
+        "adopted": 0,
+        "bank_same16": 9,
+        "bank_AB16": 68
+      }
+    ],
+    "refresh-29": [
+      {
+        "step": 0,
+        "adopted": 5,
+        "bank_same16": 9,
+        "bank_AB16": 68
+      },
+      {
+        "step": 200,
+        "adopted": 6,
+        "bank_same16": 6,
+        "bank_AB16": 71
+      }
+    ]
+  },
+  "all_positive_source_contexts_and_targets_unchanged": true,
+  "own_parent_reference_models_unchanged": true,
+  "initial_preupdate_rollouts_exactly_match_between_arms": true,
+  "optimizer_state_persists_all400_steps": true,
+  "all_draws_TRAIN_only_and_exactly_rebuilt": true,
+  "independent_raw_curve_queries": 113088,
+  "max_curve_NLL_delta": 2.750635599291229e-07,
+  "independent_scalar_repeat_decisions": 2640,
+  "native_F5_pairs_checked": 17568,
+  "selected_native_pairs_regenerated_exact": 1056,
+  "exact64_pairs_checked": 14080,
+  "selected_exact64_pairs_regenerated_exact": 768,
+  "other_final_pairs_not_independently_regenerated": true,
+  "installed": false,
+  "musicality_verified": false
+}

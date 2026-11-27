@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-27",
+  "optimizer_updates": 0,
+  "implementation_sha256": "1b6a880f9ee8ac606b2124cbceb0389314d38d58aba71107b239f3521d649ad6",
+  "source_sha256": "9762f7a39ef9058e044746ae14c861aab0fbcf85e3fd1eca1be3b89a9079858d",
+  "future_sha256": "33eba038feacc4c9aee7d7ed59f353b64de029d94d60219356771d2296de911e",
+  "coverage_verification_sha256": "f870943b4355cdae0411e21b965b31f5b2cfbdd5e44c196e01afc73e01d8545c",
+  "counts_previously_described_v370": true,
+  "recipe": "Select ALL existingTRAINsourcepositions withverified24realfuture andatleasttwoobservedlastpitchesidentical. Retainbothactualnextpitchcontinuesandactualexit. No negative/model/testpitch/primerselection, no futurepatternfilter, no relabeling. Keep fullsourceinputandreal24future, authenticallowedlengths2/4/8/16. Thisisaderivedsubsetofsamesourceworks, notnewcorpusandnotclaimedadequatediversity. UnconsumedbyNN; later sampler/objective must be prospective. Source/editioncreditsandpersonalresearchlimitsretained.",
+  "installed": false
+}

@@ -1,0 +1,67 @@
+{
+  "complete": true,
+  "actual_candidate_updates": 1600,
+  "results": [
+    {
+      "label": "control-17",
+      "report": "repeat-coverage-v372-control-17.json"
+    },
+    {
+      "label": "coverage-17",
+      "report": "repeat-coverage-v372-coverage-17.json"
+    },
+    {
+      "label": "control-29",
+      "report": "repeat-coverage-v372-control-29.json"
+    },
+    {
+      "label": "coverage-29",
+      "report": "repeat-coverage-v372-coverage-29.json"
+    }
+  ],
+  "comparisons": [
+    {
+      "seed": 17,
+      "coverage_vs_control": {
+        "passes_no_regression": false,
+        "failures": [
+          "old/L1/correct",
+          "old/L2/correct",
+          "new/L1/NLL",
+          "greedy/short30/same8",
+          "greedy/short30/same8_touching_generated"
+        ]
+      },
+      "identical_token_traces": true,
+      "identical_rng_traces": true
+    },
+    {
+      "seed": 29,
+      "coverage_vs_control": {
+        "passes_no_regression": false,
+        "failures": [
+          "old/L1/NLL",
+          "old/L2/NLL",
+          "old/L16/correct",
+          "old/L16/NLL",
+          "new/L1/correct",
+          "new/L2/NLL",
+          "new/L16/correct",
+          "old/L16/background",
+          "sample/short30/same8",
+          "greedy/primary80/alternating8",
+          "greedy/short30/same8",
+          "sample/short30/same8_touching_generated",
+          "greedy/primary80/alternating8_touching_generated",
+          "greedy/short30/same8_touching_generated",
+          "greedy/short30/same24_touching_generated"
+        ]
+      },
+      "identical_token_traces": true,
+      "identical_rng_traces": true
+    }
+  ],
+  "independent_replay_pending": true,
+  "installed": false,
+  "musicality_verified": false
+}

@@ -1,0 +1,361 @@
+{
+  "complete": true,
+  "optimizer_updates": 0,
+  "implementation_sha256": "777fdf97538d56bb9bffb471f2d745e82953170401b48645dfc4b3b903b5f94a",
+  "source_data_sha256": "4a38ae45c4dce6eae3ba52875f8f8b07b3d10bdade12ea31a0e2021eb28708ec",
+  "coverage_protocol_sha256": "3d833748de5eb90c0575ff22d0f52119a818da32abae146cfd4b54244efa56ac",
+  "queries_total": 8748,
+  "selected_scalar_queries_independently_checked": 48,
+  "results": [
+    {
+      "label": "parent-17",
+      "parent_report_sha256": "878972bdf6a4eda2bafaa4a4ff5e6f794b6760f1bfea150d16cb6d9df5a666da",
+      "model_archive_sha256": "df99556cdd481bbf81a8f1f04271c54b5dc75f4cdeca5b95c22c1c9c02d0d336",
+      "queries": 1458,
+      "fit": {
+        "L2/repeat_exit": {
+          "n": 299,
+          "exact_pitch": 37,
+          "predicts_same": 95,
+          "pitch_nll": 2.971249900932695
+        },
+        "L2/repeat_continue": {
+          "n": 78,
+          "exact_pitch": 73,
+          "predicts_same": 73,
+          "pitch_nll": 0.8393462774081107
+        },
+        "L4/repeat_exit": {
+          "n": 297,
+          "exact_pitch": 57,
+          "predicts_same": 72,
+          "pitch_nll": 2.8035520105951965
+        },
+        "L4/repeat_continue": {
+          "n": 77,
+          "exact_pitch": 43,
+          "predicts_same": 43,
+          "pitch_nll": 1.6075489536508338
+        },
+        "L8/repeat_exit": {
+          "n": 289,
+          "exact_pitch": 56,
+          "predicts_same": 80,
+          "pitch_nll": 2.844119627840791
+        },
+        "L8/repeat_continue": {
+          "n": 75,
+          "exact_pitch": 68,
+          "predicts_same": 68,
+          "pitch_nll": 0.5277733564376831
+        },
+        "L16/repeat_exit": {
+          "n": 276,
+          "exact_pitch": 50,
+          "predicts_same": 69,
+          "pitch_nll": 2.9944214498003325
+        },
+        "L16/repeat_continue": {
+          "n": 67,
+          "exact_pitch": 56,
+          "predicts_same": 56,
+          "pitch_nll": 0.6610480752467776
+        }
+      },
+      "archive": "parent-17.json.gz",
+      "sha256": "8d55681346138d8887009bc7a1ed27597a8d61ad3f89ac3a5f1116fdc4c15720"
+    },
+    {
+      "label": "parent-29",
+      "parent_report_sha256": "d5a1ee95681f069109037c9c373bf2be4cb453bcc36839198eebe82453ec6e6a",
+      "model_archive_sha256": "b45d29c0a927d4e13ec5ba77a20b9869d80645d61875ae9efc95c16a7a9b0d7b",
+      "queries": 1458,
+      "fit": {
+        "L2/repeat_exit": {
+          "n": 299,
+          "exact_pitch": 44,
+          "predicts_same": 130,
+          "pitch_nll": 3.053309760564147
+        },
+        "L2/repeat_continue": {
+          "n": 78,
+          "exact_pitch": 75,
+          "predicts_same": 75,
+          "pitch_nll": 0.5715234000713397
+        },
+        "L4/repeat_exit": {
+          "n": 297,
+          "exact_pitch": 56,
+          "predicts_same": 92,
+          "pitch_nll": 2.843325427284947
+        },
+        "L4/repeat_continue": {
+          "n": 77,
+          "exact_pitch": 64,
+          "predicts_same": 64,
+          "pitch_nll": 0.9198326127869743
+        },
+        "L8/repeat_exit": {
+          "n": 289,
+          "exact_pitch": 57,
+          "predicts_same": 77,
+          "pitch_nll": 2.779778171163117
+        },
+        "L8/repeat_continue": {
+          "n": 75,
+          "exact_pitch": 70,
+          "predicts_same": 70,
+          "pitch_nll": 0.5694082095225652
+        },
+        "L16/repeat_exit": {
+          "n": 276,
+          "exact_pitch": 51,
+          "predicts_same": 70,
+          "pitch_nll": 2.741450656691323
+        },
+        "L16/repeat_continue": {
+          "n": 67,
+          "exact_pitch": 60,
+          "predicts_same": 60,
+          "pitch_nll": 0.8217829272651406
+        }
+      },
+      "archive": "parent-29.json.gz",
+      "sha256": "df8d6d24889bcba62576d74c1844c6d8620d4f0261a2cb7282bde1ba43d9f16f"
+    },
+    {
+      "label": "control-17",
+      "parent_report_sha256": "fb5827b4de019156c9741ae29eb29123efdfad7f41f79c8fcd7f3f698ccd0441",
+      "model_archive_sha256": "23ea95f6dc0ab4766a479d4ea011ec4cd5e83876b9238104194fa921abada39a",
+      "queries": 1458,
+      "fit": {
+        "L2/repeat_exit": {
+          "n": 299,
+          "exact_pitch": 44,
+          "predicts_same": 114,
+          "pitch_nll": 2.9245310911167426
+        },
+        "L2/repeat_continue": {
+          "n": 78,
+          "exact_pitch": 75,
+          "predicts_same": 75,
+          "pitch_nll": 0.6649082815035795
+        },
+        "L4/repeat_exit": {
+          "n": 297,
+          "exact_pitch": 56,
+          "predicts_same": 92,
+          "pitch_nll": 2.807448513379402
+        },
+        "L4/repeat_continue": {
+          "n": 77,
+          "exact_pitch": 45,
+          "predicts_same": 45,
+          "pitch_nll": 1.2954322192576024
+        },
+        "L8/repeat_exit": {
+          "n": 289,
+          "exact_pitch": 50,
+          "predicts_same": 97,
+          "pitch_nll": 2.836935059164222
+        },
+        "L8/repeat_continue": {
+          "n": 75,
+          "exact_pitch": 68,
+          "predicts_same": 68,
+          "pitch_nll": 0.5338234295447667
+        },
+        "L16/repeat_exit": {
+          "n": 276,
+          "exact_pitch": 54,
+          "predicts_same": 76,
+          "pitch_nll": 2.982136885703042
+        },
+        "L16/repeat_continue": {
+          "n": 67,
+          "exact_pitch": 56,
+          "predicts_same": 56,
+          "pitch_nll": 0.5959426509355431
+        }
+      },
+      "archive": "control-17.json.gz",
+      "sha256": "ab5e50cb3a2611d91d91ea988cc2038bc071b21f94ac0cf9349dabf531f11a89"
+    },
+    {
+      "label": "coverage-17",
+      "parent_report_sha256": "ec0ed8fbd7f56dfc1df302b1803860e5c7751bf0eff963ea8ae2c06b80cd2bc3",
+      "model_archive_sha256": "7a0dcb1613d143333e4a51cc4c49bac3f510d9d62c61d7d4affd34a2616d0461",
+      "queries": 1458,
+      "fit": {
+        "L2/repeat_exit": {
+          "n": 299,
+          "exact_pitch": 45,
+          "predicts_same": 112,
+          "pitch_nll": 2.8667533830256766
+        },
+        "L2/repeat_continue": {
+          "n": 78,
+          "exact_pitch": 75,
+          "predicts_same": 75,
+          "pitch_nll": 0.6126551116124178
+        },
+        "L4/repeat_exit": {
+          "n": 297,
+          "exact_pitch": 55,
+          "predicts_same": 99,
+          "pitch_nll": 2.697093440075515
+        },
+        "L4/repeat_continue": {
+          "n": 77,
+          "exact_pitch": 62,
+          "predicts_same": 62,
+          "pitch_nll": 1.0686611494460663
+        },
+        "L8/repeat_exit": {
+          "n": 289,
+          "exact_pitch": 59,
+          "predicts_same": 93,
+          "pitch_nll": 2.670834818874263
+        },
+        "L8/repeat_continue": {
+          "n": 75,
+          "exact_pitch": 71,
+          "predicts_same": 71,
+          "pitch_nll": 0.4853930334250132
+        },
+        "L16/repeat_exit": {
+          "n": 276,
+          "exact_pitch": 58,
+          "predicts_same": 68,
+          "pitch_nll": 2.679048189002535
+        },
+        "L16/repeat_continue": {
+          "n": 67,
+          "exact_pitch": 62,
+          "predicts_same": 62,
+          "pitch_nll": 0.46357190724351066
+        }
+      },
+      "archive": "coverage-17.json.gz",
+      "sha256": "95744bdb4f0c23174c14e526ba809e9eca4b194036bb50082894f9290895e08d"
+    },
+    {
+      "label": "control-29",
+      "parent_report_sha256": "7ff81eb0fe98b249d3c822108a80cd1a22ab1f6e3fa2c4e4fc8ed9417e630782",
+      "model_archive_sha256": "20f8eb6c68dce4130197320b63e20fdeb55efa827689f13e4a463075b29edbcb",
+      "queries": 1458,
+      "fit": {
+        "L2/repeat_exit": {
+          "n": 299,
+          "exact_pitch": 34,
+          "predicts_same": 132,
+          "pitch_nll": 3.028114830271456
+        },
+        "L2/repeat_continue": {
+          "n": 78,
+          "exact_pitch": 75,
+          "predicts_same": 75,
+          "pitch_nll": 0.507137057872919
+        },
+        "L4/repeat_exit": {
+          "n": 297,
+          "exact_pitch": 62,
+          "predicts_same": 89,
+          "pitch_nll": 2.770873687935598
+        },
+        "L4/repeat_continue": {
+          "n": 77,
+          "exact_pitch": 65,
+          "predicts_same": 65,
+          "pitch_nll": 0.870871061628515
+        },
+        "L8/repeat_exit": {
+          "n": 289,
+          "exact_pitch": 69,
+          "predicts_same": 81,
+          "pitch_nll": 2.6819147048936998
+        },
+        "L8/repeat_continue": {
+          "n": 75,
+          "exact_pitch": 68,
+          "predicts_same": 68,
+          "pitch_nll": 0.6827880515654882
+        },
+        "L16/repeat_exit": {
+          "n": 276,
+          "exact_pitch": 49,
+          "predicts_same": 75,
+          "pitch_nll": 2.7438525298907273
+        },
+        "L16/repeat_continue": {
+          "n": 67,
+          "exact_pitch": 60,
+          "predicts_same": 60,
+          "pitch_nll": 0.7251364969050706
+        }
+      },
+      "archive": "control-29.json.gz",
+      "sha256": "11bc68391610d204daf11e94d811bcedb5838881b7016ce38e81dc2e35ff3876"
+    },
+    {
+      "label": "coverage-29",
+      "parent_report_sha256": "f6760a7d15f6441e1a667385e183ed3675d23c6a3b0a1d9985679b895096867d",
+      "model_archive_sha256": "a77ba868365722d0897db0ccabb388ac569ad9f9730276fa4a91b9dcf603cd08",
+      "queries": 1458,
+      "fit": {
+        "L2/repeat_exit": {
+          "n": 299,
+          "exact_pitch": 37,
+          "predicts_same": 134,
+          "pitch_nll": 3.021142252312855
+        },
+        "L2/repeat_continue": {
+          "n": 78,
+          "exact_pitch": 75,
+          "predicts_same": 75,
+          "pitch_nll": 0.383105307053297
+        },
+        "L4/repeat_exit": {
+          "n": 297,
+          "exact_pitch": 57,
+          "predicts_same": 103,
+          "pitch_nll": 2.7238245139820405
+        },
+        "L4/repeat_continue": {
+          "n": 77,
+          "exact_pitch": 73,
+          "predicts_same": 73,
+          "pitch_nll": 0.6357349358595811
+        },
+        "L8/repeat_exit": {
+          "n": 289,
+          "exact_pitch": 67,
+          "predicts_same": 95,
+          "pitch_nll": 2.6751237174425158
+        },
+        "L8/repeat_continue": {
+          "n": 75,
+          "exact_pitch": 72,
+          "predicts_same": 72,
+          "pitch_nll": 0.4411406711737315
+        },
+        "L16/repeat_exit": {
+          "n": 276,
+          "exact_pitch": 54,
+          "predicts_same": 84,
+          "pitch_nll": 2.5812000427125157
+        },
+        "L16/repeat_continue": {
+          "n": 67,
+          "exact_pitch": 65,
+          "predicts_same": 65,
+          "pitch_nll": 0.4015239533314954
+        }
+      },
+      "archive": "coverage-29.json.gz",
+      "sha256": "f589175fc0b11ffa2e9929c9230fa525b2003358c0296944721db11fbdf88e2e"
+    }
+  ],
+  "scope": "TRAIN-only firstnextpitch onall1458authenticviews of377sourcepositions,6models. Real nextpitch, separatecontinue/exit, sameprediction diagnostic isnot exactexitcorrect. Batch128scalarchecks tolerance1e-5. No fitting/sampling/thresholdchange, no DEV/listening acceptance. Parent377positions alreadyordinaryTRAIN; new372objective addssequencecoverage.",
+  "installed": false
+}

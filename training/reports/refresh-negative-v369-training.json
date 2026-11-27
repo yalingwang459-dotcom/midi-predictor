@@ -1,0 +1,60 @@
+{
+  "complete": true,
+  "actual_candidate_updates": 1600,
+  "results": [
+    {
+      "label": "fixed-17",
+      "report": "refresh-negative-v369-fixed-17.json"
+    },
+    {
+      "label": "refresh-17",
+      "report": "refresh-negative-v369-refresh-17.json"
+    },
+    {
+      "label": "fixed-29",
+      "report": "refresh-negative-v369-fixed-29.json"
+    },
+    {
+      "label": "refresh-29",
+      "report": "refresh-negative-v369-refresh-29.json"
+    }
+  ],
+  "comparisons": [
+    {
+      "seed": 17,
+      "refresh_vs_fixed": {
+        "passes_no_regression": false,
+        "failures": [
+          "new/L1/correct",
+          "new/L1/NLL",
+          "new/L2/NLL",
+          "new/L16/NLL"
+        ]
+      },
+      "identical_token_traces": true,
+      "identical_rng_traces": true
+    },
+    {
+      "seed": 29,
+      "refresh_vs_fixed": {
+        "passes_no_regression": false,
+        "failures": [
+          "old/L1/correct",
+          "old/L1/NLL",
+          "old/L2/correct",
+          "old/L2/NLL",
+          "old/L16/NLL",
+          "greedy/primary80/alternating8",
+          "greedy/short30/same8",
+          "greedy/primary80/alternating8_touching_generated",
+          "greedy/short30/same8_touching_generated"
+        ]
+      },
+      "identical_token_traces": true,
+      "identical_rng_traces": true
+    }
+  ],
+  "independent_replay_pending": true,
+  "installed": false,
+  "musicality_verified": false
+}
