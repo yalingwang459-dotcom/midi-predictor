@@ -1,0 +1,131 @@
+{
+  "complete": true,
+  "optimizer_updates": 0,
+  "pairs": 2592,
+  "trace_sha256": "ae98c8c06a528596544e482ece7280ae62697e103cd88917e872dcd878a3d531",
+  "results": [
+    {
+      "label": "control-17-final",
+      "model_archive_sha256": "6b458f843c23f554627fe9a2176802e315469a3140bd120d8fbd899207705efd",
+      "summaries": {
+        "sample": {
+          "n": 12,
+          "generated_same8": 0,
+          "visible_same8": 6,
+          "visible_same24": 2,
+          "max_visible_same": 25
+        },
+        "greedy": {
+          "n": 6,
+          "generated_same8": 0,
+          "visible_same8": 2,
+          "visible_same24": 0,
+          "max_visible_same": 9
+        }
+      }
+    },
+    {
+      "label": "control-17-initial",
+      "model_archive_sha256": "6b458f843c23f554627fe9a2176802e315469a3140bd120d8fbd899207705efd",
+      "summaries": {
+        "sample": {
+          "n": 12,
+          "generated_same8": 0,
+          "visible_same8": 6,
+          "visible_same24": 2,
+          "max_visible_same": 25
+        },
+        "greedy": {
+          "n": 6,
+          "generated_same8": 0,
+          "visible_same8": 3,
+          "visible_same24": 1,
+          "max_visible_same": 25
+        }
+      }
+    },
+    {
+      "label": "expanded-17-final",
+      "model_archive_sha256": "3c26304bde108b3b1de9bb9f271dafcb64ff49eb47b292ca964d4cf2646fa8d7",
+      "summaries": {
+        "sample": {
+          "n": 12,
+          "generated_same8": 0,
+          "visible_same8": 6,
+          "visible_same24": 2,
+          "max_visible_same": 25
+        },
+        "greedy": {
+          "n": 6,
+          "generated_same8": 0,
+          "visible_same8": 3,
+          "visible_same24": 1,
+          "max_visible_same": 31
+        }
+      }
+    },
+    {
+      "label": "control-29-final",
+      "model_archive_sha256": "ab30bfa4a03973a919edda44ab59d3855eeca67d71c2aa2ad5f4b63379476966",
+      "summaries": {
+        "sample": {
+          "n": 12,
+          "generated_same8": 3,
+          "visible_same8": 7,
+          "visible_same24": 2,
+          "max_visible_same": 25
+        },
+        "greedy": {
+          "n": 6,
+          "generated_same8": 1,
+          "visible_same8": 2,
+          "visible_same24": 1,
+          "max_visible_same": 25
+        }
+      }
+    },
+    {
+      "label": "control-29-initial",
+      "model_archive_sha256": "ab30bfa4a03973a919edda44ab59d3855eeca67d71c2aa2ad5f4b63379476966",
+      "summaries": {
+        "sample": {
+          "n": 12,
+          "generated_same8": 1,
+          "visible_same8": 7,
+          "visible_same24": 2,
+          "max_visible_same": 25
+        },
+        "greedy": {
+          "n": 6,
+          "generated_same8": 0,
+          "visible_same8": 2,
+          "visible_same24": 0,
+          "max_visible_same": 10
+        }
+      }
+    },
+    {
+      "label": "expanded-29-final",
+      "model_archive_sha256": "479d8ccdaf65fcd6724bbf8a9389f17feb262db72d1350d755b7ec3e1eed8502",
+      "summaries": {
+        "sample": {
+          "n": 12,
+          "generated_same8": 3,
+          "visible_same8": 6,
+          "visible_same24": 2,
+          "max_visible_same": 25
+        },
+        "greedy": {
+          "n": 6,
+          "generated_same8": 0,
+          "visible_same8": 1,
+          "visible_same24": 0,
+          "max_visible_same": 9
+        }
+      }
+    }
+  ],
+  "last16_alias_for_prefix16_and24_verified": true,
+  "scope": "Alias is a representation limitation, not proof of sole cause. Timing feedback can change histories. No successor labels were invented and no model/notes altered. Prefix24alreadycontains24same notes; visible flags measure runs touching at least one generated note, not prefix-only runs.",
+  "installed": false
+}

@@ -1,0 +1,64 @@
+{
+  "date": "2026-11-26",
+  "scope": "Personal-research TRAIN-only reuse/admission, not new repertoire or fresh holdout. Entire collections/all editions remain TRAIN; never split their other movements into DEV.",
+  "groups": [
+    "BachCPE:Wq132-H562",
+    "CavalliniE:ThirtyCaprices:complete-collection-all-editions",
+    "KoppraschG:Op6:complete-collection",
+    "QuantzJJ:Capricio:Gieddes-I17-mu6310.0860",
+    "SittH:Op32:complete-collection-all-editions"
+  ],
+  "sources": [
+    {
+      "path": "training/research-archives/studio-solo-flute-v239/candidates.json.gz",
+      "sha256": "45f11a05b334d6931686d7ed980250992379a86bdf81fb5febfa95452147e405"
+    },
+    {
+      "path": "training/research-archives/studio-horn-spans-v251/candidates.json.gz",
+      "sha256": "4bbbda5284f301d042df481d82075a3b3e5807d056d43a81d50062e5efe9af68"
+    },
+    {
+      "path": "training/research-archives/studio-repertoire-v205/candidates.json.gz",
+      "sha256": "ef442475d73e90e1fb79b12a91e045e4215c29a3600f1620281601e71fe3dd44"
+    },
+    {
+      "path": "training/research-archives/studio-clarinet-v250/candidates.json.gz",
+      "sha256": "fa78c87de5408914fc037f6f1a0b9445ec526845df9278a7775a8abf993d3c8f"
+    }
+  ],
+  "verification_reports": [
+    {
+      "path": "training/reports/studio-solo-flute-v239-verification.json",
+      "sha256": "f55c40d340cdb14b13f0a5c5e190b3183097a08aa501d35190ba4ca9e4c315cb"
+    },
+    {
+      "path": "training/reports/studio-horn-spans-v251-verification.json",
+      "sha256": "9733558258c56a48ba9155589020e417c69157b366d243f6c2f29a850bbe6c83"
+    },
+    {
+      "path": "training/reports/studio-clarinet-v249-v250-verification.json",
+      "sha256": "520d0d8e2a7de81603a1737d573f70e16b847ffd6d7436517cc733f8b5420e72"
+    }
+  ],
+  "excluded_groups": {
+    "ArbanJB:Method:first-studies-all-editions": 50
+  },
+  "protected_groups_disjoint": true,
+  "source_contract": "CPE/Quantz and Kopprasch use previously verified contiguous tie-free notation-observer spans with default velocity; Sitt/Cavallini use whole accepted monophonic compiled performance outputs. Mixed observation contracts disclosed; no source-symbol/performance equivalence or aesthetic-gold claim. All source rational durations/gaps/concert pitches preserved. No cross-span stitching, extra terminal successor or removal of chords/grace attacks.",
+  "rights": "Original BY-SA2.5/3 editions and PD-declared Cavallini headers/credits remain archived. Explicitly personal research, no production/commercial-weight clearance. Earlier source exposure/transfer evaluation known; no newly-blind claim. Sitt TRAIN-candidate now explicitly admitted, Arban reserved outputs excluded.",
+  "vocabulary": "Append only classes present in these new TRAIN targets; preserve original18duration/11wait semantic row IDs. No DEV labels used for class selection. Both controls/candidates share union. New output rows initialize weight0/bias-8, new duration embedding0; full initial state archived.",
+  "positions_sha256": "9762f7a39ef9058e044746ae14c861aab0fbcf85e3fd1eca1be3b89a9079858d",
+  "vocabulary_sha256": "0e02e5a1428c2486cd65ed02d26554fc4e05137fad250b8c21f51d0866b310da",
+  "implementation_sha256": "e1e38931b31dc8b2c1a1a51b8427c71df46912d35516ace85a85273eff21dc98",
+  "positions": 19783,
+  "counts": {
+    "BachCPE:Wq132-H562": 296,
+    "QuantzJJ:Capricio:Gieddes-I17-mu6310.0860": 617,
+    "KoppraschG:Op6:complete-collection": 11304,
+    "SittH:Op32:complete-collection-all-editions": 3998,
+    "CavalliniE:ThirtyCaprices:complete-collection-all-editions": 3568
+  },
+  "models_loaded": false,
+  "optimizer_updates": 0,
+  "installed": false
+}

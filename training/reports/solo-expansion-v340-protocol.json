@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-26",
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": [
+    "control",
+    "expanded"
+  ],
+  "updates_each": 1152,
+  "lr": 0.0001,
+  "batch": 72,
+  "parents": {
+    "17": "b97123ac0e4f6fe7ee68bb7976a855740de317e8626bc534ceec50b93aa5fd95",
+    "29": "e55113b53e86c91efbe67324a6c0edd030720369ed083b16783c0e7526c533ea"
+  },
+  "dataset_preparation_sha256": "277db50b1f5facc554de9a85c3a29cffd791a05572e3056be585185c169b542f",
+  "source_verification_sha256": "3fa4d3f70117ab37c29bad9c5d44ef36ccf035e24d781eb5aa9ba1837fcd19fa",
+  "draws_sha256": "d2425cdf243643cbd1292fbe56b546b159e7cc61fc477b0c0daf45d140524225",
+  "implementation_sha256": "bc6779e3446ab6408249bfebf8bfcd78aa94454ddaabe949580b7c5bc6bb35c8",
+  "visible_metric_sha256": "641ea225b406bcc2f5a3c5b86ca179bb9c39c45fcc25b4a08d96846d693aa161",
+  "vocabulary_sha256": "ee0ce54fe5cc42fd5a35e68fd6148f4692b3d0e7ef85ec7724dbf548678cd316",
+  "initialization": "Same v338width256parent and appended TRAINonly19duration/18wait vocabulary in both arms. Preserve all old semantic rows/weights exactly. Extra outputweight0/bias-8 and durationembedding0. Initial timing probabilities can change due new categories, so initial expanded-vocab source/native baseline is measured; no claim exact parent sampling.",
+  "sampler": "Common vocal24 + Torinesi6 + authentic old exit/continue replay24. Control extra18Torinesi; expanded replaces only those18with full-position permutation over19783solo targets. Same requested-length counts3/length in extra18. All new source positions seen at leastonce in20736draws per expanded run; not sixviewsperposition/complete convergence.",
+  "objective": "Both same pitchCE+.25(durationCE+waitCE+intervalAuxCE), raw all128pitch decoding and positive-duration classes. No repeats banned/repaired, no hidden future inputs. No new sampler tuning.",
+  "evaluation": "All oldDEV/oldTRAINL16strata/newsoloTRAINL16fits, fixed110sample+55uniquegreedy x24notes. New visible metrics include prefix tails touching generated notes; exclude prefix-only runs. Source/visible metrics, old exact-repeat retention and all timing labels stay inspectable; no new blind/cross-style/Mac proof.",
+  "gates": "Against initial expanded-vocab parent and matched control: oldDEVpitchcorrect/NLL/cohorts and generated/visibleSame8/AB8/Same24 no worse; oldTRAINexit>=70%/genuine>=90% and background not worse. NewsoloL16TRAINaccuracy gain>=2pp over initial and matchedcontrol for bothseeds; TRAINgain not musicality. No automatic promotion; earlier v329genuine reference remains unresolved.",
+  "frozen_before_training": true,
+  "installed": false
+}

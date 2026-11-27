@@ -1,0 +1,108 @@
+{
+  "complete": true,
+  "independent_cross_process_replay_updates": 4608,
+  "actual_candidate_updates": 4608,
+  "source_position_sampler_verified": {
+    "17": {
+      "new_queries": 20736,
+      "unique_positions": 19783,
+      "minimum": 1,
+      "maximum": 2,
+      "context_views_not_all_six": true
+    },
+    "29": {
+      "new_queries": 20736,
+      "unique_positions": 19783,
+      "minimum": 1,
+      "maximum": 2,
+      "context_views_not_all_six": true
+    }
+  },
+  "initial_and_final_native_pairs_structurally_checked": 23760,
+  "selected_pairs_regenerated_exact": 864,
+  "other_pairs_not_independently_regenerated": true,
+  "full_initial_final_optimizer_archives_verified": 4,
+  "prefix_visible_statistics_independently_verified": true,
+  "all_source_and_gates_recomputed": true,
+  "results": [
+    {
+      "label": "control-17",
+      "all_training_replayed_cross_process_exact": true,
+      "all_source_and_gates_verified": true,
+      "patterns": {
+        "sample": {
+          "n": 110,
+          "direction8": 8,
+          "primitive_period4": 0,
+          "max_visible_same": 13
+        },
+        "greedy": {
+          "n": 55,
+          "direction8": 30,
+          "primitive_period4": 1,
+          "max_visible_same": 25
+        }
+      }
+    },
+    {
+      "label": "expanded-17",
+      "all_training_replayed_cross_process_exact": true,
+      "all_source_and_gates_verified": true,
+      "patterns": {
+        "sample": {
+          "n": 110,
+          "direction8": 12,
+          "primitive_period4": 0,
+          "max_visible_same": 8
+        },
+        "greedy": {
+          "n": 55,
+          "direction8": 49,
+          "primitive_period4": 0,
+          "max_visible_same": 11
+        }
+      }
+    },
+    {
+      "label": "control-29",
+      "all_training_replayed_cross_process_exact": true,
+      "all_source_and_gates_verified": true,
+      "patterns": {
+        "sample": {
+          "n": 110,
+          "direction8": 7,
+          "primitive_period4": 0,
+          "max_visible_same": 8
+        },
+        "greedy": {
+          "n": 55,
+          "direction8": 30,
+          "primitive_period4": 1,
+          "max_visible_same": 10
+        }
+      }
+    },
+    {
+      "label": "expanded-29",
+      "all_training_replayed_cross_process_exact": true,
+      "all_source_and_gates_verified": true,
+      "patterns": {
+        "sample": {
+          "n": 110,
+          "direction8": 10,
+          "primitive_period4": 0,
+          "max_visible_same": 12
+        },
+        "greedy": {
+          "n": 55,
+          "direction8": 35,
+          "primitive_period4": 0,
+          "max_visible_same": 12
+        }
+      }
+    }
+  ],
+  "pattern_scope": "Exploratory pattern descriptions, not musicality acceptance.",
+  "installed": false,
+  "musicality_verified": false
+}

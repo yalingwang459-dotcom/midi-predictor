@@ -1,0 +1,59 @@
+{
+  "complete": true,
+  "actual_candidate_updates": 4608,
+  "independent_replay_pending": true,
+  "new_source_positions": 19783,
+  "results": [
+    {
+      "label": "control-17",
+      "report": "solo-expansion-v340-control-17.json"
+    },
+    {
+      "label": "expanded-17",
+      "report": "solo-expansion-v340-expanded-17.json"
+    },
+    {
+      "label": "control-29",
+      "report": "solo-expansion-v340-control-29.json"
+    },
+    {
+      "label": "expanded-29",
+      "report": "solo-expansion-v340-expanded-29.json"
+    }
+  ],
+  "comparisons": [
+    {
+      "seed": 17,
+      "expanded_vs_control": {
+        "passes_no_regression": false,
+        "failures": [
+          "old/L16/correct",
+          "old/L16/repeat_continue",
+          "old/L16/repeat_exit"
+        ]
+      },
+      "new_solo_TRAIN_accuracy": 0.30389728554819795,
+      "control_solo_TRAIN_accuracy": 0.22943941768184806,
+      "initial_solo_TRAIN_accuracy": 0.2299449021887479,
+      "TRAINgain_atleast2pp": true
+    },
+    {
+      "seed": 29,
+      "expanded_vs_control": {
+        "passes_no_regression": false,
+        "failures": [
+          "old/L2/correct",
+          "old/L16/repeat_continue",
+          "greedy/short30/same8",
+          "greedy/short30/same8_touching_generated"
+        ]
+      },
+      "new_solo_TRAIN_accuracy": 0.31648384977000454,
+      "control_solo_TRAIN_accuracy": 0.23510084415912652,
+      "initial_solo_TRAIN_accuracy": 0.24050952838295506,
+      "TRAINgain_atleast2pp": true
+    }
+  ],
+  "installed": false,
+  "musicality_verified": false
+}
