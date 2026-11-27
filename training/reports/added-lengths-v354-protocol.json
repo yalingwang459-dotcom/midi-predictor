@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-27",
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": [
+    "eight",
+    "sparse"
+  ],
+  "updates_each": 600,
+  "lr": 0.0001,
+  "extra_fullnote_weight": 0.25,
+  "preparation_sha256": "40858a453164ba1213d843a6ef98c9d80940ebe4ef0c8add9104c511549a4039",
+  "implementation_sha256": "bc85799bcb2fbdafa29d91603a61de8004766bf04063b8c552b6cc9f432a7a35",
+  "baseline_report_sha256": "34840291a9561a1ae099605f96f1cb18eb96a6a853d8078596e80a5aaafbaa24",
+  "baseline_curve_sha256": "8a527859e0248fac1708b21e84dfe53b0c77f9617352c7bf7e76b476118855b6",
+  "inherited_gate_sha256": "68cd2c8b3e909fec9900ead1896a940c2ebb36dcbcc84a8ff3eccecf7408f5c6",
+  "frozen_before_candidate_training": true,
+  "design": "Both same v338initials, first600expandedv340 main72 unchanged fullweight1, plus extra18same sourcepositions from TRAINhistories16long,6perdomain. Control suffix8, sparse genuine5,6,7,9..15 matched144extra note tokens perstep. Same main andextra fullnote objective, extra coefficient.25, no teacher/self-feedback/artificial targets/inference change. Gradientclipping can still couple components; mainweightpreserved does not guarantee unchanged learned behavior. Perstepseed354000+step.",
+  "gates": "Allv351source/native/F5/sparsecurve gates including2ppgain andNLLnotworse vsinitial ANDmatchedcontrol bothdomains/seeds. Explicit zero model-created24-note same runs across ordinary sample/greedy traces, not only F5; keep reasonable repeats. DEV/views reused, no blind/Mac/listening/commercialapproval or automaticinstallation.",
+  "installed": false
+}

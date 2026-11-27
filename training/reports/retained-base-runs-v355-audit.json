@@ -1,0 +1,209 @@
+{
+  "complete": true,
+  "optimizer_updates": 0,
+  "descriptive_post_training": true,
+  "implementation_sha256": "6accd7997555fd131fb8b47fc28adfc246236382e8c9e5d764217189431ac746",
+  "case_protocol_sha256": "d7d2e83ecde2f0d8688730eaaad9a96fa7b81307e81ddf700d5a1907ea4eeefb",
+  "results": [
+    {
+      "seed": 17,
+      "arm": "eight",
+      "policy": "sample",
+      "n": 110,
+      "native_archive_sha256": "938059c934e60732960a13879805931ee06fb155bc6972c309d795e7eae06bc9",
+      "max_generated_same": 8,
+      "model_created24_failures": []
+    },
+    {
+      "seed": 17,
+      "arm": "eight",
+      "policy": "greedy",
+      "n": 55,
+      "native_archive_sha256": "938059c934e60732960a13879805931ee06fb155bc6972c309d795e7eae06bc9",
+      "max_generated_same": 6,
+      "model_created24_failures": []
+    },
+    {
+      "seed": 17,
+      "arm": "sparse",
+      "policy": "sample",
+      "n": 110,
+      "native_archive_sha256": "2998f9e068a631505115582c7cb1006743ea6c36f5e1be3e1e86a0d954171f3f",
+      "max_generated_same": 8,
+      "model_created24_failures": []
+    },
+    {
+      "seed": 17,
+      "arm": "sparse",
+      "policy": "greedy",
+      "n": 55,
+      "native_archive_sha256": "2998f9e068a631505115582c7cb1006743ea6c36f5e1be3e1e86a0d954171f3f",
+      "max_generated_same": 24,
+      "model_created24_failures": [
+        {
+          "name": "short2-input9-stream17",
+          "suite": "short30",
+          "prefix_pitches": [
+            60,
+            60
+          ],
+          "generated_pitches": [
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60
+          ],
+          "model_created_same_run": 24,
+          "combined_same_run": 26,
+          "same_case_eight_control_generated_pitches": [
+            60,
+            60,
+            62,
+            64,
+            65,
+            67,
+            69,
+            70,
+            72,
+            74,
+            72,
+            74,
+            76,
+            74,
+            72,
+            74,
+            76,
+            77,
+            79,
+            81,
+            82,
+            84,
+            85,
+            87
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 29,
+      "arm": "eight",
+      "policy": "sample",
+      "n": 110,
+      "native_archive_sha256": "23423577d1e09edb93793688ca59071319d40b28eab45571e59936df4723aa35",
+      "max_generated_same": 10,
+      "model_created24_failures": []
+    },
+    {
+      "seed": 29,
+      "arm": "eight",
+      "policy": "greedy",
+      "n": 55,
+      "native_archive_sha256": "23423577d1e09edb93793688ca59071319d40b28eab45571e59936df4723aa35",
+      "max_generated_same": 10,
+      "model_created24_failures": []
+    },
+    {
+      "seed": 29,
+      "arm": "sparse",
+      "policy": "sample",
+      "n": 110,
+      "native_archive_sha256": "99700de3e4c0f16fc8a2ce7ea6b337819b4694e02d1383cd974dda9549c9a6a2",
+      "max_generated_same": 10,
+      "model_created24_failures": []
+    },
+    {
+      "seed": 29,
+      "arm": "sparse",
+      "policy": "greedy",
+      "n": 55,
+      "native_archive_sha256": "99700de3e4c0f16fc8a2ce7ea6b337819b4694e02d1383cd974dda9549c9a6a2",
+      "max_generated_same": 24,
+      "model_created24_failures": [
+        {
+          "name": "short2-input9-stream17",
+          "suite": "short30",
+          "prefix_pitches": [
+            60,
+            60
+          ],
+          "generated_pitches": [
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60
+          ],
+          "model_created_same_run": 24,
+          "combined_same_run": 26,
+          "same_case_eight_control_generated_pitches": [
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            62,
+            64,
+            66,
+            67,
+            69,
+            70,
+            72,
+            74,
+            75,
+            74,
+            72,
+            70,
+            69,
+            67
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "Exhaustive archived ordinary sample/greedy cases for all4v354models. New model notes counted independently of supplied prefix. No training or revised preregistered gates; any such failure rejects musical qualification.",
+  "installed": false
+}

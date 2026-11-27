@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-27",
+  "implementation_sha256": "b6f921cf20df4d60ec716f6c18eb91b5edde41d2f4ec0bfbfe14595d546e6136",
+  "crop_helper_sha256": "82cd9c5692648497d5ef814f7d39a3026533d069dca2cf3e1de40e4b2de08d83",
+  "draws_sha256": "d2425cdf243643cbd1292fbe56b546b159e7cc61fc477b0c0daf45d140524225",
+  "baseline_sha256": "34840291a9561a1ae099605f96f1cb18eb96a6a853d8078596e80a5aaafbaa24",
+  "curve_baseline_sha256": "8a527859e0248fac1708b21e84dfe53b0c77f9617352c7bf7e76b476118855b6",
+  "steps": 600,
+  "design": "Original first600expandedv340main72 inputs/targets kept exactly, fullweight1. Add18 genuineTRAIN fullhistory16positions,6perdomainold/new/solo; control suffix8each, broad sparse lengths5,6,7,9..15 plus6extra5and2extra6 shuffled. Both addedqueries18 and actualnote tokens144eachbatch; main untouched. No teacher/self-feedback/fabricatedtarget. Added views use original fullnote true labels; same lastobservednote, so interval label remains correct.",
+  "frozen_before_candidate_training": true,
+  "installed": false
+}
