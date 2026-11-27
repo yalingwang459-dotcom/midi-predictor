@@ -1,0 +1,62 @@
+{
+  "complete": true,
+  "actual_candidate_updates": 1600,
+  "results": [
+    {
+      "label": "imitation-17",
+      "report": "trajectory-preference-v367-imitation-17.json"
+    },
+    {
+      "label": "preference-17",
+      "report": "trajectory-preference-v367-preference-17.json"
+    },
+    {
+      "label": "imitation-29",
+      "report": "trajectory-preference-v367-imitation-29.json"
+    },
+    {
+      "label": "preference-29",
+      "report": "trajectory-preference-v367-preference-29.json"
+    }
+  ],
+  "comparisons": [
+    {
+      "seed": 17,
+      "preference_vs_imitation": {
+        "passes_no_regression": false,
+        "failures": [
+          "old/L1/NLL",
+          "old/L16/correct",
+          "old/L16/NLL",
+          "new/L1/correct",
+          "new/L1/NLL",
+          "new/L16/correct",
+          "old/L16/repeat_continue",
+          "old/L16/repeat_exit"
+        ]
+      },
+      "identical_token_traces": true,
+      "identical_rng_traces": true
+    },
+    {
+      "seed": 29,
+      "preference_vs_imitation": {
+        "passes_no_regression": false,
+        "failures": [
+          "old/L2/correct",
+          "old/L16/correct",
+          "old/L16/NLL",
+          "new/L1/correct",
+          "new/L2/correct",
+          "old/L16/background",
+          "old/L16/repeat_continue"
+        ]
+      },
+      "identical_token_traces": true,
+      "identical_rng_traces": true
+    }
+  ],
+  "independent_replay_pending": true,
+  "installed": false,
+  "musicality_verified": false
+}

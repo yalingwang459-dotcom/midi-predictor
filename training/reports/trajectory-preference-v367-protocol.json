@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-27",
+  "implementation_sha256": "b731be72d0276e0582ba913035b5deb226d80e1fc13bf3980cb8e29e07da719a",
+  "parents": {
+    "17": "bf8e09d7261da31d7b0dbb750d846c6757198d3912aa7ac0aae0555e379341a9",
+    "29": "dd8f04e6c70be050e1e0bb1b29fc66f31de95023950023bdb85bfb3bd3625810"
+  },
+  "pair_sha256": "05e5229c0d8b605107bd3b42575de7193d82991e0105e0272554fbc9c9704115",
+  "pair_verification_sha256": "07d22172b2cb030d05d762b69a8755cbc7ac366797527c2d3a9f5f01ec5a436f",
+  "draws_sha256": "eb2fb48f43424dea7020dda0ddb86525418651c3e6ba83faf12bae8dad07ecf5",
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": [
+    "imitation",
+    "preference"
+  ],
+  "updates_each": 400,
+  "total_candidate_updates": 1600,
+  "frozen_before_training": true,
+  "design": "Both arms same existing forecast architecture, main72+extra18+5source queries and future auxiliary.25. Both add .1 mean real-positive24 pitch CE. Treatment adds .5 softplus(-((sumpos-sumneg)-(ownfrozenparent sumpos-sumneg))/24). Shared77 offpolicy actual model negatives, references ownseed. No fabricatednegative labels. All24 contexts causal; last16 plus fullobserved branch progress; pitch-only path loss avoids augmented timing-vocabulary OOV. Trajectory forwards eval with gradient, ordinary forwards train. Identical batches dropout seeds tokencounts and optimizer. Weak corpus preference not human musicality. Fixed400steps no earlyselection or refreshing.",
+  "gates": "Prior TRAIN70/90,source retention,F5same8zero,ordinarysame24zero,all55exact64same24zero,AB8nonregression. Also matchedcontrol comparisons required before efficacy. No inference repair/retrieval/cap; no Studio update.",
+  "installed": false
+}

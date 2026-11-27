@@ -1,0 +1,60 @@
+{
+  "complete": true,
+  "optimizer_updates": 0,
+  "protocol_sha256": "2ea5235efb7712bc33e0622d4bfe7b55dcdbbb712f550ecef6f1e86774614259",
+  "results": {
+    "17": {
+      "archive": "pairs-17.json.gz",
+      "sha256": "197bed335560455f5baae85be850ab0edb7b544b5405dc66f9eda342c88dd72c",
+      "counts": {
+        "BachCPE:Wq132-H562": 16,
+        "CavalliniE:ThirtyCaprices:complete-collection-all-editions": 16,
+        "KoppraschG:Op6:complete-collection": 16,
+        "QuantzJJ:Capricio:Gieddes-I17-mu6310.0860": 10,
+        "SittH:Op32:complete-collection-all-editions": 5
+      },
+      "attempts": {
+        "BachCPE:Wq132-H562": 369,
+        "CavalliniE:ThirtyCaprices:complete-collection-all-editions": 126,
+        "KoppraschG:Op6:complete-collection": 116,
+        "QuantzJJ:Capricio:Gieddes-I17-mu6310.0860": 511,
+        "SittH:Op32:complete-collection-all-editions": 512
+      },
+      "pairs": 63,
+      "same16_pairs": 2,
+      "same16_groups": [
+        "BachCPE:Wq132-H562"
+      ],
+      "passes_coverage": false
+    },
+    "29": {
+      "archive": "pairs-29.json.gz",
+      "sha256": "1483cf127181315288826d84b6a7f7605a748c98b98e6d27f67191be7665f097",
+      "counts": {
+        "BachCPE:Wq132-H562": 16,
+        "CavalliniE:ThirtyCaprices:complete-collection-all-editions": 16,
+        "KoppraschG:Op6:complete-collection": 16,
+        "QuantzJJ:Capricio:Gieddes-I17-mu6310.0860": 16,
+        "SittH:Op32:complete-collection-all-editions": 9
+      },
+      "attempts": {
+        "BachCPE:Wq132-H562": 172,
+        "CavalliniE:ThirtyCaprices:complete-collection-all-editions": 111,
+        "KoppraschG:Op6:complete-collection": 90,
+        "QuantzJJ:Capricio:Gieddes-I17-mu6310.0860": 263,
+        "SittH:Op32:complete-collection-all-editions": 508
+      },
+      "pairs": 73,
+      "same16_pairs": 7,
+      "same16_groups": [
+        "BachCPE:Wq132-H562",
+        "KoppraschG:Op6:complete-collection",
+        "SittH:Op32:complete-collection-all-editions"
+      ],
+      "passes_coverage": true
+    }
+  },
+  "all_coverage_pass": false,
+  "installed": false,
+  "musicality_verified": false
+}

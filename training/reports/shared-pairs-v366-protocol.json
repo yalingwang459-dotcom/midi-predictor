@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-27",
+  "optimizer_updates": 0,
+  "implementation_sha256": "ff2ef5c3927e5d6e4d3020903c312a214a3fb16d021aee5750b48502f9b9526c",
+  "input_preparation_sha256": "3a0e97da9a544aa5746bd54e3d80756cfa325e10d460aa2d5c1d4e474e9fc430",
+  "scope": "New shared-dataset design, not a claim v365per-seed coverage passed. Pool both frozenparents observednegatives, deduplicate sourceposition/length/shift/scale, prioritize realmodel same16 thenlongestrun/hash, cap2peroriginalposition and16pergroup. No inventednegative or changedpositive. Both future training seeds use exactly this SAME pool; ownreference likelihoods can differ. Same8unique/group +4unisonpairs/2groups criteria retained. Different parents need not each generate every bad example.",
+  "min_unique_pairs_per_group": 8,
+  "min_same16_pairs": 4,
+  "min_same16_groups": 2,
+  "frozen_before_combined_coverage_query": true,
+  "installed": false
+}

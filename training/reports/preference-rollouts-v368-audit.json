@@ -1,0 +1,60 @@
+{
+  "complete": true,
+  "optimizer_updates": 0,
+  "implementation_sha256": "421e1b1ccf9445843336e46dad1eec7198d1dacd220fdddeb8264bae6073f036",
+  "source_training_summary_sha256": "97f30180bf9cd73e093cef80b0cf25eac70c3b48a577e1e6513574423d742bd3",
+  "pair_sha256": "05e5229c0d8b605107bd3b42575de7193d82991e0105e0272554fbc9c9704115",
+  "scope": "All77TRAINqueries, same greedy24 engine no repair. Descriptive read-only full rollout versus fixed mined negative. Not independent DEV/listening pass, no extra training or selection. All trajectories regenerated now; fixed score terms recomputed, source identities verifiedv366.",
+  "results": [
+    {
+      "label": "imitation-17",
+      "TRAIN_queries": 77,
+      "fresh_same16": 1,
+      "fresh_AB16": 21,
+      "fresh_any_loop": 22,
+      "fresh_loop_changed_from_mined_negative": 11,
+      "unchanged_pitch_trajectory": 11,
+      "TRAIN_relative_margin": 0.19136994637476354,
+      "archive": "imitation-17.json.gz",
+      "sha256": "588616cf4110575b2a8c10768a8a7c35f4d6bf4b122e4d7e83f2ea15bf3e5158"
+    },
+    {
+      "label": "preference-17",
+      "TRAIN_queries": 77,
+      "fresh_same16": 0,
+      "fresh_AB16": 7,
+      "fresh_any_loop": 7,
+      "fresh_loop_changed_from_mined_negative": 7,
+      "unchanged_pitch_trajectory": 0,
+      "TRAIN_relative_margin": 5.140112173247647,
+      "archive": "preference-17.json.gz",
+      "sha256": "27576c102fd0a55be60256f08481962cefd9d857bc807b73c27b71edc355f813"
+    },
+    {
+      "label": "imitation-29",
+      "TRAIN_queries": 77,
+      "fresh_same16": 0,
+      "fresh_AB16": 25,
+      "fresh_any_loop": 25,
+      "fresh_loop_changed_from_mined_negative": 13,
+      "unchanged_pitch_trajectory": 12,
+      "TRAIN_relative_margin": 0.3122835484739278,
+      "archive": "imitation-29.json.gz",
+      "sha256": "43c4b0ca9530226898f6b79081d1020442d059f94e446ed15bc87aa6a1d72786"
+    },
+    {
+      "label": "preference-29",
+      "TRAIN_queries": 77,
+      "fresh_same16": 1,
+      "fresh_AB16": 4,
+      "fresh_any_loop": 5,
+      "fresh_loop_changed_from_mined_negative": 5,
+      "unchanged_pitch_trajectory": 0,
+      "TRAIN_relative_margin": 4.374839847738093,
+      "archive": "preference-29.json.gz",
+      "sha256": "b2d27571322505314ccd9fda5ce5eacbed8b96370696ceed678ab0572d15bbbb"
+    }
+  ],
+  "installed": false,
+  "musicality_verified": false
+}

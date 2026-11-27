@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-27",
+  "optimizer_updates": 0,
+  "implementation_sha256": "ccb69750b03ca2c411faa0cb3433309e5552791f59f96543512771a76dd9d2db",
+  "source_sha256": "9762f7a39ef9058e044746ae14c861aab0fbcf85e3fd1eca1be3b89a9079858d",
+  "future_data_sha256": "d8ad93d7576e0c8885db682c99f2aebbd1aec3e4a1882d2899fb9f8bac0a04cf",
+  "parents": {
+    "17": "bf8e09d7261da31d7b0dbb750d846c6757198d3912aa7ac0aae0555e379341a9",
+    "29": "dd8f04e6c70be050e1e0bb1b29fc66f31de95023950023bdb85bfb3bd3625810"
+  },
+  "shifts": [
+    -12,
+    -7,
+    -5,
+    -2,
+    0,
+    2,
+    5,
+    7,
+    12
+  ],
+  "time_scales": [
+    "1/2",
+    "1",
+    "2"
+  ],
+  "lengths": [
+    2,
+    4,
+    8,
+    16
+  ],
+  "max_bases_per_group": 64,
+  "max_candidates_per_group": 512,
+  "max_selected_pairs_per_group": 16,
+  "max_pairs_per_original_position": 2,
+  "min_unique_pairs_per_group": 8,
+  "min_same16_pairs_per_seed": 4,
+  "min_groups_with_same16_per_seed": 2,
+  "design": "AllTRAINsamefivegroups, verified24realfuture notes, fullprefixavailable, noArban/DEV/testprimers or test-specificpitch. Transpose ALLpast+future pitches bysameoffset, scale ALLdurations/gaps bysamepositivefactor. No modulo pitchwrapping, no changed intervals or rhythmratios; this is dataaugmentation, not newpieces/originaltiming. Mixed source voices allmodeledasinst1. Line/positionhashroundrobin then augmentationhashroundrobin, fixed512cap. Frozenparent greedy24negative selected onlysame16/AB16 versus sourcepositivewithoutthatpattern. Strongpattern-based weakpreference, not arbitrarynegativeornext-noteoracle. Preservev360eight-pairs-per-group condition AND add explicitunisoncoverage; no gate relaxation. Laterpathloss may score pitches only: augmented timing need not be output-vocab class.",
+  "frozen_before_mining": true,
+  "installed": false
+}
