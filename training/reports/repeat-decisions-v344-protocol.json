@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-27",
+  "purpose": "Additional descriptive repeat/change confusion audit. Frozen after v343training began, before this candidate-cohort audit; not a replacement preregistered gate. High legitimate-repeat recall can be trivial if exits also stay same.",
+  "input_protocol_sha256": "2f5e343dca174015cb73bda60a8045826458384d0f597fd42d550bf2ba1b31ed",
+  "implementation_sha256": "7e705798d6df08eaae5d3dd6417cd54d46ce84499727417ef161f33901945c9c",
+  "cohorts": "L16 repeat_continue vs repeat_exit, separately for oldTRAIN/oldDEV/newTRAIN/newDEV/soloTRAIN. All true labels are source next-note equality, not model-generated gold. Report TP/FN/FP/TN and exact exit pitch separately; missing class means no balanced-accuracy/F1 claim.",
+  "optimizer_updates": 0,
+  "installed": false
+}

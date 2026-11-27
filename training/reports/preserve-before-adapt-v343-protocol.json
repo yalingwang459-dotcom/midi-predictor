@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-27",
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": {
+    "control": 0.0,
+    "preserve": 1.0
+  },
+  "updates_each": 1152,
+  "lr": 0.0001,
+  "batch": 72,
+  "design": "Both start from source-capable v329relative teacher, canonically widened128to256 and TRAIN-only timing union19/18. Full initial state stored and independently regenerated. Same1152expandedv340batches, same supervised objective and oldTRAINnon-exitKL coefficient0/1 as v342. Source ability is present BEFORE adaptation; this is not recovery from v340forgotten students.",
+  "teacher_selection": "Known oldDEVgenuine strengths63/63and62/63, but teacher native outputs fail. Reused DEV guides this research hypothesis, not new blind evidence. No claim teacher is a usable music model. Anchors remain13803TRAIN-onlylongvocalqueries; no DEV/F5/newsolo teacher rows.",
+  "numerical_preflight": "Initial student/teacher cached logprob difference<3e-5, meanKLabs<1e-6; initial oldDEVgenuinecorrect matches teacher. New timing classes alter normalization, initial complete-note output baseline explicitly measured. No cap, repair, hierarchy, inference teacher or reranking.",
+  "gates": "Retain initial oldDEVcorrect/NLL/cohorts/generated+visibleloops, oldTRAINexit>=70%/genuine>=90%/background, newsoloTRAINgain>=2pp, F5visiblecountsnotworse. Compare preserve vs matchedcontrol, and report v340/v342 references separately. Local passes not music/blind/Mac/commercial qualification; no automatic promotion.",
+  "starting_teachers": {
+    "17": {
+      "teacher_archive_sha256": "a6059654a805b535e7f79dc763bd296b07983d55c069fc1b6f739f98957cce81",
+      "cache_sha256": "41a21003dc03df5d789c3b7bed5341ff32a0a4f8268b66b16e90ea3680358351",
+      "rows": 13803,
+      "max_live_logprob_error": 0.0
+    },
+    "29": {
+      "teacher_archive_sha256": "7c2a8775a11dbc16af5ae91ce0fe316a83bfadcdca422f147ddf979566c8955e",
+      "cache_sha256": "0dbeb1123d3f27799ad0651740e6cd75d3473e18385a926f6080e058efa7167e",
+      "rows": 13803,
+      "max_live_logprob_error": 0.0
+    }
+  },
+  "draws_sha256": "d2425cdf243643cbd1292fbe56b546b159e7cc61fc477b0c0daf45d140524225",
+  "vocabulary_sha256": "ee0ce54fe5cc42fd5a35e68fd6148f4692b3d0e7ef85ec7724dbf548678cd316",
+  "source_implementation_sha256": "bc6779e3446ab6408249bfebf8bfcd78aa94454ddaabe949580b7c5bc6bb35c8",
+  "training_function_sha256": "53a088a9777ff2ad3b0f7363f813cc961ab31d418905a7d5b0cc5a8004c11df8",
+  "widening_sha256": "7c8fda447a839b35f3216c88be7c00f8e6b58b082e4ad0516a9f3b1668becac6",
+  "implementation_sha256": "ea24a1028edea4acc28b72e5c8961dc3b8b1699f23f63fc92374f285926f11e5",
+  "frozen_before_training": true,
+  "installed": false
+}

@@ -1,0 +1,60 @@
+{
+  "complete": true,
+  "actual_candidate_updates": 4608,
+  "independent_replay_pending": true,
+  "results": [
+    {
+      "label": "control-17",
+      "report": "preserve-before-adapt-v343-control-17.json"
+    },
+    {
+      "label": "preserve-17",
+      "report": "preserve-before-adapt-v343-preserve-17.json"
+    },
+    {
+      "label": "control-29",
+      "report": "preserve-before-adapt-v343-control-29.json"
+    },
+    {
+      "label": "preserve-29",
+      "report": "preserve-before-adapt-v343-preserve-29.json"
+    }
+  ],
+  "comparisons": [
+    {
+      "seed": 17,
+      "preserve_vs_control": {
+        "passes_no_regression": false,
+        "failures": [
+          "new/L1/correct",
+          "new/L1/NLL",
+          "new/L2/correct",
+          "new/L16/correct",
+          "old/L16/repeat_exit",
+          "greedy/primary80/alternating8",
+          "greedy/short30/same8",
+          "greedy/short30/alternating8",
+          "greedy/primary80/alternating8_touching_generated",
+          "greedy/short30/same8_touching_generated",
+          "greedy/short30/alternating8_touching_generated"
+        ]
+      }
+    },
+    {
+      "seed": 29,
+      "preserve_vs_control": {
+        "passes_no_regression": false,
+        "failures": [
+          "old/L1/correct",
+          "new/L1/correct",
+          "new/L2/NLL",
+          "new/L16/correct",
+          "new/L16/NLL",
+          "old/L16/repeat_exit"
+        ]
+      }
+    }
+  ],
+  "installed": false,
+  "musicality_verified": false
+}
