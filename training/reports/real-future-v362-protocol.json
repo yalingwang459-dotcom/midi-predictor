@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-27",
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": [
+    "control",
+    "future"
+  ],
+  "updates_each": 600,
+  "implementation_sha256": "4a691c276f2e17000f33313388c71bd53d51b68eeebd6cfeb6e89fd36edb4f1d",
+  "model_sha256": "04f02391e8c016b3f245e261e8c6e08ad6825c8b4d9d1fe3032c90abfef931e9",
+  "preparation_sha256": "d8ad93d7576e0c8885db682c99f2aebbd1aec3e4a1882d2899fb9f8bac0a04cf",
+  "draws_sha256": "e81ee4262c925dbc8cbd8c485b0d1e6f81f66f1bab0ba414715e787d25726b76",
+  "parents": {
+    "17": "2560ce07d244486790b042f9fe76283895c628d97775fbb31283c5f7a6a2845a",
+    "29": "fc6e0c532e781be34a9522a31a3836ea25a514f46b59994fb197aa435ee428ee"
+  },
+  "lr": 0.0001,
+  "auxiliary_coefficient": 0.25,
+  "horizons": [
+    2,
+    4,
+    8,
+    16
+  ],
+  "frozen_before_candidate_training": true,
+  "design": "Same358progressparent, main72fullweight1 plus identical18sparseextraweight.25. Add5authenticcurrentqueries/step,onepergroup, lengths2/4/8/16, samecurrentfullnoteCEweight.25botharms. Samefutureheads initialized fromparentintervalhead,botharmscomputefutureCE; onlyfuturearmadds.25meanCEofrealnext2/4/8/16pitch, relativetoCURRENTobservedanchor, nofutureinputs. Futureheadweightdecay0; controlheadsremaininitial. Inference usesexistingfirstpitch/duration/wait heads only, nofutureplanning/search/repair.",
+  "prior": "Revisits v113/v191 and older future-note auxiliary ideas in current complete-note/data lineage; not newmethod or guaranteed cure. v360fivegroupnegativepreference coverage failed; no preference training or relaxednegativecriterion. This new objective uses unfiltered genuinefuturelabels instead.",
+  "gates": "Keep ownparent andmatchedcontrol source/NLL/cohorts,TRAINexit>=70%/continue>=90%,F5generatedSame8zero,noordinarygenerated24;all55EXACTtimedprefixes64stepmusthavezero24same. Curvesnonregressionreported,notnewblindtest. AuxiliaryTRAINfitisnotmusicalquality. NoautomaticStudio/Mac/commercialapproval.",
+  "installed": false
+}

@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-27",
+  "optimizer_updates": 0,
+  "implementation_sha256": "888c85578cea5ddeab2ea22015346044822ed5d4e42d8a9b03ea36d5cac39c6b",
+  "source_sha256": "9762f7a39ef9058e044746ae14c861aab0fbcf85e3fd1eca1be3b89a9079858d",
+  "vocab_sha256": "ee0ce54fe5cc42fd5a35e68fd6148f4692b3d0e7ef85ec7724dbf548678cd316",
+  "parents": {
+    "17": "2560ce07d244486790b042f9fe76283895c628d97775fbb31283c5f7a6a2845a",
+    "29": "fc6e0c532e781be34a9522a31a3836ea25a514f46b59994fb197aa435ee428ee"
+  },
+  "horizon": 24,
+  "max_positions_per_group": 64,
+  "lengths": [
+    2,
+    4,
+    8,
+    16
+  ],
+  "max_pairs_per_group": 16,
+  "min_pairs_per_group": 8,
+  "design": "Only admittedsoloTRAIN fivegroups, neverArban/DEV/testprefixes. Link24real targets by exact(group,line,target_index+j), verify overlappingpast/fullnotedurations/gaps/pitches. Source-positive cannot contain same16/AB16. Frozen358progressparent greedily produces24notes from exact sourcepast suffix2/4/8/16. Mine only modelnegative same16 orAB16; prefer authentic source continuation as weak corpus+user-pattern preference, not unique musical gold. Deterministic group/line roundrobin positionselection, fixed limit; no test-specific pitch or transposition. Both future training arms must share samepairs. Related v35trajectory margin failed in older representation; no newalgorithm/cure claim.",
+  "frozen_before_mining": true,
+  "installed": false
+}

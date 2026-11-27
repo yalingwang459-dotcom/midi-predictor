@@ -1,0 +1,53 @@
+{
+  "complete": true,
+  "actual_candidate_updates": 2400,
+  "independent_replay_pending": true,
+  "results": [
+    {
+      "label": "control-17",
+      "report": "real-future-v362-control-17.json"
+    },
+    {
+      "label": "future-17",
+      "report": "real-future-v362-future-17.json"
+    },
+    {
+      "label": "control-29",
+      "report": "real-future-v362-control-29.json"
+    },
+    {
+      "label": "future-29",
+      "report": "real-future-v362-future-29.json"
+    }
+  ],
+  "comparisons": [
+    {
+      "seed": 17,
+      "future_vs_control": {
+        "passes_no_regression": false,
+        "failures": [
+          "old/L2/NLL",
+          "old/L16/correct",
+          "new/L1/NLL",
+          "old/L16/background"
+        ]
+      },
+      "per_step_rng_end_states_equal": true
+    },
+    {
+      "seed": 29,
+      "future_vs_control": {
+        "passes_no_regression": false,
+        "failures": [
+          "old/L2/NLL",
+          "greedy/short30/same8",
+          "greedy/short30/same8_touching_generated",
+          "greedy/short30/same24_touching_generated"
+        ]
+      },
+      "per_step_rng_end_states_equal": true
+    }
+  ],
+  "installed": false,
+  "musicality_verified": false
+}
