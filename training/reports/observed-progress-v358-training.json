@@ -1,0 +1,102 @@
+{
+  "complete": true,
+  "actual_candidate_updates": 2400,
+  "independent_replay_pending": true,
+  "results": [
+    {
+      "label": "zero-17",
+      "report": "observed-progress-v358-zero-17.json"
+    },
+    {
+      "label": "progress-17",
+      "report": "observed-progress-v358-progress-17.json"
+    },
+    {
+      "label": "zero-29",
+      "report": "observed-progress-v358-zero-29.json"
+    },
+    {
+      "label": "progress-29",
+      "report": "observed-progress-v358-progress-29.json"
+    }
+  ],
+  "comparisons": [
+    {
+      "seed": 17,
+      "progress_vs_zero": {
+        "passes_no_regression": false,
+        "failures": [
+          "old/L1/NLL",
+          "old/L2/correct",
+          "old/L2/NLL",
+          "old/L16/NLL",
+          "new/L2/NLL",
+          "new/L16/NLL"
+        ]
+      },
+      "sparse_curve_progress_vs_zero": {
+        "old": {
+          "n": 12400,
+          "after_correct": 3201,
+          "before_correct": 3183,
+          "accuracy_gain": 0.0014516129032258066,
+          "after_nll": 2.335533238072549,
+          "before_nll": 2.3339637928624306,
+          "gain_at_least2pp": true,
+          "nll_not_worse": false
+        },
+        "new": {
+          "n": 5270,
+          "after_correct": 1252,
+          "before_correct": 1251,
+          "accuracy_gain": 0.00018975332068311195,
+          "after_nll": 2.457761144185654,
+          "before_nll": 2.4570182807531484,
+          "gain_at_least2pp": true,
+          "nll_not_worse": false
+        }
+      },
+      "per_step_rng_end_states_equal": true
+    },
+    {
+      "seed": 29,
+      "progress_vs_zero": {
+        "passes_no_regression": false,
+        "failures": [
+          "old/L1/NLL",
+          "old/L2/NLL",
+          "old/L16/correct",
+          "old/L16/NLL",
+          "new/L2/NLL",
+          "new/L16/NLL",
+          "old/L16/background"
+        ]
+      },
+      "sparse_curve_progress_vs_zero": {
+        "old": {
+          "n": 12400,
+          "after_correct": 3024,
+          "before_correct": 3030,
+          "accuracy_gain": -0.0004838709677419355,
+          "after_nll": 2.34600580523091,
+          "before_nll": 2.345223226239604,
+          "gain_at_least2pp": false,
+          "nll_not_worse": false
+        },
+        "new": {
+          "n": 5270,
+          "after_correct": 1243,
+          "before_correct": 1242,
+          "accuracy_gain": 0.00018975332068311195,
+          "after_nll": 2.4548307871230413,
+          "before_nll": 2.4543759955853166,
+          "gain_at_least2pp": true,
+          "nll_not_worse": false
+        }
+      },
+      "per_step_rng_end_states_equal": true
+    }
+  ],
+  "installed": false,
+  "musicality_verified": false
+}

@@ -1,0 +1,2878 @@
+{
+  "complete": true,
+  "optimizer_updates": 0,
+  "new_sampled_notes": 0,
+  "pitch_duration_wait_queries_verified": 5280,
+  "results": [
+    {
+      "label": "eight-17",
+      "archive": "eight-17.json.gz",
+      "sha256": "5c9f5e5fe516b60c0485c635be79a7f4d187447fa91a2af66f86b0436acdd3d4",
+      "queries": 1320,
+      "exact_state_cycle_cases": 5,
+      "fixed_point_cases": 0,
+      "C4": {
+        "name": "short2-input9-stream17",
+        "suite": "short30",
+        "prefix_pitches": [
+          60,
+          60
+        ],
+        "first_repeated_state": null,
+        "steps": [
+          {
+            "step": 0,
+            "input_length": 2,
+            "input_sha256": "1d1737d8fd8136cf63f8690e75a499d6309aa45c5d4ae45af952c3fa454ca317",
+            "next_input_sha256": "2f8c062257b8d161c281e89aac16bb2169278c67a4750ff58e0101a7ca725e17",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.49978187680244446,
+            "change_probability": 0.5002181529998779,
+            "top5_pitches": [
+              60,
+              65,
+              62,
+              72,
+              57
+            ],
+            "top5_probabilities": [
+              0.49978187680244446,
+              0.10440316051244736,
+              0.07805202156305313,
+              0.04280858114361763,
+              0.0333482101559639
+            ],
+            "top1_margin": 0.3953787088394165,
+            "entropy_nats": 2.062075614929199,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 1,
+            "input_length": 3,
+            "input_sha256": "2f8c062257b8d161c281e89aac16bb2169278c67a4750ff58e0101a7ca725e17",
+            "next_input_sha256": "496d24af7fbd39c619801c2120c0c3c1a8ca54846b7b5025be6a80f763b3e23b",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.40616124868392944,
+            "change_probability": 0.5938387513160706,
+            "top5_pitches": [
+              60,
+              65,
+              62,
+              48,
+              64
+            ],
+            "top5_probabilities": [
+              0.40616124868392944,
+              0.16503450274467468,
+              0.15357500314712524,
+              0.08728834241628647,
+              0.05390283092856407
+            ],
+            "top1_margin": 0.24112674593925476,
+            "entropy_nats": 1.9924043416976929,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 2,
+            "input_length": 4,
+            "input_sha256": "496d24af7fbd39c619801c2120c0c3c1a8ca54846b7b5025be6a80f763b3e23b",
+            "next_input_sha256": "d8383714be324b38f3bc2bfb7e84aaa14a09725b857fdf06591ad3ad9058bca3",
+            "exact_fixed_point": false,
+            "pitch": 62,
+            "last_pitch": 60,
+            "repeat_probability": 0.206181138753891,
+            "change_probability": 0.7938188314437866,
+            "top5_pitches": [
+              62,
+              65,
+              60,
+              48,
+              64
+            ],
+            "top5_probabilities": [
+              0.2905680239200592,
+              0.21366678178310394,
+              0.206181138753891,
+              0.11207009106874466,
+              0.07859190553426743
+            ],
+            "top1_margin": 0.07690124213695526,
+            "entropy_nats": 1.9659444093704224,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 3,
+            "input_length": 5,
+            "input_sha256": "d8383714be324b38f3bc2bfb7e84aaa14a09725b857fdf06591ad3ad9058bca3",
+            "next_input_sha256": "9ee80cd4a90980769bd55d9bbda23e97e1934d6c8ff589c2fa1cb7294339297e",
+            "exact_fixed_point": false,
+            "pitch": 64,
+            "last_pitch": 62,
+            "repeat_probability": 0.05325539782643318,
+            "change_probability": 0.9467446208000183,
+            "top5_pitches": [
+              64,
+              63,
+              65,
+              62,
+              58
+            ],
+            "top5_probabilities": [
+              0.3321129381656647,
+              0.3299870789051056,
+              0.10322610288858414,
+              0.05325539782643318,
+              0.04988342523574829
+            ],
+            "top1_margin": 0.002125859260559082,
+            "entropy_nats": 1.8259061574935913,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 4,
+            "input_length": 6,
+            "input_sha256": "9ee80cd4a90980769bd55d9bbda23e97e1934d6c8ff589c2fa1cb7294339297e",
+            "next_input_sha256": "90589991627ffa84459b9c087bb1633f8d25345253208352bae4ab431179d832",
+            "exact_fixed_point": false,
+            "pitch": 65,
+            "last_pitch": 64,
+            "repeat_probability": 0.027611952275037766,
+            "change_probability": 0.9723880290985107,
+            "top5_pitches": [
+              65,
+              66,
+              62,
+              67,
+              60
+            ],
+            "top5_probabilities": [
+              0.5778473019599915,
+              0.10970601439476013,
+              0.10044142603874207,
+              0.08024516701698303,
+              0.06578812003135681
+            ],
+            "top1_margin": 0.4681412875652313,
+            "entropy_nats": 1.4857206344604492,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 5,
+            "input_length": 7,
+            "input_sha256": "90589991627ffa84459b9c087bb1633f8d25345253208352bae4ab431179d832",
+            "next_input_sha256": "b98fa39eb76eb2b02de5fb1731a1687d9c3bf7d3eb2ae79f377c72cbec411f48",
+            "exact_fixed_point": false,
+            "pitch": 67,
+            "last_pitch": 65,
+            "repeat_probability": 0.067161425948143,
+            "change_probability": 0.9328385591506958,
+            "top5_pitches": [
+              67,
+              65,
+              64,
+              69,
+              62
+            ],
+            "top5_probabilities": [
+              0.7580716013908386,
+              0.067161425948143,
+              0.05244717374444008,
+              0.024393882602453232,
+              0.024031279608607292
+            ],
+            "top1_margin": 0.6909101605415344,
+            "entropy_nats": 1.0938600301742554,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 6,
+            "input_length": 8,
+            "input_sha256": "b98fa39eb76eb2b02de5fb1731a1687d9c3bf7d3eb2ae79f377c72cbec411f48",
+            "next_input_sha256": "f64b4815cbe3a4dfe1bc3b9c73c83cc9db4a80467ef5cdfdf65291dd73c3a815",
+            "exact_fixed_point": false,
+            "pitch": 69,
+            "last_pitch": 67,
+            "repeat_probability": 0.07227221131324768,
+            "change_probability": 0.9277278184890747,
+            "top5_pitches": [
+              69,
+              68,
+              67,
+              70,
+              65
+            ],
+            "top5_probabilities": [
+              0.5755788087844849,
+              0.08218991011381149,
+              0.07227221131324768,
+              0.05324101820588112,
+              0.050044529139995575
+            ],
+            "top1_margin": 0.4933888912200928,
+            "entropy_nats": 1.6782615184783936,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 7,
+            "input_length": 9,
+            "input_sha256": "f64b4815cbe3a4dfe1bc3b9c73c83cc9db4a80467ef5cdfdf65291dd73c3a815",
+            "next_input_sha256": "8399ad7b0fde974ec5cd55a5fc3fe279ca66c705eef5f20707efc28c8facf323",
+            "exact_fixed_point": false,
+            "pitch": 70,
+            "last_pitch": 69,
+            "repeat_probability": 0.12557806074619293,
+            "change_probability": 0.8744219541549683,
+            "top5_pitches": [
+              70,
+              72,
+              71,
+              69,
+              67
+            ],
+            "top5_probabilities": [
+              0.28630539774894714,
+              0.14255082607269287,
+              0.13768643140792847,
+              0.12557806074619293,
+              0.08125868439674377
+            ],
+            "top1_margin": 0.14375457167625427,
+            "entropy_nats": 2.171414375305176,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 8,
+            "input_length": 10,
+            "input_sha256": "8399ad7b0fde974ec5cd55a5fc3fe279ca66c705eef5f20707efc28c8facf323",
+            "next_input_sha256": "4a729d890df2652fafb62fe32e9d3bba2c70d5d243e7eb69bdc5c28882520e60",
+            "exact_fixed_point": false,
+            "pitch": 72,
+            "last_pitch": 70,
+            "repeat_probability": 0.021619345992803574,
+            "change_probability": 0.9783806800842285,
+            "top5_pitches": [
+              72,
+              69,
+              67,
+              71,
+              74
+            ],
+            "top5_probabilities": [
+              0.6481097340583801,
+              0.15890467166900635,
+              0.055751699954271317,
+              0.036925289779901505,
+              0.0227349940687418
+            ],
+            "top1_margin": 0.4892050623893738,
+            "entropy_nats": 1.326824426651001,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 9,
+            "input_length": 11,
+            "input_sha256": "4a729d890df2652fafb62fe32e9d3bba2c70d5d243e7eb69bdc5c28882520e60",
+            "next_input_sha256": "70e57270554a43d84bba3ae266ca81673c6bb07ecae61ab74137ef97b607cb53",
+            "exact_fixed_point": false,
+            "pitch": 74,
+            "last_pitch": 72,
+            "repeat_probability": 0.01909131556749344,
+            "change_probability": 0.9809086918830872,
+            "top5_pitches": [
+              74,
+              70,
+              73,
+              69,
+              75
+            ],
+            "top5_probabilities": [
+              0.3728313446044922,
+              0.20549173653125763,
+              0.15382255613803864,
+              0.08508942276239395,
+              0.03486188128590584
+            ],
+            "top1_margin": 0.16733960807323456,
+            "entropy_nats": 1.9316010475158691,
+            "duration_quarters": "1/4",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 10,
+            "input_length": 12,
+            "input_sha256": "70e57270554a43d84bba3ae266ca81673c6bb07ecae61ab74137ef97b607cb53",
+            "next_input_sha256": "d4ed54bd9839d425a124932956ef77b8478d2646b59a405bc455f37facf34d69",
+            "exact_fixed_point": false,
+            "pitch": 72,
+            "last_pitch": 74,
+            "repeat_probability": 0.01388354878872633,
+            "change_probability": 0.9861164689064026,
+            "top5_pitches": [
+              72,
+              75,
+              76,
+              70,
+              71
+            ],
+            "top5_probabilities": [
+              0.3095926344394684,
+              0.27697989344596863,
+              0.20212648808956146,
+              0.060492634773254395,
+              0.050534188747406006
+            ],
+            "top1_margin": 0.032612740993499756,
+            "entropy_nats": 1.8285001516342163,
+            "duration_quarters": "1/4",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 11,
+            "input_length": 13,
+            "input_sha256": "d4ed54bd9839d425a124932956ef77b8478d2646b59a405bc455f37facf34d69",
+            "next_input_sha256": "94859adb23b3eb8ebaec2b3267c04ffdd52bf1f9d0a3f8deb3406168e780549b",
+            "exact_fixed_point": false,
+            "pitch": 74,
+            "last_pitch": 72,
+            "repeat_probability": 0.029736466705799103,
+            "change_probability": 0.9702635407447815,
+            "top5_pitches": [
+              74,
+              70,
+              69,
+              71,
+              72
+            ],
+            "top5_probabilities": [
+              0.2771797776222229,
+              0.2669081687927246,
+              0.17699818313121796,
+              0.14193369448184967,
+              0.029736466705799103
+            ],
+            "top1_margin": 0.010271608829498291,
+            "entropy_nats": 1.882447361946106,
+            "duration_quarters": "1/4",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 12,
+            "input_length": 14,
+            "input_sha256": "94859adb23b3eb8ebaec2b3267c04ffdd52bf1f9d0a3f8deb3406168e780549b",
+            "next_input_sha256": "03a487cd0457d4359758aaf8affbb62bd9e8cccdd66e9e2e95dc77351b974191",
+            "exact_fixed_point": false,
+            "pitch": 76,
+            "last_pitch": 74,
+            "repeat_probability": 0.03096267394721508,
+            "change_probability": 0.9690373539924622,
+            "top5_pitches": [
+              76,
+              72,
+              75,
+              71,
+              67
+            ],
+            "top5_probabilities": [
+              0.621130645275116,
+              0.10590263456106186,
+              0.07642731815576553,
+              0.032405346632003784,
+              0.03200715035200119
+            ],
+            "top1_margin": 0.5152280330657959,
+            "entropy_nats": 1.5129591226577759,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 13,
+            "input_length": 15,
+            "input_sha256": "03a487cd0457d4359758aaf8affbb62bd9e8cccdd66e9e2e95dc77351b974191",
+            "next_input_sha256": "eba4341203070a791356d35e8e3f1276ecb5e1c1b429af5a6cf0fee17fd59362",
+            "exact_fixed_point": false,
+            "pitch": 74,
+            "last_pitch": 76,
+            "repeat_probability": 0.015988798812031746,
+            "change_probability": 0.984011173248291,
+            "top5_pitches": [
+              74,
+              77,
+              73,
+              78,
+              72
+            ],
+            "top5_probabilities": [
+              0.6927453279495239,
+              0.11916154623031616,
+              0.0417608879506588,
+              0.0415959358215332,
+              0.031274620443582535
+            ],
+            "top1_margin": 0.5735837817192078,
+            "entropy_nats": 1.2272361516952515,
+            "duration_quarters": "1/4",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 14,
+            "input_length": 16,
+            "input_sha256": "eba4341203070a791356d35e8e3f1276ecb5e1c1b429af5a6cf0fee17fd59362",
+            "next_input_sha256": "d1bd29139f6d3e48fac518fb5493a70d8914f6da5bef16cb44470937f2abe8c7",
+            "exact_fixed_point": false,
+            "pitch": 72,
+            "last_pitch": 74,
+            "repeat_probability": 0.0555419921875,
+            "change_probability": 0.9444580078125,
+            "top5_pitches": [
+              72,
+              73,
+              76,
+              74,
+              70
+            ],
+            "top5_probabilities": [
+              0.5211605429649353,
+              0.16929991543293,
+              0.07434443384408951,
+              0.0555419921875,
+              0.03313549607992172
+            ],
+            "top1_margin": 0.3518606424331665,
+            "entropy_nats": 1.714173436164856,
+            "duration_quarters": "1/4",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 15,
+            "input_length": 16,
+            "input_sha256": "d1bd29139f6d3e48fac518fb5493a70d8914f6da5bef16cb44470937f2abe8c7",
+            "next_input_sha256": "264d2e5930585328bbe8c5b95da8179395df12c9cfc4b9fe9a5ec3b6a00fdf29",
+            "exact_fixed_point": false,
+            "pitch": 74,
+            "last_pitch": 72,
+            "repeat_probability": 0.008656412363052368,
+            "change_probability": 0.99134361743927,
+            "top5_pitches": [
+              74,
+              70,
+              71,
+              69,
+              67
+            ],
+            "top5_probabilities": [
+              0.36342790722846985,
+              0.23027318716049194,
+              0.18691231310367584,
+              0.10034415125846863,
+              0.020559806376695633
+            ],
+            "top1_margin": 0.1331547200679779,
+            "entropy_nats": 1.807713270187378,
+            "duration_quarters": "1/4",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 16,
+            "input_length": 16,
+            "input_sha256": "264d2e5930585328bbe8c5b95da8179395df12c9cfc4b9fe9a5ec3b6a00fdf29",
+            "next_input_sha256": "6922f7216ea713e68846f7d5fd5542b9cc622eba3bc556ba9b4956595c8a6ad5",
+            "exact_fixed_point": false,
+            "pitch": 76,
+            "last_pitch": 74,
+            "repeat_probability": 0.008762740530073643,
+            "change_probability": 0.9912372827529907,
+            "top5_pitches": [
+              76,
+              72,
+              75,
+              70,
+              67
+            ],
+            "top5_probabilities": [
+              0.40002313256263733,
+              0.22795423865318298,
+              0.21172350645065308,
+              0.039021819829940796,
+              0.0273332167416811
+            ],
+            "top1_margin": 0.17206889390945435,
+            "entropy_nats": 1.7019332647323608,
+            "duration_quarters": "1/4",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 17,
+            "input_length": 16,
+            "input_sha256": "6922f7216ea713e68846f7d5fd5542b9cc622eba3bc556ba9b4956595c8a6ad5",
+            "next_input_sha256": "64b766ed26f5d963ca052dacda898eea3b242124065b466a4097b9473c88a1c9",
+            "exact_fixed_point": false,
+            "pitch": 77,
+            "last_pitch": 76,
+            "repeat_probability": 0.005641547963023186,
+            "change_probability": 0.994358479976654,
+            "top5_pitches": [
+              77,
+              74,
+              78,
+              72,
+              73
+            ],
+            "top5_probabilities": [
+              0.3666304051876068,
+              0.35461559891700745,
+              0.08823425322771072,
+              0.06008277088403702,
+              0.04229250177741051
+            ],
+            "top1_margin": 0.012014806270599365,
+            "entropy_nats": 1.6726166009902954,
+            "duration_quarters": "1/4",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 18,
+            "input_length": 16,
+            "input_sha256": "64b766ed26f5d963ca052dacda898eea3b242124065b466a4097b9473c88a1c9",
+            "next_input_sha256": "40932ad1776e5df187167d7563f2c2f29cd2b02db7f6445092b482a01a9e2958",
+            "exact_fixed_point": false,
+            "pitch": 79,
+            "last_pitch": 77,
+            "repeat_probability": 0.026007937267422676,
+            "change_probability": 0.9739920496940613,
+            "top5_pitches": [
+              79,
+              76,
+              74,
+              65,
+              77
+            ],
+            "top5_probabilities": [
+              0.5877252817153931,
+              0.1826922595500946,
+              0.06629523634910583,
+              0.027732305228710175,
+              0.026007937267422676
+            ],
+            "top1_margin": 0.40503302216529846,
+            "entropy_nats": 1.5256894826889038,
+            "duration_quarters": "1/4",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 19,
+            "input_length": 16,
+            "input_sha256": "40932ad1776e5df187167d7563f2c2f29cd2b02db7f6445092b482a01a9e2958",
+            "next_input_sha256": "7e9aea128989afa67af99fe58743f293a40d94413387c46e1f37167ed0120a03",
+            "exact_fixed_point": false,
+            "pitch": 81,
+            "last_pitch": 79,
+            "repeat_probability": 0.014128078706562519,
+            "change_probability": 0.9858719110488892,
+            "top5_pitches": [
+              81,
+              77,
+              80,
+              76,
+              75
+            ],
+            "top5_probabilities": [
+              0.5310094356536865,
+              0.19847899675369263,
+              0.07842335850000381,
+              0.07793430238962173,
+              0.01869073696434498
+            ],
+            "top1_margin": 0.3325304388999939,
+            "entropy_nats": 1.6072343587875366,
+            "duration_quarters": "1/4",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 20,
+            "input_length": 16,
+            "input_sha256": "7e9aea128989afa67af99fe58743f293a40d94413387c46e1f37167ed0120a03",
+            "next_input_sha256": "4253a1da73bb4095ed6acea314b9fd7ab49fd1af3aa85186193006307cc5096b",
+            "exact_fixed_point": false,
+            "pitch": 82,
+            "last_pitch": 81,
+            "repeat_probability": 0.010981235653162003,
+            "change_probability": 0.9890187382698059,
+            "top5_pitches": [
+              82,
+              79,
+              83,
+              77,
+              84
+            ],
+            "top5_probabilities": [
+              0.4609798491001129,
+              0.2618688941001892,
+              0.07347365468740463,
+              0.06905458122491837,
+              0.032128602266311646
+            ],
+            "top1_margin": 0.1991109549999237,
+            "entropy_nats": 1.6760199069976807,
+            "duration_quarters": "1/8",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 21,
+            "input_length": 16,
+            "input_sha256": "4253a1da73bb4095ed6acea314b9fd7ab49fd1af3aa85186193006307cc5096b",
+            "next_input_sha256": "343ae91228c184bcc66f6947acad255c45171ec5b74e5c18ef79016663474930",
+            "exact_fixed_point": false,
+            "pitch": 84,
+            "last_pitch": 82,
+            "repeat_probability": 0.0277152918279171,
+            "change_probability": 0.972284734249115,
+            "top5_pitches": [
+              84,
+              83,
+              80,
+              81,
+              79
+            ],
+            "top5_probabilities": [
+              0.3812014162540436,
+              0.13001319766044617,
+              0.12777884304523468,
+              0.1217939555644989,
+              0.07119501382112503
+            ],
+            "top1_margin": 0.2511882185935974,
+            "entropy_nats": 2.06640362739563,
+            "duration_quarters": "1/4",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 22,
+            "input_length": 16,
+            "input_sha256": "343ae91228c184bcc66f6947acad255c45171ec5b74e5c18ef79016663474930",
+            "next_input_sha256": "0666fdf8b691b17f076f17852ea7d8ac54c323a696c81b83175d9c8c3d8a15bf",
+            "exact_fixed_point": false,
+            "pitch": 85,
+            "last_pitch": 84,
+            "repeat_probability": 0.03362404927611351,
+            "change_probability": 0.9663759469985962,
+            "top5_pitches": [
+              85,
+              82,
+              86,
+              80,
+              87
+            ],
+            "top5_probabilities": [
+              0.3286501467227936,
+              0.2505706548690796,
+              0.1458657830953598,
+              0.05394114926457405,
+              0.050538770854473114
+            ],
+            "top1_margin": 0.07807949185371399,
+            "entropy_nats": 2.0228614807128906,
+            "duration_quarters": "1/4",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 23,
+            "input_length": 16,
+            "input_sha256": "0666fdf8b691b17f076f17852ea7d8ac54c323a696c81b83175d9c8c3d8a15bf",
+            "next_input_sha256": "a426401eb0aff8ded55e0a717bfb6dc83148b705e0422dfb1f8d430bcad64f55",
+            "exact_fixed_point": false,
+            "pitch": 87,
+            "last_pitch": 85,
+            "repeat_probability": 0.03760131448507309,
+            "change_probability": 0.9623987078666687,
+            "top5_pitches": [
+              87,
+              82,
+              83,
+              86,
+              84
+            ],
+            "top5_probabilities": [
+              0.5653955936431885,
+              0.07999996840953827,
+              0.07280159741640091,
+              0.06873068958520889,
+              0.05040377750992775
+            ],
+            "top1_margin": 0.485395610332489,
+            "entropy_nats": 1.7670142650604248,
+            "duration_quarters": "1/4",
+            "wait_quarters": "0"
+          }
+        ]
+      }
+    },
+    {
+      "label": "sparse-17",
+      "archive": "sparse-17.json.gz",
+      "sha256": "045327adfb2d7ce36da7949d57cc9c7ef359544ba29a5a04c0037d5895f7dfe7",
+      "queries": 1320,
+      "exact_state_cycle_cases": 6,
+      "fixed_point_cases": 1,
+      "C4": {
+        "name": "short2-input9-stream17",
+        "suite": "short30",
+        "prefix_pitches": [
+          60,
+          60
+        ],
+        "first_repeated_state": {
+          "start_step": 14,
+          "repeat_at_step": 15,
+          "period": 1
+        },
+        "steps": [
+          {
+            "step": 0,
+            "input_length": 2,
+            "input_sha256": "1d1737d8fd8136cf63f8690e75a499d6309aa45c5d4ae45af952c3fa454ca317",
+            "next_input_sha256": "2f8c062257b8d161c281e89aac16bb2169278c67a4750ff58e0101a7ca725e17",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.4691218435764313,
+            "change_probability": 0.5308781862258911,
+            "top5_pitches": [
+              60,
+              65,
+              62,
+              72,
+              57
+            ],
+            "top5_probabilities": [
+              0.4691218435764313,
+              0.11472966521978378,
+              0.07590645551681519,
+              0.04996809363365173,
+              0.037608709186315536
+            ],
+            "top1_margin": 0.3543921709060669,
+            "entropy_nats": 2.14017915725708,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 1,
+            "input_length": 3,
+            "input_sha256": "2f8c062257b8d161c281e89aac16bb2169278c67a4750ff58e0101a7ca725e17",
+            "next_input_sha256": "496d24af7fbd39c619801c2120c0c3c1a8ca54846b7b5025be6a80f763b3e23b",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.4116589426994324,
+            "change_probability": 0.5883410573005676,
+            "top5_pitches": [
+              60,
+              65,
+              48,
+              62,
+              64
+            ],
+            "top5_probabilities": [
+              0.4116589426994324,
+              0.16242383420467377,
+              0.12859280407428741,
+              0.10463454574346542,
+              0.04673124477267265
+            ],
+            "top1_margin": 0.2492351084947586,
+            "entropy_nats": 2.0262694358825684,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 2,
+            "input_length": 4,
+            "input_sha256": "496d24af7fbd39c619801c2120c0c3c1a8ca54846b7b5025be6a80f763b3e23b",
+            "next_input_sha256": "37a5f548d9dfc92435d5acdffebb7132d20d4aef037b62585b308dee5d084614",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.2757464647293091,
+            "change_probability": 0.7242535352706909,
+            "top5_pitches": [
+              60,
+              62,
+              48,
+              65,
+              64
+            ],
+            "top5_probabilities": [
+              0.2757464647293091,
+              0.200283944606781,
+              0.18889962136745453,
+              0.1686069667339325,
+              0.06086445227265358
+            ],
+            "top1_margin": 0.07546252012252808,
+            "entropy_nats": 2.007157564163208,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 3,
+            "input_length": 5,
+            "input_sha256": "37a5f548d9dfc92435d5acdffebb7132d20d4aef037b62585b308dee5d084614",
+            "next_input_sha256": "de113a70f71679e168a54954e3804002d27aa55c578556707fa6904cf093ceb1",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.5491443872451782,
+            "change_probability": 0.4508556127548218,
+            "top5_pitches": [
+              60,
+              48,
+              62,
+              65,
+              64
+            ],
+            "top5_probabilities": [
+              0.5491443872451782,
+              0.1800345927476883,
+              0.1293758600950241,
+              0.06673015654087067,
+              0.025747256353497505
+            ],
+            "top1_margin": 0.3691098093986511,
+            "entropy_nats": 1.468078374862671,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 4,
+            "input_length": 6,
+            "input_sha256": "de113a70f71679e168a54954e3804002d27aa55c578556707fa6904cf093ceb1",
+            "next_input_sha256": "1b65a33bbf6a1f4632f763321263ba7cc15037c878e803e553ff68b7d7ba6293",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.8418866395950317,
+            "change_probability": 0.15811336040496826,
+            "top5_pitches": [
+              60,
+              65,
+              62,
+              48,
+              64
+            ],
+            "top5_probabilities": [
+              0.8418866395950317,
+              0.05952201783657074,
+              0.04236133024096489,
+              0.02509230561554432,
+              0.008414395153522491
+            ],
+            "top1_margin": 0.7823646068572998,
+            "entropy_nats": 0.7284778356552124,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 5,
+            "input_length": 7,
+            "input_sha256": "1b65a33bbf6a1f4632f763321263ba7cc15037c878e803e553ff68b7d7ba6293",
+            "next_input_sha256": "e34580c305242e42ebbe9f3868827dbe58e4c0004606e3c87da8e06f385b1d69",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.5230572819709778,
+            "change_probability": 0.4769427180290222,
+            "top5_pitches": [
+              60,
+              65,
+              62,
+              48,
+              63
+            ],
+            "top5_probabilities": [
+              0.5230572819709778,
+              0.3487347662448883,
+              0.06690987199544907,
+              0.01677311398088932,
+              0.010392701253294945
+            ],
+            "top1_margin": 0.17432251572608948,
+            "entropy_nats": 1.2038452625274658,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 6,
+            "input_length": 8,
+            "input_sha256": "e34580c305242e42ebbe9f3868827dbe58e4c0004606e3c87da8e06f385b1d69",
+            "next_input_sha256": "6e364d4d36c5c387a1153c39f2dc352706f0c74a1732f5f99adddaa0f51b8b1d",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.8166164755821228,
+            "change_probability": 0.1833835244178772,
+            "top5_pitches": [
+              60,
+              65,
+              62,
+              48,
+              64
+            ],
+            "top5_probabilities": [
+              0.8166164755821228,
+              0.07270119339227676,
+              0.05744938924908638,
+              0.014174441806972027,
+              0.009087626822292805
+            ],
+            "top1_margin": 0.7439152598381042,
+            "entropy_nats": 0.8011513948440552,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 7,
+            "input_length": 9,
+            "input_sha256": "6e364d4d36c5c387a1153c39f2dc352706f0c74a1732f5f99adddaa0f51b8b1d",
+            "next_input_sha256": "6bd50b20d53c39c7c23e60c0f4edf98f2ce41a32d27371995205c2760349fdc9",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.5720422863960266,
+            "change_probability": 0.4279577136039734,
+            "top5_pitches": [
+              60,
+              65,
+              62,
+              48,
+              63
+            ],
+            "top5_probabilities": [
+              0.5720422863960266,
+              0.3170143663883209,
+              0.05225508660078049,
+              0.01667778566479683,
+              0.007666025310754776
+            ],
+            "top1_margin": 0.2550279200077057,
+            "entropy_nats": 1.1392196416854858,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 8,
+            "input_length": 10,
+            "input_sha256": "6bd50b20d53c39c7c23e60c0f4edf98f2ce41a32d27371995205c2760349fdc9",
+            "next_input_sha256": "adfce221b4e45c6083f76937f743ee604ddc7a3b0d23224b2db0d2edc38e5c35",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.8956141471862793,
+            "change_probability": 0.1043858528137207,
+            "top5_pitches": [
+              60,
+              65,
+              62,
+              64,
+              59
+            ],
+            "top5_probabilities": [
+              0.8956141471862793,
+              0.03802691772580147,
+              0.02668977528810501,
+              0.009455421008169651,
+              0.005674770567566156
+            ],
+            "top1_margin": 0.8575872182846069,
+            "entropy_nats": 0.5425719022750854,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 9,
+            "input_length": 11,
+            "input_sha256": "adfce221b4e45c6083f76937f743ee604ddc7a3b0d23224b2db0d2edc38e5c35",
+            "next_input_sha256": "0127cab65d4f9f3642db5fb2b5268f9c711825b6a9a9894c14270e65189c79cc",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.6274092793464661,
+            "change_probability": 0.37259072065353394,
+            "top5_pitches": [
+              60,
+              65,
+              62,
+              63,
+              64
+            ],
+            "top5_probabilities": [
+              0.6274092793464661,
+              0.24161888659000397,
+              0.07272987067699432,
+              0.011027822270989418,
+              0.008467993699014187
+            ],
+            "top1_margin": 0.3857904076576233,
+            "entropy_nats": 1.1355847120285034,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 10,
+            "input_length": 12,
+            "input_sha256": "0127cab65d4f9f3642db5fb2b5268f9c711825b6a9a9894c14270e65189c79cc",
+            "next_input_sha256": "6f58166533480abe18e703d3251acf1191d2fe54c6101e1689528c17f4886324",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.45464271306991577,
+            "change_probability": 0.5453572869300842,
+            "top5_pitches": [
+              60,
+              62,
+              65,
+              57,
+              64
+            ],
+            "top5_probabilities": [
+              0.45464271306991577,
+              0.3770056962966919,
+              0.08054415136575699,
+              0.017982782796025276,
+              0.0137914028018713
+            ],
+            "top1_margin": 0.07763701677322388,
+            "entropy_nats": 1.3446537256240845,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 11,
+            "input_length": 13,
+            "input_sha256": "6f58166533480abe18e703d3251acf1191d2fe54c6101e1689528c17f4886324",
+            "next_input_sha256": "15e9f5f908b616775557da15c5c6f6f436cf1e418257b1ce653cd850f5a5cbb3",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.7779991626739502,
+            "change_probability": 0.2220008373260498,
+            "top5_pitches": [
+              60,
+              62,
+              65,
+              59,
+              64
+            ],
+            "top5_probabilities": [
+              0.7779991626739502,
+              0.08658263087272644,
+              0.06008770316839218,
+              0.0283795353025198,
+              0.011151563376188278
+            ],
+            "top1_margin": 0.6914165019989014,
+            "entropy_nats": 0.925075113773346,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 12,
+            "input_length": 14,
+            "input_sha256": "15e9f5f908b616775557da15c5c6f6f436cf1e418257b1ce653cd850f5a5cbb3",
+            "next_input_sha256": "58e898be21bd2e8c834035b6394517d3c8229a7af3fed5f9c565ea9312d85c1d",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.7000126242637634,
+            "change_probability": 0.2999873757362366,
+            "top5_pitches": [
+              60,
+              65,
+              62,
+              59,
+              64
+            ],
+            "top5_probabilities": [
+              0.7000126242637634,
+              0.11212058365345001,
+              0.10261619091033936,
+              0.02131323702633381,
+              0.01788679137825966
+            ],
+            "top1_margin": 0.5878920555114746,
+            "entropy_nats": 1.1207247972488403,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 13,
+            "input_length": 15,
+            "input_sha256": "58e898be21bd2e8c834035b6394517d3c8229a7af3fed5f9c565ea9312d85c1d",
+            "next_input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.8162867426872253,
+            "change_probability": 0.18371325731277466,
+            "top5_pitches": [
+              60,
+              62,
+              65,
+              57,
+              48
+            ],
+            "top5_probabilities": [
+              0.8162867426872253,
+              0.08055446296930313,
+              0.04885596036911011,
+              0.010094715282320976,
+              0.008062643930315971
+            ],
+            "top1_margin": 0.7357322573661804,
+            "entropy_nats": 0.7975066900253296,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 14,
+            "input_length": 16,
+            "input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "next_input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "exact_fixed_point": true,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.9618218541145325,
+            "change_probability": 0.03817814588546753,
+            "top5_pitches": [
+              60,
+              62,
+              65,
+              48,
+              59
+            ],
+            "top5_probabilities": [
+              0.9618218541145325,
+              0.014919430017471313,
+              0.007327922619879246,
+              0.0038901236839592457,
+              0.0029030917212367058
+            ],
+            "top1_margin": 0.9469023942947388,
+            "entropy_nats": 0.2380894422531128,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 15,
+            "input_length": 16,
+            "input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "next_input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "exact_fixed_point": true,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.9618218541145325,
+            "change_probability": 0.03817814588546753,
+            "top5_pitches": [
+              60,
+              62,
+              65,
+              48,
+              59
+            ],
+            "top5_probabilities": [
+              0.9618218541145325,
+              0.014919430017471313,
+              0.007327922619879246,
+              0.0038901236839592457,
+              0.0029030917212367058
+            ],
+            "top1_margin": 0.9469023942947388,
+            "entropy_nats": 0.2380894422531128,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 16,
+            "input_length": 16,
+            "input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "next_input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "exact_fixed_point": true,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.9618218541145325,
+            "change_probability": 0.03817814588546753,
+            "top5_pitches": [
+              60,
+              62,
+              65,
+              48,
+              59
+            ],
+            "top5_probabilities": [
+              0.9618218541145325,
+              0.014919430017471313,
+              0.007327922619879246,
+              0.0038901236839592457,
+              0.0029030917212367058
+            ],
+            "top1_margin": 0.9469023942947388,
+            "entropy_nats": 0.2380894422531128,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 17,
+            "input_length": 16,
+            "input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "next_input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "exact_fixed_point": true,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.9618218541145325,
+            "change_probability": 0.03817814588546753,
+            "top5_pitches": [
+              60,
+              62,
+              65,
+              48,
+              59
+            ],
+            "top5_probabilities": [
+              0.9618218541145325,
+              0.014919430017471313,
+              0.007327922619879246,
+              0.0038901236839592457,
+              0.0029030917212367058
+            ],
+            "top1_margin": 0.9469023942947388,
+            "entropy_nats": 0.2380894422531128,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 18,
+            "input_length": 16,
+            "input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "next_input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "exact_fixed_point": true,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.9618218541145325,
+            "change_probability": 0.03817814588546753,
+            "top5_pitches": [
+              60,
+              62,
+              65,
+              48,
+              59
+            ],
+            "top5_probabilities": [
+              0.9618218541145325,
+              0.014919430017471313,
+              0.007327922619879246,
+              0.0038901236839592457,
+              0.0029030917212367058
+            ],
+            "top1_margin": 0.9469023942947388,
+            "entropy_nats": 0.2380894422531128,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 19,
+            "input_length": 16,
+            "input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "next_input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "exact_fixed_point": true,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.9618218541145325,
+            "change_probability": 0.03817814588546753,
+            "top5_pitches": [
+              60,
+              62,
+              65,
+              48,
+              59
+            ],
+            "top5_probabilities": [
+              0.9618218541145325,
+              0.014919430017471313,
+              0.007327922619879246,
+              0.0038901236839592457,
+              0.0029030917212367058
+            ],
+            "top1_margin": 0.9469023942947388,
+            "entropy_nats": 0.2380894422531128,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 20,
+            "input_length": 16,
+            "input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "next_input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "exact_fixed_point": true,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.9618218541145325,
+            "change_probability": 0.03817814588546753,
+            "top5_pitches": [
+              60,
+              62,
+              65,
+              48,
+              59
+            ],
+            "top5_probabilities": [
+              0.9618218541145325,
+              0.014919430017471313,
+              0.007327922619879246,
+              0.0038901236839592457,
+              0.0029030917212367058
+            ],
+            "top1_margin": 0.9469023942947388,
+            "entropy_nats": 0.2380894422531128,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 21,
+            "input_length": 16,
+            "input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "next_input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "exact_fixed_point": true,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.9618218541145325,
+            "change_probability": 0.03817814588546753,
+            "top5_pitches": [
+              60,
+              62,
+              65,
+              48,
+              59
+            ],
+            "top5_probabilities": [
+              0.9618218541145325,
+              0.014919430017471313,
+              0.007327922619879246,
+              0.0038901236839592457,
+              0.0029030917212367058
+            ],
+            "top1_margin": 0.9469023942947388,
+            "entropy_nats": 0.2380894422531128,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 22,
+            "input_length": 16,
+            "input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "next_input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "exact_fixed_point": true,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.9618218541145325,
+            "change_probability": 0.03817814588546753,
+            "top5_pitches": [
+              60,
+              62,
+              65,
+              48,
+              59
+            ],
+            "top5_probabilities": [
+              0.9618218541145325,
+              0.014919430017471313,
+              0.007327922619879246,
+              0.0038901236839592457,
+              0.0029030917212367058
+            ],
+            "top1_margin": 0.9469023942947388,
+            "entropy_nats": 0.2380894422531128,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 23,
+            "input_length": 16,
+            "input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "next_input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "exact_fixed_point": true,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.9618218541145325,
+            "change_probability": 0.03817814588546753,
+            "top5_pitches": [
+              60,
+              62,
+              65,
+              48,
+              59
+            ],
+            "top5_probabilities": [
+              0.9618218541145325,
+              0.014919430017471313,
+              0.007327922619879246,
+              0.0038901236839592457,
+              0.0029030917212367058
+            ],
+            "top1_margin": 0.9469023942947388,
+            "entropy_nats": 0.2380894422531128,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          }
+        ]
+      }
+    },
+    {
+      "label": "eight-29",
+      "archive": "eight-29.json.gz",
+      "sha256": "8c3e535a2efa5f7ea7d28c46e1b203a3c5e54c3ad19a7d72ae5b753cbacd14ad",
+      "queries": 1320,
+      "exact_state_cycle_cases": 1,
+      "fixed_point_cases": 0,
+      "C4": {
+        "name": "short2-input9-stream17",
+        "suite": "short30",
+        "prefix_pitches": [
+          60,
+          60
+        ],
+        "first_repeated_state": null,
+        "steps": [
+          {
+            "step": 0,
+            "input_length": 2,
+            "input_sha256": "1d1737d8fd8136cf63f8690e75a499d6309aa45c5d4ae45af952c3fa454ca317",
+            "next_input_sha256": "2f8c062257b8d161c281e89aac16bb2169278c67a4750ff58e0101a7ca725e17",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.38049933314323425,
+            "change_probability": 0.6195006370544434,
+            "top5_pitches": [
+              60,
+              48,
+              62,
+              69,
+              65
+            ],
+            "top5_probabilities": [
+              0.38049933314323425,
+              0.19131188094615936,
+              0.07221619039773941,
+              0.06560094654560089,
+              0.06329169869422913
+            ],
+            "top1_margin": 0.1891874521970749,
+            "entropy_nats": 2.1092278957366943,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 1,
+            "input_length": 3,
+            "input_sha256": "2f8c062257b8d161c281e89aac16bb2169278c67a4750ff58e0101a7ca725e17",
+            "next_input_sha256": "496d24af7fbd39c619801c2120c0c3c1a8ca54846b7b5025be6a80f763b3e23b",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.6585893630981445,
+            "change_probability": 0.34141063690185547,
+            "top5_pitches": [
+              60,
+              48,
+              62,
+              65,
+              69
+            ],
+            "top5_probabilities": [
+              0.6585893630981445,
+              0.1191926971077919,
+              0.07415914535522461,
+              0.041008222848176956,
+              0.022632155567407608
+            ],
+            "top1_margin": 0.5393966436386108,
+            "entropy_nats": 1.3392997980117798,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 2,
+            "input_length": 4,
+            "input_sha256": "496d24af7fbd39c619801c2120c0c3c1a8ca54846b7b5025be6a80f763b3e23b",
+            "next_input_sha256": "37a5f548d9dfc92435d5acdffebb7132d20d4aef037b62585b308dee5d084614",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.6294234991073608,
+            "change_probability": 0.37057650089263916,
+            "top5_pitches": [
+              60,
+              48,
+              62,
+              57,
+              65
+            ],
+            "top5_probabilities": [
+              0.6294234991073608,
+              0.19076794385910034,
+              0.0701189637184143,
+              0.019348468631505966,
+              0.017764195799827576
+            ],
+            "top1_margin": 0.4386555552482605,
+            "entropy_nats": 1.307647466659546,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 3,
+            "input_length": 5,
+            "input_sha256": "37a5f548d9dfc92435d5acdffebb7132d20d4aef037b62585b308dee5d084614",
+            "next_input_sha256": "de113a70f71679e168a54954e3804002d27aa55c578556707fa6904cf093ceb1",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.7492532730102539,
+            "change_probability": 0.2507467269897461,
+            "top5_pitches": [
+              60,
+              48,
+              62,
+              57,
+              65
+            ],
+            "top5_probabilities": [
+              0.7492532730102539,
+              0.08744686096906662,
+              0.0755777433514595,
+              0.023046523332595825,
+              0.015613972209393978
+            ],
+            "top1_margin": 0.6618064045906067,
+            "entropy_nats": 1.0537418127059937,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 4,
+            "input_length": 6,
+            "input_sha256": "de113a70f71679e168a54954e3804002d27aa55c578556707fa6904cf093ceb1",
+            "next_input_sha256": "1b65a33bbf6a1f4632f763321263ba7cc15037c878e803e553ff68b7d7ba6293",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.8757302761077881,
+            "change_probability": 0.12426972389221191,
+            "top5_pitches": [
+              60,
+              62,
+              48,
+              57,
+              65
+            ],
+            "top5_probabilities": [
+              0.8757302761077881,
+              0.03850090876221657,
+              0.033653080463409424,
+              0.012361033819615841,
+              0.010232539847493172
+            ],
+            "top1_margin": 0.8372293710708618,
+            "entropy_nats": 0.6323454976081848,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 5,
+            "input_length": 7,
+            "input_sha256": "1b65a33bbf6a1f4632f763321263ba7cc15037c878e803e553ff68b7d7ba6293",
+            "next_input_sha256": "e34580c305242e42ebbe9f3868827dbe58e4c0004606e3c87da8e06f385b1d69",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.935760498046875,
+            "change_probability": 0.064239501953125,
+            "top5_pitches": [
+              60,
+              62,
+              65,
+              48,
+              57
+            ],
+            "top5_probabilities": [
+              0.935760498046875,
+              0.016171611845493317,
+              0.013817270286381245,
+              0.012393034994602203,
+              0.005420610308647156
+            ],
+            "top1_margin": 0.9195888638496399,
+            "entropy_nats": 0.37865781784057617,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 6,
+            "input_length": 8,
+            "input_sha256": "e34580c305242e42ebbe9f3868827dbe58e4c0004606e3c87da8e06f385b1d69",
+            "next_input_sha256": "6e364d4d36c5c387a1153c39f2dc352706f0c74a1732f5f99adddaa0f51b8b1d",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.9568655490875244,
+            "change_probability": 0.043134450912475586,
+            "top5_pitches": [
+              60,
+              48,
+              62,
+              59,
+              57
+            ],
+            "top5_probabilities": [
+              0.9568655490875244,
+              0.01896509900689125,
+              0.008182607591152191,
+              0.0029138282407075167,
+              0.0018629372352734208
+            ],
+            "top1_margin": 0.9379004240036011,
+            "entropy_nats": 0.2638400197029114,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 7,
+            "input_length": 9,
+            "input_sha256": "6e364d4d36c5c387a1153c39f2dc352706f0c74a1732f5f99adddaa0f51b8b1d",
+            "next_input_sha256": "6bd50b20d53c39c7c23e60c0f4edf98f2ce41a32d27371995205c2760349fdc9",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.9788697957992554,
+            "change_probability": 0.02113020420074463,
+            "top5_pitches": [
+              60,
+              62,
+              48,
+              65,
+              59
+            ],
+            "top5_probabilities": [
+              0.9788697957992554,
+              0.004990631248801947,
+              0.00390671519562602,
+              0.0034233913756906986,
+              0.0025228173471987247
+            ],
+            "top1_margin": 0.9738791584968567,
+            "entropy_nats": 0.1499721109867096,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 8,
+            "input_length": 10,
+            "input_sha256": "6bd50b20d53c39c7c23e60c0f4edf98f2ce41a32d27371995205c2760349fdc9",
+            "next_input_sha256": "adfce221b4e45c6083f76937f743ee604ddc7a3b0d23224b2db0d2edc38e5c35",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.9609508514404297,
+            "change_probability": 0.03904914855957031,
+            "top5_pitches": [
+              60,
+              62,
+              65,
+              48,
+              59
+            ],
+            "top5_probabilities": [
+              0.9609508514404297,
+              0.011960258707404137,
+              0.007682878989726305,
+              0.0033299957867711782,
+              0.003223532810807228
+            ],
+            "top1_margin": 0.9489905834197998,
+            "entropy_nats": 0.2525755763053894,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 9,
+            "input_length": 11,
+            "input_sha256": "adfce221b4e45c6083f76937f743ee604ddc7a3b0d23224b2db0d2edc38e5c35",
+            "next_input_sha256": "0127cab65d4f9f3642db5fb2b5268f9c711825b6a9a9894c14270e65189c79cc",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.7716304063796997,
+            "change_probability": 0.2283695936203003,
+            "top5_pitches": [
+              60,
+              65,
+              62,
+              58,
+              57
+            ],
+            "top5_probabilities": [
+              0.7716304063796997,
+              0.09536194801330566,
+              0.054083481431007385,
+              0.011889793910086155,
+              0.011239379644393921
+            ],
+            "top1_margin": 0.676268458366394,
+            "entropy_nats": 0.9791373610496521,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 10,
+            "input_length": 12,
+            "input_sha256": "0127cab65d4f9f3642db5fb2b5268f9c711825b6a9a9894c14270e65189c79cc",
+            "next_input_sha256": "7a14603d30ec75f7640e0f07dc0d64e6f1b705b283b7cdd74dd6eefa33badbf8",
+            "exact_fixed_point": false,
+            "pitch": 62,
+            "last_pitch": 60,
+            "repeat_probability": 0.23014192283153534,
+            "change_probability": 0.7698580622673035,
+            "top5_pitches": [
+              62,
+              60,
+              57,
+              65,
+              58
+            ],
+            "top5_probabilities": [
+              0.5811359882354736,
+              0.23014192283153534,
+              0.05106498673558235,
+              0.048654705286026,
+              0.02391854301095009
+            ],
+            "top1_margin": 0.3509940505027771,
+            "entropy_nats": 1.3780865669250488,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 11,
+            "input_length": 13,
+            "input_sha256": "7a14603d30ec75f7640e0f07dc0d64e6f1b705b283b7cdd74dd6eefa33badbf8",
+            "next_input_sha256": "a73a21ae82e01065f081bbfc839717737797ffbd259679c24c9b9f59bf577bda",
+            "exact_fixed_point": false,
+            "pitch": 64,
+            "last_pitch": 62,
+            "repeat_probability": 0.15631067752838135,
+            "change_probability": 0.8436893224716187,
+            "top5_pitches": [
+              64,
+              63,
+              62,
+              65,
+              60
+            ],
+            "top5_probabilities": [
+              0.39011576771736145,
+              0.1623757928609848,
+              0.15631067752838135,
+              0.07488315552473068,
+              0.045521460473537445
+            ],
+            "top1_margin": 0.22773997485637665,
+            "entropy_nats": 1.9884564876556396,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 12,
+            "input_length": 14,
+            "input_sha256": "a73a21ae82e01065f081bbfc839717737797ffbd259679c24c9b9f59bf577bda",
+            "next_input_sha256": "5ea79106cca04f48fc1cf16e981f1663a9a4fbf1dc88d37f0c0be96e5cdf3ca2",
+            "exact_fixed_point": false,
+            "pitch": 66,
+            "last_pitch": 64,
+            "repeat_probability": 0.11129110306501389,
+            "change_probability": 0.8887088894844055,
+            "top5_pitches": [
+              66,
+              65,
+              64,
+              62,
+              60
+            ],
+            "top5_probabilities": [
+              0.3727171719074249,
+              0.3119457960128784,
+              0.11129110306501389,
+              0.07019922137260437,
+              0.03278042748570442
+            ],
+            "top1_margin": 0.06077137589454651,
+            "entropy_nats": 1.7231394052505493,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 13,
+            "input_length": 15,
+            "input_sha256": "5ea79106cca04f48fc1cf16e981f1663a9a4fbf1dc88d37f0c0be96e5cdf3ca2",
+            "next_input_sha256": "66bbc5e091cde810de6aa45038fc4d07238911c810c0eb7a9e91f856a3d4859b",
+            "exact_fixed_point": false,
+            "pitch": 67,
+            "last_pitch": 66,
+            "repeat_probability": 0.11288244277238846,
+            "change_probability": 0.8871175646781921,
+            "top5_pitches": [
+              67,
+              64,
+              66,
+              68,
+              62
+            ],
+            "top5_probabilities": [
+              0.3429352045059204,
+              0.26618123054504395,
+              0.11288244277238846,
+              0.10569959878921509,
+              0.062248338013887405
+            ],
+            "top1_margin": 0.07675397396087646,
+            "entropy_nats": 1.8212229013442993,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 14,
+            "input_length": 16,
+            "input_sha256": "66bbc5e091cde810de6aa45038fc4d07238911c810c0eb7a9e91f856a3d4859b",
+            "next_input_sha256": "b59c910672d2405e9f537a0b6bed1acd0059c20c40401889696384cfe5443c9b",
+            "exact_fixed_point": false,
+            "pitch": 69,
+            "last_pitch": 67,
+            "repeat_probability": 0.05764789506793022,
+            "change_probability": 0.9423521161079407,
+            "top5_pitches": [
+              69,
+              68,
+              66,
+              67,
+              64
+            ],
+            "top5_probabilities": [
+              0.5177724361419678,
+              0.14562565088272095,
+              0.11529556661844254,
+              0.05764789506793022,
+              0.03585691377520561
+            ],
+            "top1_margin": 0.3721467852592468,
+            "entropy_nats": 1.710824728012085,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 15,
+            "input_length": 16,
+            "input_sha256": "b59c910672d2405e9f537a0b6bed1acd0059c20c40401889696384cfe5443c9b",
+            "next_input_sha256": "d31f79db0e5188bcb978a710eeb772658b9901e043fbd48ca61da327524f32b5",
+            "exact_fixed_point": false,
+            "pitch": 70,
+            "last_pitch": 69,
+            "repeat_probability": 0.030656207352876663,
+            "change_probability": 0.9693437814712524,
+            "top5_pitches": [
+              70,
+              71,
+              67,
+              65,
+              72
+            ],
+            "top5_probabilities": [
+              0.41299131512641907,
+              0.18979400396347046,
+              0.1209588274359703,
+              0.06717276573181152,
+              0.05963672697544098
+            ],
+            "top1_margin": 0.2231973111629486,
+            "entropy_nats": 1.940260648727417,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 16,
+            "input_length": 16,
+            "input_sha256": "d31f79db0e5188bcb978a710eeb772658b9901e043fbd48ca61da327524f32b5",
+            "next_input_sha256": "3388aab8c1549b16338b56761f0edf4e0111423af82c82650d11794c584db43c",
+            "exact_fixed_point": false,
+            "pitch": 72,
+            "last_pitch": 70,
+            "repeat_probability": 0.040411870926618576,
+            "change_probability": 0.9595881104469299,
+            "top5_pitches": [
+              72,
+              69,
+              67,
+              74,
+              71
+            ],
+            "top5_probabilities": [
+              0.5027860403060913,
+              0.18185897171497345,
+              0.06365358829498291,
+              0.0622338242828846,
+              0.042721398174762726
+            ],
+            "top1_margin": 0.32092708349227905,
+            "entropy_nats": 1.7841120958328247,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 17,
+            "input_length": 16,
+            "input_sha256": "3388aab8c1549b16338b56761f0edf4e0111423af82c82650d11794c584db43c",
+            "next_input_sha256": "ea4eaffb2cf01a1c3d33594cfdf9fd6aa1911dc7160c867e6ae73e6401017afa",
+            "exact_fixed_point": false,
+            "pitch": 74,
+            "last_pitch": 72,
+            "repeat_probability": 0.01952388882637024,
+            "change_probability": 0.9804761409759521,
+            "top5_pitches": [
+              74,
+              70,
+              73,
+              69,
+              75
+            ],
+            "top5_probabilities": [
+              0.4038550853729248,
+              0.15949226915836334,
+              0.15596851706504822,
+              0.04514550417661667,
+              0.04087132215499878
+            ],
+            "top1_margin": 0.24436281621456146,
+            "entropy_nats": 2.046085834503174,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 18,
+            "input_length": 16,
+            "input_sha256": "ea4eaffb2cf01a1c3d33594cfdf9fd6aa1911dc7160c867e6ae73e6401017afa",
+            "next_input_sha256": "cb47b9756bda23cc9ac600bf64d75b071bf9ab834f6fd22006c05f45a0b2acc2",
+            "exact_fixed_point": false,
+            "pitch": 75,
+            "last_pitch": 74,
+            "repeat_probability": 0.031823378056287766,
+            "change_probability": 0.9681766033172607,
+            "top5_pitches": [
+              75,
+              72,
+              70,
+              76,
+              77
+            ],
+            "top5_probabilities": [
+              0.4524015188217163,
+              0.16500544548034668,
+              0.1206517368555069,
+              0.09657027572393417,
+              0.043388769030570984
+            ],
+            "top1_margin": 0.28739607334136963,
+            "entropy_nats": 1.8145071268081665,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 19,
+            "input_length": 16,
+            "input_sha256": "cb47b9756bda23cc9ac600bf64d75b071bf9ab834f6fd22006c05f45a0b2acc2",
+            "next_input_sha256": "c3fbceae6c0dbb2bb4d9d137c35828059618fbb88635a619d28cc89b56850987",
+            "exact_fixed_point": false,
+            "pitch": 74,
+            "last_pitch": 75,
+            "repeat_probability": 0.07411062717437744,
+            "change_probability": 0.9258893728256226,
+            "top5_pitches": [
+              74,
+              72,
+              77,
+              75,
+              70
+            ],
+            "top5_probabilities": [
+              0.34499210119247437,
+              0.25316280126571655,
+              0.09234791249036789,
+              0.07411062717437744,
+              0.06119925156235695
+            ],
+            "top1_margin": 0.09182929992675781,
+            "entropy_nats": 2.0583713054656982,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 20,
+            "input_length": 16,
+            "input_sha256": "c3fbceae6c0dbb2bb4d9d137c35828059618fbb88635a619d28cc89b56850987",
+            "next_input_sha256": "4fa9c0c70dbdc948cbe6af4741e3337ac6f156c242a430e7b6403b9f3cab0023",
+            "exact_fixed_point": false,
+            "pitch": 72,
+            "last_pitch": 74,
+            "repeat_probability": 0.07191895693540573,
+            "change_probability": 0.9280810356140137,
+            "top5_pitches": [
+              72,
+              75,
+              74,
+              70,
+              77
+            ],
+            "top5_probabilities": [
+              0.5196259617805481,
+              0.11376532912254333,
+              0.07191895693540573,
+              0.0668954849243164,
+              0.05906664952635765
+            ],
+            "top1_margin": 0.40586063265800476,
+            "entropy_nats": 1.845587968826294,
+            "duration_quarters": "1/4",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 21,
+            "input_length": 16,
+            "input_sha256": "4fa9c0c70dbdc948cbe6af4741e3337ac6f156c242a430e7b6403b9f3cab0023",
+            "next_input_sha256": "ba6972545bb5af12c1ba502dd1328b3abd6f3389252b2c3aecd4062eec97a7b1",
+            "exact_fixed_point": false,
+            "pitch": 70,
+            "last_pitch": 72,
+            "repeat_probability": 0.016253072768449783,
+            "change_probability": 0.9837469458580017,
+            "top5_pitches": [
+              70,
+              74,
+              71,
+              69,
+              65
+            ],
+            "top5_probabilities": [
+              0.3987245559692383,
+              0.21895140409469604,
+              0.1554667055606842,
+              0.11301567405462265,
+              0.027115348726511
+            ],
+            "top1_margin": 0.17977315187454224,
+            "entropy_nats": 1.7492425441741943,
+            "duration_quarters": "1/4",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 22,
+            "input_length": 16,
+            "input_sha256": "ba6972545bb5af12c1ba502dd1328b3abd6f3389252b2c3aecd4062eec97a7b1",
+            "next_input_sha256": "f4c86fca1176e4998db6333a4acb93e457b905cebc30d2d36e517849d6844862",
+            "exact_fixed_point": false,
+            "pitch": 69,
+            "last_pitch": 70,
+            "repeat_probability": 0.006121031939983368,
+            "change_probability": 0.993878960609436,
+            "top5_pitches": [
+              69,
+              72,
+              68,
+              67,
+              74
+            ],
+            "top5_probabilities": [
+              0.66572505235672,
+              0.14681772887706757,
+              0.0698789730668068,
+              0.051825061440467834,
+              0.022939322516322136
+            ],
+            "top1_margin": 0.5189073085784912,
+            "entropy_nats": 1.2239995002746582,
+            "duration_quarters": "1/4",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 23,
+            "input_length": 16,
+            "input_sha256": "f4c86fca1176e4998db6333a4acb93e457b905cebc30d2d36e517849d6844862",
+            "next_input_sha256": "56664936b4fe88f75086c41e22798063f42593baae2f2e30958d108226d9dd53",
+            "exact_fixed_point": false,
+            "pitch": 67,
+            "last_pitch": 69,
+            "repeat_probability": 0.026646610349416733,
+            "change_probability": 0.973353385925293,
+            "top5_pitches": [
+              67,
+              70,
+              65,
+              72,
+              69
+            ],
+            "top5_probabilities": [
+              0.5756340026855469,
+              0.23481711745262146,
+              0.045329201966524124,
+              0.03973567858338356,
+              0.026646610349416733
+            ],
+            "top1_margin": 0.3408168852329254,
+            "entropy_nats": 1.4062930345535278,
+            "duration_quarters": "1/4",
+            "wait_quarters": "0"
+          }
+        ]
+      }
+    },
+    {
+      "label": "sparse-29",
+      "archive": "sparse-29.json.gz",
+      "sha256": "4b583815b3e95a6de39e583eda2614f178f06e95180ee584cdbb28970c1b015f",
+      "queries": 1320,
+      "exact_state_cycle_cases": 5,
+      "fixed_point_cases": 1,
+      "C4": {
+        "name": "short2-input9-stream17",
+        "suite": "short30",
+        "prefix_pitches": [
+          60,
+          60
+        ],
+        "first_repeated_state": {
+          "start_step": 14,
+          "repeat_at_step": 15,
+          "period": 1
+        },
+        "steps": [
+          {
+            "step": 0,
+            "input_length": 2,
+            "input_sha256": "1d1737d8fd8136cf63f8690e75a499d6309aa45c5d4ae45af952c3fa454ca317",
+            "next_input_sha256": "2f8c062257b8d161c281e89aac16bb2169278c67a4750ff58e0101a7ca725e17",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.45856451988220215,
+            "change_probability": 0.5414354801177979,
+            "top5_pitches": [
+              60,
+              48,
+              62,
+              65,
+              69
+            ],
+            "top5_probabilities": [
+              0.45856451988220215,
+              0.1682688593864441,
+              0.0679035633802414,
+              0.05519071966409683,
+              0.054925963282585144
+            ],
+            "top1_margin": 0.29029566049575806,
+            "entropy_nats": 1.9397337436676025,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 1,
+            "input_length": 3,
+            "input_sha256": "2f8c062257b8d161c281e89aac16bb2169278c67a4750ff58e0101a7ca725e17",
+            "next_input_sha256": "496d24af7fbd39c619801c2120c0c3c1a8ca54846b7b5025be6a80f763b3e23b",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.7153074145317078,
+            "change_probability": 0.28469258546829224,
+            "top5_pitches": [
+              60,
+              48,
+              62,
+              65,
+              69
+            ],
+            "top5_probabilities": [
+              0.7153074145317078,
+              0.09243133664131165,
+              0.077226422727108,
+              0.031209807842969894,
+              0.016610298305749893
+            ],
+            "top1_margin": 0.6228760480880737,
+            "entropy_nats": 1.1658201217651367,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 2,
+            "input_length": 4,
+            "input_sha256": "496d24af7fbd39c619801c2120c0c3c1a8ca54846b7b5025be6a80f763b3e23b",
+            "next_input_sha256": "37a5f548d9dfc92435d5acdffebb7132d20d4aef037b62585b308dee5d084614",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.5747973918914795,
+            "change_probability": 0.4252026081085205,
+            "top5_pitches": [
+              60,
+              48,
+              62,
+              57,
+              64
+            ],
+            "top5_probabilities": [
+              0.5747973918914795,
+              0.1987420618534088,
+              0.10985639691352844,
+              0.02205868810415268,
+              0.020400395616889
+            ],
+            "top1_margin": 0.3760553300380707,
+            "entropy_nats": 1.4146790504455566,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 3,
+            "input_length": 5,
+            "input_sha256": "37a5f548d9dfc92435d5acdffebb7132d20d4aef037b62585b308dee5d084614",
+            "next_input_sha256": "de113a70f71679e168a54954e3804002d27aa55c578556707fa6904cf093ceb1",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.6593984365463257,
+            "change_probability": 0.3406015634536743,
+            "top5_pitches": [
+              60,
+              48,
+              62,
+              57,
+              65
+            ],
+            "top5_probabilities": [
+              0.6593984365463257,
+              0.15447969734668732,
+              0.09783241897821426,
+              0.023217028006911278,
+              0.013233903795480728
+            ],
+            "top1_margin": 0.5049187541007996,
+            "entropy_nats": 1.2247234582901,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 4,
+            "input_length": 6,
+            "input_sha256": "de113a70f71679e168a54954e3804002d27aa55c578556707fa6904cf093ceb1",
+            "next_input_sha256": "1b65a33bbf6a1f4632f763321263ba7cc15037c878e803e553ff68b7d7ba6293",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.8242773413658142,
+            "change_probability": 0.1757226586341858,
+            "top5_pitches": [
+              60,
+              48,
+              62,
+              57,
+              65
+            ],
+            "top5_probabilities": [
+              0.8242773413658142,
+              0.07567103207111359,
+              0.048075418919324875,
+              0.012733970768749714,
+              0.00738656846806407
+            ],
+            "top1_margin": 0.7486063241958618,
+            "entropy_nats": 0.7819094061851501,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 5,
+            "input_length": 7,
+            "input_sha256": "1b65a33bbf6a1f4632f763321263ba7cc15037c878e803e553ff68b7d7ba6293",
+            "next_input_sha256": "e34580c305242e42ebbe9f3868827dbe58e4c0004606e3c87da8e06f385b1d69",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.9350757002830505,
+            "change_probability": 0.06492429971694946,
+            "top5_pitches": [
+              60,
+              48,
+              62,
+              65,
+              59
+            ],
+            "top5_probabilities": [
+              0.9350757002830505,
+              0.01938627101480961,
+              0.01773223467171192,
+              0.007616483140736818,
+              0.003966024145483971
+            ],
+            "top1_margin": 0.9156894087791443,
+            "entropy_nats": 0.37586453557014465,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 6,
+            "input_length": 8,
+            "input_sha256": "e34580c305242e42ebbe9f3868827dbe58e4c0004606e3c87da8e06f385b1d69",
+            "next_input_sha256": "6e364d4d36c5c387a1153c39f2dc352706f0c74a1732f5f99adddaa0f51b8b1d",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.9517002701759338,
+            "change_probability": 0.04829972982406616,
+            "top5_pitches": [
+              60,
+              48,
+              62,
+              59,
+              72
+            ],
+            "top5_probabilities": [
+              0.9517002701759338,
+              0.023088915273547173,
+              0.008000457659363747,
+              0.0036863277200609446,
+              0.001996538368985057
+            ],
+            "top1_margin": 0.9286113381385803,
+            "entropy_nats": 0.286050021648407,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 7,
+            "input_length": 9,
+            "input_sha256": "6e364d4d36c5c387a1153c39f2dc352706f0c74a1732f5f99adddaa0f51b8b1d",
+            "next_input_sha256": "6bd50b20d53c39c7c23e60c0f4edf98f2ce41a32d27371995205c2760349fdc9",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.9823801517486572,
+            "change_probability": 0.017619848251342773,
+            "top5_pitches": [
+              60,
+              62,
+              48,
+              65,
+              59
+            ],
+            "top5_probabilities": [
+              0.9823801517486572,
+              0.0044075134210288525,
+              0.004242908675223589,
+              0.002235397230833769,
+              0.0018153289565816522
+            ],
+            "top1_margin": 0.9779726266860962,
+            "entropy_nats": 0.12740325927734375,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 8,
+            "input_length": 10,
+            "input_sha256": "6bd50b20d53c39c7c23e60c0f4edf98f2ce41a32d27371995205c2760349fdc9",
+            "next_input_sha256": "adfce221b4e45c6083f76937f743ee604ddc7a3b0d23224b2db0d2edc38e5c35",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.9758260846138,
+            "change_probability": 0.02417391538619995,
+            "top5_pitches": [
+              60,
+              62,
+              65,
+              48,
+              59
+            ],
+            "top5_probabilities": [
+              0.9758260846138,
+              0.007048157509416342,
+              0.004046486224979162,
+              0.003016665345057845,
+              0.0025107969995588064
+            ],
+            "top1_margin": 0.9687779545783997,
+            "entropy_nats": 0.16865897178649902,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 9,
+            "input_length": 11,
+            "input_sha256": "adfce221b4e45c6083f76937f743ee604ddc7a3b0d23224b2db0d2edc38e5c35",
+            "next_input_sha256": "0127cab65d4f9f3642db5fb2b5268f9c711825b6a9a9894c14270e65189c79cc",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.8969155550003052,
+            "change_probability": 0.10308444499969482,
+            "top5_pitches": [
+              60,
+              65,
+              62,
+              61,
+              48
+            ],
+            "top5_probabilities": [
+              0.8969155550003052,
+              0.031224356964230537,
+              0.02849479205906391,
+              0.0058432575315237045,
+              0.004936840385198593
+            ],
+            "top1_margin": 0.8656911849975586,
+            "entropy_nats": 0.5526533126831055,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 10,
+            "input_length": 12,
+            "input_sha256": "0127cab65d4f9f3642db5fb2b5268f9c711825b6a9a9894c14270e65189c79cc",
+            "next_input_sha256": "6f58166533480abe18e703d3251acf1191d2fe54c6101e1689528c17f4886324",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.5541051030158997,
+            "change_probability": 0.44589489698410034,
+            "top5_pitches": [
+              60,
+              62,
+              65,
+              57,
+              48
+            ],
+            "top5_probabilities": [
+              0.5541051030158997,
+              0.2883988618850708,
+              0.037883978337049484,
+              0.029283246025443077,
+              0.020520076155662537
+            ],
+            "top1_margin": 0.26570624113082886,
+            "entropy_nats": 1.3401916027069092,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 11,
+            "input_length": 13,
+            "input_sha256": "6f58166533480abe18e703d3251acf1191d2fe54c6101e1689528c17f4886324",
+            "next_input_sha256": "15e9f5f908b616775557da15c5c6f6f436cf1e418257b1ce653cd850f5a5cbb3",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.7782931923866272,
+            "change_probability": 0.2217068076133728,
+            "top5_pitches": [
+              60,
+              62,
+              48,
+              59,
+              72
+            ],
+            "top5_probabilities": [
+              0.7782931923866272,
+              0.12375989556312561,
+              0.022748980671167374,
+              0.013746732845902443,
+              0.013307484798133373
+            ],
+            "top1_margin": 0.6545332670211792,
+            "entropy_nats": 0.907683253288269,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 12,
+            "input_length": 14,
+            "input_sha256": "15e9f5f908b616775557da15c5c6f6f436cf1e418257b1ce653cd850f5a5cbb3",
+            "next_input_sha256": "58e898be21bd2e8c834035b6394517d3c8229a7af3fed5f9c565ea9312d85c1d",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.9317650198936462,
+            "change_probability": 0.06823498010635376,
+            "top5_pitches": [
+              60,
+              62,
+              48,
+              59,
+              57
+            ],
+            "top5_probabilities": [
+              0.9317650198936462,
+              0.026518533006310463,
+              0.018328219652175903,
+              0.00536270160228014,
+              0.004375281743705273
+            ],
+            "top1_margin": 0.9052464962005615,
+            "entropy_nats": 0.37795037031173706,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 13,
+            "input_length": 15,
+            "input_sha256": "58e898be21bd2e8c834035b6394517d3c8229a7af3fed5f9c565ea9312d85c1d",
+            "next_input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "exact_fixed_point": false,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.9736391305923462,
+            "change_probability": 0.02636086940765381,
+            "top5_pitches": [
+              60,
+              48,
+              62,
+              59,
+              58
+            ],
+            "top5_probabilities": [
+              0.9736391305923462,
+              0.008237524889409542,
+              0.007336948066949844,
+              0.0021886886097490788,
+              0.002111246110871434
+            ],
+            "top1_margin": 0.9654015898704529,
+            "entropy_nats": 0.17539888620376587,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 14,
+            "input_length": 16,
+            "input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "next_input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "exact_fixed_point": true,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.9883571267127991,
+            "change_probability": 0.011642873287200928,
+            "top5_pitches": [
+              60,
+              48,
+              62,
+              59,
+              57
+            ],
+            "top5_probabilities": [
+              0.9883571267127991,
+              0.004485988058149815,
+              0.0024440514389425516,
+              0.0013381763128563762,
+              0.0006328728049993515
+            ],
+            "top1_margin": 0.9838711619377136,
+            "entropy_nats": 0.08683860301971436,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 15,
+            "input_length": 16,
+            "input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "next_input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "exact_fixed_point": true,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.9883571267127991,
+            "change_probability": 0.011642873287200928,
+            "top5_pitches": [
+              60,
+              48,
+              62,
+              59,
+              57
+            ],
+            "top5_probabilities": [
+              0.9883571267127991,
+              0.004485988058149815,
+              0.0024440514389425516,
+              0.0013381763128563762,
+              0.0006328728049993515
+            ],
+            "top1_margin": 0.9838711619377136,
+            "entropy_nats": 0.08683860301971436,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 16,
+            "input_length": 16,
+            "input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "next_input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "exact_fixed_point": true,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.9883571267127991,
+            "change_probability": 0.011642873287200928,
+            "top5_pitches": [
+              60,
+              48,
+              62,
+              59,
+              57
+            ],
+            "top5_probabilities": [
+              0.9883571267127991,
+              0.004485988058149815,
+              0.0024440514389425516,
+              0.0013381763128563762,
+              0.0006328728049993515
+            ],
+            "top1_margin": 0.9838711619377136,
+            "entropy_nats": 0.08683860301971436,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 17,
+            "input_length": 16,
+            "input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "next_input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "exact_fixed_point": true,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.9883571267127991,
+            "change_probability": 0.011642873287200928,
+            "top5_pitches": [
+              60,
+              48,
+              62,
+              59,
+              57
+            ],
+            "top5_probabilities": [
+              0.9883571267127991,
+              0.004485988058149815,
+              0.0024440514389425516,
+              0.0013381763128563762,
+              0.0006328728049993515
+            ],
+            "top1_margin": 0.9838711619377136,
+            "entropy_nats": 0.08683860301971436,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 18,
+            "input_length": 16,
+            "input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "next_input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "exact_fixed_point": true,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.9883571267127991,
+            "change_probability": 0.011642873287200928,
+            "top5_pitches": [
+              60,
+              48,
+              62,
+              59,
+              57
+            ],
+            "top5_probabilities": [
+              0.9883571267127991,
+              0.004485988058149815,
+              0.0024440514389425516,
+              0.0013381763128563762,
+              0.0006328728049993515
+            ],
+            "top1_margin": 0.9838711619377136,
+            "entropy_nats": 0.08683860301971436,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 19,
+            "input_length": 16,
+            "input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "next_input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "exact_fixed_point": true,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.9883571267127991,
+            "change_probability": 0.011642873287200928,
+            "top5_pitches": [
+              60,
+              48,
+              62,
+              59,
+              57
+            ],
+            "top5_probabilities": [
+              0.9883571267127991,
+              0.004485988058149815,
+              0.0024440514389425516,
+              0.0013381763128563762,
+              0.0006328728049993515
+            ],
+            "top1_margin": 0.9838711619377136,
+            "entropy_nats": 0.08683860301971436,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 20,
+            "input_length": 16,
+            "input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "next_input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "exact_fixed_point": true,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.9883571267127991,
+            "change_probability": 0.011642873287200928,
+            "top5_pitches": [
+              60,
+              48,
+              62,
+              59,
+              57
+            ],
+            "top5_probabilities": [
+              0.9883571267127991,
+              0.004485988058149815,
+              0.0024440514389425516,
+              0.0013381763128563762,
+              0.0006328728049993515
+            ],
+            "top1_margin": 0.9838711619377136,
+            "entropy_nats": 0.08683860301971436,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 21,
+            "input_length": 16,
+            "input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "next_input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "exact_fixed_point": true,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.9883571267127991,
+            "change_probability": 0.011642873287200928,
+            "top5_pitches": [
+              60,
+              48,
+              62,
+              59,
+              57
+            ],
+            "top5_probabilities": [
+              0.9883571267127991,
+              0.004485988058149815,
+              0.0024440514389425516,
+              0.0013381763128563762,
+              0.0006328728049993515
+            ],
+            "top1_margin": 0.9838711619377136,
+            "entropy_nats": 0.08683860301971436,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 22,
+            "input_length": 16,
+            "input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "next_input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "exact_fixed_point": true,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.9883571267127991,
+            "change_probability": 0.011642873287200928,
+            "top5_pitches": [
+              60,
+              48,
+              62,
+              59,
+              57
+            ],
+            "top5_probabilities": [
+              0.9883571267127991,
+              0.004485988058149815,
+              0.0024440514389425516,
+              0.0013381763128563762,
+              0.0006328728049993515
+            ],
+            "top1_margin": 0.9838711619377136,
+            "entropy_nats": 0.08683860301971436,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          },
+          {
+            "step": 23,
+            "input_length": 16,
+            "input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "next_input_sha256": "24820eef8a470b1760488f7a19e53da928f5b368f46c9d77fe2c4d0640f0e392",
+            "exact_fixed_point": true,
+            "pitch": 60,
+            "last_pitch": 60,
+            "repeat_probability": 0.9883571267127991,
+            "change_probability": 0.011642873287200928,
+            "top5_pitches": [
+              60,
+              48,
+              62,
+              59,
+              57
+            ],
+            "top5_probabilities": [
+              0.9883571267127991,
+              0.004485988058149815,
+              0.0024440514389425516,
+              0.0013381763128563762,
+              0.0006328728049993515
+            ],
+            "top1_margin": 0.9838711619377136,
+            "entropy_nats": 0.08683860301971436,
+            "duration_quarters": "1/2",
+            "wait_quarters": "0"
+          }
+        ]
+      }
+    }
+  ],
+  "installed": false,
+  "musicality_verified": false
+}

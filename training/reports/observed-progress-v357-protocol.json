@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-27",
+  "implementation_sha256": "26fa697754b15cdd5e59697ec6a841afeb5ecb9dbafe7225a8233f6443f10371",
+  "model_sha256": "2ee307a44f09643390462c510688e0d220d4fbea54dd7d25d19277ff777c193c",
+  "parents": {
+    "17": "793e31343013c869f98bce3ec801c87507aa1514e68264853f2c50b2db57731d",
+    "29": "442e957a10302fad4739995ed0db8d67b53ca20a71737970240fd09a568a9ab7"
+  },
+  "design": "Same current354sparse parent perseed, add512zero weights projecting2observedprogressfeatures into final GRUstate. Controlzeroesfeatures, treatmentuseslog1p(consecutive samepitch count),log1p(elapsedquarterswithinrun). Source queries derive only from supplied view; runtime may use complete actual past. No target/work/class input, thresholds, forbiddenpitches or inference repair.",
+  "prior": "Related run-cuev255 and progressv204 failed in older representations; this revisits explicit progress in current complete-note model, not a novel cure. Native uncapped counts beyond16 differ from source windows and can be outsideTRAINsupport;64note stress required. Repeated-state persistence is distinct from onset/general musicality.",
+  "frozen_before_candidate_training": true,
+  "installed": false
+}

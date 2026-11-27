@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-27",
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": [
+    "zero",
+    "progress"
+  ],
+  "updates_each": 600,
+  "lr": 0.0001,
+  "preparation_sha256": "fae726c9a896fe9ddf33e0d145e5db48bd57443ea6d4377c9ba2e22026e527ca",
+  "implementation_sha256": "d566de25a22d6568958ea5afaa1d84c8e8bbbbb0f295dee3cb37031aa7e38873",
+  "model_sha256": "2ee307a44f09643390462c510688e0d220d4fbea54dd7d25d19277ff777c193c",
+  "draws_sha256": "6ff07d6ca93df1bf88b3fc337a9505f77bb8f8c3dde5eb596f9b1c2252777975",
+  "source_sampler_sha256": "b6f921cf20df4d60ec716f6c18eb91b5edde41d2f4ec0bfbfe14595d546e6136",
+  "training_function_sha256": "bc85799bcb2fbdafa29d91603a61de8004766bf04063b8c552b6cc9f432a7a35",
+  "frozen_before_candidate_training": true,
+  "design": "Resume same354sparse parent perseed with512zero progressweights in BOTHarms. Zero ignores observedprogress; treatment adds learned projection of log1p(run count/time) to final state. Source uses supplied view only, runtime complete observedpast run, unbounded; counts aboveTRAINmax12 extrapolate. Same600 main72 next552+wrap48v340draws, same new18sparseextras/step seeded357000, main fullweight1+extra.25 as354, fresh AdamW1e-4/dropoutseed354000+step. No extra loss/target/pruning/repair; only2causal inputfeatures enabled.",
+  "gates": "Keep own354parent source/NLL/cohorts/ordinary+visibleloops, TRAINexit>=70%/continue>=90%, F5generatedSame8zero. No sparsecurve correct/NLL regression. No new24same in ordinarysample/greedy or8unlabelled64stepC4/F5probes. Compare both seeds to matchedzero arm; no automatic music/Mac/blind/commercial approval. Initial parent itself is unqualified. Known v255/v204 failures remain; no novel-cure claim.",
+  "installed": false
+}
