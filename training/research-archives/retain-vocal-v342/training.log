@@ -1,0 +1,18 @@
+CACHE_VERIFIED 17 {'teacher_archive_sha256': 'a6059654a805b535e7f79dc763bd296b07983d55c069fc1b6f739f98957cce81', 'cache_sha256': '41a21003dc03df5d789c3b7bed5341ff32a0a4f8268b66b16e90ea3680358351', 'rows': 13803, 'max_live_logprob_error': 0.0}
+CACHE_VERIFIED 29 {'teacher_archive_sha256': '7c2a8775a11dbc16af5ae91ce0fe316a83bfadcdca422f147ddf979566c8955e', 'cache_sha256': '0dbeb1123d3f27799ad0651740e6cd75d3473e18385a926f6080e058efa7167e', 'rows': 13803, 'max_live_logprob_error': 0.0}
+TRAIN control-17 192 2.0333244800567627 0.855671763420105
+TRAIN control-17 384 2.029711961746216 0.9417283535003662
+TRAIN control-17 576 1.6904263496398926 0.883985161781311
+DONE control-17 GENUINE 18 FAIL ['old/L1/NLL', 'old/L2/correct', 'old/L2/NLL', 'old/L16/correct', 'old/L16/NLL', 'new/L1/correct', 'new/L1/NLL', 'old/L16/background', 'old/L16/repeat_continue', 'greedy/primary80/alternating8', 'greedy/short30/same8', 'sample/primary80/alternating8_touching_generated', 'greedy/primary80/alternating8_touching_generated', 'greedy/short30/same8_touching_generated', 'greedy/short30/same24_touching_generated', 'new/TRAINbackground']
+TRAIN retain-17 192 2.3768045902252197 0.18129879236221313
+TRAIN retain-17 384 2.2990667819976807 0.15762396156787872
+TRAIN retain-17 576 1.9999051094055176 0.1269039511680603
+DONE retain-17 GENUINE 20 FAIL ['old/L1/correct', 'old/L16/correct', 'new/L1/correct', 'new/L1/NLL', 'new/L2/correct', 'new/L2/NLL', 'new/L16/correct', 'new/L16/NLL', 'old/L16/background', 'old/L16/repeat_exit', 'greedy/primary80/alternating8', 'greedy/short30/alternating8', 'greedy/primary80/alternating8_touching_generated', 'greedy/short30/alternating8_touching_generated', 'old/TRAINbackground', 'new/TRAINbackground']
+TRAIN control-29 192 2.2458291053771973 0.9053220748901367
+TRAIN control-29 384 1.9132593870162964 0.8664975166320801
+TRAIN control-29 576 2.146573305130005 0.6940125226974487
+DONE control-29 GENUINE 19 FAIL ['old/L1/correct', 'old/L1/NLL', 'old/L2/NLL', 'old/L16/correct', 'old/L16/NLL', 'new/L1/correct', 'new/L1/NLL', 'new/L2/correct', 'new/L16/NLL', 'old/L16/repeat_continue', 'sample/primary80/same8', 'sample/primary80/same8_touching_generated', 'new/TRAINbackground']
+TRAIN retain-29 192 2.5696310997009277 0.19022372364997864
+TRAIN retain-29 384 2.263728618621826 0.1832217276096344
+TRAIN retain-29 576 2.3810927867889404 0.09629366546869278
+DONE retain-29 GENUINE 8 FAIL ['old/L1/correct', 'old/L1/NLL', 'old/L2/correct', 'old/L16/correct', 'new/L1/NLL', 'new/L2/correct', 'new/L16/correct', 'old/L16/background', 'old/L16/repeat_continue', 'old/L16/repeat_exit', 'greedy/short30/alternating8', 'greedy/short30/alternating8_touching_generated']

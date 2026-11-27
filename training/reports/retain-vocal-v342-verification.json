@@ -1,0 +1,54 @@
+{
+  "complete": true,
+  "independent_cross_process_replay_updates": 2304,
+  "actual_candidate_updates": 2304,
+  "all_old_input_tensors_bit_identical_to_original": true,
+  "teacher_anchor_rows_per_seed": 13803,
+  "all_anchors_TRAIN_only_and_past_only": true,
+  "teacher_cache_live_logprob_tolerance": 2e-05,
+  "teacher_DEV_reference_only": {
+    "17": {
+      "n": 63,
+      "correct": 63,
+      "pitch_nll": 1.2486506870814733
+    },
+    "29": {
+      "n": 63,
+      "correct": 62,
+      "pitch_nll": 1.246230715797061
+    }
+  },
+  "normalized_teacher_probabilities_and_KL_arithmetic_verified": true,
+  "full_initial_final_optimizer_archives_verified": 4,
+  "main_and_F5_native_pairs_structurally_checked": 17568,
+  "selected_pairs_regenerated_exact": 960,
+  "other_pairs_not_independently_regenerated": true,
+  "results": [
+    {
+      "label": "control-17",
+      "all_training_replayed_cross_process_exact": true,
+      "all_source_and_gates_recomputed": true,
+      "full_TRAIN_anchor_KL_after": 0.43812105968828813
+    },
+    {
+      "label": "retain-17",
+      "all_training_replayed_cross_process_exact": true,
+      "all_source_and_gates_recomputed": true,
+      "full_TRAIN_anchor_KL_after": 0.13527034236358265
+    },
+    {
+      "label": "control-29",
+      "all_training_replayed_cross_process_exact": true,
+      "all_source_and_gates_recomputed": true,
+      "full_TRAIN_anchor_KL_after": 0.40733260406425603
+    },
+    {
+      "label": "retain-29",
+      "all_training_replayed_cross_process_exact": true,
+      "all_source_and_gates_recomputed": true,
+      "full_TRAIN_anchor_KL_after": 0.13591222452839277
+    }
+  ],
+  "installed": false,
+  "musicality_verified": false
+}

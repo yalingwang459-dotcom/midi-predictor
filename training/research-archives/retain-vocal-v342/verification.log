@@ -1,0 +1,7 @@
+/workspace/midi-predictor/scripts/verify-retain-vocal-v342.py:74: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  actual=torch.nn.functional.kl_div(lp,q,log_target=True,reduction='batchmean');expected=(q.double().exp()*(q.double()-lp.double())).sum(-1).mean();assert abs(float(actual)-float(expected))<2e-6
+VERIFIED control-17 0.43812105968828813
+VERIFIED retain-17 0.13527034236358265
+VERIFIED control-29 0.40733260406425603
+VERIFIED retain-29 0.13591222452839277

@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-27",
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": {
+    "control": 0.0,
+    "retain": 1.0
+  },
+  "updates_each": 576,
+  "lr": 0.0001,
+  "batch": 72,
+  "parents": {
+    "17": "cf7e63c797a04014bc47ecdb3d9933139d5460a2d4a336684a9d7f0523925ba9",
+    "29": "0b2abfe850fb3e538928dea37ae9faef7358d13f73bf7bd739e113408f6dd56a"
+  },
+  "teachers": {
+    "17": {
+      "teacher_archive_sha256": "a6059654a805b535e7f79dc763bd296b07983d55c069fc1b6f739f98957cce81",
+      "cache_sha256": "41a21003dc03df5d789c3b7bed5341ff32a0a4f8268b66b16e90ea3680358351",
+      "rows": 13803,
+      "max_live_logprob_error": 0.0
+    },
+    "29": {
+      "teacher_archive_sha256": "7c2a8775a11dbc16af5ae91ce0fe316a83bfadcdca422f147ddf979566c8955e",
+      "cache_sha256": "0dbeb1123d3f27799ad0651740e6cd75d3473e18385a926f6080e058efa7167e",
+      "rows": 13803,
+      "max_live_logprob_error": 0.0
+    }
+  },
+  "old_input_feature_preservation": {
+    "pitch": true,
+    "interval": true,
+    "numeric": true,
+    "lengths": true
+  },
+  "source_implementation_sha256": "bc6779e3446ab6408249bfebf8bfcd78aa94454ddaabe949580b7c5bc6bb35c8",
+  "implementation_sha256": "53a088a9777ff2ad3b0f7363f813cc961ab31d418905a7d5b0cc5a8004c11df8",
+  "draws_sha256": "d2425cdf243643cbd1292fbe56b546b159e7cc61fc477b0c0daf45d140524225",
+  "design": "Both same expandedv340parent, first576expandedbatches and supervisedfullobjective, newoptimizer/dropoutstream. RetainaddsKL(qteacher||pstudent),temperature1/coefficient1, averagedovereligibleanchors; controlcomputessameKLwithcoefficient0. No inferenceteacher/rerank/repair.",
+  "anchor_selection": "Old vocal TRAIN only, requestedlength4/8/16, exclude source repeat_exit cohort. Kind is used to select TRAINloss anchors, never a modelinput. Teacher sees past-only128pitchfeatures. No DEV/newsolo/F5 teacher or gold targets in forward. Chosen old teacher has known source retention strengths but poor native output; not musicality oracle.",
+  "prior": "Revisits v309-style training retention on newmacro/widened/expandedcorpus lineage. Not a claim of new distillation or guaranteed loop solution. No coefficient search.",
+  "gates": "Against initialexpandedparent and matchedcontrol, retain all oldDEVpitchcorrect/NLL/cohorts/generated+visibleloops; oldTRAINexit>=70%/genuine>=90%/backgroundretain and newsoloTRAINnotworse; F5visibleSame8/Same24notregress. Additionally oldDEVgenuine needs >=8more correct than parent AND control in both seeds for meaningful gain. Diagnostics not music/Mac/blind proof; no promotion.",
+  "frozen_before_candidate_training": true,
+  "installed": false
+}
