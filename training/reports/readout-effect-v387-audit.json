@@ -1,0 +1,342 @@
+{
+  "complete": true,
+  "optimizer_updates": 0,
+  "implementation_sha256": "d4685bf9b096c2a1443ff34690b283cbdc3bbe3eae8c5059d4650b9e07e7c358",
+  "training_verification_sha256": "68685f09dcfd3c43e91c4758c49ae5b7211c62080f607a97828a30ee7cfa420b",
+  "source_queries": 19824,
+  "generated_pairs": 3072,
+  "generated_archive": "readout-effect-v387-generated.json.gz",
+  "generated_archive_sha256": "ea417d8cd5b390baed00b88dfed142758a033a00e3b4f5861b9d0d17266cc1af",
+  "results": [
+    {
+      "seed": 17,
+      "fitted_arm": "control",
+      "archive_sha256": "954b8f9da6c7a0c2beaeec35a2bd788c5e56247cb5319710fd291522caab78a9",
+      "long_positions": 644,
+      "short1834_logits_bit_exact": true,
+      "long_argmax_changes": 19,
+      "max_long_logit_delta": 2.612485885620117,
+      "correct": {
+        "control": 597,
+        "memory": 595
+      },
+      "nll": {
+        "control": 0.4623204469680786,
+        "memory": 0.5055108666419983
+      },
+      "selected_native_effect": [
+        {
+          "case": "legacy-case0-stream17",
+          "first_pair_difference_zero_based": 18,
+          "shared_prefix_required": 14,
+          "control_flags": {
+            "same4": false,
+            "same8": false,
+            "alternating8": true,
+            "constant_interval8": false,
+            "same_direction12": true
+          },
+          "memory_flags": {
+            "same4": false,
+            "same8": false,
+            "alternating8": true,
+            "constant_interval8": false,
+            "same_direction12": true
+          }
+        },
+        {
+          "case": "short2-input14-stream17",
+          "first_pair_difference_zero_based": 22,
+          "shared_prefix_required": 15,
+          "control_flags": {
+            "same4": false,
+            "same8": false,
+            "alternating8": true,
+            "constant_interval8": false,
+            "same_direction12": true
+          },
+          "memory_flags": {
+            "same4": false,
+            "same8": false,
+            "alternating8": true,
+            "constant_interval8": false,
+            "same_direction12": true
+          }
+        },
+        {
+          "case": "short2-input9-stream17",
+          "first_pair_difference_zero_based": 16,
+          "shared_prefix_required": 15,
+          "control_flags": {
+            "same4": true,
+            "same8": false,
+            "alternating8": false,
+            "constant_interval8": false,
+            "same_direction12": true
+          },
+          "memory_flags": {
+            "same4": true,
+            "same8": false,
+            "alternating8": false,
+            "constant_interval8": false,
+            "same_direction12": true
+          }
+        }
+      ],
+      "actual_fitted_readout_gradient": {
+        "positions": 249,
+        "hidden_reconstruction_max_error": 0.0,
+        "median_old33_64_to_recent1_8_gradient_ratio": 0.0002326374378753826,
+        "old_gradient_ratio_below_one_percent": 243
+      }
+    },
+    {
+      "seed": 17,
+      "fitted_arm": "memory",
+      "archive_sha256": "c62528769a345214a9f5a79d95d4ee5eb06598b2b333dcace07d71d9de97959d",
+      "long_positions": 644,
+      "short1834_logits_bit_exact": true,
+      "long_argmax_changes": 16,
+      "max_long_logit_delta": 2.568988800048828,
+      "correct": {
+        "control": 586,
+        "memory": 594
+      },
+      "nll": {
+        "control": 0.4957073926925659,
+        "memory": 0.4889795184135437
+      },
+      "selected_native_effect": [
+        {
+          "case": "legacy-case0-stream17",
+          "first_pair_difference_zero_based": null,
+          "shared_prefix_required": 14,
+          "control_flags": {
+            "same4": false,
+            "same8": false,
+            "alternating8": true,
+            "constant_interval8": false,
+            "same_direction12": true
+          },
+          "memory_flags": {
+            "same4": false,
+            "same8": false,
+            "alternating8": true,
+            "constant_interval8": false,
+            "same_direction12": true
+          }
+        },
+        {
+          "case": "short2-input14-stream17",
+          "first_pair_difference_zero_based": 18,
+          "shared_prefix_required": 15,
+          "control_flags": {
+            "same4": false,
+            "same8": false,
+            "alternating8": false,
+            "constant_interval8": false,
+            "same_direction12": true
+          },
+          "memory_flags": {
+            "same4": false,
+            "same8": false,
+            "alternating8": false,
+            "constant_interval8": false,
+            "same_direction12": true
+          }
+        },
+        {
+          "case": "short2-input9-stream17",
+          "first_pair_difference_zero_based": 16,
+          "shared_prefix_required": 15,
+          "control_flags": {
+            "same4": true,
+            "same8": false,
+            "alternating8": true,
+            "constant_interval8": false,
+            "same_direction12": true
+          },
+          "memory_flags": {
+            "same4": true,
+            "same8": false,
+            "alternating8": false,
+            "constant_interval8": false,
+            "same_direction12": true
+          }
+        }
+      ],
+      "actual_fitted_readout_gradient": {
+        "positions": 249,
+        "hidden_reconstruction_max_error": 0.0,
+        "median_old33_64_to_recent1_8_gradient_ratio": 0.009539222344756126,
+        "old_gradient_ratio_below_one_percent": 137
+      }
+    },
+    {
+      "seed": 29,
+      "fitted_arm": "control",
+      "archive_sha256": "ded36d76b26c2cbca6006c7e4baf6bd25a65a5c92111d2785e06ffcd098a4b02",
+      "long_positions": 644,
+      "short1834_logits_bit_exact": true,
+      "long_argmax_changes": 13,
+      "max_long_logit_delta": 1.7471202611923218,
+      "correct": {
+        "control": 599,
+        "memory": 598
+      },
+      "nll": {
+        "control": 0.401492714881897,
+        "memory": 0.4503406584262848
+      },
+      "selected_native_effect": [
+        {
+          "case": "legacy-case0-stream17",
+          "first_pair_difference_zero_based": 22,
+          "shared_prefix_required": 14,
+          "control_flags": {
+            "same4": false,
+            "same8": false,
+            "alternating8": true,
+            "constant_interval8": false,
+            "same_direction12": true
+          },
+          "memory_flags": {
+            "same4": false,
+            "same8": false,
+            "alternating8": true,
+            "constant_interval8": false,
+            "same_direction12": true
+          }
+        },
+        {
+          "case": "short2-input14-stream17",
+          "first_pair_difference_zero_based": 15,
+          "shared_prefix_required": 15,
+          "control_flags": {
+            "same4": false,
+            "same8": false,
+            "alternating8": false,
+            "constant_interval8": false,
+            "same_direction12": true
+          },
+          "memory_flags": {
+            "same4": false,
+            "same8": false,
+            "alternating8": true,
+            "constant_interval8": false,
+            "same_direction12": true
+          }
+        },
+        {
+          "case": "short2-input9-stream17",
+          "first_pair_difference_zero_based": 32,
+          "shared_prefix_required": 15,
+          "control_flags": {
+            "same4": false,
+            "same8": false,
+            "alternating8": true,
+            "constant_interval8": false,
+            "same_direction12": true
+          },
+          "memory_flags": {
+            "same4": false,
+            "same8": false,
+            "alternating8": true,
+            "constant_interval8": false,
+            "same_direction12": true
+          }
+        }
+      ],
+      "actual_fitted_readout_gradient": {
+        "positions": 249,
+        "hidden_reconstruction_max_error": 0.0,
+        "median_old33_64_to_recent1_8_gradient_ratio": 0.0007782058673910797,
+        "old_gradient_ratio_below_one_percent": 217
+      }
+    },
+    {
+      "seed": 29,
+      "fitted_arm": "memory",
+      "archive_sha256": "d9681f2771f89bf2ee57b37058d93864b6a482383d5113e1427a180ef88c90fc",
+      "long_positions": 644,
+      "short1834_logits_bit_exact": true,
+      "long_argmax_changes": 14,
+      "max_long_logit_delta": 1.4566516876220703,
+      "correct": {
+        "control": 594,
+        "memory": 595
+      },
+      "nll": {
+        "control": 0.4337795674800873,
+        "memory": 0.43236491084098816
+      },
+      "selected_native_effect": [
+        {
+          "case": "legacy-case0-stream17",
+          "first_pair_difference_zero_based": 22,
+          "shared_prefix_required": 14,
+          "control_flags": {
+            "same4": false,
+            "same8": false,
+            "alternating8": true,
+            "constant_interval8": false,
+            "same_direction12": true
+          },
+          "memory_flags": {
+            "same4": false,
+            "same8": false,
+            "alternating8": true,
+            "constant_interval8": false,
+            "same_direction12": true
+          }
+        },
+        {
+          "case": "short2-input14-stream17",
+          "first_pair_difference_zero_based": 24,
+          "shared_prefix_required": 15,
+          "control_flags": {
+            "same4": false,
+            "same8": false,
+            "alternating8": true,
+            "constant_interval8": false,
+            "same_direction12": true
+          },
+          "memory_flags": {
+            "same4": false,
+            "same8": false,
+            "alternating8": true,
+            "constant_interval8": false,
+            "same_direction12": true
+          }
+        },
+        {
+          "case": "short2-input9-stream17",
+          "first_pair_difference_zero_based": 19,
+          "shared_prefix_required": 15,
+          "control_flags": {
+            "same4": false,
+            "same8": false,
+            "alternating8": true,
+            "constant_interval8": false,
+            "same_direction12": false
+          },
+          "memory_flags": {
+            "same4": false,
+            "same8": false,
+            "alternating8": true,
+            "constant_interval8": false,
+            "same_direction12": true
+          }
+        }
+      ],
+      "actual_fitted_readout_gradient": {
+        "positions": 249,
+        "hidden_reconstruction_max_error": 0.0,
+        "median_old33_64_to_recent1_8_gradient_ratio": 0.010715290904045105,
+        "old_gradient_ratio_below_one_percent": 110
+      }
+    }
+  ],
+  "scope": "Samefittedweights/input/progress, onlyreadoutsourcechanges. Counterfactualmodewasnottrainedforthatmodel;notanewmatchedtrainingarm,heldoutmusicmetricoracceptance. Selected3knownprimers,notall55. Nooutputrepair/installedchange.",
+  "installed": false
+}

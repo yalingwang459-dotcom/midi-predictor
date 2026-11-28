@@ -1,0 +1,63 @@
+{
+  "complete": true,
+  "actual_candidate_updates": 1600,
+  "results": [
+    {
+      "label": "control-17",
+      "report": "early-readout-v386-control-17.json"
+    },
+    {
+      "label": "memory-17",
+      "report": "early-readout-v386-memory-17.json"
+    },
+    {
+      "label": "control-29",
+      "report": "early-readout-v386-control-29.json"
+    },
+    {
+      "label": "memory-29",
+      "report": "early-readout-v386-memory-29.json"
+    }
+  ],
+  "comparisons": [
+    {
+      "seed": 17,
+      "memory_vs_control": {
+        "passes_no_regression": false,
+        "failures": [
+          "old/L1/correct",
+          "new/L1/correct",
+          "new/L16/correct",
+          "sample/primary80/same8",
+          "sample/primary80/alternating8",
+          "sample/primary80/same8_touching_generated",
+          "sample/primary80/alternating8_touching_generated"
+        ]
+      },
+      "same_source_targets": true,
+      "identical_rng_traces": true,
+      "identical_token_traces": true
+    },
+    {
+      "seed": 29,
+      "memory_vs_control": {
+        "passes_no_regression": false,
+        "failures": [
+          "old/L1/correct",
+          "old/L16/correct",
+          "new/L2/correct",
+          "old/L16/background",
+          "old/L16/repeat_exit",
+          "sample/primary80/same8",
+          "sample/primary80/same8_touching_generated"
+        ]
+      },
+      "same_source_targets": true,
+      "identical_rng_traces": true,
+      "identical_token_traces": true
+    }
+  ],
+  "independent_replay_pending": true,
+  "installed": false,
+  "musicality_verified": false
+}

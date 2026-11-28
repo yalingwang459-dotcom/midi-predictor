@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-28",
+  "implementation_sha256": "830d62acfde90978995daae3254b5ecb778fc267e3e0ea7849c42abebef82387",
+  "model_helper_sha256": "e7f2efbf779f14eeac07ea5e519714e3e23e4733c74fde4b53b085df78220ade",
+  "runtime_helper_sha256": "ca60882ed7f5c6cb9e9c59d9e8d2b1ce490056cb614b1d1b6ca98873e7936207",
+  "data_sha256": "d8f95772236bf4b4d91c7f37af5704baca5e30be64018151071a92b2acb35366",
+  "source_verification_sha256": "b1eedbe01f5e7c7485810db868037668cb28851d946a15a3339369183fee6b34",
+  "preflight_sha256": "402f38f612832dc191c09909285a90d538b27c17f6afedc967e8e8d4b4ca20a7",
+  "memory_audit_sha256": "1e5bfa7eed38658e8f2f3675fe3914d263ee895aed390294a5f9d2ac2311b671",
+  "pair_sha256": "05e5229c0d8b605107bd3b42575de7193d82991e0105e0272554fbc9c9704115",
+  "draws_sha256": "abe4454b45b73e3d5d74ecf9b875d240ed3bd19f215a09e433246011b8b8196d",
+  "parents": {
+    "17": "1fdb4de7b2c92640353553c9e5c369382e64d6b29a918a3eab9031d3d3912730",
+    "29": "fa2114c4553b2511d3547a86a6f9dc2c0cb8a0bfdc62a8eb0e270f1f5b98a0b4"
+  },
+  "benchmarks": {
+    "17": "878972bdf6a4eda2bafaa4a4ff5e6f794b6760f1bfea150d16cb6d9df5a666da",
+    "29": "d5a1ee95681f069109037c9c373bf2be4cb453bcc36839198eebe82453ec6e6a"
+  },
+  "arms": [
+    "control",
+    "memory"
+  ],
+  "window": 64,
+  "added_parameters_each": 65536,
+  "updates_each": 400,
+  "total_candidate_budget": 1600,
+  "frozen_before_training": true,
+  "design": "Same383long parent, same zero-initialized65536-parameter projection in both arms. Control projection reads final GRU hidden; memory reads mean top-layer GRU states older than most recent16, falling back to same final hidden if no older states. Compute pool in both; only projection input differs. Both actual64-note source histories, full past progress, all source targets/objectives/tokens and RNG matched. Sources already admitted TRAIN, no future inputs/cross-segment stitching. Frozen367 acceptance and old33770/90 fit retained; all55timed greedy128 Same8/AB8 zero and no exact input cycle required; retain all source/native/F5/64 gates. No output cap/reroll/substitution/retrieval/Studio."
+}

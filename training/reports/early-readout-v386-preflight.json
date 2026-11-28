@@ -1,0 +1,53 @@
+{
+  "complete": true,
+  "optimizer_updates": 0,
+  "implementation_sha256": "bf855a912a2004e8f47d2be4c1cdc9bef3c2f4060da0a214625b051f3d6fd376",
+  "model_helper_sha256": "e7f2efbf779f14eeac07ea5e519714e3e23e4733c74fde4b53b085df78220ade",
+  "runtime_helper_sha256": "ca60882ed7f5c6cb9e9c59d9e8d2b1ce490056cb614b1d1b6ca98873e7936207",
+  "source_verification_sha256": "b1eedbe01f5e7c7485810db868037668cb28851d946a15a3339369183fee6b34",
+  "memory_audit_sha256": "1e5bfa7eed38658e8f2f3675fe3914d263ee895aed390294a5f9d2ac2311b671",
+  "results": [
+    {
+      "seed": 17,
+      "parameter_count": 1437728,
+      "added_parameters": 65536,
+      "all2478_real_source_hidden_states_bit_neutral_both_arms": true,
+      "manual_nonzero_mean_readout_verified": true,
+      "selected_legacy_notes_exact": 144,
+      "CPU1_profiles": {
+        "control": {
+          "n": 100,
+          "median_ms": 7.748134503344772,
+          "p95_ms": 11.309847002848983
+        },
+        "memory": {
+          "n": 100,
+          "median_ms": 7.36539849822293,
+          "p95_ms": 11.037235999538098
+        }
+      }
+    },
+    {
+      "seed": 29,
+      "parameter_count": 1437728,
+      "added_parameters": 65536,
+      "all2478_real_source_hidden_states_bit_neutral_both_arms": true,
+      "manual_nonzero_mean_readout_verified": true,
+      "selected_legacy_notes_exact": 144,
+      "CPU1_profiles": {
+        "control": {
+          "n": 100,
+          "median_ms": 6.447724495956209,
+          "p95_ms": 7.757797997328453
+        },
+        "memory": {
+          "n": 100,
+          "median_ms": 6.295415500062518,
+          "p95_ms": 8.362215994566213
+        }
+      }
+    }
+  ],
+  "scope": "ServerCPU1featurebuildandheads,notMac/HTTPbenchmark;onlyadmittedobservedhistory. Extra65536parametersactivebotharms, initialzeroresidualbitneutral. Nooutputrepair.",
+  "installed": false
+}

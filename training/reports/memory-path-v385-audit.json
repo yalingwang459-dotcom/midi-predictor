@@ -1,0 +1,62 @@
+{
+  "complete": true,
+  "optimizer_updates": 0,
+  "implementation_sha256": "45c06e90556add820a58d13a9f04d280188b4f502976085f016abb963a3568ba",
+  "training_verification_sha256": "6dd7ce45b862d11b2ee572efca5eb07b14a79b154c800c125a745e788bba3890",
+  "results": [
+    {
+      "seed": 17,
+      "archive_sha256": "88c7f726731de5b2c17437e93b6ee19baea26fd7a936510be474384e37a17123",
+      "positions": 249,
+      "hidden_reconstruction_max_error": 0.0,
+      "mean_input_gradient_norm_by_lag": {
+        "1-8": {
+          "mean": 0.11510775238275528,
+          "median_per_case": 0.09145735204219818
+        },
+        "9-16": {
+          "mean": 0.012795692309737206,
+          "median_per_case": 0.008552946150302887
+        },
+        "17-32": {
+          "mean": 0.0012882279697805643,
+          "median_per_case": 0.0005334724555723369
+        },
+        "33-64": {
+          "mean": 0.00011733127757906914,
+          "median_per_case": 1.1217826795473229e-05
+        }
+      },
+      "median_old33_64_to_recent1_8_gradient_ratio": 0.00015707689453847706,
+      "old_gradient_ratio_below_one_percent": 243
+    },
+    {
+      "seed": 29,
+      "archive_sha256": "4d60a4529558dd2a459779fbb4a4de2ce06931a0c4fd58c5e8c04055086e55b7",
+      "positions": 249,
+      "hidden_reconstruction_max_error": 0.0,
+      "mean_input_gradient_norm_by_lag": {
+        "1-8": {
+          "mean": 0.1130080297589302,
+          "median_per_case": 0.09214711934328079
+        },
+        "9-16": {
+          "mean": 0.017678940668702126,
+          "median_per_case": 0.00913594663143158
+        },
+        "17-32": {
+          "mean": 0.0027222037315368652,
+          "median_per_case": 0.0007472510333172977
+        },
+        "33-64": {
+          "mean": 0.00041870432323776186,
+          "median_per_case": 5.432916805148125e-05
+        }
+      },
+      "median_old33_64_to_recent1_8_gradient_ratio": 0.0009953835979104042,
+      "old_gradient_ratio_below_one_percent": 221
+    }
+  ],
+  "scope": "Localtarget-logprobinputgradienton249usedTRAINcontexts>=64;notglobalcausalproof,heldoutmusic,orinputimportanceequaltoaudiblequality. Supportsdiagnosisonly.",
+  "installed": false
+}
