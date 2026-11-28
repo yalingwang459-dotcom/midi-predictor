@@ -1,0 +1,43 @@
+{
+  "complete": true,
+  "actual_candidate_updates": 800,
+  "independent_cross_process_replay_updates": 800,
+  "all_losses_tokens_rng_final_weights_optimizer_exact": true,
+  "all_initial_final_optimizer_archives_verified": 4,
+  "source_contexts_checked": 4956,
+  "source_fit_queries_independently_checked": 24184,
+  "same_actual_source_target_and_full_repeat_progress_per_slot": true,
+  "only_valid_history_lengths_differ": true,
+  "exposures": {
+    "17": {
+      "queries": 6400,
+      "unique_positions": 1569,
+      "longer_than16_queries": 4241,
+      "observed_tokens": {
+        "16": 86225,
+        "64": 222200
+      }
+    },
+    "29": {
+      "queries": 6400,
+      "unique_positions": 1557,
+      "longer_than16_queries": 4235,
+      "observed_tokens": {
+        "16": 86411,
+        "64": 220973
+      }
+    }
+  },
+  "independent_raw_curve_queries": 113088,
+  "max_curve_NLL_delta": 3.184946484324769e-07,
+  "independent_scalar_repeat_decisions": 2640,
+  "native_F5_pairs_checked": 17568,
+  "selected_native_pairs_regenerated_exact": 1056,
+  "exact64_pairs_checked": 14080,
+  "selected_exact64_pairs_regenerated_exact": 768,
+  "exact128_pairs_checked": 28160,
+  "selected_exact128_pairs_regenerated_exact": 1536,
+  "other_final_pairs_not_independently_regenerated": true,
+  "installed": false,
+  "musicality_verified": false
+}

@@ -1,0 +1,53 @@
+{
+  "complete": true,
+  "optimizer_updates": 0,
+  "implementation_sha256": "4ddca7eb46a89eba9c5785aac119de3161c2336f31213e4cb4905dee683bb194",
+  "model_helper_sha256": "b5411b87d2974a8bd8f4587b7ad946bc297f8d84683c6d05171a11b99ecd6aab",
+  "runtime_helper_sha256": "ca60882ed7f5c6cb9e9c59d9e8d2b1ce490056cb614b1d1b6ca98873e7936207",
+  "results": [
+    {
+      "seed": 17,
+      "parameter_count": 1372192,
+      "short_hidden_max_error": 0.0,
+      "short_argmax_queries": 2916,
+      "selected_legacy_greedy_notes_exact": 72,
+      "CPU1_profiles": {
+        "16": {
+          "n": 100,
+          "median_ms": 2.14802399977998,
+          "p95_ms": 2.500708000297891,
+          "max_ms": 2.6692110004660208
+        },
+        "64": {
+          "n": 100,
+          "median_ms": 6.0563874999388645,
+          "p95_ms": 6.8460599995887605,
+          "max_ms": 7.8870849993109005
+        }
+      }
+    },
+    {
+      "seed": 29,
+      "parameter_count": 1372192,
+      "short_hidden_max_error": 0.0,
+      "short_argmax_queries": 2916,
+      "selected_legacy_greedy_notes_exact": 72,
+      "CPU1_profiles": {
+        "16": {
+          "n": 100,
+          "median_ms": 2.1610930002680107,
+          "p95_ms": 2.4303619993588654,
+          "max_ms": 2.5879100003294297
+        },
+        "64": {
+          "n": 100,
+          "median_ms": 6.102371999986644,
+          "p95_ms": 6.801833999816154,
+          "max_ms": 8.299855000586831
+        }
+      }
+    }
+  ],
+  "scope": "Sameparameters/shortbehavior, serverCPU1includesfeaturebuildandrawfactorizednoteheads. NotHTTPorMacmeasurement, no500msMacguarantee/musicacceptance.",
+  "installed": false
+}

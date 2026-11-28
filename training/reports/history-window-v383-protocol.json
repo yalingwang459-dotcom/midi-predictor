@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-28",
+  "implementation_sha256": "b9041da0bd9df1433520f4a682cbf6a78816f17079f0ec977a57c72dc33c6aeb",
+  "model_helper_sha256": "b5411b87d2974a8bd8f4587b7ad946bc297f8d84683c6d05171a11b99ecd6aab",
+  "runtime_helper_sha256": "ca60882ed7f5c6cb9e9c59d9e8d2b1ce490056cb614b1d1b6ca98873e7936207",
+  "data_sha256": "d8f95772236bf4b4d91c7f37af5704baca5e30be64018151071a92b2acb35366",
+  "source_verification_sha256": "b1eedbe01f5e7c7485810db868037668cb28851d946a15a3339369183fee6b34",
+  "preflight_sha256": "2c0e7381b05bb16a894a68847f494fcbd700ab7048ef5fe9c902c72639ef87a2",
+  "pair_sha256": "05e5229c0d8b605107bd3b42575de7193d82991e0105e0272554fbc9c9704115",
+  "draws_sha256": "e14f069f07d906c0ea4f43e3009d3eb3dd61a093c2170194c96f794049014c5e",
+  "parents": {
+    "17": "01afedf9cbf45f2bee39846ee28ab771d5c38e8b02731c5ec82ad8b7a1026038",
+    "29": "929f5f4095c0f272f7ff64bad1d26997522b23f119a2b725694c3d4cd392ebdc"
+  },
+  "benchmarks": {
+    "17": "878972bdf6a4eda2bafaa4a4ff5e6f794b6760f1bfea150d16cb6d9df5a666da",
+    "29": "d5a1ee95681f069109037c9c373bf2be4cb453bcc36839198eebe82453ec6e6a"
+  },
+  "arms": [
+    "control",
+    "long"
+  ],
+  "seeds": [
+    17,
+    29
+  ],
+  "windows": {
+    "control": 16,
+    "long": 64
+  },
+  "updates_each": 200,
+  "total_candidate_budget": 800,
+  "frozen_before_training": true,
+  "design": "Identical380denseinitialweights/parameters/decoder/objectives; onlyrealhistorywindow16vs64. Reuse16learnedpositionembeddingswithrecencyalignment: last16retainindices0..15;olderindiceswrap, no newembeddings orforcednotes/beatassumption. Sameactualsourcepositions/targets, old16+voice16anchormix, fullexistinghistory suppliedratherthanrandomcropping. Bothfeaturebanksphysicalwidth64, validlength16/64differsintentionally, samefullobservedrepeatprogressboth. Main16andold77shortrehearsalunchanged. DirectanchorCE1. Epochbudgetfixed200ascontextpilot, fewerthanprevious400nocomputeequalityclaim. Sourcehistorieswithinadmittedline/notationspan, notwholepieceacrossexcludedties/rests. Frozen367benchmark/old337fit70/90 retained. Addall55greedy128same8/AB8zeroandnoexactinputcycle, soadoomloopcannotmerelymoveafter64. Existing64/f5/retentiongatesallretained. NoStudio.",
+  "installed": false
+}

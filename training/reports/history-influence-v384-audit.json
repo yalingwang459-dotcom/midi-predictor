@@ -1,0 +1,72 @@
+{
+  "complete": true,
+  "optimizer_updates": 0,
+  "implementation_sha256": "0c19a0991f8ba758a4d9820a25a36734c098e1449e87f556216e077eec2b24b2",
+  "input_verification_sha256": "b1eedbe01f5e7c7485810db868037668cb28851d946a15a3339369183fee6b34",
+  "training_verification_sha256": "6dd7ce45b862d11b2ee572efca5eb07b14a79b154c800c125a745e788bba3890",
+  "queries": 19824,
+  "results": [
+    {
+      "seed": 17,
+      "arm": "control",
+      "model_archive_sha256": "a4e494fa30ee730eae53c9098586d1c7a3fc3d8eb124d2ba1499ee31901c3451",
+      "same_weight_actual_history_positions": 644,
+      "identical_short_history_queries": 1834,
+      "short_history_batch_roundoff_max": 0.0,
+      "older_context_changes_argmax": 12,
+      "older_context_max_abs_logit_delta": 3.843377113342285,
+      "older_context_logit_delta_above_1e_minus5": 644,
+      "source_pitch_correct16": 536,
+      "source_pitch_correct64": 536,
+      "source_pitch_nll16": 0.689380407333374,
+      "source_pitch_nll64": 0.696112334728241
+    },
+    {
+      "seed": 17,
+      "arm": "long",
+      "model_archive_sha256": "88c7f726731de5b2c17437e93b6ee19baea26fd7a936510be474384e37a17123",
+      "same_weight_actual_history_positions": 644,
+      "identical_short_history_queries": 1834,
+      "short_history_batch_roundoff_max": 0.0,
+      "older_context_changes_argmax": 8,
+      "older_context_max_abs_logit_delta": 3.3306941986083984,
+      "older_context_logit_delta_above_1e_minus5": 644,
+      "source_pitch_correct16": 535,
+      "source_pitch_correct64": 534,
+      "source_pitch_nll16": 0.6930810213088989,
+      "source_pitch_nll64": 0.6912396550178528
+    },
+    {
+      "seed": 29,
+      "arm": "control",
+      "model_archive_sha256": "477b10e237e07bd541f95316c1aacf1d1b05685f68cc9d87b7e3aa65357889fd",
+      "same_weight_actual_history_positions": 644,
+      "identical_short_history_queries": 1834,
+      "short_history_batch_roundoff_max": 0.0,
+      "older_context_changes_argmax": 43,
+      "older_context_max_abs_logit_delta": 28.224348068237305,
+      "older_context_logit_delta_above_1e_minus5": 644,
+      "source_pitch_correct16": 542,
+      "source_pitch_correct64": 515,
+      "source_pitch_nll16": 0.6373530030250549,
+      "source_pitch_nll64": 0.9114896655082703
+    },
+    {
+      "seed": 29,
+      "arm": "long",
+      "model_archive_sha256": "4d60a4529558dd2a459779fbb4a4de2ce06931a0c4fd58c5e8c04055086e55b7",
+      "same_weight_actual_history_positions": 644,
+      "identical_short_history_queries": 1834,
+      "short_history_batch_roundoff_max": 0.0,
+      "older_context_changes_argmax": 21,
+      "older_context_max_abs_logit_delta": 6.995510101318359,
+      "older_context_logit_delta_above_1e_minus5": 644,
+      "source_pitch_correct16": 538,
+      "source_pitch_correct64": 533,
+      "source_pitch_nll16": 0.6591218113899231,
+      "source_pitch_nll64": 0.6499239802360535
+    }
+  ],
+  "interpretation": "Samefittedweightsandfullobservedrepeatprogress;onlyauthenticolderinputnotesdiffer. UsedTRAINanchors,notheldoutmusicorproofallolderinformationisused. Achangeinlogitsisnotimprovedmusic. Nochangedweights/decoder/Studio.",
+  "installed": false
+}
