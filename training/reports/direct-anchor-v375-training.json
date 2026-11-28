@@ -1,0 +1,77 @@
+{
+  "complete": true,
+  "actual_candidate_updates": 1600,
+  "results": [
+    {
+      "label": "control-17",
+      "report": "direct-anchor-v375-control-17.json"
+    },
+    {
+      "label": "anchor-17",
+      "report": "direct-anchor-v375-anchor-17.json"
+    },
+    {
+      "label": "control-29",
+      "report": "direct-anchor-v375-control-29.json"
+    },
+    {
+      "label": "anchor-29",
+      "report": "direct-anchor-v375-anchor-29.json"
+    }
+  ],
+  "comparisons": [
+    {
+      "seed": 17,
+      "anchor_vs_control": {
+        "passes_no_regression": false,
+        "failures": [
+          "old/L1/NLL",
+          "old/L2/correct",
+          "old/L2/NLL",
+          "old/L16/correct",
+          "old/L16/NLL",
+          "new/L1/NLL",
+          "new/L2/NLL",
+          "new/L16/correct",
+          "new/L16/NLL",
+          "old/L16/background",
+          "old/L16/repeat_continue",
+          "old/L16/repeat_exit",
+          "greedy/primary80/alternating8",
+          "greedy/short30/same8",
+          "greedy/primary80/alternating8_touching_generated",
+          "greedy/short30/same8_touching_generated"
+        ]
+      },
+      "identical_token_traces": true,
+      "identical_rng_traces": true
+    },
+    {
+      "seed": 29,
+      "anchor_vs_control": {
+        "passes_no_regression": false,
+        "failures": [
+          "old/L1/NLL",
+          "old/L2/correct",
+          "old/L2/NLL",
+          "old/L16/correct",
+          "old/L16/NLL",
+          "new/L1/correct",
+          "new/L1/NLL",
+          "new/L16/NLL",
+          "old/L16/background",
+          "old/L16/repeat_continue",
+          "greedy/primary80/alternating8",
+          "greedy/short30/alternating8",
+          "greedy/primary80/alternating8_touching_generated",
+          "greedy/short30/alternating8_touching_generated"
+        ]
+      },
+      "identical_token_traces": true,
+      "identical_rng_traces": true
+    }
+  ],
+  "independent_replay_pending": true,
+  "installed": false,
+  "musicality_verified": false
+}

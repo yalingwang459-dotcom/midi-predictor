@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-28",
+  "implementation_sha256": "1f307ff9cb10077af8bc5b50440662f0bdf62bb40dd991a93bc5b3c345473002",
+  "prior_implementation_sha256": "b731be72d0276e0582ba913035b5deb226d80e1fc13bf3980cb8e29e07da719a",
+  "coverage_verification_sha256": "2ab7f7881f5caba686c9353c41cdacf32c947dcec65ebaa74aaea0eb2f0b045e",
+  "coverage_data_sha256": "4a38ae45c4dce6eae3ba52875f8f8b07b3d10bdade12ea31a0e2021eb28708ec",
+  "views_sha256": "a8ef58d8f1926c86a64469ca96748dbef8a07ef45516072c42baf21cd2f5c500",
+  "pair_sha256": "05e5229c0d8b605107bd3b42575de7193d82991e0105e0272554fbc9c9704115",
+  "draws_sha256": "4b23701a7b3800bb666ae852cc66c8e3f3434cf72ec17d7eeb0b0d13db429e21",
+  "parents": {
+    "17": "878972bdf6a4eda2bafaa4a4ff5e6f794b6760f1bfea150d16cb6d9df5a666da",
+    "29": "d5a1ee95681f069109037c9c373bf2be4cb453bcc36839198eebe82453ec6e6a"
+  },
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": [
+    "control",
+    "anchor"
+  ],
+  "updates_each": 400,
+  "total_candidate_budget": 1600,
+  "frozen_before_training": true,
+  "design": "Same367parents/model/baserehearsal/future andold77trajectorypositive.1/preference.5 inbotharms. Extra loss isDIRECTfirstnextpitchCEonbatch32actualsourceviews, coefficient0controlvs1anchor. Uniformshuffledfull1458viewepochs, not50/50class/groupresampling;12800viewsper400stepsgives8or9exposureseveryview/allsources. No24targetdilutioninextra, nofuturegoldininput, nohead/decoderchange, all128pitches. Same examples/RNG/token counts. Ownparentreference4threads. SecondaryTRAINgateonunambiguousL16source: exactexit>=70%,continue>=90%, diagnosedfeasible374; notmusicacceptance. Alloldsource/nativegatesretained. No testcase selection. Notnewpieces, noStudio.",
+  "identifiability_sha256": "e46cd0a8c24c8f28d2135258401bf2c519e51e4ea0edc0387a789134d2a7e7eb",
+  "helper_sha256": "332f13dfe80811d577b5cd24ced7fe295105a178054bf4afcb4ffd0126b611ea",
+  "gates": "PriorTRAIN70/90,source/NLL/genuinerepeatretention,F5same8zero,ordinarysame24zero,all55exact64same24zero,AB8nonregression; matchedcontrolandlistening/Mac/blindchecks stillneeded.",
+  "installed": false
+}

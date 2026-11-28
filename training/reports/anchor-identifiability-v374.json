@@ -1,0 +1,43 @@
+{
+  "complete": true,
+  "optimizer_updates": 0,
+  "date": "2026-11-28",
+  "source_sha256": "4a38ae45c4dce6eae3ba52875f8f8b07b3d10bdade12ea31a0e2021eb28708ec",
+  "helper_sha256": "332f13dfe80811d577b5cd24ced7fe295105a178054bf4afcb4ffd0126b611ea",
+  "implementation_sha256": "cf36332aac34a67facbcdd803902452ae14c75a962f9bdf1a634d7a47f4d7349",
+  "views": 1458,
+  "by_length": {
+    "2": {
+      "n": 377,
+      "distinct_inputs": 146,
+      "conflicting_inputs": 33,
+      "exact_label_ceiling": 255,
+      "unambiguous_views": 128
+    },
+    "4": {
+      "n": 374,
+      "distinct_inputs": 260,
+      "conflicting_inputs": 19,
+      "exact_label_ceiling": 336,
+      "unambiguous_views": 288
+    },
+    "8": {
+      "n": 364,
+      "distinct_inputs": 301,
+      "conflicting_inputs": 8,
+      "exact_label_ceiling": 354,
+      "unambiguous_views": 344
+    },
+    "16": {
+      "n": 343,
+      "distinct_inputs": 309,
+      "conflicting_inputs": 3,
+      "exact_label_ceiling": 340,
+      "unambiguous_views": 337
+    }
+  },
+  "unambiguous_L16_exit": 271,
+  "unambiguous_L16_continue": 66,
+  "scope": "Exact modelinput bytes inclobservedprogress, labelmultisets. Diagnosticceilingnotdeployedlookup. No newlabels/testselection/NNupdates. Shortobservationsmayhaveconflictingactualsuccessors.",
+  "installed": false
+}

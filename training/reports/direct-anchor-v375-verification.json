@@ -1,0 +1,820 @@
+{
+  "complete": true,
+  "actual_candidate_updates": 1600,
+  "independent_cross_process_replay_updates": 1600,
+  "all_losses_tokens_rng_final_weights_optimizer_exact": true,
+  "all_initial_final_optimizer_archives_verified": 4,
+  "all_anchor_causal_contexts_independently_checked": 1458,
+  "all_final_anchor_fit_queries_independently_checked": 5832,
+  "initial_parent_anchor_fits": {
+    "17": {
+      "L2/repeat_exit/all": {
+        "n": 299,
+        "exact_pitch": 37,
+        "predicts_same": 95,
+        "pitch_nll": 2.971249900932695
+      },
+      "L2/repeat_exit/unambiguous": {
+        "n": 126,
+        "exact_pitch": 20,
+        "predicts_same": 25,
+        "pitch_nll": 2.797108730863011
+      },
+      "L2/repeat_continue/all": {
+        "n": 78,
+        "exact_pitch": 73,
+        "predicts_same": 73,
+        "pitch_nll": 0.8393462774081107
+      },
+      "L2/repeat_continue/unambiguous": {
+        "n": 2,
+        "exact_pitch": 2,
+        "predicts_same": 2,
+        "pitch_nll": 0.8150091171264648
+      },
+      "L4/repeat_exit/all": {
+        "n": 297,
+        "exact_pitch": 57,
+        "predicts_same": 72,
+        "pitch_nll": 2.8035520105951965
+      },
+      "L4/repeat_exit/unambiguous": {
+        "n": 241,
+        "exact_pitch": 49,
+        "predicts_same": 51,
+        "pitch_nll": 2.7194448781211347
+      },
+      "L4/repeat_continue/all": {
+        "n": 77,
+        "exact_pitch": 43,
+        "predicts_same": 43,
+        "pitch_nll": 1.6075489536508338
+      },
+      "L4/repeat_continue/unambiguous": {
+        "n": 47,
+        "exact_pitch": 21,
+        "predicts_same": 21,
+        "pitch_nll": 1.7366682646122384
+      },
+      "L8/repeat_exit/all": {
+        "n": 289,
+        "exact_pitch": 56,
+        "predicts_same": 80,
+        "pitch_nll": 2.844119627840791
+      },
+      "L8/repeat_exit/unambiguous": {
+        "n": 271,
+        "exact_pitch": 55,
+        "predicts_same": 70,
+        "pitch_nll": 2.7691192935973516
+      },
+      "L8/repeat_continue/all": {
+        "n": 75,
+        "exact_pitch": 68,
+        "predicts_same": 68,
+        "pitch_nll": 0.5277733564376831
+      },
+      "L8/repeat_continue/unambiguous": {
+        "n": 73,
+        "exact_pitch": 66,
+        "predicts_same": 66,
+        "pitch_nll": 0.5307380499905103
+      },
+      "L16/repeat_exit/all": {
+        "n": 276,
+        "exact_pitch": 50,
+        "predicts_same": 69,
+        "pitch_nll": 2.9944214498003325
+      },
+      "L16/repeat_exit/unambiguous": {
+        "n": 271,
+        "exact_pitch": 49,
+        "predicts_same": 66,
+        "pitch_nll": 2.997103185011452
+      },
+      "L16/repeat_continue/all": {
+        "n": 67,
+        "exact_pitch": 56,
+        "predicts_same": 56,
+        "pitch_nll": 0.6610480752467776
+      },
+      "L16/repeat_continue/unambiguous": {
+        "n": 66,
+        "exact_pitch": 55,
+        "predicts_same": 55,
+        "pitch_nll": 0.6648852130694484
+      }
+    },
+    "29": {
+      "L2/repeat_exit/all": {
+        "n": 299,
+        "exact_pitch": 44,
+        "predicts_same": 130,
+        "pitch_nll": 3.053309760564147
+      },
+      "L2/repeat_exit/unambiguous": {
+        "n": 126,
+        "exact_pitch": 30,
+        "predicts_same": 43,
+        "pitch_nll": 2.721326873889045
+      },
+      "L2/repeat_continue/all": {
+        "n": 78,
+        "exact_pitch": 75,
+        "predicts_same": 75,
+        "pitch_nll": 0.5715234000713397
+      },
+      "L2/repeat_continue/unambiguous": {
+        "n": 2,
+        "exact_pitch": 2,
+        "predicts_same": 2,
+        "pitch_nll": 1.035971999168396
+      },
+      "L4/repeat_exit/all": {
+        "n": 297,
+        "exact_pitch": 56,
+        "predicts_same": 92,
+        "pitch_nll": 2.843325427284947
+      },
+      "L4/repeat_exit/unambiguous": {
+        "n": 241,
+        "exact_pitch": 49,
+        "predicts_same": 64,
+        "pitch_nll": 2.7098561362112212
+      },
+      "L4/repeat_continue/all": {
+        "n": 77,
+        "exact_pitch": 64,
+        "predicts_same": 64,
+        "pitch_nll": 0.9198326127869743
+      },
+      "L4/repeat_continue/unambiguous": {
+        "n": 47,
+        "exact_pitch": 39,
+        "predicts_same": 39,
+        "pitch_nll": 1.0631794003730124
+      },
+      "L8/repeat_exit/all": {
+        "n": 289,
+        "exact_pitch": 57,
+        "predicts_same": 77,
+        "pitch_nll": 2.779778171163117
+      },
+      "L8/repeat_exit/unambiguous": {
+        "n": 271,
+        "exact_pitch": 56,
+        "predicts_same": 65,
+        "pitch_nll": 2.7147283122988206
+      },
+      "L8/repeat_continue/all": {
+        "n": 75,
+        "exact_pitch": 70,
+        "predicts_same": 70,
+        "pitch_nll": 0.5694082095225652
+      },
+      "L8/repeat_continue/unambiguous": {
+        "n": 73,
+        "exact_pitch": 68,
+        "predicts_same": 68,
+        "pitch_nll": 0.566006232410261
+      },
+      "L16/repeat_exit/all": {
+        "n": 276,
+        "exact_pitch": 51,
+        "predicts_same": 70,
+        "pitch_nll": 2.741450656691323
+      },
+      "L16/repeat_exit/unambiguous": {
+        "n": 271,
+        "exact_pitch": 50,
+        "predicts_same": 67,
+        "pitch_nll": 2.7535306963093604
+      },
+      "L16/repeat_continue/all": {
+        "n": 67,
+        "exact_pitch": 60,
+        "predicts_same": 60,
+        "pitch_nll": 0.8217829272651406
+      },
+      "L16/repeat_continue/unambiguous": {
+        "n": 66,
+        "exact_pitch": 59,
+        "predicts_same": 59,
+        "pitch_nll": 0.828109368032804
+      }
+    }
+  },
+  "all_coverage_targets_are_actual_real_source_notes": true,
+  "coverage_exposures": {
+    "17": {
+      "total": 12800,
+      "unique_views": 1458,
+      "unique_source_positions": 377,
+      "min_view_exposures": 8,
+      "max_view_exposures": 9,
+      "kinds": {
+        "repeat_exit": 10199,
+        "repeat_continue": 2601
+      },
+      "lengths": {
+        "2": 3318,
+        "16": 3012,
+        "8": 3195,
+        "4": 3275
+      }
+    },
+    "29": {
+      "total": 12800,
+      "unique_views": 1458,
+      "unique_source_positions": 377,
+      "min_view_exposures": 8,
+      "max_view_exposures": 9,
+      "kinds": {
+        "repeat_exit": 10187,
+        "repeat_continue": 2613
+      },
+      "lengths": {
+        "4": 3284,
+        "8": 3201,
+        "2": 3298,
+        "16": 3017
+      }
+    }
+  },
+  "ordinary_initial_prefix_exact_feature_collisions_with_coverage": {
+    "short2-input9-stream17": [
+      {
+        "source_position": 4563,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7441,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7442,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7443,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7444,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7447,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7448,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7449,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7450,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7453,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7454,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7455,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7456,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7459,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7460,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7461,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7462,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7465,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7466,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7467,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7468,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7471,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7472,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7473,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7474,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7477,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7478,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7479,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7480,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7483,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7484,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7485,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7486,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7487,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7601,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7604,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7607,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7608,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7609,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7610,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7613,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7616,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7619,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7622,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7625,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7626,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7627,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7628,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7631,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7632,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7633,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7634,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7637,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7638,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7639,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7640,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7643,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7644,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7645,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7646,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7649,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7650,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7651,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7652,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7655,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7656,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7657,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7658,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7661,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7662,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7663,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7664,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7667,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7668,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7669,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7670,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7685,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7688,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7691,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7694,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      }
+    ],
+    "short2-input13-stream17": [
+      {
+        "source_position": 7489,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7492,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7495,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7498,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7501,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7504,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7578,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7579,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_continue",
+        "length": 2
+      },
+      {
+        "source_position": 7580,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7673,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7676,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7679,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      },
+      {
+        "source_position": 7682,
+        "group": "KoppraschG:Op6:complete-collection",
+        "kind": "repeat_exit",
+        "length": 2
+      }
+    ]
+  },
+  "all_draws_TRAIN_only_and_exactly_rebuilt": true,
+  "optimizer_state_persists_all400_steps": true,
+  "independent_raw_curve_queries": 113088,
+  "max_curve_NLL_delta": 3.040176186352994e-07,
+  "independent_scalar_repeat_decisions": 2640,
+  "native_F5_pairs_checked": 17568,
+  "selected_native_pairs_regenerated_exact": 1056,
+  "exact64_pairs_checked": 14080,
+  "selected_exact64_pairs_regenerated_exact": 768,
+  "other_final_pairs_not_independently_regenerated": true,
+  "installed": false,
+  "musicality_verified": false
+}
