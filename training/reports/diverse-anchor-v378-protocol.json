@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-28",
+  "implementation_sha256": "0aa005aba4e8612bf9aa8eaa90a539edcb84767be158f10c986a34a3358638be",
+  "prior_implementation_sha256": "b731be72d0276e0582ba913035b5deb226d80e1fc13bf3980cb8e29e07da719a",
+  "coverage_verification_sha256": "2ab7f7881f5caba686c9353c41cdacf32c947dcec65ebaa74aaea0eb2f0b045e",
+  "coverage_data_sha256": "4a38ae45c4dce6eae3ba52875f8f8b07b3d10bdade12ea31a0e2021eb28708ec",
+  "views_sha256": "2da3db90a3598f90f366b8bc3269533f78958f397cd56de086b200c1dc03828e",
+  "pair_sha256": "05e5229c0d8b605107bd3b42575de7193d82991e0105e0272554fbc9c9704115",
+  "draws_sha256": "f02e68bd60cfef94895c643cd5bb6991ee8d46e9d2a33859ca5326d64b318bf8",
+  "parents": {
+    "17": "c1efd9e40df58f489d3194e973763d0d4e39e5e78a73588004f6d46f0215f1d6",
+    "29": "3bacf088976c4f627502be77eab9a135674ced847b754c648764f77a0ecd29fd"
+  },
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": [
+    "control",
+    "diverse"
+  ],
+  "updates_each": 400,
+  "total_candidate_budget": 1600,
+  "frozen_before_training": true,
+  "design": "Both start375anchor same-seed weights; samearchitecture/base/rehearsal/old77trajectoryobjectives/directanchorCE1. Control32old anchors, diverse16sameold+16actualvocalanchorsmatchedslotwiseoldkind/length. Sameglobalcontinue/exitquantity,lengths,tokens,RNG. Newworkgroupsroundrobinwithin(kind,length), shuffledpositionswithinwork. No droppingoldstudy40/legitrepetition, no relabeling. NewanchorsonlyexactexistingTRAINgroups per377, noaliases/DEV/reservednewgroups. Main400batchdrawsidentical. Extra-source distribution/role changes intentionally, notnewindependentworks or isolatedworkweights effect. Frozen367retention/nativebenchmarkpreventsratchetingfromregressed375; oldunambiguousL16exit70/continue90 retained. AddstrictgreedySame8/AB8zero64 gates. No decoder/head/rulechange, noStudio.",
+  "new_source_sha256": "88a6f6f7af48fe44d91842ce7a58e027401e891ade8f7e268ceef7ce496cc0f7",
+  "new_source_verification_sha256": "b8d4ec469f68bbcfc292a70fa3a6de90b73b852e739191fea8d786f85d02e41e",
+  "diversity_helper_sha256": "f2e3d4fedb7deb570a12cfa85ee532f89fbe434f886f5925eea7c43d2e38e216",
+  "benchmark_reports": {
+    "17": "878972bdf6a4eda2bafaa4a4ff5e6f794b6760f1bfea150d16cb6d9df5a666da",
+    "29": "d5a1ee95681f069109037c9c373bf2be4cb453bcc36839198eebe82453ec6e6a"
+  },
+  "identifiability_sha256": "e46cd0a8c24c8f28d2135258401bf2c519e51e4ea0edc0387a789134d2a7e7eb",
+  "helper_sha256": "332f13dfe80811d577b5cd24ced7fe295105a178054bf4afcb4ffd0126b611ea",
+  "gates": "PriorTRAIN70/90,source/NLL/genuinerepeatretention,F5same8zero,ordinarysame24zero,all55exact64same24zero,AB8nonregression; matchedcontrolandlistening/Mac/blindchecks stillneeded.",
+  "installed": false
+}

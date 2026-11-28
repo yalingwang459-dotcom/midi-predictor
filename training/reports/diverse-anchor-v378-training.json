@@ -1,0 +1,58 @@
+{
+  "complete": true,
+  "actual_candidate_updates": 1600,
+  "results": [
+    {
+      "label": "control-17",
+      "report": "diverse-anchor-v378-control-17.json"
+    },
+    {
+      "label": "diverse-17",
+      "report": "diverse-anchor-v378-diverse-17.json"
+    },
+    {
+      "label": "control-29",
+      "report": "diverse-anchor-v378-control-29.json"
+    },
+    {
+      "label": "diverse-29",
+      "report": "diverse-anchor-v378-diverse-29.json"
+    }
+  ],
+  "comparisons": [
+    {
+      "seed": 17,
+      "diverse_vs_control": {
+        "passes_no_regression": false,
+        "failures": [
+          "new/L1/correct",
+          "old/L16/repeat_exit",
+          "greedy/primary80/alternating8",
+          "greedy/primary80/alternating8_touching_generated"
+        ]
+      },
+      "identical_token_traces": true,
+      "identical_rng_traces": true
+    },
+    {
+      "seed": 29,
+      "diverse_vs_control": {
+        "passes_no_regression": false,
+        "failures": [
+          "old/L2/correct",
+          "new/L1/correct",
+          "new/L16/correct",
+          "greedy/primary80/same8",
+          "greedy/short30/same8",
+          "greedy/primary80/same8_touching_generated",
+          "greedy/short30/same8_touching_generated"
+        ]
+      },
+      "identical_token_traces": true,
+      "identical_rng_traces": true
+    }
+  ],
+  "independent_replay_pending": true,
+  "installed": false,
+  "musicality_verified": false
+}
