@@ -1,0 +1,67 @@
+{
+  "complete": true,
+  "actual_candidate_updates": 1600,
+  "results": [
+    {
+      "label": "control-17",
+      "report": "context-coverage-v380-control-17.json"
+    },
+    {
+      "label": "dense-17",
+      "report": "context-coverage-v380-dense-17.json"
+    },
+    {
+      "label": "control-29",
+      "report": "context-coverage-v380-control-29.json"
+    },
+    {
+      "label": "dense-29",
+      "report": "context-coverage-v380-dense-29.json"
+    }
+  ],
+  "comparisons": [
+    {
+      "seed": 17,
+      "dense_vs_control": {
+        "passes_no_regression": false,
+        "failures": [
+          "old/L1/correct",
+          "old/L2/correct",
+          "old/L2/NLL",
+          "old/L16/correct",
+          "old/L16/NLL",
+          "new/L1/NLL",
+          "new/L2/NLL",
+          "old/L16/repeat_continue",
+          "old/L16/repeat_exit",
+          "greedy/primary80/alternating8",
+          "greedy/primary80/alternating8_touching_generated"
+        ]
+      },
+      "token_traces_equal": false,
+      "matched_targets_and_sources": true,
+      "identical_rng_traces": true
+    },
+    {
+      "seed": 29,
+      "dense_vs_control": {
+        "passes_no_regression": false,
+        "failures": [
+          "old/L2/correct",
+          "old/L16/NLL",
+          "new/L1/correct",
+          "new/L2/correct",
+          "new/L2/NLL",
+          "new/L16/correct",
+          "old/L16/repeat_continue"
+        ]
+      },
+      "token_traces_equal": false,
+      "matched_targets_and_sources": true,
+      "identical_rng_traces": true
+    }
+  ],
+  "independent_replay_pending": true,
+  "installed": false,
+  "musicality_verified": false
+}

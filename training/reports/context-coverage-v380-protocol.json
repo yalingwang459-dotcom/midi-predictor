@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-28",
+  "implementation_sha256": "973a65a5cfd05d38abf524f868e81e6bed5919d7202176e645c27f7d1a42e9c6",
+  "prior_implementation_sha256": "b731be72d0276e0582ba913035b5deb226d80e1fc13bf3980cb8e29e07da719a",
+  "coverage_verification_sha256": "2ab7f7881f5caba686c9353c41cdacf32c947dcec65ebaa74aaea0eb2f0b045e",
+  "coverage_data_sha256": "4a38ae45c4dce6eae3ba52875f8f8b07b3d10bdade12ea31a0e2021eb28708ec",
+  "views_sha256": "7d614ec7141ee9fbf1b22a35d813feba2be96a1a89db55dbd3276c1eee42dc25",
+  "pair_sha256": "05e5229c0d8b605107bd3b42575de7193d82991e0105e0272554fbc9c9704115",
+  "draws_sha256": "2c1aa3a8c5adfa76514dddfcb6ccde698d27b9e995e2897a4a1d7d77e2aee6d2",
+  "parents": {
+    "17": "69c2954cf27f9d97799f11c043b76cd5940ae92ded57e1d13c7ee8cdac071788",
+    "29": "76cbf4e6f59c469e400e340b5363b75cf24ad0b6e61179937a3c11d9411d96e9"
+  },
+  "seeds": [
+    17,
+    29
+  ],
+  "arms": [
+    "control",
+    "dense"
+  ],
+  "updates_each": 400,
+  "total_candidate_budget": 1600,
+  "frozen_before_training": true,
+  "design": "Bothsame378diverseparents/model/objectives/directCE1. Sourceandtargetidenticalperslot; controlusesauthentic2/4/8/16sourcewindows, denseuniformlyselectseveryavailablelength1..16fromsameactualpast. No futuregoldorpaddinginvented; no change decoder/modelmemorycap16/parameters. Existingmixed-sourcework/kindselectionretainedfrommatched378helper. Requestedlengthtokensintentionallydiffer; doNOTclaimequaltokens/compute. Same400steps/32targets/mainreplay/future/old77draws/dropoutRNG. Hypothesispreventunseen-lengthcycleentry, notsolveintrinsicstationaryinputinformationlimit. Retainfixed367source/nativebenchmark,old337unambiguousfit70/90,strictsame8/AB8zero;noStudio.",
+  "context_helper_sha256": "c60a7587deb5cc8976200c55ca22402e29b415f6bab667995b518c2b7c76000d",
+  "new_source_sha256": "88a6f6f7af48fe44d91842ce7a58e027401e891ade8f7e268ceef7ce496cc0f7",
+  "new_source_verification_sha256": "b8d4ec469f68bbcfc292a70fa3a6de90b73b852e739191fea8d786f85d02e41e",
+  "diversity_helper_sha256": "f2e3d4fedb7deb570a12cfa85ee532f89fbe434f886f5925eea7c43d2e38e216",
+  "benchmark_reports": {
+    "17": "878972bdf6a4eda2bafaa4a4ff5e6f794b6760f1bfea150d16cb6d9df5a666da",
+    "29": "d5a1ee95681f069109037c9c373bf2be4cb453bcc36839198eebe82453ec6e6a"
+  },
+  "identifiability_sha256": "e46cd0a8c24c8f28d2135258401bf2c519e51e4ea0edc0387a789134d2a7e7eb",
+  "helper_sha256": "332f13dfe80811d577b5cd24ced7fe295105a178054bf4afcb4ffd0126b611ea",
+  "gates": "PriorTRAIN70/90,source/NLL/genuinerepeatretention,F5same8zero,ordinarysame24zero,all55exact64same24zero,AB8nonregression; matchedcontrolandlistening/Mac/blindchecks stillneeded.",
+  "installed": false
+}
