@@ -1,0 +1,13 @@
+# Next baseline investigation — prospective, not trained
+
+The v389 comparison has finished; simply expanding the newly supervised input from 16 to 64 notes did not pass the fixed generation/retention gates. This does not prove that longer context never helps, nor that the corpus alone caused the failures. Source fit improved modestly while raw continuation remained poor. Do not continue window-only or readout-only variants as if their benefit were established.
+
+The next engineering baseline should simplify the training setup and measure the basic next-event task directly:
+
+- Keep the existing verified source admission, source boundaries, actual note durations/gaps, protected-group separation and single-note inference requirement. Preserve the original permissions/credits. Do not invent EOS/cadence labels at observer-span boundaries.
+- Compare a small causal event model trained at **every actual next-note position** in a source sequence, rather than spending most forward computation on a long input with loss only at its final position. This changes supervision density; it does not mean generating a whole phrase for the user. Runtime must still propose only one next event.
+- Use a simple prospective loss/configuration and explicit causal-state handling; avoid carrying all the accumulated forecast/preference/anchor objectives into a purported clean baseline. This is an engineering baseline with multiple changed components, not a one-variable causal ablation. Freeze its architecture, random seeds, complete source-position exposure counts, recovery policy and target-event budget before updates.
+- Keep parameter/CPU/memory constraints explicit and run a small correctness/latency preflight before allocating the full run. The existing public-model review has not established an accessible suitable pretrained replacement; it is not a dependency or an excuse to claim a download/benchmark happened.
+- Track raw joint next-pitch/duration/gap accuracy and class baselines, but retain fixed greedy 64/128, sampled, F5, meaningful-repeat retention, source-regression, source-copy and later listening checks. Previously used source/DEV/primer sets are not fresh blind evaluation. Do not call higher TRAIN fit musicality or select a lucky seed.
+
+The source collections include studies/caprices, and a nonrepeating-prefix category is not a lyrical-quality label. Reassess actual source suitability against the user's accepted musical examples before treating more exposures to the same collections as the answer. A new model is not qualified until the generation and musicality checks justify it. No new weights, training run or installation are claimed by this plan.

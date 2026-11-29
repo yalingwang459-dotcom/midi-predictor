@@ -1,0 +1,89 @@
+{
+  "complete": true,
+  "actual_candidate_updates": 1600,
+  "independent_cross_process_replay_updates": 1600,
+  "all_losses_tokens_rng_final_weights_optimizer_exact": true,
+  "all_initial_final_optimizer_archives_verified": 4,
+  "source_contexts_checked": 4956,
+  "source_fit_queries_independently_checked": 24184,
+  "same_actual_source_target_and_full_repeat_progress_per_slot": true,
+  "only_new_melody_batch_valid_lengths_differ": true,
+  "both_native_windows64": true,
+  "all_repeat_anchor_contexts_identical64": true,
+  "melody_contexts_checked": 39766,
+  "all19783_full_note_labels_verified": true,
+  "exposures": {
+    "17": {
+      "queries": 12800,
+      "unique_positions": 1898,
+      "longer_than16_queries": 8445,
+      "observed_tokens": {
+        "16": 172413,
+        "64": 444489
+      },
+      "melody": {
+        "queries": 10000,
+        "unique_positions": 6913,
+        "groups": {
+          "BachCPE:Wq132-H562": 2000,
+          "CavalliniE:ThirtyCaprices:complete-collection-all-editions": 2000,
+          "KoppraschG:Op6:complete-collection": 2000,
+          "QuantzJJ:Capricio:Gieddes-I17-mu6310.0860": 2000,
+          "SittH:Op32:complete-collection-all-editions": 2000
+        },
+        "longer_than16_queries": 8849,
+        "kinds": {
+          "background": 9769,
+          "repeat_exit": 204,
+          "repeat_continue": 27
+        },
+        "tokens": {
+          "16": 151371,
+          "64": 515887
+        }
+      }
+    },
+    "29": {
+      "queries": 12800,
+      "unique_positions": 1905,
+      "longer_than16_queries": 8387,
+      "observed_tokens": {
+        "16": 172049,
+        "64": 441545
+      },
+      "melody": {
+        "queries": 10000,
+        "unique_positions": 6913,
+        "groups": {
+          "BachCPE:Wq132-H562": 2000,
+          "CavalliniE:ThirtyCaprices:complete-collection-all-editions": 2000,
+          "KoppraschG:Op6:complete-collection": 2000,
+          "QuantzJJ:Capricio:Gieddes-I17-mu6310.0860": 2000,
+          "SittH:Op32:complete-collection-all-editions": 2000
+        },
+        "longer_than16_queries": 8868,
+        "kinds": {
+          "background": 9776,
+          "repeat_exit": 203,
+          "repeat_continue": 21
+        },
+        "tokens": {
+          "16": 151519,
+          "64": 516260
+        }
+      }
+    }
+  },
+  "independent_raw_curve_queries": 113088,
+  "max_curve_NLL_delta": 3.040176190793886e-07,
+  "independent_scalar_repeat_decisions": 2640,
+  "native_F5_pairs_checked": 17568,
+  "selected_native_pairs_regenerated_exact": 1056,
+  "exact64_pairs_checked": 14080,
+  "selected_exact64_pairs_regenerated_exact": 768,
+  "exact128_pairs_checked": 28160,
+  "selected_exact128_pairs_regenerated_exact": 1536,
+  "other_final_pairs_not_independently_regenerated": true,
+  "installed": false,
+  "musicality_verified": false
+}

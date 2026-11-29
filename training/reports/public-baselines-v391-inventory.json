@@ -1,0 +1,65 @@
+{
+  "complete": true,
+  "optimizer_updates": 0,
+  "weights_downloaded": false,
+  "remote_code_executed": false,
+  "installed": false,
+  "date": "2026-11-29",
+  "implementation_sha256": "367bd4085057fc6c654a610f82c6e29414046e55380869d90c9900b4a26e324b",
+  "results": [
+    {
+      "repository": "SkyTNT/midi-model",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/SkyTNT/midi-model/main/README.md",
+          "archive": "training/research-archives/public-baselines-v391/SkyTNT__midi-model/README.md",
+          "sha256": "28d1c51a2bfbe37a8f22fb3e8c3d8b6ad8c600e84773f70d12955e836c1a6718",
+          "bytes": 1304
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://raw.githubusercontent.com/SkyTNT/midi-model/main/LICENSE",
+          "archive": "training/research-archives/public-baselines-v391/SkyTNT__midi-model/LICENSE",
+          "sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+          "bytes": 11324
+        }
+      ],
+      "errors": [
+        {
+          "stage": "commit/tree API",
+          "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
+        }
+      ],
+      "pinned_commit": false,
+      "revision": null,
+      "branch_snapshot_only": "main; no commit ID resolved"
+    },
+    {
+      "repository": "Intelligent-Instruments-Lab/noto",
+      "files": [],
+      "errors": [
+        {
+          "stage": "commit/tree API",
+          "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
+        },
+        {
+          "path": "README.md",
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        },
+        {
+          "path": "LICENSE",
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        }
+      ],
+      "pinned_commit": false,
+      "revision": null,
+      "branch_snapshot_only": "main; no commit ID resolved"
+    }
+  ],
+  "limitations": [
+    "HuggingFace model search API request returned proxy tunnel403; no weights/config there retrieved.",
+    "Commit/tree API unavailable may leave only a hashed moving-branch documentation snapshot; see per-repo status. Repository documentation/code license is not proof of checkpoint/dataset commercial permissions.",
+    "No inference latency/Mac/musicality measurement; primary-source feasibility evidence only."
+  ]
+}

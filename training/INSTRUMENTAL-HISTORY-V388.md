@@ -1,3 +1,5 @@
+Follow-up status (2026-11-29): this bank has now been consumed by the matched [v389 study](FULL-MELODY-CONTEXT-V389-V390.md). The zero-update statements below describe the original v388 preparation; v389 adds its own separately verified1,600 updates, with6,913 unique new-branch positions per seed.
+
 # All admitted instrumental positions with real longer history, v388
 
 **Preparation and independent source verification complete; zero model updates.** The v386 readout trial does not consume this new bank. No Studio/backend/installer change.

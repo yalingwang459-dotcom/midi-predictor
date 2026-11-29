@@ -1,0 +1,1337 @@
+{
+  "complete": true,
+  "optimizer_updates": 0,
+  "implementation_sha256": "c1f3f21cef1be61cf3356293cbfb31eb8324648ecb1ab7cdaf590576b650dfa5",
+  "training_verification_sha256": "c883006bf29b484e13b9e9f494b91a01529754112a2ebf6677c9514ef8c6f059",
+  "source_queries": 237396,
+  "majority_class_baselines": {
+    "pitch": {
+      "modal_class": 60,
+      "modal_value": 60,
+      "correct_without_context": 1704,
+      "n": 19783,
+      "class_counts": {
+        "36": 3,
+        "38": 1,
+        "40": 3,
+        "41": 77,
+        "42": 1,
+        "43": 6,
+        "45": 10,
+        "46": 15,
+        "47": 34,
+        "48": 352,
+        "49": 13,
+        "50": 30,
+        "51": 2,
+        "52": 281,
+        "53": 576,
+        "54": 25,
+        "55": 450,
+        "56": 204,
+        "57": 945,
+        "58": 538,
+        "59": 484,
+        "60": 1704,
+        "61": 170,
+        "62": 1287,
+        "63": 441,
+        "64": 1341,
+        "65": 1517,
+        "66": 424,
+        "67": 1548,
+        "68": 245,
+        "69": 1242,
+        "70": 553,
+        "71": 583,
+        "72": 855,
+        "73": 211,
+        "74": 826,
+        "75": 141,
+        "76": 594,
+        "77": 295,
+        "78": 293,
+        "79": 520,
+        "80": 65,
+        "81": 403,
+        "82": 115,
+        "83": 157,
+        "84": 99,
+        "85": 21,
+        "86": 49,
+        "87": 3,
+        "88": 21,
+        "89": 5,
+        "90": 3,
+        "91": 2
+      }
+    },
+    "duration": {
+      "modal_class": 6,
+      "modal_value": "1/4",
+      "correct_without_context": 9695,
+      "n": 19783,
+      "class_counts": {
+        "2": 2114,
+        "4": 1045,
+        "6": 9695,
+        "7": 1370,
+        "8": 4,
+        "10": 3815,
+        "11": 129,
+        "13": 1315,
+        "14": 81,
+        "15": 188,
+        "16": 11,
+        "17": 8,
+        "18": 8
+      }
+    },
+    "gap": {
+      "modal_class": 0,
+      "modal_value": "0",
+      "correct_without_context": 17224,
+      "n": 19783,
+      "class_counts": {
+        "0": 17224,
+        "4": 650,
+        "5": 1077,
+        "7": 353,
+        "8": 114,
+        "9": 4,
+        "10": 17,
+        "11": 8,
+        "12": 306,
+        "13": 1,
+        "14": 22,
+        "15": 2,
+        "16": 4,
+        "17": 1
+      }
+    }
+  },
+  "raw_full_note_joint_checked_against_free_argmax": true,
+  "results": [
+    {
+      "seed": 17,
+      "arm": "parent",
+      "weights_archive_sha256": "88c7f726731de5b2c17437e93b6ee19baea26fd7a936510be474384e37a17123",
+      "by_input_window": {
+        "16": {
+          "all": {
+            "n": 19783,
+            "pitch": 7952,
+            "duration_given_true_pitch": 12166,
+            "gap_given_true_pitch_duration": 17328,
+            "raw_pitch_duration_gap_exact": 4820,
+            "full_objective": 3.066302604237033
+          },
+          "longer_than16": {
+            "n": 18503,
+            "pitch": 7438,
+            "duration_given_true_pitch": 11369,
+            "gap_given_true_pitch_duration": 16135,
+            "raw_pitch_duration_gap_exact": 4487,
+            "full_objective": 3.0731673548912632
+          },
+          "new_branch_exposed": {
+            "n": 6913,
+            "pitch": 2853,
+            "duration_given_true_pitch": 4190,
+            "gap_given_true_pitch_duration": 5747,
+            "raw_pitch_duration_gap_exact": 1639,
+            "full_objective": 3.042408969301262
+          },
+          "unexposed_to_new_branch": {
+            "n": 12870,
+            "pitch": 5099,
+            "duration_given_true_pitch": 7976,
+            "gap_given_true_pitch_duration": 11581,
+            "raw_pitch_duration_gap_exact": 3181,
+            "full_objective": 3.079136846530039
+          },
+          "background": {
+            "n": 19344,
+            "pitch": 7628,
+            "duration_given_true_pitch": 11834,
+            "gap_given_true_pitch_duration": 16917,
+            "raw_pitch_duration_gap_exact": 4584,
+            "full_objective": 3.100341405397523
+          },
+          "repeat_exit": {
+            "n": 339,
+            "pitch": 239,
+            "duration_given_true_pitch": 250,
+            "gap_given_true_pitch_duration": 316,
+            "raw_pitch_duration_gap_exact": 162,
+            "full_objective": 1.7278758545892428
+          },
+          "repeat_continue": {
+            "n": 100,
+            "pitch": 85,
+            "duration_given_true_pitch": 82,
+            "gap_given_true_pitch_duration": 95,
+            "raw_pitch_duration_gap_exact": 74,
+            "full_objective": 1.0191035890579223
+          },
+          "group/BachCPE:Wq132-H562": {
+            "n": 296,
+            "pitch": 92,
+            "duration_given_true_pitch": 219,
+            "gap_given_true_pitch_duration": 276,
+            "raw_pitch_duration_gap_exact": 70,
+            "full_objective": 3.8093215372111344
+          },
+          "group/CavalliniE:ThirtyCaprices:complete-collection-all-editions": {
+            "n": 3568,
+            "pitch": 1223,
+            "duration_given_true_pitch": 1588,
+            "gap_given_true_pitch_duration": 2308,
+            "raw_pitch_duration_gap_exact": 327,
+            "full_objective": 3.5330492076150772
+          },
+          "group/KoppraschG:Op6:complete-collection": {
+            "n": 11304,
+            "pitch": 4198,
+            "duration_given_true_pitch": 7491,
+            "gap_given_true_pitch_duration": 10837,
+            "raw_pitch_duration_gap_exact": 2970,
+            "full_objective": 3.121607831975225
+          },
+          "group/QuantzJJ:Capricio:Gieddes-I17-mu6310.0860": {
+            "n": 617,
+            "pitch": 294,
+            "duration_given_true_pitch": 584,
+            "gap_given_true_pitch_duration": 613,
+            "raw_pitch_duration_gap_exact": 286,
+            "full_objective": 2.4729774104524855
+          },
+          "group/SittH:Op32:complete-collection-all-editions": {
+            "n": 3998,
+            "pitch": 2145,
+            "duration_given_true_pitch": 2284,
+            "gap_given_true_pitch_duration": 3294,
+            "raw_pitch_duration_gap_exact": 1167,
+            "full_objective": 2.5299408896795925
+          }
+        },
+        "64": {
+          "all": {
+            "n": 19783,
+            "pitch": 7910,
+            "duration_given_true_pitch": 12134,
+            "gap_given_true_pitch_duration": 17334,
+            "raw_pitch_duration_gap_exact": 4785,
+            "full_objective": 3.0784708195341155
+          },
+          "longer_than16": {
+            "n": 18503,
+            "pitch": 7396,
+            "duration_given_true_pitch": 11337,
+            "gap_given_true_pitch_duration": 16141,
+            "raw_pitch_duration_gap_exact": 4452,
+            "full_objective": 3.0861773426349903
+          },
+          "new_branch_exposed": {
+            "n": 6913,
+            "pitch": 2834,
+            "duration_given_true_pitch": 4163,
+            "gap_given_true_pitch_duration": 5753,
+            "raw_pitch_duration_gap_exact": 1619,
+            "full_objective": 3.062851561382402
+          },
+          "unexposed_to_new_branch": {
+            "n": 12870,
+            "pitch": 5076,
+            "duration_given_true_pitch": 7971,
+            "gap_given_true_pitch_duration": 11581,
+            "raw_pitch_duration_gap_exact": 3166,
+            "full_objective": 3.086860557809391
+          },
+          "background": {
+            "n": 19344,
+            "pitch": 7588,
+            "duration_given_true_pitch": 11803,
+            "gap_given_true_pitch_duration": 16924,
+            "raw_pitch_duration_gap_exact": 4551,
+            "full_objective": 3.112400145141286
+          },
+          "repeat_exit": {
+            "n": 339,
+            "pitch": 238,
+            "duration_given_true_pitch": 250,
+            "gap_given_true_pitch_duration": 316,
+            "raw_pitch_duration_gap_exact": 161,
+            "full_objective": 1.7270898251055264
+          },
+          "repeat_continue": {
+            "n": 100,
+            "pitch": 84,
+            "duration_given_true_pitch": 81,
+            "gap_given_true_pitch_duration": 94,
+            "raw_pitch_duration_gap_exact": 73,
+            "full_objective": 1.096363645195961
+          },
+          "group/BachCPE:Wq132-H562": {
+            "n": 296,
+            "pitch": 91,
+            "duration_given_true_pitch": 218,
+            "gap_given_true_pitch_duration": 276,
+            "raw_pitch_duration_gap_exact": 69,
+            "full_objective": 3.8391270013274372
+          },
+          "group/CavalliniE:ThirtyCaprices:complete-collection-all-editions": {
+            "n": 3568,
+            "pitch": 1199,
+            "duration_given_true_pitch": 1557,
+            "gap_given_true_pitch_duration": 2314,
+            "raw_pitch_duration_gap_exact": 307,
+            "full_objective": 3.5889253649910735
+          },
+          "group/KoppraschG:Op6:complete-collection": {
+            "n": 11304,
+            "pitch": 4202,
+            "duration_given_true_pitch": 7485,
+            "gap_given_true_pitch_duration": 10837,
+            "raw_pitch_duration_gap_exact": 2974,
+            "full_objective": 3.123250580214159
+          },
+          "group/QuantzJJ:Capricio:Gieddes-I17-mu6310.0860": {
+            "n": 617,
+            "pitch": 279,
+            "duration_given_true_pitch": 585,
+            "gap_given_true_pitch_duration": 613,
+            "raw_pitch_duration_gap_exact": 270,
+            "full_objective": 2.503374208700715
+          },
+          "group/SittH:Op32:complete-collection-all-editions": {
+            "n": 3998,
+            "pitch": 2139,
+            "duration_given_true_pitch": 2289,
+            "gap_given_true_pitch_duration": 3294,
+            "raw_pitch_duration_gap_exact": 1165,
+            "full_objective": 2.528742992159365
+          }
+        }
+      }
+    },
+    {
+      "seed": 17,
+      "arm": "control",
+      "weights_archive_sha256": "6abc9bf33e6a621accf08c5a15961645061b089ecb2e4fef59dd96248eaf6732",
+      "by_input_window": {
+        "16": {
+          "all": {
+            "n": 19783,
+            "pitch": 8276,
+            "duration_given_true_pitch": 12304,
+            "gap_given_true_pitch_duration": 17343,
+            "raw_pitch_duration_gap_exact": 5074,
+            "full_objective": 2.9733525406544197
+          },
+          "longer_than16": {
+            "n": 18503,
+            "pitch": 7723,
+            "duration_given_true_pitch": 11497,
+            "gap_given_true_pitch_duration": 16147,
+            "raw_pitch_duration_gap_exact": 4716,
+            "full_objective": 2.981709091212565
+          },
+          "new_branch_exposed": {
+            "n": 6913,
+            "pitch": 3066,
+            "duration_given_true_pitch": 4300,
+            "gap_given_true_pitch_duration": 5756,
+            "raw_pitch_duration_gap_exact": 1823,
+            "full_objective": 2.866341346517824
+          },
+          "unexposed_to_new_branch": {
+            "n": 12870,
+            "pitch": 5210,
+            "duration_given_true_pitch": 8004,
+            "gap_given_true_pitch_duration": 11587,
+            "raw_pitch_duration_gap_exact": 3251,
+            "full_objective": 3.030832601654131
+          },
+          "background": {
+            "n": 19344,
+            "pitch": 7907,
+            "duration_given_true_pitch": 11959,
+            "gap_given_true_pitch_duration": 16929,
+            "raw_pitch_duration_gap_exact": 4797,
+            "full_objective": 3.01344107903195
+          },
+          "repeat_exit": {
+            "n": 339,
+            "pitch": 278,
+            "duration_given_true_pitch": 259,
+            "gap_given_true_pitch_duration": 316,
+            "raw_pitch_duration_gap_exact": 199,
+            "full_objective": 1.3934393757212478
+          },
+          "repeat_continue": {
+            "n": 100,
+            "pitch": 91,
+            "duration_given_true_pitch": 86,
+            "gap_given_true_pitch_duration": 98,
+            "raw_pitch_duration_gap_exact": 78,
+            "full_objective": 0.5745313060283661
+          },
+          "group/BachCPE:Wq132-H562": {
+            "n": 296,
+            "pitch": 111,
+            "duration_given_true_pitch": 223,
+            "gap_given_true_pitch_duration": 278,
+            "raw_pitch_duration_gap_exact": 86,
+            "full_objective": 3.2810987245190786
+          },
+          "group/CavalliniE:ThirtyCaprices:complete-collection-all-editions": {
+            "n": 3568,
+            "pitch": 1365,
+            "duration_given_true_pitch": 1715,
+            "gap_given_true_pitch_duration": 2316,
+            "raw_pitch_duration_gap_exact": 442,
+            "full_objective": 3.2830388203029406
+          },
+          "group/KoppraschG:Op6:complete-collection": {
+            "n": 11304,
+            "pitch": 4308,
+            "duration_given_true_pitch": 7458,
+            "gap_given_true_pitch_duration": 10843,
+            "raw_pitch_duration_gap_exact": 3034,
+            "full_objective": 3.088624742728383
+          },
+          "group/QuantzJJ:Capricio:Gieddes-I17-mu6310.0860": {
+            "n": 617,
+            "pitch": 337,
+            "duration_given_true_pitch": 591,
+            "gap_given_true_pitch_duration": 613,
+            "raw_pitch_duration_gap_exact": 331,
+            "full_objective": 2.133444923104498
+          },
+          "group/SittH:Op32:complete-collection-all-editions": {
+            "n": 3998,
+            "pitch": 2155,
+            "duration_given_true_pitch": 2317,
+            "gap_given_true_pitch_duration": 3293,
+            "raw_pitch_duration_gap_exact": 1181,
+            "full_objective": 2.477887936245805
+          }
+        },
+        "64": {
+          "all": {
+            "n": 19783,
+            "pitch": 8276,
+            "duration_given_true_pitch": 12271,
+            "gap_given_true_pitch_duration": 17347,
+            "raw_pitch_duration_gap_exact": 5042,
+            "full_objective": 2.9773844754569954
+          },
+          "longer_than16": {
+            "n": 18503,
+            "pitch": 7723,
+            "duration_given_true_pitch": 11464,
+            "gap_given_true_pitch_duration": 16151,
+            "raw_pitch_duration_gap_exact": 4684,
+            "full_objective": 2.9860199470845505
+          },
+          "new_branch_exposed": {
+            "n": 6913,
+            "pitch": 3058,
+            "duration_given_true_pitch": 4266,
+            "gap_given_true_pitch_duration": 5759,
+            "raw_pitch_duration_gap_exact": 1797,
+            "full_objective": 2.880715152215599
+          },
+          "unexposed_to_new_branch": {
+            "n": 12870,
+            "pitch": 5218,
+            "duration_given_true_pitch": 8005,
+            "gap_given_true_pitch_duration": 11588,
+            "raw_pitch_duration_gap_exact": 3245,
+            "full_objective": 3.029309497334833
+          },
+          "background": {
+            "n": 19344,
+            "pitch": 7906,
+            "duration_given_true_pitch": 11928,
+            "gap_given_true_pitch_duration": 16933,
+            "raw_pitch_duration_gap_exact": 4766,
+            "full_objective": 3.0173119639483263
+          },
+          "repeat_exit": {
+            "n": 339,
+            "pitch": 279,
+            "duration_given_true_pitch": 257,
+            "gap_given_true_pitch_duration": 316,
+            "raw_pitch_duration_gap_exact": 198,
+            "full_objective": 1.3795410702362174
+          },
+          "repeat_continue": {
+            "n": 100,
+            "pitch": 91,
+            "duration_given_true_pitch": 86,
+            "gap_given_true_pitch_duration": 98,
+            "raw_pitch_duration_gap_exact": 78,
+            "full_objective": 0.6705002453923226
+          },
+          "group/BachCPE:Wq132-H562": {
+            "n": 296,
+            "pitch": 111,
+            "duration_given_true_pitch": 223,
+            "gap_given_true_pitch_duration": 278,
+            "raw_pitch_duration_gap_exact": 86,
+            "full_objective": 3.2991606860950187
+          },
+          "group/CavalliniE:ThirtyCaprices:complete-collection-all-editions": {
+            "n": 3568,
+            "pitch": 1352,
+            "duration_given_true_pitch": 1661,
+            "gap_given_true_pitch_duration": 2317,
+            "raw_pitch_duration_gap_exact": 396,
+            "full_objective": 3.327301303183685
+          },
+          "group/KoppraschG:Op6:complete-collection": {
+            "n": 11304,
+            "pitch": 4322,
+            "duration_given_true_pitch": 7464,
+            "gap_given_true_pitch_duration": 10843,
+            "raw_pitch_duration_gap_exact": 3039,
+            "full_objective": 3.082340781861008
+          },
+          "group/QuantzJJ:Capricio:Gieddes-I17-mu6310.0860": {
+            "n": 617,
+            "pitch": 335,
+            "duration_given_true_pitch": 592,
+            "gap_given_true_pitch_duration": 613,
+            "raw_pitch_duration_gap_exact": 328,
+            "full_objective": 2.1601259794865086
+          },
+          "group/SittH:Op32:complete-collection-all-editions": {
+            "n": 3998,
+            "pitch": 2156,
+            "duration_given_true_pitch": 2331,
+            "gap_given_true_pitch_duration": 3296,
+            "raw_pitch_duration_gap_exact": 1193,
+            "full_objective": 2.470649459135121
+          }
+        }
+      }
+    },
+    {
+      "seed": 17,
+      "arm": "long",
+      "weights_archive_sha256": "d8bf71373002ebf8509d66a6bfd5661534cb4f6fbbb5d7110f576d7069a8ff95",
+      "by_input_window": {
+        "16": {
+          "all": {
+            "n": 19783,
+            "pitch": 8262,
+            "duration_given_true_pitch": 12300,
+            "gap_given_true_pitch_duration": 17336,
+            "raw_pitch_duration_gap_exact": 5077,
+            "full_objective": 2.9777462489577955
+          },
+          "longer_than16": {
+            "n": 18503,
+            "pitch": 7710,
+            "duration_given_true_pitch": 11492,
+            "gap_given_true_pitch_duration": 16140,
+            "raw_pitch_duration_gap_exact": 4719,
+            "full_objective": 2.986682396145928
+          },
+          "new_branch_exposed": {
+            "n": 6913,
+            "pitch": 3072,
+            "duration_given_true_pitch": 4303,
+            "gap_given_true_pitch_duration": 5752,
+            "raw_pitch_duration_gap_exact": 1832,
+            "full_objective": 2.870428734834988
+          },
+          "unexposed_to_new_branch": {
+            "n": 12870,
+            "pitch": 5190,
+            "duration_given_true_pitch": 7997,
+            "gap_given_true_pitch_duration": 11584,
+            "raw_pitch_duration_gap_exact": 3245,
+            "full_objective": 3.0353908468700697
+          },
+          "background": {
+            "n": 19344,
+            "pitch": 7892,
+            "duration_given_true_pitch": 11956,
+            "gap_given_true_pitch_duration": 16922,
+            "raw_pitch_duration_gap_exact": 4800,
+            "full_objective": 3.0178987632888448
+          },
+          "repeat_exit": {
+            "n": 339,
+            "pitch": 279,
+            "duration_given_true_pitch": 258,
+            "gap_given_true_pitch_duration": 316,
+            "raw_pitch_duration_gap_exact": 199,
+            "full_objective": 1.3906086327227871
+          },
+          "repeat_continue": {
+            "n": 100,
+            "pitch": 91,
+            "duration_given_true_pitch": 86,
+            "gap_given_true_pitch_duration": 98,
+            "raw_pitch_duration_gap_exact": 78,
+            "full_objective": 0.591040395796299
+          },
+          "group/BachCPE:Wq132-H562": {
+            "n": 296,
+            "pitch": 111,
+            "duration_given_true_pitch": 223,
+            "gap_given_true_pitch_duration": 277,
+            "raw_pitch_duration_gap_exact": 85,
+            "full_objective": 3.277945992108938
+          },
+          "group/CavalliniE:ThirtyCaprices:complete-collection-all-editions": {
+            "n": 3568,
+            "pitch": 1361,
+            "duration_given_true_pitch": 1736,
+            "gap_given_true_pitch_duration": 2311,
+            "raw_pitch_duration_gap_exact": 458,
+            "full_objective": 3.287519693040527
+          },
+          "group/KoppraschG:Op6:complete-collection": {
+            "n": 11304,
+            "pitch": 4306,
+            "duration_given_true_pitch": 7437,
+            "gap_given_true_pitch_duration": 10842,
+            "raw_pitch_duration_gap_exact": 3027,
+            "full_objective": 3.09329371861138
+          },
+          "group/QuantzJJ:Capricio:Gieddes-I17-mu6310.0860": {
+            "n": 617,
+            "pitch": 341,
+            "duration_given_true_pitch": 591,
+            "gap_given_true_pitch_duration": 613,
+            "raw_pitch_duration_gap_exact": 335,
+            "full_objective": 2.1327104695032637
+          },
+          "group/SittH:Op32:complete-collection-all-editions": {
+            "n": 3998,
+            "pitch": 2143,
+            "duration_given_true_pitch": 2313,
+            "gap_given_true_pitch_duration": 3293,
+            "raw_pitch_duration_gap_exact": 1172,
+            "full_objective": 2.4827756903033187
+          }
+        },
+        "64": {
+          "all": {
+            "n": 19783,
+            "pitch": 8264,
+            "duration_given_true_pitch": 12247,
+            "gap_given_true_pitch_duration": 17336,
+            "raw_pitch_duration_gap_exact": 5035,
+            "full_objective": 2.971882284681856
+          },
+          "longer_than16": {
+            "n": 18503,
+            "pitch": 7712,
+            "duration_given_true_pitch": 11439,
+            "gap_given_true_pitch_duration": 16140,
+            "raw_pitch_duration_gap_exact": 4677,
+            "full_objective": 2.980412774718543
+          },
+          "new_branch_exposed": {
+            "n": 6913,
+            "pitch": 3067,
+            "duration_given_true_pitch": 4264,
+            "gap_given_true_pitch_duration": 5748,
+            "raw_pitch_duration_gap_exact": 1805,
+            "full_objective": 2.872179986193127
+          },
+          "unexposed_to_new_branch": {
+            "n": 12870,
+            "pitch": 5197,
+            "duration_given_true_pitch": 7983,
+            "gap_given_true_pitch_duration": 11588,
+            "raw_pitch_duration_gap_exact": 3230,
+            "full_objective": 3.0254364408164776
+          },
+          "background": {
+            "n": 19344,
+            "pitch": 7895,
+            "duration_given_true_pitch": 11905,
+            "gap_given_true_pitch_duration": 16923,
+            "raw_pitch_duration_gap_exact": 4761,
+            "full_objective": 3.0116944151512226
+          },
+          "repeat_exit": {
+            "n": 339,
+            "pitch": 278,
+            "duration_given_true_pitch": 256,
+            "gap_given_true_pitch_duration": 316,
+            "raw_pitch_duration_gap_exact": 196,
+            "full_objective": 1.3756177541428962
+          },
+          "repeat_continue": {
+            "n": 100,
+            "pitch": 91,
+            "duration_given_true_pitch": 86,
+            "gap_given_true_pitch_duration": 97,
+            "raw_pitch_duration_gap_exact": 78,
+            "full_objective": 0.6819605252146721
+          },
+          "group/BachCPE:Wq132-H562": {
+            "n": 296,
+            "pitch": 113,
+            "duration_given_true_pitch": 223,
+            "gap_given_true_pitch_duration": 278,
+            "raw_pitch_duration_gap_exact": 87,
+            "full_objective": 3.283241209146139
+          },
+          "group/CavalliniE:ThirtyCaprices:complete-collection-all-editions": {
+            "n": 3568,
+            "pitch": 1349,
+            "duration_given_true_pitch": 1683,
+            "gap_given_true_pitch_duration": 2309,
+            "raw_pitch_duration_gap_exact": 416,
+            "full_objective": 3.3050338048153796
+          },
+          "group/KoppraschG:Op6:complete-collection": {
+            "n": 11304,
+            "pitch": 4308,
+            "duration_given_true_pitch": 7432,
+            "gap_given_true_pitch_duration": 10843,
+            "raw_pitch_duration_gap_exact": 3019,
+            "full_objective": 3.0801093595370026
+          },
+          "group/QuantzJJ:Capricio:Gieddes-I17-mu6310.0860": {
+            "n": 617,
+            "pitch": 342,
+            "duration_given_true_pitch": 591,
+            "gap_given_true_pitch_duration": 613,
+            "raw_pitch_duration_gap_exact": 335,
+            "full_objective": 2.1431506587195437
+          },
+          "group/SittH:Op32:complete-collection-all-editions": {
+            "n": 3998,
+            "pitch": 2152,
+            "duration_given_true_pitch": 2318,
+            "gap_given_true_pitch_duration": 3293,
+            "raw_pitch_duration_gap_exact": 1178,
+            "full_objective": 2.473403468668431
+          }
+        }
+      }
+    },
+    {
+      "seed": 29,
+      "arm": "parent",
+      "weights_archive_sha256": "4d60a4529558dd2a459779fbb4a4de2ce06931a0c4fd58c5e8c04055086e55b7",
+      "by_input_window": {
+        "16": {
+          "all": {
+            "n": 19783,
+            "pitch": 7875,
+            "duration_given_true_pitch": 12075,
+            "gap_given_true_pitch_duration": 17323,
+            "raw_pitch_duration_gap_exact": 4677,
+            "full_objective": 3.0608472552692625
+          },
+          "longer_than16": {
+            "n": 18503,
+            "pitch": 7347,
+            "duration_given_true_pitch": 11265,
+            "gap_given_true_pitch_duration": 16143,
+            "raw_pitch_duration_gap_exact": 4323,
+            "full_objective": 3.0669061374498083
+          },
+          "new_branch_exposed": {
+            "n": 6913,
+            "pitch": 2844,
+            "duration_given_true_pitch": 4137,
+            "gap_given_true_pitch_duration": 5798,
+            "raw_pitch_duration_gap_exact": 1632,
+            "full_objective": 3.0098823926675755
+          },
+          "unexposed_to_new_branch": {
+            "n": 12870,
+            "pitch": 5031,
+            "duration_given_true_pitch": 7938,
+            "gap_given_true_pitch_duration": 11525,
+            "raw_pitch_duration_gap_exact": 3045,
+            "full_objective": 3.088222554038918
+          },
+          "background": {
+            "n": 19344,
+            "pitch": 7536,
+            "duration_given_true_pitch": 11731,
+            "gap_given_true_pitch_duration": 16910,
+            "raw_pitch_duration_gap_exact": 4426,
+            "full_objective": 3.098898177094468
+          },
+          "repeat_exit": {
+            "n": 339,
+            "pitch": 241,
+            "duration_given_true_pitch": 258,
+            "gap_given_true_pitch_duration": 317,
+            "raw_pitch_duration_gap_exact": 167,
+            "full_objective": 1.6781039528966302
+          },
+          "repeat_continue": {
+            "n": 100,
+            "pitch": 98,
+            "duration_given_true_pitch": 86,
+            "gap_given_true_pitch_duration": 96,
+            "raw_pitch_duration_gap_exact": 84,
+            "full_objective": 0.3877767324447632
+          },
+          "group/BachCPE:Wq132-H562": {
+            "n": 296,
+            "pitch": 98,
+            "duration_given_true_pitch": 215,
+            "gap_given_true_pitch_duration": 278,
+            "raw_pitch_duration_gap_exact": 73,
+            "full_objective": 3.72553798818105
+          },
+          "group/CavalliniE:ThirtyCaprices:complete-collection-all-editions": {
+            "n": 3568,
+            "pitch": 1182,
+            "duration_given_true_pitch": 1562,
+            "gap_given_true_pitch_duration": 2330,
+            "raw_pitch_duration_gap_exact": 304,
+            "full_objective": 3.4601425637278056
+          },
+          "group/KoppraschG:Op6:complete-collection": {
+            "n": 11304,
+            "pitch": 4139,
+            "duration_given_true_pitch": 7452,
+            "gap_given_true_pitch_duration": 10784,
+            "raw_pitch_duration_gap_exact": 2854,
+            "full_objective": 3.1386651580432208
+          },
+          "group/QuantzJJ:Capricio:Gieddes-I17-mu6310.0860": {
+            "n": 617,
+            "pitch": 325,
+            "duration_given_true_pitch": 583,
+            "gap_given_true_pitch_duration": 612,
+            "raw_pitch_duration_gap_exact": 316,
+            "full_objective": 2.4010284205889585
+          },
+          "group/SittH:Op32:complete-collection-all-editions": {
+            "n": 3998,
+            "pitch": 2131,
+            "duration_given_true_pitch": 2263,
+            "gap_given_true_pitch_duration": 3319,
+            "raw_pitch_duration_gap_exact": 1130,
+            "full_objective": 2.53709050952613
+          }
+        },
+        "64": {
+          "all": {
+            "n": 19783,
+            "pitch": 7883,
+            "duration_given_true_pitch": 12078,
+            "gap_given_true_pitch_duration": 17330,
+            "raw_pitch_duration_gap_exact": 4676,
+            "full_objective": 3.057323173049282
+          },
+          "longer_than16": {
+            "n": 18503,
+            "pitch": 7355,
+            "duration_given_true_pitch": 11268,
+            "gap_given_true_pitch_duration": 16150,
+            "raw_pitch_duration_gap_exact": 4322,
+            "full_objective": 3.0631382663717193
+          },
+          "new_branch_exposed": {
+            "n": 6913,
+            "pitch": 2832,
+            "duration_given_true_pitch": 4143,
+            "gap_given_true_pitch_duration": 5806,
+            "raw_pitch_duration_gap_exact": 1622,
+            "full_objective": 3.0081587416484563
+          },
+          "unexposed_to_new_branch": {
+            "n": 12870,
+            "pitch": 5051,
+            "duration_given_true_pitch": 7935,
+            "gap_given_true_pitch_duration": 11524,
+            "raw_pitch_duration_gap_exact": 3054,
+            "full_objective": 3.083731387056578
+          },
+          "background": {
+            "n": 19344,
+            "pitch": 7542,
+            "duration_given_true_pitch": 11735,
+            "gap_given_true_pitch_duration": 16916,
+            "raw_pitch_duration_gap_exact": 4424,
+            "full_objective": 3.095679623379108
+          },
+          "repeat_exit": {
+            "n": 339,
+            "pitch": 243,
+            "duration_given_true_pitch": 259,
+            "gap_given_true_pitch_duration": 317,
+            "raw_pitch_duration_gap_exact": 169,
+            "full_objective": 1.6464334177759896
+          },
+          "repeat_continue": {
+            "n": 100,
+            "pitch": 98,
+            "duration_given_true_pitch": 84,
+            "gap_given_true_pitch_duration": 97,
+            "raw_pitch_duration_gap_exact": 83,
+            "full_objective": 0.4205676916241646
+          },
+          "group/BachCPE:Wq132-H562": {
+            "n": 296,
+            "pitch": 97,
+            "duration_given_true_pitch": 215,
+            "gap_given_true_pitch_duration": 278,
+            "raw_pitch_duration_gap_exact": 72,
+            "full_objective": 3.7154941986742855
+          },
+          "group/CavalliniE:ThirtyCaprices:complete-collection-all-editions": {
+            "n": 3568,
+            "pitch": 1180,
+            "duration_given_true_pitch": 1564,
+            "gap_given_true_pitch_duration": 2333,
+            "raw_pitch_duration_gap_exact": 301,
+            "full_objective": 3.468187749786762
+          },
+          "group/KoppraschG:Op6:complete-collection": {
+            "n": 11304,
+            "pitch": 4160,
+            "duration_given_true_pitch": 7450,
+            "gap_given_true_pitch_duration": 10787,
+            "raw_pitch_duration_gap_exact": 2860,
+            "full_objective": 3.1303890245845998
+          },
+          "group/QuantzJJ:Capricio:Gieddes-I17-mu6310.0860": {
+            "n": 617,
+            "pitch": 325,
+            "duration_given_true_pitch": 584,
+            "gap_given_true_pitch_duration": 613,
+            "raw_pitch_duration_gap_exact": 317,
+            "full_objective": 2.406046748402826
+          },
+          "group/SittH:Op32:complete-collection-all-editions": {
+            "n": 3998,
+            "pitch": 2121,
+            "duration_given_true_pitch": 2265,
+            "gap_given_true_pitch_duration": 3319,
+            "raw_pitch_duration_gap_exact": 1126,
+            "full_objective": 2.535841866112638
+          }
+        }
+      }
+    },
+    {
+      "seed": 29,
+      "arm": "control",
+      "weights_archive_sha256": "ff8a0eab5aff24668da0baecca902450ac54720b722432f1a9d6788b2997344e",
+      "by_input_window": {
+        "16": {
+          "all": {
+            "n": 19783,
+            "pitch": 8201,
+            "duration_given_true_pitch": 12208,
+            "gap_given_true_pitch_duration": 17359,
+            "raw_pitch_duration_gap_exact": 4912,
+            "full_objective": 2.9888715750029333
+          },
+          "longer_than16": {
+            "n": 18503,
+            "pitch": 7662,
+            "duration_given_true_pitch": 11390,
+            "gap_given_true_pitch_duration": 16171,
+            "raw_pitch_duration_gap_exact": 4553,
+            "full_objective": 2.9978859429551945
+          },
+          "new_branch_exposed": {
+            "n": 6913,
+            "pitch": 3060,
+            "duration_given_true_pitch": 4201,
+            "gap_given_true_pitch_duration": 5819,
+            "raw_pitch_duration_gap_exact": 1789,
+            "full_objective": 2.854334562042593
+          },
+          "unexposed_to_new_branch": {
+            "n": 12870,
+            "pitch": 5141,
+            "duration_given_true_pitch": 8007,
+            "gap_given_true_pitch_duration": 11540,
+            "raw_pitch_duration_gap_exact": 3123,
+            "full_objective": 3.061136871863449
+          },
+          "background": {
+            "n": 19344,
+            "pitch": 7828,
+            "duration_given_true_pitch": 11862,
+            "gap_given_true_pitch_duration": 16945,
+            "raw_pitch_duration_gap_exact": 4630,
+            "full_objective": 3.031382979478493
+          },
+          "repeat_exit": {
+            "n": 339,
+            "pitch": 273,
+            "duration_given_true_pitch": 259,
+            "gap_given_true_pitch_duration": 316,
+            "raw_pitch_duration_gap_exact": 195,
+            "full_objective": 1.3679841723413946
+          },
+          "repeat_continue": {
+            "n": 100,
+            "pitch": 100,
+            "duration_given_true_pitch": 87,
+            "gap_given_true_pitch_duration": 98,
+            "raw_pitch_duration_gap_exact": 87,
+            "full_objective": 0.2602737882733345
+          },
+          "group/BachCPE:Wq132-H562": {
+            "n": 296,
+            "pitch": 122,
+            "duration_given_true_pitch": 219,
+            "gap_given_true_pitch_duration": 282,
+            "raw_pitch_duration_gap_exact": 89,
+            "full_objective": 3.182311876601464
+          },
+          "group/CavalliniE:ThirtyCaprices:complete-collection-all-editions": {
+            "n": 3568,
+            "pitch": 1301,
+            "duration_given_true_pitch": 1603,
+            "gap_given_true_pitch_duration": 2339,
+            "raw_pitch_duration_gap_exact": 358,
+            "full_objective": 3.276265598524512
+          },
+          "group/KoppraschG:Op6:complete-collection": {
+            "n": 11304,
+            "pitch": 4243,
+            "duration_given_true_pitch": 7507,
+            "gap_given_true_pitch_duration": 10804,
+            "raw_pitch_duration_gap_exact": 2937,
+            "full_objective": 3.1203823787439022
+          },
+          "group/QuantzJJ:Capricio:Gieddes-I17-mu6310.0860": {
+            "n": 617,
+            "pitch": 358,
+            "duration_given_true_pitch": 587,
+            "gap_given_true_pitch_duration": 613,
+            "raw_pitch_duration_gap_exact": 349,
+            "full_objective": 2.0599151254666297
+          },
+          "group/SittH:Op32:complete-collection-all-editions": {
+            "n": 3998,
+            "pitch": 2177,
+            "duration_given_true_pitch": 2292,
+            "gap_given_true_pitch_duration": 3321,
+            "raw_pitch_duration_gap_exact": 1179,
+            "full_objective": 2.489593885827804
+          }
+        },
+        "64": {
+          "all": {
+            "n": 19783,
+            "pitch": 8238,
+            "duration_given_true_pitch": 12183,
+            "gap_given_true_pitch_duration": 17366,
+            "raw_pitch_duration_gap_exact": 4914,
+            "full_objective": 2.986222871913711
+          },
+          "longer_than16": {
+            "n": 18503,
+            "pitch": 7699,
+            "duration_given_true_pitch": 11365,
+            "gap_given_true_pitch_duration": 16178,
+            "raw_pitch_duration_gap_exact": 4555,
+            "full_objective": 2.9950540079601082
+          },
+          "new_branch_exposed": {
+            "n": 6913,
+            "pitch": 3074,
+            "duration_given_true_pitch": 4200,
+            "gap_given_true_pitch_duration": 5824,
+            "raw_pitch_duration_gap_exact": 1788,
+            "full_objective": 2.8537390162807528
+          },
+          "unexposed_to_new_branch": {
+            "n": 12870,
+            "pitch": 5164,
+            "duration_given_true_pitch": 7983,
+            "gap_given_true_pitch_duration": 11542,
+            "raw_pitch_duration_gap_exact": 3126,
+            "full_objective": 3.0573853345392465
+          },
+          "background": {
+            "n": 19344,
+            "pitch": 7855,
+            "duration_given_true_pitch": 11839,
+            "gap_given_true_pitch_duration": 16952,
+            "raw_pitch_duration_gap_exact": 4627,
+            "full_objective": 3.0290313958644104
+          },
+          "repeat_exit": {
+            "n": 339,
+            "pitch": 283,
+            "duration_given_true_pitch": 258,
+            "gap_given_true_pitch_duration": 316,
+            "raw_pitch_duration_gap_exact": 201,
+            "full_objective": 1.334379551509137
+          },
+          "repeat_continue": {
+            "n": 100,
+            "pitch": 100,
+            "duration_given_true_pitch": 86,
+            "gap_given_true_pitch_duration": 98,
+            "raw_pitch_duration_gap_exact": 86,
+            "full_objective": 0.3050908550620079
+          },
+          "group/BachCPE:Wq132-H562": {
+            "n": 296,
+            "pitch": 123,
+            "duration_given_true_pitch": 219,
+            "gap_given_true_pitch_duration": 283,
+            "raw_pitch_duration_gap_exact": 90,
+            "full_objective": 3.180757154886787
+          },
+          "group/CavalliniE:ThirtyCaprices:complete-collection-all-editions": {
+            "n": 3568,
+            "pitch": 1304,
+            "duration_given_true_pitch": 1594,
+            "gap_given_true_pitch_duration": 2343,
+            "raw_pitch_duration_gap_exact": 351,
+            "full_objective": 3.283005156692101
+          },
+          "group/KoppraschG:Op6:complete-collection": {
+            "n": 11304,
+            "pitch": 4271,
+            "duration_given_true_pitch": 7487,
+            "gap_given_true_pitch_duration": 10807,
+            "raw_pitch_duration_gap_exact": 2949,
+            "full_objective": 3.1135139759980612
+          },
+          "group/QuantzJJ:Capricio:Gieddes-I17-mu6310.0860": {
+            "n": 617,
+            "pitch": 356,
+            "duration_given_true_pitch": 587,
+            "gap_given_true_pitch_duration": 613,
+            "raw_pitch_duration_gap_exact": 346,
+            "full_objective": 2.0652936853021626
+          },
+          "group/SittH:Op32:complete-collection-all-editions": {
+            "n": 3998,
+            "pitch": 2184,
+            "duration_given_true_pitch": 2296,
+            "gap_given_true_pitch_duration": 3320,
+            "raw_pitch_duration_gap_exact": 1178,
+            "full_objective": 2.4891776812485062
+          }
+        }
+      }
+    },
+    {
+      "seed": 29,
+      "arm": "long",
+      "weights_archive_sha256": "5c59ce39101006f337c0fef2ef8fe4910f3d1b3546c7e8a43b43fd7c91835fd1",
+      "by_input_window": {
+        "16": {
+          "all": {
+            "n": 19783,
+            "pitch": 8209,
+            "duration_given_true_pitch": 12187,
+            "gap_given_true_pitch_duration": 17363,
+            "raw_pitch_duration_gap_exact": 4899,
+            "full_objective": 2.9949189593419203
+          },
+          "longer_than16": {
+            "n": 18503,
+            "pitch": 7672,
+            "duration_given_true_pitch": 11367,
+            "gap_given_true_pitch_duration": 16174,
+            "raw_pitch_duration_gap_exact": 4541,
+            "full_objective": 3.004295207932531
+          },
+          "new_branch_exposed": {
+            "n": 6913,
+            "pitch": 3066,
+            "duration_given_true_pitch": 4194,
+            "gap_given_true_pitch_duration": 5818,
+            "raw_pitch_duration_gap_exact": 1778,
+            "full_objective": 2.8606563288172575
+          },
+          "unexposed_to_new_branch": {
+            "n": 12870,
+            "pitch": 5143,
+            "duration_given_true_pitch": 7993,
+            "gap_given_true_pitch_duration": 11545,
+            "raw_pitch_duration_gap_exact": 3121,
+            "full_objective": 3.067036874246116
+          },
+          "background": {
+            "n": 19344,
+            "pitch": 7833,
+            "duration_given_true_pitch": 11839,
+            "gap_given_true_pitch_duration": 16949,
+            "raw_pitch_duration_gap_exact": 4612,
+            "full_objective": 3.037614922027656
+          },
+          "repeat_exit": {
+            "n": 339,
+            "pitch": 276,
+            "duration_given_true_pitch": 259,
+            "gap_given_true_pitch_duration": 316,
+            "raw_pitch_duration_gap_exact": 198,
+            "full_objective": 1.3647475812287457
+          },
+          "repeat_continue": {
+            "n": 100,
+            "pitch": 100,
+            "duration_given_true_pitch": 89,
+            "gap_given_true_pitch_duration": 98,
+            "raw_pitch_duration_gap_exact": 89,
+            "full_objective": 0.2620929092168808
+          },
+          "group/BachCPE:Wq132-H562": {
+            "n": 296,
+            "pitch": 122,
+            "duration_given_true_pitch": 218,
+            "gap_given_true_pitch_duration": 282,
+            "raw_pitch_duration_gap_exact": 87,
+            "full_objective": 3.185082038310734
+          },
+          "group/CavalliniE:ThirtyCaprices:complete-collection-all-editions": {
+            "n": 3568,
+            "pitch": 1311,
+            "duration_given_true_pitch": 1589,
+            "gap_given_true_pitch_duration": 2341,
+            "raw_pitch_duration_gap_exact": 355,
+            "full_objective": 3.279059295989406
+          },
+          "group/KoppraschG:Op6:complete-collection": {
+            "n": 11304,
+            "pitch": 4243,
+            "duration_given_true_pitch": 7503,
+            "gap_given_true_pitch_duration": 10802,
+            "raw_pitch_duration_gap_exact": 2938,
+            "full_objective": 3.1300169625421703
+          },
+          "group/QuantzJJ:Capricio:Gieddes-I17-mu6310.0860": {
+            "n": 617,
+            "pitch": 357,
+            "duration_given_true_pitch": 588,
+            "gap_given_true_pitch_duration": 613,
+            "raw_pitch_duration_gap_exact": 348,
+            "full_objective": 2.061894508969262
+          },
+          "group/SittH:Op32:complete-collection-all-editions": {
+            "n": 3998,
+            "pitch": 2176,
+            "duration_given_true_pitch": 2289,
+            "gap_given_true_pitch_duration": 3325,
+            "raw_pitch_duration_gap_exact": 1171,
+            "full_objective": 2.4892729526313917
+          }
+        },
+        "64": {
+          "all": {
+            "n": 19783,
+            "pitch": 8238,
+            "duration_given_true_pitch": 12184,
+            "gap_given_true_pitch_duration": 17373,
+            "raw_pitch_duration_gap_exact": 4916,
+            "full_objective": 2.9848085922439367
+          },
+          "longer_than16": {
+            "n": 18503,
+            "pitch": 7701,
+            "duration_given_true_pitch": 11364,
+            "gap_given_true_pitch_duration": 16184,
+            "raw_pitch_duration_gap_exact": 4558,
+            "full_objective": 2.99348542615123
+          },
+          "new_branch_exposed": {
+            "n": 6913,
+            "pitch": 3082,
+            "duration_given_true_pitch": 4197,
+            "gap_given_true_pitch_duration": 5825,
+            "raw_pitch_duration_gap_exact": 1785,
+            "full_objective": 2.852990751214402
+          },
+          "unexposed_to_new_branch": {
+            "n": 12870,
+            "pitch": 5156,
+            "duration_given_true_pitch": 7987,
+            "gap_given_true_pitch_duration": 11548,
+            "raw_pitch_duration_gap_exact": 3131,
+            "full_objective": 3.0556133113610437
+          },
+          "background": {
+            "n": 19344,
+            "pitch": 7854,
+            "duration_given_true_pitch": 11840,
+            "gap_given_true_pitch_duration": 16959,
+            "raw_pitch_duration_gap_exact": 4628,
+            "full_objective": 3.0277847019883106
+          },
+          "repeat_exit": {
+            "n": 339,
+            "pitch": 284,
+            "duration_given_true_pitch": 257,
+            "gap_given_true_pitch_duration": 316,
+            "raw_pitch_duration_gap_exact": 201,
+            "full_objective": 1.3339453395840692
+          },
+          "repeat_continue": {
+            "n": 100,
+            "pitch": 100,
+            "duration_given_true_pitch": 87,
+            "gap_given_true_pitch_duration": 98,
+            "raw_pitch_duration_gap_exact": 87,
+            "full_objective": 0.26793634980916975
+          },
+          "group/BachCPE:Wq132-H562": {
+            "n": 296,
+            "pitch": 123,
+            "duration_given_true_pitch": 218,
+            "gap_given_true_pitch_duration": 283,
+            "raw_pitch_duration_gap_exact": 88,
+            "full_objective": 3.177698350133928
+          },
+          "group/CavalliniE:ThirtyCaprices:complete-collection-all-editions": {
+            "n": 3568,
+            "pitch": 1312,
+            "duration_given_true_pitch": 1589,
+            "gap_given_true_pitch_duration": 2344,
+            "raw_pitch_duration_gap_exact": 363,
+            "full_objective": 3.281610877950563
+          },
+          "group/KoppraschG:Op6:complete-collection": {
+            "n": 11304,
+            "pitch": 4267,
+            "duration_given_true_pitch": 7499,
+            "gap_given_true_pitch_duration": 10811,
+            "raw_pitch_duration_gap_exact": 2949,
+            "full_objective": 3.111956959320081
+          },
+          "group/QuantzJJ:Capricio:Gieddes-I17-mu6310.0860": {
+            "n": 617,
+            "pitch": 355,
+            "duration_given_true_pitch": 587,
+            "gap_given_true_pitch_duration": 613,
+            "raw_pitch_duration_gap_exact": 345,
+            "full_objective": 2.0642539418787007
+          },
+          "group/SittH:Op32:complete-collection-all-editions": {
+            "n": 3998,
+            "pitch": 2181,
+            "duration_given_true_pitch": 2291,
+            "gap_given_true_pitch_duration": 3322,
+            "raw_pitch_duration_gap_exact": 1171,
+            "full_objective": 2.4882130830168068
+          }
+        }
+      }
+    }
+  ],
+  "scope": "AllusedTRAINsourcepositions,notfreshheldout. Unexposedmeansonlythisnew25-targetbranch;mainshortrehearsal/parentsmayhavealreadyseentheposition. Duration/gapindividualcountsareteacherconditioned;jointexactvalidatedagainstfreefactorizedgreedy,pitch/duration/gaponly,velocitynotmodeled. Sameweights16/64ablationisdiagnosticnotanothertrainedarmoracceptancegate. NoStudio.",
+  "installed": false,
+  "musicality_verified": false
+}

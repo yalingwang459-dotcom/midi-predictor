@@ -20,6 +20,7 @@ def evaluate(model,features,y,rows,seen):
  return {cohort:dict(n=len(ids),**{key:(sum(data[j] for j in ids)/len(ids) if key=='full_objective' else sum(data[j] for j in ids)) for key,data in values.items()}) for cohort,ids in cohorts.items()}
 
 def main():
+ torch.set_num_threads(4)
  proof=json.loads((n.R/'full-melody-v389-verification.json').read_text());assert proof['complete'];vocab=json.loads((n.p.p.n.e.DATA/'train-vocabulary.json').read_text());data=ROOT/'training/research-archives/instrumental-history-v388/rows.json.gz';protocol=json.loads((n.R/'full-melody-v389-protocol.json').read_text());assert n.sha(data)==protocol['melody_data_sha256'];rows=json.loads(gzip.decompress(data.read_bytes()));bank={};y=None
  for window in (16,64):bank[window],y=n.melody_features(rows,vocab,window)
  baselines={}
