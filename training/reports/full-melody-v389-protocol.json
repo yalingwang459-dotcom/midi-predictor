@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-29",
+  "implementation_sha256": "55fb078d44dee24e4b3897ed3d718772d9c6c007597a83f6b61fbd60633a44c8",
+  "model_helper_sha256": "b5411b87d2974a8bd8f4587b7ad946bc297f8d84683c6d05171a11b99ecd6aab",
+  "runtime_helper_sha256": "ca60882ed7f5c6cb9e9c59d9e8d2b1ce490056cb614b1d1b6ca98873e7936207",
+  "melody_helper_sha256": "657e751bab57ed30da8d5f4f7ddb9062879b444f68ae11832c1efd1ae7a7b82d",
+  "data_sha256": "d8f95772236bf4b4d91c7f37af5704baca5e30be64018151071a92b2acb35366",
+  "melody_data_sha256": "f6f1279942959abfbce10674ae1a29e117dd618bec7a881809dbe733830db67f",
+  "melody_verification_sha256": "394abb0c6c16142864ebf35959f7334a9e96869937e47f0661fdaa7f5f231e86",
+  "source_verification_sha256": "b1eedbe01f5e7c7485810db868037668cb28851d946a15a3339369183fee6b34",
+  "preflight_sha256": "217e9689b6e1babaaa21bd8d40e192ce36899d047253e2f702f6ffe29e512d1e",
+  "pair_sha256": "05e5229c0d8b605107bd3b42575de7193d82991e0105e0272554fbc9c9704115",
+  "draws_sha256": "83551a26e107a0c2fa074852366746dc70f103bec4c92053ac0443e3354f5b55",
+  "parents": {
+    "17": "1fdb4de7b2c92640353553c9e5c369382e64d6b29a918a3eab9031d3d3912730",
+    "29": "fa2114c4553b2511d3547a86a6f9dc2c0cb8a0bfdc62a8eb0e270f1f5b98a0b4"
+  },
+  "benchmarks": {
+    "17": "878972bdf6a4eda2bafaa4a4ff5e6f794b6760f1bfea150d16cb6d9df5a666da",
+    "29": "d5a1ee95681f069109037c9c373bf2be4cb453bcc36839198eebe82453ec6e6a"
+  },
+  "arms": [
+    "control",
+    "long"
+  ],
+  "seeds": [
+    17,
+    29
+  ],
+  "new_batch_windows": {
+    "control": 16,
+    "long": 64
+  },
+  "native_window_both": 64,
+  "melody_batch_size": 25,
+  "melody_coefficient": 0.25,
+  "updates_each": 400,
+  "total_candidate_budget": 1600,
+  "frozen_before_training": true,
+  "design": "Same383longparents/1372192parameters/noearlyreadouthead. Same full64 repeat-anchor bank, main/extra/future/pair schedules and directanchorCE1. Add25 actual instrumental next-note targets per step,5/sourcegroup, shuffled complete group epochs; pitchCE+.25(duration+gap+interval) coefficient.25 in BOTH arms. Only new melody batch has16vs64 valid history. Both native decoders read64; identical raw factorization, no forced pitch/reroll/mask. Same full-past repeat progress and actual targets per slot; no global count/elapsed model features. Same source splits/credits/personal scope, no new independent repertoire. Keep frozen367 and source fit70/90 plus full64/128 same8/AB8/exactcycle rejection gates. NoStudio."
+}
